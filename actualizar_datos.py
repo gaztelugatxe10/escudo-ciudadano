@@ -5,7 +5,7 @@ import html
 import re
 from datetime import datetime, timedelta
 
-CONTENIDO_FILE = '/home/aita/proyecto-app-ayuda/app/contenido.json'
+CONTENIDO_FILE = '/home/aita/proyecto-app-ayuda/contenido.json'
 
 FEEDS = [
     {
