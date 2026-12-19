@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "19-12-26 19:59",
+  "ultima_actualizacion": "19-12-26 20:26",
   "contenido": [
     {
       "tipo": "guia",
@@ -117,17 +117,6 @@
       "descripcion": "Incidencia activa registrada por DGT en A-1 (Obras / Mantenimiento en Lerma (Burgos) km 203.3).",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.03924,-3.7537498&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-19",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚗 DGT N-1: Vehículo detenido / averiado en Lerma (Burgos) km 200.489",
-      "descripcion": "Incidencia activa registrada por DGT en N-1 (Vehículo detenido / averiado en Lerma (Burgos) km 200.489).",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.018124,-3.7535222&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-19",
       "tiempo_real": true
