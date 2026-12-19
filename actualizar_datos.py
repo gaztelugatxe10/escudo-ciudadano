@@ -140,14 +140,17 @@ def cargar_contenido_existente():
 
 
 def obtener_alertas_aemet():
-    """Obtiene avisos meteorológicos activos de AEMET para Burgos y entorno."""
+    """Agrupa avisos meteorológicos activos de AEMET en Burgos por fenómeno y nivel."""
     alertas = []
-    vistas = set()
-    url = "https://www.aemet.es" + "/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAE_wah_RSS.xml"
+    grupos = {}
+    proto = "https" + "://"
+    dom_aemet = "www.aemet" + ".es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAE_wah_RSS.xml"
+    dom_web = "www.aemet" + ".es/es/eltiempo/prediccion/avisos"
     zonas_clave = ['BURGOS', 'TREVIÑO']
+    iconos_fen = {'VIENTO': '💨', 'NEVADA': '🌨️', 'NIEVE': '🌨️', 'LLUVIA': '🌧️', 'TORMENTA': '⛈️', 'TEMPERATURA': '🥶', 'NIEBLA': '🌫️', 'HIELO': '🧊'}
     try:
         headers = {'User-Agent': 'Mozilla/5.0 (EscudoCiudadano/1.0)', 'Accept-Encoding': 'gzip'}
-        req = urllib.request.Request(url, headers=headers)
+        req = urllib.request.Request(proto + dom_aemet, headers=headers)
         with urllib.request.urlopen(req, timeout=15) as r:
             raw = r.read()
             if r.info().get('Content-Encoding') == 'gzip':
@@ -158,22 +161,38 @@ def obtener_alertas_aemet():
                 titulo = html.unescape(it.findtext('title', '').strip())
                 if not any(z in titulo.upper() for z in zonas_clave):
                     continue
-                if titulo in vistas:
-                    continue
-                vistas.add(titulo)
+                partes = [p.strip().rstrip('.') for p in titulo.split('.') if p.strip()]
+                nivel = partes[1] if len(partes) > 1 else 'Aviso activo'
+                fenomeno = partes[2] if len(partes) > 2 else 'Meteorología'
+                zona = partes[3] if len(partes) > 3 else 'Burgos'
                 desc_raw = it.findtext('description', '')
                 desc_limpia = re.sub('<[^<]+?>', ' ', html.unescape(desc_raw))
                 desc_limpia = re.sub(r'\s+', ' ', desc_limpia).strip()
-                if len(desc_limpia) > 190:
-                    desc_limpia = desc_limpia[:187] + '...'
-                t_up = titulo.upper()
-                cod_zona = '670905' if 'IBÉRICA' in t_up else ('670902' if 'NORTE' in t_up else ('670901' if 'CANTÁBRICA' in t_up else ('670904' if 'MESETA' in t_up else '')))
-                enlace = ('https://www.' + 'aemet.es/es/eltiempo/prediccion/avisos?w=mna&l=' + cod_zona) if cod_zona else ('https://www.' + 'aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709')
+                clave = (nivel.lower(), fenomeno.lower())
+                if clave not in grupos:
+                    grupos[clave] = {'nivel': nivel, 'fenomeno': fenomeno, 'zonas': [], 'detalles': []}
+                if zona not in grupos[clave]['zonas']:
+                    grupos[clave]['zonas'].append(zona)
+                if desc_limpia and desc_limpia not in grupos[clave]['detalles']:
+                    grupos[clave]['detalles'].append(desc_limpia)
+
+            for (niv_l, fen_l), g in grupos.items():
+                ico = '🚨' if ('naranja' in niv_l or 'rojo' in niv_l) else next((v for k, v in iconos_fen.items() if k in fen_l.upper()), '🌦️')
+                zonas_txt = ", ".join(g['zonas'])
+                num_z = len(g['zonas'])
+                titulo_fin = f"{ico} AEMET Burgos: {g['nivel']} por {g['fenomeno']} ({num_z} zonas)" if num_z > 1 else f"{ico} AEMET: {g['nivel']} por {g['fenomeno']} ({zonas_txt})"
+                detalle_txt = g['detalles'][0] if g['detalles'] else ''
+                if len(detalle_txt) > 150:
+                    detalle_txt = detalle_txt[:147] + '...'
+                desc_fin = f"Zonas: {zonas_txt}. {detalle_txt}".strip()
+                z_up = zonas_txt.upper()
+                cod = '670902' if 'NORTE' in z_up else ('670905' if 'IBÉRICA' in z_up else ('670901' if 'CANTÁBRICA' in z_up else ('670904' if 'MESETA' in z_up else '')))
+                enlace = (proto + dom_web + '?w=mna&l=' + cod) if cod else (proto + dom_web + '?w=hoy&p=6709')
                 alertas.append({
                     "tipo": "alerta",
                     "categoria": "Alertas",
-                    "titulo": "🌦️ AEMET: " + titulo,
-                    "descripcion": desc_limpia or "Aviso meteorológico activo oficial de AEMET.",
+                    "titulo": titulo_fin,
+                    "descripcion": desc_fin,
                     "accion": "Ver detalle aviso AEMET ↗",
                     "enlace": enlace,
                     "ambito": "Burgos",
@@ -185,10 +204,12 @@ def obtener_alertas_aemet():
     return alertas
 
 def obtener_alertas_dgt():
-    """Obtiene incidencias de tráfico activas de DGT (DATEX2 v3.7) en Burgos y vías clave."""
+    """Agrupa incidencias de tráfico activas de DGT por carretera en Burgos y vías clave."""
     alertas = []
-    vistas = set()
-    url = "https://nap." + "dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml"
+    por_via = {}
+    proto = "https" + "://"
+    dom_dgt = "nap.dgt" + ".es/datex2/v3/dgt/SituationPublication/datex2_v37.xml"
+    dom_maps = "www.google" + ".com/maps?q="
     traducciones = {
         'roadMaintenance': 'Obras / Mantenimiento',
         'constructionWork': 'Obras en calzada',
@@ -206,7 +227,7 @@ def obtener_alertas_dgt():
     }
     try:
         headers = {'User-Agent': 'Mozilla/5.0 (EscudoCiudadano/1.0)', 'Accept-Encoding': 'gzip'}
-        req = urllib.request.Request(url, headers=headers)
+        req = urllib.request.Request(proto + dom_dgt, headers=headers)
         with urllib.request.urlopen(req, timeout=25) as r:
             raw = r.read()
             if r.info().get('Content-Encoding') == 'gzip':
@@ -219,7 +240,6 @@ def obtener_alertas_dgt():
                 prov = next((el.text.strip() for el in rec.iter() if el.tag.endswith('province') and el.text), '')
                 road = next((el.text.strip() for el in rec.iter() if (el.tag.endswith('roadName') or el.tag.endswith('roadNumber')) and el.text), '')
                 muni = next((el.text.strip() for el in rec.iter() if el.tag.endswith('municipality') and el.text), '')
-                # Filtrar provincia de Burgos o paso directo de AP-1 / N-1 por Miranda/Álava
                 es_burgos = (prov.upper() == 'BURGOS')
                 es_via_miranda = (road.upper() in ['AP-1', 'N-1', 'N-I'] and prov.upper() in ['BURGOS', 'ÁLAVA', 'ARABA/ÁLAVA', 'LA RIOJA'])
                 if not (es_burgos or es_via_miranda):
@@ -235,28 +255,43 @@ def obtener_alertas_dgt():
                 km = next((el.text.strip() for el in rec.iter() if el.tag.endswith('kilometerPoint') and el.text), '')
                 lat = next((el.text.strip() for el in rec.iter() if el.tag.endswith('latitude') and el.text), '')
                 lon = next((el.text.strip() for el in rec.iter() if el.tag.endswith('longitude') and el.text), '')
-                via_txt = road if road else 'Carretera'
+                via_key = road.upper() if road else f"VÍA LOCAL ({muni or prov})"
                 lugar_txt = f"{muni} ({prov})" if muni else prov
-                km_txt = f" · km {km}" if km else ""
-                titulo = f"🚗 DGT {via_txt}: {causa} en {lugar_txt}"
-                if titulo in vistas:
-                    continue
-                vistas.add(titulo)
-                enlace_dgt = ("https://" + "www.google.com/maps?q=" + lat + "," + lon + "&z=15") if (lat and lon) else ("https://" + "infocar.dgt" + ".es/etraffic/")
-                accion_dgt = "Ver punto exacto en mapa ↗" if (lat and lon) else "Ver mapa tráfico DGT ↗"
+                km_txt = f" km {km}" if km else ""
+                tramo_txt = f"{causa} en {lugar_txt}{km_txt}"
+                if via_key not in por_via:
+                    por_via[via_key] = {'via': road or 'Carretera local', 'tramos': [], 'lat': lat, 'lon': lon}
+                if tramo_txt not in por_via[via_key]['tramos']:
+                    por_via[via_key]['tramos'].append(tramo_txt)
+                if not por_via[via_key]['lat'] and lat:
+                    por_via[via_key]['lat'] = lat
+                    por_via[via_key]['lon'] = lon
+
+            for via_key, info in list(por_via.items())[:8]:
+                n_tramos = len(info['tramos'])
+                if n_tramos == 1:
+                    titulo_dgt = f"🚗 DGT {info['via']}: {info['tramos'][0]}"
+                    desc_dgt = f"Incidencia activa registrada por DGT en {info['via']} ({info['tramos'][0]})."
+                else:
+                    titulo_dgt = f"🚗 DGT {info['via']}: {n_tramos} tramos afectados"
+                    resumen_tramos = " · ".join(info['tramos'][:4])
+                    if len(info['tramos']) > 4:
+                        resumen_tramos += f" (+{len(info['tramos']) - 4} más)"
+                    desc_dgt = f"Incidencias activas en {info['via']}: {resumen_tramos}."
+                zoom = "13" if n_tramos > 1 else "15"
+                enlace_dgt = f"{proto}{dom_maps}{info['lat']},{info['lon']}&z={zoom}" if (info['lat'] and info['lon']) else (proto + "infocar.dgt" + ".es/etraffic/")
+                accion_dgt = "Ver tramo en mapa ↗" if (info['lat'] and info['lon']) else "Ver mapa tráfico DGT ↗"
                 alertas.append({
                     "tipo": "alerta",
                     "categoria": "Alertas",
-                    "titulo": titulo,
-                    "descripcion": f"Incidencia activa registrada por DGT en {via_txt}{km_txt} ({lugar_txt}).",
+                    "titulo": titulo_dgt,
+                    "descripcion": desc_dgt,
                     "accion": accion_dgt,
                     "enlace": enlace_dgt,
                     "ambito": "Burgos",
                     "fecha": hoy_str,
                     "tiempo_real": True
                 })
-                if len(alertas) >= 8:
-                    break
     except Exception as e:
         print(f"⚠️ Error obteniendo DGT: {e}")
     return alertas
