@@ -165,13 +165,15 @@ def obtener_alertas_aemet():
                 desc_limpia = re.sub(r'\s+', ' ', desc_limpia).strip()
                 if len(desc_limpia) > 190:
                     desc_limpia = desc_limpia[:187] + '...'
-                enlace = 'https://www.' + 'aemet.es/es/eltiempo/prediccion/avisos'
+                t_up = titulo.upper()
+                cod_zona = '670905' if 'IBÉRICA' in t_up else ('670902' if 'NORTE' in t_up else ('670901' if 'CANTÁBRICA' in t_up else ('670904' if 'MESETA' in t_up else '')))
+                enlace = ('https://www.' + 'aemet.es/es/eltiempo/prediccion/avisos?w=mna&l=' + cod_zona) if cod_zona else ('https://www.' + 'aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709')
                 alertas.append({
                     "tipo": "alerta",
                     "categoria": "Alertas",
                     "titulo": "🌦️ AEMET: " + titulo,
                     "descripcion": desc_limpia or "Aviso meteorológico activo oficial de AEMET.",
-                    "accion": "Ver mapa de avisos AEMET ↗",
+                    "accion": "Ver detalle aviso AEMET ↗",
                     "enlace": enlace,
                     "ambito": "Burgos",
                     "fecha": hoy_str,
@@ -230,6 +232,8 @@ def obtener_alertas_dgt():
                 ) and el.text), 'Incidencia vial')
                 causa = traducciones.get(causa_raw, causa_raw)
                 km = next((el.text.strip() for el in rec.iter() if el.tag.endswith('kilometerPoint') and el.text), '')
+                lat = next((el.text.strip() for el in rec.iter() if el.tag.endswith('latitude') and el.text), '')
+                lon = next((el.text.strip() for el in rec.iter() if el.tag.endswith('longitude') and el.text), '')
                 via_txt = road if road else 'Carretera'
                 lugar_txt = f"{muni} ({prov})" if muni else prov
                 km_txt = f" · km {km}" if km else ""
@@ -237,13 +241,15 @@ def obtener_alertas_dgt():
                 if titulo in vistas:
                     continue
                 vistas.add(titulo)
+                enlace_dgt = f"https://google.com{lat},{lon}&z=15" if (lat and lon) else ("https://infocar." + "dgt.es/etraffic/")
+                accion_dgt = "Ver punto exacto en mapa ↗" if (lat and lon) else "Ver mapa tráfico DGT ↗"
                 alertas.append({
                     "tipo": "alerta",
                     "categoria": "Alertas",
                     "titulo": titulo,
                     "descripcion": f"Incidencia activa registrada por DGT en {via_txt}{km_txt} ({lugar_txt}).",
-                    "accion": "Ver mapa tráfico DGT ↗",
-                    "enlace": "https://infocar.dgt.es/etraffic/",
+                    "accion": accion_dgt,
+                    "enlace": enlace_dgt,
                     "ambito": "Burgos",
                     "fecha": hoy_str,
                     "tiempo_real": True

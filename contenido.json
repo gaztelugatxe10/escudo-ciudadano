@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "19-12-26 16:31",
+  "ultima_actualizacion": "19-12-26 18:19",
   "contenido": [
     {
       "tipo": "guia",
@@ -60,8 +60,8 @@
       "categoria": "Alertas",
       "titulo": "🌦️ AEMET: Aviso. Nivel amarillo. Vientos. Ibérica de Burgos",
       "descripcion": "Aviso de rachas máximas de nivel amarillo de 11:00 19-12-2026 CET (UTC+1) a 19:59 20-12-2026 CET (UTC+1).",
-      "accion": "Ver mapa de avisos AEMET ↗",
-      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
+      "accion": "Ver detalle aviso AEMET ↗",
+      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=mna&l=670905",
       "ambito": "Burgos",
       "fecha": "2026-12-19",
       "tiempo_real": true
@@ -71,8 +71,8 @@
       "categoria": "Alertas",
       "titulo": "🌦️ AEMET: Aviso. Nivel amarillo. Nevadas. Ibérica de Burgos",
       "descripcion": "Aviso de acumulación de nieve en 24 horas de nivel amarillo de 00:00 20-12-2026 CET (UTC+1) a 23:59 20-12-2026 CET (UTC+1).",
-      "accion": "Ver mapa de avisos AEMET ↗",
-      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
+      "accion": "Ver detalle aviso AEMET ↗",
+      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=mna&l=670905",
       "ambito": "Burgos",
       "fecha": "2026-12-19",
       "tiempo_real": true
@@ -82,8 +82,8 @@
       "categoria": "Alertas",
       "titulo": "🌦️ AEMET: Aviso. Nivel amarillo. Vientos. Cordillera Cantábrica de Burgos",
       "descripcion": "Aviso de rachas máximas de nivel amarillo de 10:00 20-12-2026 CET (UTC+1) a 19:59 20-12-2026 CET (UTC+1).",
-      "accion": "Ver mapa de avisos AEMET ↗",
-      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
+      "accion": "Ver detalle aviso AEMET ↗",
+      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=mna&l=670901",
       "ambito": "Burgos",
       "fecha": "2026-12-19",
       "tiempo_real": true
@@ -93,8 +93,8 @@
       "categoria": "Alertas",
       "titulo": "🌦️ AEMET: Aviso. Nivel amarillo. Vientos. Norte de Burgos",
       "descripcion": "Aviso de rachas máximas de nivel amarillo de 12:00 20-12-2026 CET (UTC+1) a 19:59 20-12-2026 CET (UTC+1).",
-      "accion": "Ver mapa de avisos AEMET ↗",
-      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
+      "accion": "Ver detalle aviso AEMET ↗",
+      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=mna&l=670902",
       "ambito": "Burgos",
       "fecha": "2026-12-19",
       "tiempo_real": true
@@ -104,8 +104,8 @@
       "categoria": "Alertas",
       "titulo": "🌦️ AEMET: Aviso. Nivel amarillo. Vientos. Meseta de Burgos",
       "descripcion": "Aviso de rachas máximas de nivel amarillo de 11:00 19-12-2026 CET (UTC+1) a 17:59 19-12-2026 CET (UTC+1).",
-      "accion": "Ver mapa de avisos AEMET ↗",
-      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
+      "accion": "Ver detalle aviso AEMET ↗",
+      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=mna&l=670904",
       "ambito": "Burgos",
       "fecha": "2026-12-19",
       "tiempo_real": true
@@ -115,8 +115,8 @@
       "categoria": "Alertas",
       "titulo": "🚗 DGT AP-1: Obras / Mantenimiento en Briviesca (Burgos)",
       "descripcion": "Incidencia activa registrada por DGT en AP-1 · km 36.0 (Briviesca (Burgos)).",
-      "accion": "Ver mapa tráfico DGT ↗",
-      "enlace": "https://infocar.dgt.es/etraffic/",
+      "accion": "Ver punto exacto en mapa ↗",
+      "enlace": "https://google.com42.5277,-3.3325818&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-19",
       "tiempo_real": true
@@ -126,8 +126,8 @@
       "categoria": "Alertas",
       "titulo": "🚗 DGT N-623: Obras / Mantenimiento en Merindad de Río Ubierna (Burgos)",
       "descripcion": "Incidencia activa registrada por DGT en N-623 · km 17.3 (Merindad de Río Ubierna (Burgos)).",
-      "accion": "Ver mapa tráfico DGT ↗",
-      "enlace": "https://infocar.dgt.es/etraffic/",
+      "accion": "Ver punto exacto en mapa ↗",
+      "enlace": "https://google.com42.492516,-3.6957042&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-19",
       "tiempo_real": true
@@ -137,8 +137,8 @@
       "categoria": "Alertas",
       "titulo": "🚗 DGT AP-1: Obras / Mantenimiento en Quintanapalla (Burgos)",
       "descripcion": "Incidencia activa registrada por DGT en AP-1 · km 12.0 (Quintanapalla (Burgos)).",
-      "accion": "Ver mapa tráfico DGT ↗",
-      "enlace": "https://infocar.dgt.es/etraffic/",
+      "accion": "Ver punto exacto en mapa ↗",
+      "enlace": "https://google.com42.404083,-3.551738&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-19",
       "tiempo_real": true
@@ -148,8 +148,8 @@
       "categoria": "Alertas",
       "titulo": "🚗 DGT A-1: Obras / Mantenimiento en Lerma (Burgos)",
       "descripcion": "Incidencia activa registrada por DGT en A-1 · km 203.3 (Lerma (Burgos)).",
-      "accion": "Ver mapa tráfico DGT ↗",
-      "enlace": "https://infocar.dgt.es/etraffic/",
+      "accion": "Ver punto exacto en mapa ↗",
+      "enlace": "https://google.com42.03924,-3.7537498&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-19",
       "tiempo_real": true
@@ -157,21 +157,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚗 DGT N-627: Vehículo detenido / averiado en Merindad de Río Ubierna (Burgos)",
-      "descripcion": "Incidencia activa registrada por DGT en N-627 · km 10.389 (Merindad de Río Ubierna (Burgos)).",
-      "accion": "Ver mapa tráfico DGT ↗",
-      "enlace": "https://infocar.dgt.es/etraffic/",
-      "ambito": "Burgos",
-      "fecha": "2026-12-19",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚗 DGT CL-633: Vehículo detenido / averiado en Abajas (Burgos)",
-      "descripcion": "Incidencia activa registrada por DGT en CL-633 · km 18.787 (Abajas (Burgos)).",
-      "accion": "Ver mapa tráfico DGT ↗",
-      "enlace": "https://infocar.dgt.es/etraffic/",
+      "titulo": "🚗 DGT CL-628: Vehículo detenido / averiado en Villarcayo de Merindad de Castilla la Vieja (Burgos)",
+      "descripcion": "Incidencia activa registrada por DGT en CL-628 · km 7.475 (Villarcayo de Merindad de Castilla la Vieja (Burgos)).",
+      "accion": "Ver punto exacto en mapa ↗",
+      "enlace": "https://google.com42.937584,-3.5681617&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-19",
       "tiempo_real": true
@@ -180,9 +169,20 @@
       "tipo": "alerta",
       "categoria": "Alertas",
       "titulo": "🚗 DGT N-234: Vehículo detenido / averiado en Saldaña de Burgos (Burgos)",
-      "descripcion": "Incidencia activa registrada por DGT en N-234 · km 483.761 (Saldaña de Burgos (Burgos)).",
-      "accion": "Ver mapa tráfico DGT ↗",
-      "enlace": "https://infocar.dgt.es/etraffic/",
+      "descripcion": "Incidencia activa registrada por DGT en N-234 · km 483.785 (Saldaña de Burgos (Burgos)).",
+      "accion": "Ver punto exacto en mapa ↗",
+      "enlace": "https://google.com42.26388,-3.700006&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-19",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚗 DGT VS-BU-30-D: Vehículo detenido / averiado en Villagonzalo Pedernales (Burgos)",
+      "descripcion": "Incidencia activa registrada por DGT en VS-BU-30-D · km 2.986 (Villagonzalo Pedernales (Burgos)).",
+      "accion": "Ver punto exacto en mapa ↗",
+      "enlace": "https://google.com42.307148,-3.732228&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-19",
       "tiempo_real": true
@@ -2355,6 +2355,126 @@
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705338589/Propuesta",
       "ambito": "Castilla y León",
       "fecha": "1-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para la financiación de costes salariales de trabajadores con discapacidad en centros especiales de empleo (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285610474958/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para la financiación de costes salariales de trabajadores con discapacidad en centros especiales de empleo (2027)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285695518131/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para la financiación de programas formativos dirigidos a la capacitación para el desarrollo de funciones relacionadas con formación para el empleo, negociación colectiva y participación institucional (años 2025 y 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285540037988/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para la financiación de programas formativos dirigidos a la capacitación para el desarrollo de funciones relacionadas con formación para el empleo, negociación colectiva y participación institucional (años 2026 y 2027)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285687929135/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para la financiación del programa específico de itinerarios personalizados de inserción sociolaboral para personas con discapacidad (Años 2025 y 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285530038525/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para la organización de eventos deportivos extraordinarios de carácter nacional e internacional (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285636437111/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para proyectos del programa Aula Empresa en centros docentes de Castilla y León que impartan ciclos formativos de formación profesional en régimen de concierto en el curso 2025/2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285553033997/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para proyectos del programa Aula Empresa en centros docentes de Castilla y León que impartan ciclos formativos de formación profesional en régimen de concierto en el curso 2026/2027",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285675176142/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones por asistencia técnica en empresas de inserción (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285647932900/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones públicas destinadas a la financiación de acciones formativas de emprendimiento digital dirigidas a mujeres residentes en municipios de menos de 30.000 habitantes en la Comunidad de Castilla y León (Anualidades 2025 y 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285539278437/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones públicas dirigidas a la retirada segura y la sustitución de cubiertas ligeras que contengan materiales con amianto en los centros de trabajo de Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593352296/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones públicas, en régimen de concurrencia competitiva, para la realización de acciones de Prevención de Riesgos Laborales (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285675876357/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
     }
   ]
 }
