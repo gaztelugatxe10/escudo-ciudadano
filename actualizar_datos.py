@@ -239,7 +239,7 @@ def obtener_datos():
             item.pop('_fecha', None)
             datos.append(item)
     
-    ahora_es = datetime.now(ZoneInfo("Europe/Madrid")).strftime("%d/%m/%Y %H:%M")
+    ahora_es = datetime.now(ZoneInfo("Europe/Madrid")).strftime("%d-%m-%y %H:%M")
     return {"ultima_actualizacion": ahora_es, "contenido": datos}
 
 def guardar_datos(datos):
