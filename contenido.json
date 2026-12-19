@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "19-12-26 12:52",
+  "ultima_actualizacion": "19-12-26 12:54",
   "contenido": [
     {
       "tipo": "guia",
@@ -1469,6 +1469,126 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285536818648/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones del Programa de formación de trabajadores ocupados en empresas que desarrollen proyectos o actividades con efecto incentivador (FORTRA) período 2026-2027",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638706518/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones del Programa de formación profesional específica con compromiso de contratación (FEMP) para el periodo 2025-2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285539626814/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones del Programa de formación profesional específica con compromiso de contratación (FEMP) para el periodo 2026-2027",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285636339999/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a apoyar el funcionamiento de las asociaciones juveniles y demás formas organizadas de participación juvenil de ámbito autonómico de Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285608241162/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a empresas para fomentar la promoción profesional de la mujer en Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285612378800/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a entidades locales, como apoyo a la contratación de personas con discapacidad, mediante la realización de obras y servicios de interés general y social (ELEX 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638258196/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a entidades sin ánimo de lucro para financiar actuaciones turísticas singulares de repercusión regional (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638927094/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a financiar al personal de fundaciones, asociaciones y entidades sin ánimo de lucro, que presten apoyo a trabajadores con discapacidad de empresas del mercado ordinario de trabajo (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638275408/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a financiar el desarrollo de proyectos singulares ligados a destinos turísticos de excelencia en los territorios afectados por el Fondo de Transición Justa de España 2021-2027 (provincias de León y Palencia)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285481889735/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a financiar el desarrollo de proyectos singulares ligados a destinos turísticos de excelencia en los territorios afectados por el Fondo de Transición Justa de España 2021-2027 (provincias de León y Palencia) (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285673323383/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a financiar el Programa Público Mixto de Empleo-Formación (Ejercicio 2025-2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285569488946/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a financiar el Programa Público Mixto de Empleo-Formación (Ejercicio 2026-2027)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285660427822/Propuesta",
       "ambito": "Castilla y León",
       "fecha": "0001-01-01"
     }
