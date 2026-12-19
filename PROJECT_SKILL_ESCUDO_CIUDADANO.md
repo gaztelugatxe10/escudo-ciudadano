@@ -1,0 +1,20 @@
+# SKILL Y ARQUITECTURA: PWA "ESCUDO CIUDADANO"
+
+## 1. Filosofía y Reglas de Colaboración
+* **Objetivo:** Servicio público gratuito, autoactualizable y sin mantenimiento diario para ayudar a los ciudadanos (especialmente en Miranda de Ebro, Burgos y Castilla y León).
+* **Regla de Oro UX:** Nunca excluir a ningún ciudadano (usar subfiltros/botones en lugar de borrar ayudas), evitar scroll infinito (máximo 10 novedades recientes por vista + buscador global) y prioridad absoluta a emergencias (`016` primero, `112`, `061`, `017`, `091`, `062`, Farmacias).
+* **Formato de trabajo con el desarrollador:** Bloques de código cortos, probados, directos y sin rodeos.
+
+## 2. Arquitectura Técnica (Raíz del repositorio)
+* `index.html`: SPA/PWA completa (HTML + CSS + JS vanilla). Encuadrada en móvil al 100% y centrada a 100% alto con ancho proporcional (`clamp(360px, 54vh, 520px)`) en PC/Tablet (`>= 520px`).
+* `actualizar_datos.py`: Robot en Python ejecutado cada 30 min por GitHub Actions. Descarga feeds RSS (INCIBE, BOCyL, Datos Abiertos CyL, Ayto. Miranda), avisos meteorológicos de **AEMET** (Burgos/Treviño) e incidencias de tráfico en tiempo real de **DGT DATEX2 v3.7** (Burgos, AP-1, N-1). Guarda fecha/hora de Madrid (`Europe/Madrid`) y fechas individuales `YYYY-MM-DD`.
+* `contenido.json`: Base de datos estática generada por el robot (`ultima_actualizacion` + array `contenido`).
+* `sw.js` (`escudo-ciudadano-v3`): Service Worker con estrategia *Network-First* para `/`, `index.html` y `contenido.json`, y respaldo offline.
+* `manifest.json` e `icono.svg`: Configuración PWA instalable en Android, iOS, Windows, Mac y Linux.
+
+## 3. Próximas Implementaciones Acordadas (Backlog)
+1. **Modo Admin protegido con `?admin=1` + contraseña:** Panel oculto con semáforo de salud de cada fuente (`fuentes_ok` en JSON) y botón **"Copiar informe de fallo para IA"** que exporta error técnico + contexto para diagnóstico inmediato.
+2. **Clasificación automática por sección en `actualizar_datos.py`:** Enrutar noticias a `Alertas`, `Ayudas` o `Ciudad` según palabras clave del título (ej. cortes de calle/agua -> `Alertas`; subvenciones/becas -> `Ayudas`).
+3. **Subfiltros por perfil en `Ayudas` (sin borrar nada):** Píldoras rápidas (`Todas`, `Hogar y Familia`, `Empleo y Autónomos`, `Campo y Empresas`).
+4. **Etiqueta `⏳ Plazo abierto` con fecha límite** en ayudas que indiquen fecha de cierre.
+5. **Botón `📲 Compartir` (WhatsApp/Nativo)** en cada tarjeta + botón **`📲 Instalar App`** dentro de *Mi Perfil*.
