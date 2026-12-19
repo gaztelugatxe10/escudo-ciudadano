@@ -498,6 +498,35 @@
         border-right: 1px solid #e2e8f0;
       }
     }
+
+    /* ===== ASPECTO MOVIL A ALTO COMPLETO EN PANTALLAS DE PC ===== */
+    @media (min-width: 520px) {
+      html {
+        background: #cbd5e1;
+      }
+      body {
+        width: clamp(360px, 54vh, 520px);
+        max-width: 95vw;
+        min-height: 100vh;
+        margin: 0 auto;
+        background: #f1f5f9;
+        box-shadow: 0 0 36px rgba(15, 23, 42, 0.22);
+        position: relative;
+        overflow-x: hidden;
+      }
+      header, .buscador-wrapper, .rapidos-wrap, main, footer {
+        max-width: 100%;
+      }
+      nav {
+        width: clamp(360px, 54vh, 520px);
+        max-width: 95vw;
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%);
+        border-left: 1px solid #e2e8f0;
+        border-right: 1px solid #e2e8f0;
+      }
+    }
   </style>
 </head>
 <body>
