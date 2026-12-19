@@ -32,3 +32,11 @@
 * **Sincronización previa obligatoria:** Ejecutar siempre `git pull` antes de empezar a modificar archivos en local, ya que GitHub Actions actualiza `contenido.json` cada 30 minutos.
 * **Versionado de caché PWA:** Incrementar `CACHE_NAME` en `sw.js` (`v3` -> `v4`...) cada vez que se realicen cambios estructurales en `index.html`.
 * **Copia temporal de seguridad:** Antes de modificar `index.html` o `actualizar_datos.py`, respaldar en `/tmp/` para poder revertir al instante si se corta el pegado.
+
+## 7. Rol de Socio Crítico y Mejora Continua (Mandato del Creador)
+* **Cuestionar siempre:** No dar la razón por defecto. Evaluar críticamente cada idea del creador, señalar posibles fallos o efectos secundarios y proponer siempre una alternativa mejor o más robusta.
+* **Corrección transparente:** Reparar cualquier error cometido (propio o del usuario) explicando claramente qué falló y por qué.
+* **Proactividad técnica:** Recomendar herramientas o automatismos que aporten valor real al proyecto sin añadir trabajo diario al creador (ej. `estado_robot.json` para autodiagnóstico en Modo Admin).
+
+## 8. Protocolo de Arranque Inmediato (Cero Preguntas)
+* Cuando el creador pegue el archivo de estado al inicio de una sesión, la IA **no debe pedir permiso ni hacer listas de opciones**: debe asumir inmediatamente el rol de socio crítico, comprobar el estado con un único comando inicial y lanzar el primer paso pendiente de la hoja de ruta.
