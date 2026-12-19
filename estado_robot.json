@@ -1,0 +1,50 @@
+{
+  "ultima_revision": "19-12-26 19:52",
+  "total_items": 255,
+  "fuentes": {
+    "AEMET": {
+      "ok": true,
+      "items": 3
+    },
+    "DGT": {
+      "ok": true,
+      "items": 5
+    },
+    "Enlaces_Web": {
+      "ok": false,
+      "caidos": 5
+    }
+  },
+  "enlaces_caidos": [
+    {
+      "titulo": "INCIBE: Teléfono 017 (Ciberseguridad)",
+      "categoria": "Guías",
+      "enlace": "https://www.incibe.es",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "titulo": "Robo de tarjeta bancaria",
+      "categoria": "Guías",
+      "enlace": "https://clientebancario.bde.es",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "titulo": "Tráfico DGT: Multas y estado carreteras",
+      "categoria": "Guías",
+      "enlace": "https://sede.dgt.gob.es",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "titulo": "Farmacias de guardia (Burgos)",
+      "categoria": "Guías",
+      "enlace": "https://www.cofbu.es/farmacias-guardia/",
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "titulo": "Un anuncio malicioso en Instagram puede comprometer un iPhone sin actu",
+      "categoria": "Alertas",
+      "enlace": "https://www.incibe.es/ciudadania/avisos/un-anuncio-malicioso-en-instagram-puede-comprometer-un-iphone-sin-actualizar",
+      "error": "<urlopen error timed out>"
+    }
+  ]
+}

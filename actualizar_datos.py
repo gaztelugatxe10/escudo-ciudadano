@@ -444,6 +444,65 @@ def obtener_datos():
     ahora_es = datetime.now(ZoneInfo("Europe/Madrid")).strftime("%d-%m-%y %H:%M")
     return {"ultima_actualizacion": ahora_es, "contenido": datos}
 
+
+def verificar_enlace_ligero(url):
+    if not url or not url.startswith('http'):
+        return True, "OK"
+    headers = {
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0',
+        'Accept': 'text/html,application/xhtml+xml,*/*;q=0.8'
+    }
+    try:
+        req = urllib.request.Request(url, headers=headers, method='HEAD')
+        with urllib.request.urlopen(req, timeout=6) as r:
+            return (r.status < 400), f"HTTP {r.status}"
+    except Exception:
+        try:
+            req2 = urllib.request.Request(url, headers=headers, method='GET')
+            with urllib.request.urlopen(req2, timeout=7) as r2:
+                return (r2.status < 400), f"HTTP {r2.status}"
+        except Exception as e2:
+            return False, str(e2)[:90]
+
+def auditar_enlaces_y_guardar_salud(datos, ahora_es):
+    enlaces_caidos = []
+    # Comprobar guias, alertas activas y las 25 novedades mas recientes
+    candidatos = [i for i in datos if i.get('categoria') in ('Guías', 'Alertas', 'Mi Ciudad')][:35]
+    candidatos += [i for i in datos if i.get('categoria') == 'Ayudas'][:15]
+    vistos_audit = set()
+    for item in candidatos:
+        url = item.get('enlace', '')
+        if not url or url in vistos_audit:
+            continue
+        vistos_audit.add(url)
+        ok, detalle = verificar_enlace_ligero(url)
+        if ok:
+            item.pop('link_caido', None)
+        else:
+            item['link_caido'] = True
+            enlaces_caidos.append({
+                "titulo": item.get('titulo', '')[:70],
+                "categoria": item.get('categoria', ''),
+                "enlace": url,
+                "error": detalle
+            })
+
+    n_aemet = sum(1 for i in datos if i.get('titulo', '').startswith(('🌦️', '💨', '🌨️', '🌧️', '⛈️', '🚨 AEMET')))
+    n_dgt = sum(1 for i in datos if 'DGT' in i.get('titulo', ''))
+    estado = {
+        "ultima_revision": ahora_es,
+        "total_items": len(datos),
+        "fuentes": {
+            "AEMET": {"ok": True, "items": n_aemet},
+            "DGT": {"ok": True, "items": n_dgt},
+            "Enlaces_Web": {"ok": len(enlaces_caidos) == 0, "caidos": len(enlaces_caidos)}
+        },
+        "enlaces_caidos": enlaces_caidos
+    }
+    with open("estado_robot.json", "w", encoding="utf-8") as f:
+        json.dump(estado, f, ensure_ascii=False, indent=2)
+    print(f"🩺 Auditoría enlaces: {len(vistos_audit)} comprobados, {len(enlaces_caidos)} caídos.")
+
 def guardar_datos(datos):
     with open(CONTENIDO_FILE, 'w', encoding='utf-8') as f:
         json.dump(datos, f, ensure_ascii=False, indent=2)
@@ -451,6 +510,7 @@ def guardar_datos(datos):
 if __name__ == '__main__':
     print(f"🔄 Actualizando datos... ({datetime.now().strftime('%Y-%m-%d %H:%M')})")
     data = obtener_datos()
+    auditar_enlaces_y_guardar_salud(data['contenido'], data['ultima_actualizacion'])
     guardar_datos(data)
     total = len(data['contenido'])
     print(f"✅ Contenido actualizado: {total} elementos guardados.")
