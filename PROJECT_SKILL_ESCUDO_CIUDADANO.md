@@ -48,3 +48,6 @@
 ## 9. Agrupación Inteligente de Alertas (Anti-Saturación)
 * **AEMET:** Agrupar siempre avisos activos por `(nivel, fenómeno)` dentro de la provincia para evitar repetir 4 o 5 tarjetas casi idénticas por comarca.
 * **DGT:** Agrupar incidencias por carretera (`roadName`/`roadNumber`) listando dentro de una sola tarjeta todos los tramos afectados (cortes, obras, accidentes, nieve) con enlace directo a las coordenadas GPS del corredor.
+
+## 10. Regla Anti-Bloqueo de Terminal (Líneas Cortas)
+* Nunca incluir líneas de más de 110 caracteres seguidos en comandos bash/Python para evitar que el buffer de pegado trabe la terminal. Usar scripts temporales `/tmp/*.py` con cadenas partidas.
