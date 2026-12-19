@@ -142,7 +142,7 @@ def obtener_alertas_aemet():
     """Obtiene avisos meteorológicos activos de AEMET para Burgos y entorno."""
     alertas = []
     vistas = set()
-    url = "https://aemet.es" + "/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAE_wah_RSS.xml"
+    url = "https://www.aemet.es" + "/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAE_wah_RSS.xml"
     zonas_clave = ['BURGOS', 'TREVIÑO']
     try:
         headers = {'User-Agent': 'Mozilla/5.0 (EscudoCiudadano/1.0)', 'Accept-Encoding': 'gzip'}
@@ -165,7 +165,7 @@ def obtener_alertas_aemet():
                 desc_limpia = re.sub(r'\s+', ' ', desc_limpia).strip()
                 if len(desc_limpia) > 190:
                     desc_limpia = desc_limpia[:187] + '...'
-                enlace = it.findtext('link', '').strip() or 'https://aemet.es'
+                enlace = it.findtext('link', '').strip() or 'https://www.aemet.es'
                 alertas.append({
                     "tipo": "alerta",
                     "categoria": "Alertas",

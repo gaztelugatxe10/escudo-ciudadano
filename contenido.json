@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "19-12-26 12:54",
+  "ultima_actualizacion": "19-12-26 12:55",
   "contenido": [
     {
       "tipo": "guia",
@@ -54,6 +54,61 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100/1284165764227/_/",
       "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🌦️ AEMET: Aviso. Nivel amarillo. Vientos. Ibérica de Burgos",
+      "descripcion": "Aviso de rachas máximas de nivel amarillo de 11:00 19-12-2026 CET (UTC+1) a 19:59 20-12-2026 CET (UTC+1).",
+      "accion": "Ver mapa de avisos AEMET ↗",
+      "enlace": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261219104440_AFAZ670905VIRM2019.xml",
+      "ambito": "Burgos",
+      "fecha": "2026-12-19",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🌦️ AEMET: Aviso. Nivel amarillo. Nevadas. Ibérica de Burgos",
+      "descripcion": "Aviso de acumulación de nieve en 24 horas de nivel amarillo de 00:00 20-12-2026 CET (UTC+1) a 23:59 20-12-2026 CET (UTC+1).",
+      "accion": "Ver mapa de avisos AEMET ↗",
+      "enlace": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261219100846_AFAZ670905NENV2023.xml",
+      "ambito": "Burgos",
+      "fecha": "2026-12-19",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🌦️ AEMET: Aviso. Nivel amarillo. Vientos. Cordillera Cantábrica de Burgos",
+      "descripcion": "Aviso de rachas máximas de nivel amarillo de 10:00 20-12-2026 CET (UTC+1) a 19:59 20-12-2026 CET (UTC+1).",
+      "accion": "Ver mapa de avisos AEMET ↗",
+      "enlace": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261219100846_AFAZ670901VIRM2019.xml",
+      "ambito": "Burgos",
+      "fecha": "2026-12-19",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🌦️ AEMET: Aviso. Nivel amarillo. Vientos. Norte de Burgos",
+      "descripcion": "Aviso de rachas máximas de nivel amarillo de 12:00 20-12-2026 CET (UTC+1) a 19:59 20-12-2026 CET (UTC+1).",
+      "accion": "Ver mapa de avisos AEMET ↗",
+      "enlace": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261219100846_AFAZ670902VIRM2019.xml",
+      "ambito": "Burgos",
+      "fecha": "2026-12-19",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🌦️ AEMET: Aviso. Nivel amarillo. Vientos. Meseta de Burgos",
+      "descripcion": "Aviso de rachas máximas de nivel amarillo de 11:00 19-12-2026 CET (UTC+1) a 17:59 19-12-2026 CET (UTC+1).",
+      "accion": "Ver mapa de avisos AEMET ↗",
+      "enlace": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261218101844_AFAZ670904VIRM1917.xml",
+      "ambito": "Burgos",
+      "fecha": "2026-12-19",
+      "tiempo_real": true
     },
     {
       "tipo": "alerta",
@@ -1589,6 +1644,126 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285660427822/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a financiar la consolidación de los centros tecnológicos inscritos en el Registro de Centros Tecnológicos de Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285662388013/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a financiar la creación de empresas y la innovación tecnológica en el sector de la enseñanza del español para extranjeros (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285636341282/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a financiar la preproducción, producción y distribución de largometrajes, documentales y de ficción, y pilotos de series de animación y de televisión (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285688506887/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a financiar la realización de cortometrajes (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285688534778/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a financiar la realización de proyectos de producción editorial y la puesta en marcha de proyectos de internacionalización editorial mediante la asistencia a ferias o salones internacionales del sector del libro (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285636081338/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a financiar proyectos culturales en municipios de menos de 20.000 h. de Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285643049357/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a financiar proyectos culturales para la realización de festivales en Castilla y León y actividades culturales complementarias (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285640438356/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a financiar proyectos de creación de empresas (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638707227/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a financiar proyectos de expansión internacional de las PYMES de Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285663561098/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a fomentar el autoempleo en Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285660417593/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a fomentar la contratación temporal de personas desempleadas y personas beneficiarias de Renta Garantizada de Ciudadanía y/o del IMV, por entidades sin ánimo de lucro para obras y servicios de interés general y social (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638917441/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a fomentar la inserción laboral de mujeres víctimas de violencia de género de Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285607805794/Propuesta",
       "ambito": "Castilla y León",
       "fecha": "0001-01-01"
     }
