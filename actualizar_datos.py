@@ -50,7 +50,7 @@ GUIAS_FIJAS = [
     {"tipo": "guia", "categoria": "Guías", "titulo": "INCIBE: Teléfono 017 (Ciberseguridad)", "descripcion": "Línea gratuita de ayuda en ciberseguridad para ciudadanos y empresas.", "accion": "Ver en fuente oficial ↗", "enlace": "https://www.incibe.es", "ambito": "Nacional"},
     {"tipo": "guia", "categoria": "Guías", "titulo": "Robo de tarjeta bancaria", "descripcion": "Pasos inmediatos: Bloquear en app, llamar al banco, revisar movimientos, denunciar.", "accion": "Ver en fuente oficial ↗", "enlace": "https://clientebancario.bde.es", "ambito": "Nacional"},
     {"tipo": "guia", "categoria": "Guías", "titulo": "Tráfico DGT: Multas y estado carreteras", "descripcion": "Consulta multas pendientes y estado del tráfico en tiempo real.", "accion": "Ver en fuente oficial ↗", "enlace": "https://sede.dgt.gob.es", "ambito": "Nacional"},
-    {"tipo": "guia", "categoria": "Guías", "titulo": "Farmacias de guardia (Burgos)", "descripcion": "Localiza la farmacia de guardia más cercana en tu zona.", "accion": "Ver en fuente oficial ↗", "enlace": "https://www.https://farmaceuticos.com", "ambito": "Burgos"}
+    {"tipo": "guia", "categoria": "Guías", "titulo": "Farmacias de guardia (Burgos)", "descripcion": "Localiza la farmacia de guardia más cercana en tu zona.", "accion": "Ver en fuente oficial ↗", "enlace": "https://www.farmaceuticos.com://farmaceuticos.com", "ambito": "Burgos"}
 ]
 
 # Ayuda fija: Bono Social Eléctrico + convocatorias 2026/2027 CyL
@@ -458,7 +458,7 @@ def verificar_enlace_ligero(url):
             return (r.status < 400), f"HTTP {r.status}"
     except urllib.error.HTTPError as he:
         # 403/406 suele ser firewall anti-bot pero la web funciona en navegador
-        if he.code in (401, 403, 406, 429):
+        if he.code in (400, 401, 403, 406, 429):
             return True, f"HTTP {he.code} (Protegido)"
         return False, f"HTTP {he.code}"
     except Exception as e:

@@ -1,5 +1,5 @@
 {
-  "ultima_revision": "19-12-26 19:56",
+  "ultima_revision": "19-12-26 19:59",
   "total_items": 255,
   "fuentes": {
     "AEMET": {
@@ -11,22 +11,9 @@
       "items": 5
     },
     "Enlaces_Web": {
-      "ok": false,
-      "caidos": 2
+      "ok": true,
+      "caidos": 0
     }
   },
-  "enlaces_caidos": [
-    {
-      "titulo": "Farmacias de guardia (Burgos)",
-      "categoria": "Guías",
-      "enlace": "https://www.https://farmaceuticos.com",
-      "error": "<urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "titulo": "Convocatorias de Ayudas y Subvenciones Castilla y León 2026-2027",
-      "categoria": "Ayudas",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100/1284165764227/_/",
-      "error": "HTTP 400"
-    }
-  ]
+  "enlaces_caidos": []
 }
