@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "19-12-26 21:17",
-  "total_items": 254,
+  "ultima_revision": "19-12-26 21:28",
+  "total_items": 65,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -11,28 +11,9 @@
       "items": 4
     },
     "Enlaces_Web": {
-      "ok": false,
-      "caidos": 3
+      "ok": true,
+      "caidos": 0
     }
   },
-  "enlaces_caidos": [
-    {
-      "titulo": "Tráfico DGT: Multas y estado carreteras",
-      "categoria": "Guías",
-      "enlace": "https://sede.dgt.gob.es",
-      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
-    },
-    {
-      "titulo": "🌧️ AEMET Burgos: Nivel amarillo por Lluvias (2 zonas)",
-      "categoria": "Alertas",
-      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=mna&l=670902&f=lluvia",
-      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
-    },
-    {
-      "titulo": "💨 AEMET Burgos: Nivel amarillo por Vientos (3 zonas)",
-      "categoria": "Alertas",
-      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=mna&l=670902&f=viento",
-      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
-    }
-  ]
+  "enlaces_caidos": []
 }

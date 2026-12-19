@@ -126,14 +126,14 @@ def cargar_contenido_existente():
                 except:
                     pass
             
-            if fecha_item and fecha_item >= limite_fecha:
-                if cat == 'Ayudas':
+            if cat == 'Ayudas':
                 if ayudas_cargadas >= 40:
                     continue
                 ayudas_cargadas += 1
-            items_validos.append(item)
+
+            if fecha_item and fecha_item >= limite_fecha:
+                items_validos.append(item)
             elif not fecha_item and cat in ['Alertas', 'Ayudas', 'Mi Ciudad']:
-                # Si no tiene fecha parseable pero es categoría dinámica, ser conservador
                 items_validos.append(item)
                 
     except FileNotFoundError:
