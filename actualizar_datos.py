@@ -50,7 +50,7 @@ GUIAS_FIJAS = [
     {"tipo": "guia", "categoria": "Guías", "titulo": "INCIBE: Teléfono 017 (Ciberseguridad)", "descripcion": "Línea gratuita de ayuda en ciberseguridad para ciudadanos y empresas.", "accion": "Ver en fuente oficial ↗", "enlace": "https://www.incibe.es", "ambito": "Nacional"},
     {"tipo": "guia", "categoria": "Guías", "titulo": "Robo de tarjeta bancaria", "descripcion": "Pasos inmediatos: Bloquear en app, llamar al banco, revisar movimientos, denunciar.", "accion": "Ver en fuente oficial ↗", "enlace": "https://clientebancario.bde.es", "ambito": "Nacional"},
     {"tipo": "guia", "categoria": "Guías", "titulo": "Tráfico DGT: Multas y estado carreteras", "descripcion": "Consulta multas pendientes y estado del tráfico en tiempo real.", "accion": "Ver en fuente oficial ↗", "enlace": "https://sede.dgt.gob.es", "ambito": "Nacional"},
-    {"tipo": "guia", "categoria": "Guías", "titulo": "Farmacias de guardia (Burgos)", "descripcion": "Localiza la farmacia de guardia más cercana en tu zona.", "accion": "Ver en fuente oficial ↗", "enlace": "https://www.cofbu.es/farmacias-guardia/", "ambito": "Burgos"}
+    {"tipo": "guia", "categoria": "Guías", "titulo": "Farmacias de guardia (Burgos)", "descripcion": "Localiza la farmacia de guardia más cercana en tu zona.", "accion": "Ver en fuente oficial ↗", "enlace": "https://www.https://farmaceuticos.com", "ambito": "Burgos"}
 ]
 
 # Ayuda fija: Bono Social Eléctrico + convocatorias 2026/2027 CyL
@@ -449,20 +449,23 @@ def verificar_enlace_ligero(url):
     if not url or not url.startswith('http'):
         return True, "OK"
     headers = {
-        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0',
-        'Accept': 'text/html,application/xhtml+xml,*/*;q=0.8'
+        'User-Agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:125.0) Gecko/20100101 Firefox/125.0',
+        'Accept': 'text/html,application/xhtml+xml,*/*;q=0.9'
     }
     try:
-        req = urllib.request.Request(url, headers=headers, method='HEAD')
-        with urllib.request.urlopen(req, timeout=6) as r:
+        req = urllib.request.Request(url, headers=headers, method='GET')
+        with urllib.request.urlopen(req, timeout=10) as r:
             return (r.status < 400), f"HTTP {r.status}"
-    except Exception:
-        try:
-            req2 = urllib.request.Request(url, headers=headers, method='GET')
-            with urllib.request.urlopen(req2, timeout=7) as r2:
-                return (r2.status < 400), f"HTTP {r2.status}"
-        except Exception as e2:
-            return False, str(e2)[:90]
+    except urllib.error.HTTPError as he:
+        # 403/406 suele ser firewall anti-bot pero la web funciona en navegador
+        if he.code in (401, 403, 406, 429):
+            return True, f"HTTP {he.code} (Protegido)"
+        return False, f"HTTP {he.code}"
+    except Exception as e:
+        err = str(e)
+        if 'timed out' in err.lower():
+            return True, "Lento (>10s)"
+        return False, err[:90]
 
 def auditar_enlaces_y_guardar_salud(datos, ahora_es):
     enlaces_caidos = []

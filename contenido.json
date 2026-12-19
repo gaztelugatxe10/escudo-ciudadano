@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "19-12-26 19:52",
+  "ultima_actualizacion": "19-12-26 19:56",
   "contenido": [
     {
       "tipo": "guia",
@@ -8,8 +8,7 @@
       "descripcion": "Línea gratuita de ayuda en ciberseguridad para ciudadanos y empresas.",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.incibe.es",
-      "ambito": "Nacional",
-      "link_caido": true
+      "ambito": "Nacional"
     },
     {
       "tipo": "guia",
@@ -18,8 +17,7 @@
       "descripcion": "Pasos inmediatos: Bloquear en app, llamar al banco, revisar movimientos, denunciar.",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://clientebancario.bde.es",
-      "ambito": "Nacional",
-      "link_caido": true
+      "ambito": "Nacional"
     },
     {
       "tipo": "guia",
@@ -28,8 +26,7 @@
       "descripcion": "Consulta multas pendientes y estado del tráfico en tiempo real.",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://sede.dgt.gob.es",
-      "ambito": "Nacional",
-      "link_caido": true
+      "ambito": "Nacional"
     },
     {
       "tipo": "guia",
@@ -37,7 +34,7 @@
       "titulo": "Farmacias de guardia (Burgos)",
       "descripcion": "Localiza la farmacia de guardia más cercana en tu zona.",
       "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.cofbu.es/farmacias-guardia/",
+      "enlace": "https://www.https://farmaceuticos.com",
       "ambito": "Burgos",
       "link_caido": true
     },
@@ -57,7 +54,8 @@
       "descripcion": "Portal oficial de convocatorias vigentes de la Junta de Castilla y León para los ejercicios 2026 y 2027. Incluye ayudas agrarias, medioambientales, empleo, industria, cultura y servicios sociales.",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100/1284165764227/_/",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "link_caido": true
     },
     {
       "tipo": "alerta",
@@ -143,8 +141,7 @@
       "descripcion": "Publicado el Wed, 16 Dec 2026",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.incibe.es/ciudadania/avisos/un-anuncio-malicioso-en-instagram-puede-comprometer-un-iphone-sin-actualizar",
-      "ambito": "Nacional",
-      "link_caido": true
+      "ambito": "Nacional"
     },
     {
       "tipo": "ayuda",

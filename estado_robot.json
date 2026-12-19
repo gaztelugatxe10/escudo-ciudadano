@@ -1,5 +1,5 @@
 {
-  "ultima_revision": "19-12-26 19:52",
+  "ultima_revision": "19-12-26 19:56",
   "total_items": 255,
   "fuentes": {
     "AEMET": {
@@ -12,39 +12,21 @@
     },
     "Enlaces_Web": {
       "ok": false,
-      "caidos": 5
+      "caidos": 2
     }
   },
   "enlaces_caidos": [
     {
-      "titulo": "INCIBE: Teléfono 017 (Ciberseguridad)",
-      "categoria": "Guías",
-      "enlace": "https://www.incibe.es",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "titulo": "Robo de tarjeta bancaria",
-      "categoria": "Guías",
-      "enlace": "https://clientebancario.bde.es",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "titulo": "Tráfico DGT: Multas y estado carreteras",
-      "categoria": "Guías",
-      "enlace": "https://sede.dgt.gob.es",
-      "error": "<urlopen error timed out>"
-    },
-    {
       "titulo": "Farmacias de guardia (Burgos)",
       "categoria": "Guías",
-      "enlace": "https://www.cofbu.es/farmacias-guardia/",
+      "enlace": "https://www.https://farmaceuticos.com",
       "error": "<urlopen error [Errno -2] Name or service not known>"
     },
     {
-      "titulo": "Un anuncio malicioso en Instagram puede comprometer un iPhone sin actu",
-      "categoria": "Alertas",
-      "enlace": "https://www.incibe.es/ciudadania/avisos/un-anuncio-malicioso-en-instagram-puede-comprometer-un-iphone-sin-actualizar",
-      "error": "<urlopen error timed out>"
+      "titulo": "Convocatorias de Ayudas y Subvenciones Castilla y León 2026-2027",
+      "categoria": "Ayudas",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100/1284165764227/_/",
+      "error": "HTTP 400"
     }
   ]
 }
