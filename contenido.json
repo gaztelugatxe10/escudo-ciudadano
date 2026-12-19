@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "19-12-26 21:08",
+  "ultima_actualizacion": "19-12-26 21:17",
   "contenido": [
     {
       "tipo": "guia",
@@ -26,7 +26,8 @@
       "descripcion": "Consulta multas pendientes y estado del tráfico en tiempo real.",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://sede.dgt.gob.es",
-      "ambito": "Nacional"
+      "ambito": "Nacional",
+      "link_caido": true
     },
     {
       "tipo": "guia",
@@ -64,7 +65,8 @@
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=mna&l=670902&f=lluvia",
       "ambito": "Burgos",
       "fecha": "2026-12-19",
-      "tiempo_real": true
+      "tiempo_real": true,
+      "link_caido": true
     },
     {
       "tipo": "alerta",
@@ -75,7 +77,8 @@
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=mna&l=670902&f=viento",
       "ambito": "Burgos",
       "fecha": "2026-12-19",
-      "tiempo_real": true
+      "tiempo_real": true,
+      "link_caido": true
     },
     {
       "tipo": "alerta",
@@ -91,8 +94,8 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚗 DGT AP-1: 3 tramos afectados",
-      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca (Burgos) km 36.0 · Obras / Mantenimiento en Quintanapalla (Burgos) km 12.0 · Vehículo detenido / averiado en Rubena (Burgos) km 8.176.",
+      "titulo": "🚗 DGT AP-1: 2 tramos afectados",
+      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca (Burgos) km 36.0 · Obras / Mantenimiento en Quintanapalla (Burgos) km 12.0.",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
       "ambito": "Burgos",
