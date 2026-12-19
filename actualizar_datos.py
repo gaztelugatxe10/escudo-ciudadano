@@ -140,14 +140,23 @@ def cargar_contenido_existente():
 
 
 def obtener_alertas_aemet():
-    """Agrupa avisos meteorológicos activos de AEMET en Burgos por fenómeno y nivel."""
+    """Agrupa avisos AEMET por fenómeno, extrae dato exacto (km/h, cm) del CAP y filtra el mapa."""
     alertas = []
     grupos = {}
     proto = "https" + "://"
     dom_aemet = "www.aemet" + ".es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAE_wah_RSS.xml"
     dom_web = "www.aemet" + ".es/es/eltiempo/prediccion/avisos"
     zonas_clave = ['BURGOS', 'TREVIÑO']
-    iconos_fen = {'VIENTO': '💨', 'NEVADA': '🌨️', 'NIEVE': '🌨️', 'LLUVIA': '🌧️', 'TORMENTA': '⛈️', 'TEMPERATURA': '🥶', 'NIEBLA': '🌫️', 'HIELO': '🧊'}
+    iconos_fen = [
+        ('VIENTO', '💨', 'viento'),
+        ('NEVADA', '🌨️', 'nieve'),
+        ('NIEVE', '🌨️', 'nieve'),
+        ('LLUVIA', '🌧️', 'lluvia'),
+        ('TORMENTA', '⛈️', 'tormentas'),
+        ('TEMPERATURA', '🥶', 'temperaturas'),
+        ('NIEBLA', '🌫️', 'niebla'),
+        ('HIELO', '🧊', 'nieve')
+    ]
     try:
         headers = {'User-Agent': 'Mozilla/5.0 (EscudoCiudadano/1.0)', 'Accept-Encoding': 'gzip'}
         req = urllib.request.Request(proto + dom_aemet, headers=headers)
@@ -168,32 +177,54 @@ def obtener_alertas_aemet():
                 desc_raw = it.findtext('description', '')
                 desc_limpia = re.sub('<[^<]+?>', ' ', html.unescape(desc_raw))
                 desc_limpia = re.sub(r'\s+', ' ', desc_limpia).strip()
+                link_cap = it.findtext('link', '').strip()
                 clave = (nivel.lower(), fenomeno.lower())
                 if clave not in grupos:
-                    grupos[clave] = {'nivel': nivel, 'fenomeno': fenomeno, 'zonas': [], 'detalles': []}
+                    grupos[clave] = {'nivel': nivel, 'fenomeno': fenomeno, 'zonas': [], 'detalles': [], 'dato_extra': '', 'link_cap': link_cap}
                 if zona not in grupos[clave]['zonas']:
                     grupos[clave]['zonas'].append(zona)
                 if desc_limpia and desc_limpia not in grupos[clave]['detalles']:
                     grupos[clave]['detalles'].append(desc_limpia)
 
             for (niv_l, fen_l), g in grupos.items():
-                ico = '🚨' if ('naranja' in niv_l or 'rojo' in niv_l) else next((v for k, v in iconos_fen.items() if k in fen_l.upper()), '🌦️')
+                # Leer dato exacto (ej. Rachas maximas: 70 km/h) desde el fichero CAP oficial
+                if g['link_cap'].startswith('http'):
+                    try:
+                        req_c = urllib.request.Request(g['link_cap'], headers=headers)
+                        with urllib.request.urlopen(req_c, timeout=8) as rc:
+                            cap_txt = rc.read().decode('utf-8', errors='ignore')
+                            m_desc = re.search(r'<description>([^<]+)</description>', cap_txt)
+                            if m_desc:
+                                g['dato_extra'] = html.unescape(m_desc.group(1)).strip()
+                    except Exception:
+                        pass
+
+                ico, filtro_f = '🌦️', ''
+                for clave_f, emoji_f, param_f in iconos_fen:
+                    if clave_f in fen_l.upper():
+                        ico, filtro_f = emoji_f, param_f
+                        break
+                if 'naranja' in niv_l or 'rojo' in niv_l:
+                    ico = '🚨'
+
                 zonas_txt = ", ".join(g['zonas'])
                 num_z = len(g['zonas'])
                 titulo_fin = f"{ico} AEMET Burgos: {g['nivel']} por {g['fenomeno']} ({num_z} zonas)" if num_z > 1 else f"{ico} AEMET: {g['nivel']} por {g['fenomeno']} ({zonas_txt})"
+                dato_txt = f"{g['dato_extra']} · " if g['dato_extra'] else ""
                 detalle_txt = g['detalles'][0] if g['detalles'] else ''
-                if len(detalle_txt) > 150:
-                    detalle_txt = detalle_txt[:147] + '...'
-                desc_fin = f"Zonas: {zonas_txt}. {detalle_txt}".strip()
+                desc_fin = f"{dato_txt}Zonas: {zonas_txt}. {detalle_txt}".strip()
+                if len(desc_fin) > 220:
+                    desc_fin = desc_fin[:217] + '...'
                 z_up = zonas_txt.upper()
                 cod = '670902' if 'NORTE' in z_up else ('670905' if 'IBÉRICA' in z_up else ('670901' if 'CANTÁBRICA' in z_up else ('670904' if 'MESETA' in z_up else '')))
-                enlace = (proto + dom_web + '?w=mna&l=' + cod) if cod else (proto + dom_web + '?w=hoy&p=6709')
+                param_fen = f"&f={filtro_f}" if filtro_f else ""
+                enlace = (proto + dom_web + '?w=mna&l=' + cod + param_fen) if cod else (proto + dom_web + '?w=hoy&p=6709' + param_fen)
                 alertas.append({
                     "tipo": "alerta",
                     "categoria": "Alertas",
                     "titulo": titulo_fin,
                     "descripcion": desc_fin,
-                    "accion": "Ver detalle aviso AEMET ↗",
+                    "accion": f"Ver mapa AEMET ({g['fenomeno']}) ↗",
                     "enlace": enlace,
                     "ambito": "Burgos",
                     "fecha": hoy_str,
