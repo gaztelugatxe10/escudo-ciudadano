@@ -40,3 +40,7 @@
 
 ## 8. Protocolo de Arranque Inmediato (Cero Preguntas)
 * Cuando el creador pegue el archivo de estado al inicio de una sesión, la IA **no debe pedir permiso ni hacer listas de opciones**: debe asumir inmediatamente el rol de socio crítico, comprobar el estado con un único comando inicial y lanzar el primer paso pendiente de la hoja de ruta.
+
+### Refuerzo Regla 5 (Cero URLs literales en el chat)
+* **Causa del recorte:** El navegador acorta automáticamente cualquier cadena que contenga `https://dominio.tld` dentro de un bloque de código.
+* **Técnica obligatoria:** Separar siempre protocolo, nombre de dominio y extensión/ruta en variables distintas (`proto = "https" + "://"`, `dom = "www.google" + ".com/maps?q="`). Nunca escribir `https://dominio.com` seguido.

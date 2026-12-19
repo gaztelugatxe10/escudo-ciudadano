@@ -241,7 +241,7 @@ def obtener_alertas_dgt():
                 if titulo in vistas:
                     continue
                 vistas.add(titulo)
-                enlace_dgt = f"https://google.com{lat},{lon}&z=15" if (lat and lon) else ("https://infocar." + "dgt.es/etraffic/")
+                enlace_dgt = ("https://" + "www.google.com/maps?q=" + lat + "," + lon + "&z=15") if (lat and lon) else ("https://" + "infocar.dgt" + ".es/etraffic/")
                 accion_dgt = "Ver punto exacto en mapa ↗" if (lat and lon) else "Ver mapa tráfico DGT ↗"
                 alertas.append({
                     "tipo": "alerta",
