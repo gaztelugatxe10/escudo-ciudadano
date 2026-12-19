@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "19-12-26 12:58",
+  "ultima_actualizacion": "19-12-26 14:40",
   "contenido": [
     {
       "tipo": "guia",
@@ -116,7 +116,7 @@
       "titulo": "🚗 DGT AP-1: Obras / Mantenimiento en Briviesca (Burgos)",
       "descripcion": "Incidencia activa registrada por DGT en AP-1 · km 36.0 (Briviesca (Burgos)).",
       "accion": "Ver mapa tráfico DGT ↗",
-      "enlace": "https://dgt.es",
+      "enlace": "https://infocar.dgt.es/etraffic/",
       "ambito": "Burgos",
       "fecha": "2026-12-19",
       "tiempo_real": true
@@ -127,7 +127,7 @@
       "titulo": "🚗 DGT N-623: Obras / Mantenimiento en Merindad de Río Ubierna (Burgos)",
       "descripcion": "Incidencia activa registrada por DGT en N-623 · km 17.3 (Merindad de Río Ubierna (Burgos)).",
       "accion": "Ver mapa tráfico DGT ↗",
-      "enlace": "https://dgt.es",
+      "enlace": "https://infocar.dgt.es/etraffic/",
       "ambito": "Burgos",
       "fecha": "2026-12-19",
       "tiempo_real": true
@@ -138,7 +138,7 @@
       "titulo": "🚗 DGT AP-1: Obras / Mantenimiento en Quintanapalla (Burgos)",
       "descripcion": "Incidencia activa registrada por DGT en AP-1 · km 12.0 (Quintanapalla (Burgos)).",
       "accion": "Ver mapa tráfico DGT ↗",
-      "enlace": "https://dgt.es",
+      "enlace": "https://infocar.dgt.es/etraffic/",
       "ambito": "Burgos",
       "fecha": "2026-12-19",
       "tiempo_real": true
@@ -149,7 +149,7 @@
       "titulo": "🚗 DGT A-1: Obras / Mantenimiento en Lerma (Burgos)",
       "descripcion": "Incidencia activa registrada por DGT en A-1 · km 203.3 (Lerma (Burgos)).",
       "accion": "Ver mapa tráfico DGT ↗",
-      "enlace": "https://dgt.es",
+      "enlace": "https://infocar.dgt.es/etraffic/",
       "ambito": "Burgos",
       "fecha": "2026-12-19",
       "tiempo_real": true
@@ -157,10 +157,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚗 DGT AP-1: Accidente de tráfico en Briviesca (Burgos)",
-      "descripcion": "Incidencia activa registrada por DGT en AP-1 · km 41.8 (Briviesca (Burgos)).",
+      "titulo": "🚗 DGT N-234: Vehículo detenido / averiado en Hontoria del Pinar (Burgos)",
+      "descripcion": "Incidencia activa registrada por DGT en N-234 · km 417.304 (Hontoria del Pinar (Burgos)).",
       "accion": "Ver mapa tráfico DGT ↗",
-      "enlace": "https://dgt.es",
+      "enlace": "https://infocar.dgt.es/etraffic/",
       "ambito": "Burgos",
       "fecha": "2026-12-19",
       "tiempo_real": true
@@ -168,10 +168,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚗 DGT AP-1: Retención / Tráfico lento en Monasterio de Rodilla (Burgos)",
-      "descripcion": "Incidencia activa registrada por DGT en AP-1 · km 23.0 (Monasterio de Rodilla (Burgos)).",
+      "titulo": "🚗 DGT CL-628: Vehículo detenido / averiado en Villarcayo de Merindad de Castilla la Vieja (Burgos)",
+      "descripcion": "Incidencia activa registrada por DGT en CL-628 · km 7.463 (Villarcayo de Merindad de Castilla la Vieja (Burgos)).",
       "accion": "Ver mapa tráfico DGT ↗",
-      "enlace": "https://dgt.es",
+      "enlace": "https://infocar.dgt.es/etraffic/",
       "ambito": "Burgos",
       "fecha": "2026-12-19",
       "tiempo_real": true
@@ -179,10 +179,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚗 DGT AP-1: Vehículo detenido / averiado en Monasterio de Rodilla (Burgos)",
-      "descripcion": "Incidencia activa registrada por DGT en AP-1 · km 22.853 (Monasterio de Rodilla (Burgos)).",
+      "titulo": "🚗 DGT BU-11: Vehículo detenido / averiado en Burgos (Burgos)",
+      "descripcion": "Incidencia activa registrada por DGT en BU-11 · km 1.253 (Burgos (Burgos)).",
       "accion": "Ver mapa tráfico DGT ↗",
-      "enlace": "https://dgt.es",
+      "enlace": "https://infocar.dgt.es/etraffic/",
       "ambito": "Burgos",
       "fecha": "2026-12-19",
       "tiempo_real": true
@@ -190,10 +190,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚗 DGT A-62: Vehículo detenido / averiado en Villaverde-Mogina (Burgos)",
-      "descripcion": "Incidencia activa registrada por DGT en A-62 · km 39.96 (Villaverde-Mogina (Burgos)).",
+      "titulo": "🚗 DGT BU-740: Vehículo detenido / averiado en Miranda de Ebro (Burgos)",
+      "descripcion": "Incidencia activa registrada por DGT en BU-740 · km 1.019 (Miranda de Ebro (Burgos)).",
       "accion": "Ver mapa tráfico DGT ↗",
-      "enlace": "https://dgt.es",
+      "enlace": "https://infocar.dgt.es/etraffic/",
       "ambito": "Burgos",
       "fecha": "2026-12-19",
       "tiempo_real": true
@@ -1884,6 +1884,126 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285523142068/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a la realización en 2027 de programas de interés general para atender fines sociales en el ámbito de Castilla y León, con cargo a la asignación tributaria del 0,7% del IRPF y Sociedades, en el ámbito de Juventud (Convocatoria ...",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285617527956/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a la realización en 2027 de programas de interés general para atender fines sociales en el ámbito de la Comunidad de Castilla y León, con cargo a la asignación tributaria del 0,7% del IRPF y Sociedades (Convocatoria 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285617626736/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas al fomento de la transición al empleo ordinario para personas con discapacidad y personas en situación o riesgo de exclusión social (TRAEMOR 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285642601650/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas al fomento del espíritu emprendedor para garantizar el relevo productivo, en especial el emprendimiento femenino (RELEVACyL Emprendimiento 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285594047641/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas al fomento del relevo en actividad por cuenta propia, con especial atención al impulsado por mujeres autónomas (RELEVACyL Autoempleo 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285594048308/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones directas por Orden AGR/776/2026 a los agricultores, ganaderos y apicultores profesionales titulares de explotaciones agrarias dañadas y ubicadas en los municipios afectados por los incendios forestales en el verano 2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285671970062/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones directas por Orden AGR/839/2026 a los agricultores, ganaderos y apicultores profesionales titulares de explotaciones agrarias dañadas y ubicadas en los municipios afectados por los incendios forestales en el verano 2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285675595493/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones directas por Orden AGR/984/2026 a los agricultores, ganaderos y apicultores profesionales titulares de explotaciones agrarias dañadas y ubicadas en los municipios afectados por los incendios forestales en el verano 2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285685651267/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones directas recogidas en la orden AGR/1206/2026 a los titulares de explotaciones agrarias dañadas y ubicadas en los municipios afectados por los incendios forestales en el verano 2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285696962884/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones directas recogidas en la orden AGR/135/2026 a 15 agricultores y 2 apicultores profesionales titulares de explotaciones agrarias en los municipios afectados por los incendios forestales en el verano 2025",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285609073467/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones directas recogidas en la orden AGR/188/2026 a 39 agricultores titulares de explotaciones agrarias en los municipios afectados por los incendios forestales en el verano 2025",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285613418316/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones directas recogidas en la orden AGR/189/2026 a 16 apicultores titulares de explotaciones agrarias en los municipios afectados por los incendios forestales en el verano 2025",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285613390977/Propuesta",
       "ambito": "Castilla y León",
       "fecha": "0001-01-01"
     }

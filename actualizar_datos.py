@@ -243,7 +243,7 @@ def obtener_alertas_dgt():
                     "titulo": titulo,
                     "descripcion": f"Incidencia activa registrada por DGT en {via_txt}{km_txt} ({lugar_txt}).",
                     "accion": "Ver mapa tráfico DGT ↗",
-                    "enlace": "https://dgt.es",
+                    "enlace": "https://infocar.dgt.es/etraffic/",
                     "ambito": "Burgos",
                     "fecha": hoy_str,
                     "tiempo_real": True
