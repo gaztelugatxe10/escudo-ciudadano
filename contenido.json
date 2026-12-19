@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "19-12-26 09:16",
+  "ultima_actualizacion": "19-12-26 12:52",
   "contenido": [
     {
       "tipo": "guia",
@@ -54,6 +54,94 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100/1284165764227/_/",
       "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚗 DGT AP-1: Obras / Mantenimiento en Briviesca (Burgos)",
+      "descripcion": "Incidencia activa registrada por DGT en AP-1 · km 36.0 (Briviesca (Burgos)).",
+      "accion": "Ver mapa tráfico DGT ↗",
+      "enlace": "https://dgt.es",
+      "ambito": "Burgos",
+      "fecha": "2026-12-19",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚗 DGT N-623: Obras / Mantenimiento en Merindad de Río Ubierna (Burgos)",
+      "descripcion": "Incidencia activa registrada por DGT en N-623 · km 17.3 (Merindad de Río Ubierna (Burgos)).",
+      "accion": "Ver mapa tráfico DGT ↗",
+      "enlace": "https://dgt.es",
+      "ambito": "Burgos",
+      "fecha": "2026-12-19",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚗 DGT AP-1: Obras / Mantenimiento en Quintanapalla (Burgos)",
+      "descripcion": "Incidencia activa registrada por DGT en AP-1 · km 12.0 (Quintanapalla (Burgos)).",
+      "accion": "Ver mapa tráfico DGT ↗",
+      "enlace": "https://dgt.es",
+      "ambito": "Burgos",
+      "fecha": "2026-12-19",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚗 DGT A-1: Obras / Mantenimiento en Lerma (Burgos)",
+      "descripcion": "Incidencia activa registrada por DGT en A-1 · km 203.3 (Lerma (Burgos)).",
+      "accion": "Ver mapa tráfico DGT ↗",
+      "enlace": "https://dgt.es",
+      "ambito": "Burgos",
+      "fecha": "2026-12-19",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚗 DGT AP-1: Vehículo detenido / averiado en Briviesca (Burgos)",
+      "descripcion": "Incidencia activa registrada por DGT en AP-1 · km 41.869 (Briviesca (Burgos)).",
+      "accion": "Ver mapa tráfico DGT ↗",
+      "enlace": "https://dgt.es",
+      "ambito": "Burgos",
+      "fecha": "2026-12-19",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚗 DGT AP-1: Accidente de tráfico en Briviesca (Burgos)",
+      "descripcion": "Incidencia activa registrada por DGT en AP-1 · km 41.8 (Briviesca (Burgos)).",
+      "accion": "Ver mapa tráfico DGT ↗",
+      "enlace": "https://dgt.es",
+      "ambito": "Burgos",
+      "fecha": "2026-12-19",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚗 DGT AP-1: Retención / Tráfico lento en Monasterio de Rodilla (Burgos)",
+      "descripcion": "Incidencia activa registrada por DGT en AP-1 · km 23.0 (Monasterio de Rodilla (Burgos)).",
+      "accion": "Ver mapa tráfico DGT ↗",
+      "enlace": "https://dgt.es",
+      "ambito": "Burgos",
+      "fecha": "2026-12-19",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚗 DGT AP-1: Vehículo detenido / averiado en Monasterio de Rodilla (Burgos)",
+      "descripcion": "Incidencia activa registrada por DGT en AP-1 · km 22.853 (Monasterio de Rodilla (Burgos)).",
+      "accion": "Ver mapa tráfico DGT ↗",
+      "enlace": "https://dgt.es",
+      "ambito": "Burgos",
+      "fecha": "2026-12-19",
+      "tiempo_real": true
     },
     {
       "tipo": "alerta",
@@ -1261,6 +1349,126 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285540150719/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones a programas de formación para la adquisición y mejora de competencias profesionales relacionadas con cambios tecnológicos y transformación digital de la economía para trabajadores ocupados (PCD) (años 2026 y 2027)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638221503/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones a titulares de inmuebles en los que se realojaron a residentes de centros de servicios sociales como consecuencia de los incendios forestales (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285697977272/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones a trabajadores afectados por expedientes de regulación de empleo de suspensión o de reducción de jornada o en aplicación del mecanismo red de flexibilidad y estabilización del empleo (Año 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285635296029/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones, cofinanciadas por el Fondo Social Europeo Plus (FSE+), dirigidas al fomento del empleo estable por cuenta ajena en el territorio de Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285662790130/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones, cofinanciadas por el Fondo Social Europeo Plus (FSE+), para el desarrollo de itinerarios para la capacitación e inserción laboral de mujeres en situación de especial vulnerabilidad (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285611870557/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones cofinanciadas por el Fondo Social Europeo Plus (FSE+) para el desarrollo, por parte de entidades sin ánimo de lucro, del Programa de digitalización para jóvenes desempleados (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285695297772/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones, cofinanciadas por el fondo social europeo plus (FSE+), para la financiación de itinerarios de inserción sociolaboral de personas en situación o riesgo de exclusión social (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285619064629/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones con cargo a las ayudas del Fondo Social Europeo Plus (FSE+)  en el Programa de orientación, formación e inserción (OFI) para el período 2025-2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285514784131/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones con cargo a las ayudas del Fondo Social Europeo Plus (FSE+)  en el Programa de orientación, formación e inserción (OFI) para el período 2026-2027",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285666787032/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones de apoyo a la inversión para la mejora de las capacidades científicas y tecnológicas de los centros tecnológicos de la Comunidad de Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638693406/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones del programa de apoyo a proyectos de investigación en ciencia aplicada, cofinanciadas por el Fondo Europeo de Desarrollo Regional (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285700820585/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones del Programa de formación de trabajadores ocupados en empresas que desarrollen proyectos o actividades con efecto incentivador (FORTRA) período 2025-2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285536818648/Propuesta",
       "ambito": "Castilla y León",
       "fecha": "0001-01-01"
     }

@@ -1,3 +1,4 @@
+import gzip
 from zoneinfo import ZoneInfo
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -109,7 +110,7 @@ def cargar_contenido_existente():
             
             # Mantener siempre guías fijas y ayudas fijas (se reinyectarán después)
             cat = item.get('categoria', '')
-            if cat == 'Guías' or (cat == 'Ayudas' and any(f['enlace'] == enlace for f in AYUDAS_FIJAS)):
+            if cat == 'Guías' or item.get('tiempo_real') or (cat == 'Ayudas' and any(f['enlace'] == enlace for f in AYUDAS_FIJAS)):
                 continue  # Se regeneran desde constantes
             
             # Para items con fecha: conservar solo < 30 días
@@ -136,6 +137,123 @@ def cargar_contenido_existente():
     
     return items_validos, enlaces_vistos
 
+
+def obtener_alertas_aemet():
+    """Obtiene avisos meteorológicos activos de AEMET para Burgos y entorno."""
+    alertas = []
+    vistas = set()
+    url = "https://aemet.es" + "/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAE_wah_RSS.xml"
+    zonas_clave = ['BURGOS', 'TREVIÑO']
+    try:
+        headers = {'User-Agent': 'Mozilla/5.0 (EscudoCiudadano/1.0)', 'Accept-Encoding': 'gzip'}
+        req = urllib.request.Request(url, headers=headers)
+        with urllib.request.urlopen(req, timeout=15) as r:
+            raw = r.read()
+            if r.info().get('Content-Encoding') == 'gzip':
+                raw = gzip.decompress(raw)
+            root = ET.fromstring(raw.decode('utf-8', errors='ignore'))
+            hoy_str = datetime.now(ZoneInfo("Europe/Madrid")).strftime('%Y-%m-%d')
+            for it in root.findall('.//item'):
+                titulo = html.unescape(it.findtext('title', '').strip())
+                if not any(z in titulo.upper() for z in zonas_clave):
+                    continue
+                if titulo in vistas:
+                    continue
+                vistas.add(titulo)
+                desc_raw = it.findtext('description', '')
+                desc_limpia = re.sub('<[^<]+?>', ' ', html.unescape(desc_raw))
+                desc_limpia = re.sub(r'\s+', ' ', desc_limpia).strip()
+                if len(desc_limpia) > 190:
+                    desc_limpia = desc_limpia[:187] + '...'
+                enlace = it.findtext('link', '').strip() or 'https://aemet.es'
+                alertas.append({
+                    "tipo": "alerta",
+                    "categoria": "Alertas",
+                    "titulo": "🌦️ AEMET: " + titulo,
+                    "descripcion": desc_limpia or "Aviso meteorológico activo oficial de AEMET.",
+                    "accion": "Ver mapa de avisos AEMET ↗",
+                    "enlace": enlace,
+                    "ambito": "Burgos",
+                    "fecha": hoy_str,
+                    "tiempo_real": True
+                })
+    except Exception as e:
+        print(f"⚠️ Error obteniendo AEMET: {e}")
+    return alertas
+
+def obtener_alertas_dgt():
+    """Obtiene incidencias de tráfico activas de DGT (DATEX2 v3.7) en Burgos y vías clave."""
+    alertas = []
+    vistas = set()
+    url = "https://nap." + "dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml"
+    traducciones = {
+        'roadMaintenance': 'Obras / Mantenimiento',
+        'constructionWork': 'Obras en calzada',
+        'snowfall': 'Nieve en calzada',
+        'ice': 'Hielo / Pavimento deslizante',
+        'fog': 'Niebla densa',
+        'strongWinds': 'Viento fuerte',
+        'rain': 'Lluvia intensa',
+        'accident': 'Accidente de tráfico',
+        'obstruction': 'Obstáculo en la vía',
+        'vehicleObstruction': 'Vehículo detenido / averiado',
+        'infrastructureDamageObstruction': 'Daños en infraestructura',
+        'poorEnvironment': 'Meteorología adversa',
+        'abnormalTraffic': 'Retención / Tráfico lento'
+    }
+    try:
+        headers = {'User-Agent': 'Mozilla/5.0 (EscudoCiudadano/1.0)', 'Accept-Encoding': 'gzip'}
+        req = urllib.request.Request(url, headers=headers)
+        with urllib.request.urlopen(req, timeout=25) as r:
+            raw = r.read()
+            if r.info().get('Content-Encoding') == 'gzip':
+                raw = gzip.decompress(raw)
+            root = ET.fromstring(raw)
+            hoy_str = datetime.now(ZoneInfo("Europe/Madrid")).strftime('%Y-%m-%d')
+            for rec in root.iter():
+                if not rec.tag.endswith('situationRecord'):
+                    continue
+                prov = next((el.text.strip() for el in rec.iter() if el.tag.endswith('province') and el.text), '')
+                road = next((el.text.strip() for el in rec.iter() if (el.tag.endswith('roadName') or el.tag.endswith('roadNumber')) and el.text), '')
+                muni = next((el.text.strip() for el in rec.iter() if el.tag.endswith('municipality') and el.text), '')
+                # Filtrar provincia de Burgos o paso directo de AP-1 / N-1 por Miranda/Álava
+                es_burgos = (prov.upper() == 'BURGOS')
+                es_via_miranda = (road.upper() in ['AP-1', 'N-1', 'N-I'] and prov.upper() in ['BURGOS', 'ÁLAVA', 'ARABA/ÁLAVA', 'LA RIOJA'])
+                if not (es_burgos or es_via_miranda):
+                    continue
+                causa_raw = next((el.text.strip() for el in rec.iter() if (
+                    el.tag.endswith('weatherRelatedRoadConditionType') or
+                    el.tag.endswith('accidentType') or
+                    el.tag.endswith('constructionWorkType') or
+                    el.tag.endswith('obstructionType') or
+                    el.tag.endswith('causeType')
+                ) and el.text), 'Incidencia vial')
+                causa = traducciones.get(causa_raw, causa_raw)
+                km = next((el.text.strip() for el in rec.iter() if el.tag.endswith('kilometerPoint') and el.text), '')
+                via_txt = road if road else 'Carretera'
+                lugar_txt = f"{muni} ({prov})" if muni else prov
+                km_txt = f" · km {km}" if km else ""
+                titulo = f"🚗 DGT {via_txt}: {causa} en {lugar_txt}"
+                if titulo in vistas:
+                    continue
+                vistas.add(titulo)
+                alertas.append({
+                    "tipo": "alerta",
+                    "categoria": "Alertas",
+                    "titulo": titulo,
+                    "descripcion": f"Incidencia activa registrada por DGT en {via_txt}{km_txt} ({lugar_txt}).",
+                    "accion": "Ver mapa tráfico DGT ↗",
+                    "enlace": "https://dgt.es",
+                    "ambito": "Burgos",
+                    "fecha": hoy_str,
+                    "tiempo_real": True
+                })
+                if len(alertas) >= 8:
+                    break
+    except Exception as e:
+        print(f"⚠️ Error obteniendo DGT: {e}")
+    return alertas
+
 def obtener_datos():
     # 1. Cargar existentes válidos
     items_existentes, enlaces_vistos = cargar_contenido_existente()
@@ -154,6 +272,13 @@ def obtener_datos():
     for a in AYUDAS_FIJAS:
         enlaces_vistos.add(a['enlace'])
     
+    # 3b. Añadir alertas en tiempo real de AEMET y DGT (siempre arriba en Alertas)
+    alertas_aemet = obtener_alertas_aemet()
+    alertas_dgt = obtener_alertas_dgt()
+    print(f"🌦️ Alertas AEMET activas (Burgos): {len(alertas_aemet)} | 🚗 DGT activas: {len(alertas_dgt)}")
+    datos.extend(alertas_aemet)
+    datos.extend(alertas_dgt)
+
     # 4. Añadir items existentes válidos (ya filtrados < 30 días)
     datos.extend(items_existentes)
     
