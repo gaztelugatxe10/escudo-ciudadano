@@ -27,3 +27,8 @@
 ## 5. Regla Anti-Recorte de URLs al Copiar Comandos
 * **Prohibido escribir URLs largas enteras de una pieza** dentro de bloques bash/Python que el usuario vaya a copiar desde el chat, porque el navegador las recorta al dominio raíz.
 * **Solución obligatoria:** Concatenar siempre el dominio y la ruta en Python (ejemplo: `'https://www.' + 'aemet.es/es/eltiempo/prediccion/avisos'`).
+
+## 6. Reglas Operativas de Seguridad y Despliegue
+* **Sincronización previa obligatoria:** Ejecutar siempre `git pull` antes de empezar a modificar archivos en local, ya que GitHub Actions actualiza `contenido.json` cada 30 minutos.
+* **Versionado de caché PWA:** Incrementar `CACHE_NAME` en `sw.js` (`v3` -> `v4`...) cada vez que se realicen cambios estructurales en `index.html`.
+* **Copia temporal de seguridad:** Antes de modificar `index.html` o `actualizar_datos.py`, respaldar en `/tmp/` para poder revertir al instante si se corta el pegado.
