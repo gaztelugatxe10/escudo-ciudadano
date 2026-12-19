@@ -455,6 +455,19 @@
       nav button { font-size: 0.65rem; }
       nav span.icono { font-size: 1.2rem; }
     }
+    nav button { position: relative; }
+    .badge-nav { position: absolute; top: 4px; right: 18%; background: #dc2626; color: #fff; font-size: 0.65rem; font-weight: 800; min-width: 17px; height: 17px; padding: 0 4px; border-radius: 999px; display: none; align-items: center; justify-content: center; border: 1.5px solid #fff; }
+    .badge-nav.visible { display: flex; }
+    .rapidos-wrap { padding: 0 12px 10px; max-width: 600px; margin: 0 auto; }
+    .rapidos-btn { width: 100%; background: #fff1f2; border: 1.5px solid #fecdd3; color: #9f1239; border-radius: 10px; padding: 9px 12px; font-size: 0.82rem; font-weight: 700; display: flex; justify-content: space-between; align-items: center; cursor: pointer; }
+    .rapidos-grid { display: none; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 8px; }
+    .rapidos-grid.abierto { display: grid; }
+    .btn-r { background: #fff; border: 1.5px solid #e2e8f0; border-radius: 9px; padding: 8px 4px; font-size: 0.75rem; font-weight: 700; color: #1e293b; display: flex; flex-direction: column; align-items: center; gap: 3px; cursor: pointer; }
+    .btn-r.v016 { background: #fff5f7; border-color: #f687b3; color: #97266d; }
+    .modal-r-bg { display: none; position: fixed; inset: 0; background: rgba(15,23,42,0.65); z-index: 1200; align-items: center; justify-content: center; padding: 16px; }
+    .modal-r-bg.activo { display: flex; }
+    .modal-r-box { background: #fff; border-radius: 14px; width: 100%; max-width: 440px; padding: 14px; position: relative; }
+    .modal-r-x { position: absolute; top: 10px; right: 10px; background: #f1f5f9; border: none; border-radius: 50%; width: 32px; height: 32px; font-weight: 700; cursor: pointer; }
   </style>
 </head>
 <body>
@@ -525,31 +538,32 @@
   </div>
 
   <!-- ===== CONTENIDO PRINCIPAL ===== -->
+  <section class="rapidos-wrap">
+    <button type="button" class="rapidos-btn" onclick="toggleRapidos()">
+      <span>🆘 Teléfonos y ayudas rápidas (016 · 112 · Farmacias...)</span>
+      <span id="flecha-rapidos">▾</span>
+    </button>
+    <div class="rapidos-grid" id="grid-rapidos">
+      <button type="button" class="btn-r v016" onclick="abrirRapido('violencia')"><span>🆘</span><span>016 Violencia</span></button>
+      <button type="button" class="btn-r" onclick="abrirRapido('urgencias')"><span>🚨</span><span>112 / 061</span></button>
+      <button type="button" class="btn-r" onclick="abrirRapido('policia')"><span>👮</span><span>Policía / G.C.</span></button>
+      <button type="button" class="btn-r" onclick="abrirRapido('farmacias')"><span>💊</span><span>Farmacias</span></button>
+      <button type="button" class="btn-r" onclick="abrirRapido('ciber')"><span>🛡️</span><span>017 Ciber</span></button>
+      <button type="button" class="btn-r" onclick="abrirRapido('tarjeta')"><span>💳</span><span>Robo Tarjeta</span></button>
+    </div>
+  </section>
+  <div class="modal-r-bg" id="modal-rapido" onclick="if(event.target===this) cerrarRapido()">
+    <div class="modal-r-box"><button type="button" class="modal-r-x" onclick="cerrarRapido()">✕</button><div id="modal-rapido-body"></div></div>
+  </div>
   <main id="contenedor-tarjetas"></main>
   <footer id="pie-actualizacion" style="text-align:center; font-size:0.85rem; font-weight:700; color:#334155; position:relative; z-index:1; margin-top:-62px; padding:0 16px 85px;">Última revisión: cargando...</footer>
 
   <!-- ===== NAV INFERIOR ===== -->
   <nav>
-    <button onclick="filtrar('Alertas')" class="activo" data-cat="Alertas">
-      <span class="icono">🚨</span>
-      <span>Alertas</span>
-    </button>
-    <button onclick="filtrar('Ayudas')" data-cat="Ayudas">
-      <span class="icono">💰</span>
-      <span>Ayudas</span>
-    </button>
-    <button onclick="filtrar('Guías')" data-cat="Guías">
-      <span class="icono">🧭</span>
-      <span>Guías</span>
-    </button>
-    <button onclick="filtrar('Mi Ciudad')" data-cat="Mi Ciudad">
-      <span class="icono">🏙️</span>
-      <span>Ciudad</span>
-    </button>
-    <button onclick="filtrar('Buzón')" data-cat="Buzón">
-      <span class="icono">💡</span>
-      <span>Buzón</span>
-    </button>
+    <button onclick="filtrar('Alertas')" class="activo" data-cat="Alertas"><span class="badge-nav" id="badge-Alertas">0</span><span class="icono">🚨</span><span>Alertas</span></button>
+    <button onclick="filtrar('Ayudas')" data-cat="Ayudas"><span class="badge-nav" id="badge-Ayudas">0</span><span class="icono">💰</span><span>Ayudas</span></button>
+    <button onclick="filtrar('Mi Ciudad')" data-cat="Mi Ciudad"><span class="badge-nav" id="badge-Mi Ciudad">0</span><span class="icono">🏙️</span><span>Ciudad</span></button>
+    <button onclick="filtrar('Buzón')" data-cat="Buzón"><span class="icono">💡</span><span>Buzón</span></button>
   </nav>
 
   <script>
@@ -596,6 +610,7 @@
       await cargarDatos();
       actualizarUbicacionFranja();
       renderizarToggles();
+      marcarVisto(filtroActual);
       renderizar(datos);
       setupBuscador();
     }
@@ -748,10 +763,7 @@
       let html = '';
       
       if (filtroActual === 'Mi Ciudad' && (!busquedaActual || busquedaActual.trim() === '')) {
-        html += renderTarjetaUrgencias();
-        html += renderTarjetaPolicia();
-        html += renderTarjetaFarmacias();
-        html += renderTarjetaViolencia();
+
         html += '<div class="seccion-titulo ciudad">Noticias locales</div>';
       }
       
@@ -903,10 +915,51 @@
     }
 
     // ===== FILTRADO Y BÚSQUEDA =====
+    function actualizarBadges() {
+      const vistos = JSON.parse(localStorage.getItem('escudo_vistos') || '{}');
+      ['Alertas', 'Ayudas', 'Mi Ciudad'].forEach(cat => {
+        const b = document.getElementById('badge-' + cat);
+        if (!b) return;
+        const items = datos.filter(i => i.categoria === cat);
+        if (!vistos[cat]) { vistos[cat] = items.map(i => i.titulo); localStorage.setItem('escudo_vistos', JSON.stringify(vistos)); return; }
+        const n = items.filter(i => !vistos[cat].includes(i.titulo)).length;
+        b.textContent = n > 9 ? '9+' : n;
+        b.classList.toggle('visible', n > 0);
+      });
+    }
+    function marcarVisto(cat) {
+      if (!['Alertas', 'Ayudas', 'Mi Ciudad'].includes(cat)) return;
+      const vistos = JSON.parse(localStorage.getItem('escudo_vistos') || '{}');
+      vistos[cat] = datos.filter(i => i.categoria === cat).map(i => i.titulo);
+      localStorage.setItem('escudo_vistos', JSON.stringify(vistos));
+      actualizarBadges();
+    }
+    function toggleRapidos() {
+      const g = document.getElementById('grid-rapidos');
+      const f = document.getElementById('flecha-rapidos');
+      const ok = g.classList.toggle('abierto');
+      if (f) f.textContent = ok ? '▴' : '▾';
+    }
+    function abrirRapido(tipo) {
+      const b = document.getElementById('modal-rapido-body');
+      const m = document.getElementById('modal-rapido');
+      const mapas = {
+        violencia: renderTarjetaViolencia(),
+        urgencias: renderTarjetaUrgencias(),
+        policia: renderTarjetaPolicia(),
+        farmacias: renderTarjetaFarmacias(),
+        ciber: '<div class="tarjeta" style="border-left-color:#0284c7;"><span class="etiqueta" style="background:#e0f2fe;color:#0369a1;">Ciberseguridad</span><h2>INCIBE: Ayuda gratuita 017</h2><p>Atención confidencial ante estafas online, SMS falsos o robo de cuentas.</p><a href="tel:017" class="btn-farmacias" style="background:#0284c7;text-decoration:none;text-align:center;display:block;">📞 Llamar al 017 (Gratuito)</a></div>',
+        tarjeta: '<div class="tarjeta" style="border-left-color:#dc2626;"><span class="etiqueta" style="background:#fee2e2;color:#b91c1c;">Urgencia Bancaria</span><h2>Robo o pérdida de tarjeta</h2><p>1. Bloquea la tarjeta en la app de tu banco.<br>2. Llama al teléfono de urgencias de tu banco.<br>3. Denuncia en Policía (091) o Guardia Civil (062).</p><a href="tel:091" class="btn-farmacias" style="background:#1e3a8a;text-decoration:none;text-align:center;display:block;">📞 Llamar Policía Nacional (091)</a></div>'
+      };
+      b.innerHTML = mapas[tipo] || '';
+      m.classList.add('activo');
+    }
+    function cerrarRapido() { document.getElementById('modal-rapido').classList.remove('activo'); }
     function filtrar(cat) {
       filtroActual = cat;
       busquedaActual = '';
       document.getElementById('buscador').value = '';
+      marcarVisto(cat);
       actualizarBotonesNav();
       renderizar(datos);
     }
@@ -995,7 +1048,7 @@
 
     // ===== TECLADO =====
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') cerrarPerfil();
+      if (e.key === 'Escape') { cerrarPerfil(); cerrarRapido(); }
     });
 
     // ===== INICIO =====
