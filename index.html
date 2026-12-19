@@ -629,7 +629,7 @@
   <nav>
     <button onclick="filtrar('Alertas')" class="activo" data-cat="Alertas"><span class="badge-nav" id="badge-Alertas">0</span><span class="icono">🚨</span><span>Alertas</span></button>
     <button onclick="filtrar('Ayudas')" data-cat="Ayudas"><span class="badge-nav" id="badge-Ayudas">0</span><span class="icono">💰</span><span>Ayudas</span></button>
-    <button onclick="filtrar('Mi Ciudad')" data-cat="Mi Ciudad"><span class="badge-nav" id="badge-Mi Ciudad">0</span><span class="icono">🏙️</span><span>Ciudad</span></button>
+    <button onclick="filtrar('Mi Ciudad')" data-cat="Mi Ciudad"><span class="badge-nav" id="badge-Mi Ciudad">0</span><span class="icono">🏛️</span><span>Miranda</span></button>
     <button onclick="filtrar('Buzón')" data-cat="Buzón"><span class="icono">💡</span><span>Buzón</span></button>
   </nav>
 
@@ -1097,6 +1097,7 @@
     }
     function cerrarRapido() { document.getElementById('modal-rapido').classList.remove('activo'); }
     function filtrar(cat) {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
       filtroActual = cat;
       busquedaActual = '';
       document.getElementById('buscador').value = '';

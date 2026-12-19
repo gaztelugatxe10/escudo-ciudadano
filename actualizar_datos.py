@@ -50,7 +50,7 @@ GUIAS_FIJAS = [
     {"tipo": "guia", "categoria": "Guías", "titulo": "INCIBE: Teléfono 017 (Ciberseguridad)", "descripcion": "Línea gratuita de ayuda en ciberseguridad para ciudadanos y empresas.", "accion": "Ver en fuente oficial ↗", "enlace": "https://www.incibe.es", "ambito": "Nacional"},
     {"tipo": "guia", "categoria": "Guías", "titulo": "Robo de tarjeta bancaria", "descripcion": "Pasos inmediatos: Bloquear en app, llamar al banco, revisar movimientos, denunciar.", "accion": "Ver en fuente oficial ↗", "enlace": "https://clientebancario.bde.es", "ambito": "Nacional"},
     {"tipo": "guia", "categoria": "Guías", "titulo": "Tráfico DGT: Multas y estado carreteras", "descripcion": "Consulta multas pendientes y estado del tráfico en tiempo real.", "accion": "Ver en fuente oficial ↗", "enlace": "https://sede.dgt.gob.es", "ambito": "Nacional"},
-    {"tipo": "guia", "categoria": "Guías", "titulo": "Farmacias de guardia (Burgos)", "descripcion": "Localiza la farmacia de guardia más cercana en tu zona.", "accion": "Ver en fuente oficial ↗", "enlace": "https://www.farmaceuticos.com://farmaceuticos.com", "ambito": "Burgos"}
+    {"tipo": "guia", "categoria": "Guías", "titulo": "Farmacias de guardia (Burgos)", "descripcion": "Localiza la farmacia de guardia más cercana en tu zona.", "accion": "Ver en fuente oficial ↗", "enlace": "https://www.farmaceuticos.com", "ambito": "Burgos"}
 ]
 
 # Ayuda fija: Bono Social Eléctrico + convocatorias 2026/2027 CyL
@@ -103,6 +103,7 @@ def cargar_contenido_existente():
             data = json.load(f)
         existentes = data.get('contenido', [])
         
+        ayudas_cargadas = 0
         for item in existentes:
             enlace = item.get('enlace', '')
             if enlace:
@@ -126,7 +127,11 @@ def cargar_contenido_existente():
                     pass
             
             if fecha_item and fecha_item >= limite_fecha:
-                items_validos.append(item)
+                if cat == 'Ayudas':
+                if ayudas_cargadas >= 40:
+                    continue
+                ayudas_cargadas += 1
+            items_validos.append(item)
             elif not fecha_item and cat in ['Alertas', 'Ayudas', 'Mi Ciudad']:
                 # Si no tiene fecha parseable pero es categoría dinámica, ser conservador
                 items_validos.append(item)
@@ -442,7 +447,8 @@ def obtener_datos():
             titulos_cat.add(t_norm)
             unicos.append(it)
         items = unicos
-        for item in items[:MAX_POR_CATEGORIA]:
+        limite_cat = 40 if cat == 'Ayudas' else MAX_POR_CATEGORIA
+        for item in items[:limite_cat]:
             fecha_obj = item.pop('_fecha', None)
             if fecha_obj and hasattr(fecha_obj, 'strftime'):
                 item['fecha'] = fecha_obj.strftime('%Y-%m-%d')

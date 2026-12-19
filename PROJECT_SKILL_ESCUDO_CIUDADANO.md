@@ -59,3 +59,6 @@
 
 ## 12. Regla de Oro: Auditoría Obligatoria Antes de Cerrar un Tema
 * **Nunca pasar al siguiente punto sin auditar lo recién hecho:** Tras aplicar cualquier mejora, revisar de forma crítica qué puede fallar, qué datos antiguos quedaron arrastrando o qué queda por pulir en esa misma función antes de proponer nuevas tareas.
+
+## 13. Regla de Fuego: Inspección Exacta Antes de Parchear (Cero Tiros a Ciegas)
+* **Nunca adivinar HTML o código existente:** Antes de generar un script que modifique `index.html` o `actualizar_datos.py`, pedir siempre primero un comando corto (`sed` / `grep`) para leer las líneas exactas donde se va a insertar el cambio y garantizar que encaje a la primera.
