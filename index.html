@@ -872,12 +872,41 @@
       contenedor.innerHTML = html;
     }
 
+    function obtenerEmblemaTarjeta(item) {
+      const t = ((item.titulo || '') + ' ' + (item.descripcion || '')).toUpperCase();
+      let ico = '📌', bg = '#f1f5f9', bd = '#cbd5e1';
+      if (item.categoria === 'Ayudas') { ico = '💶'; bg = '#dcfce7'; bd = '#86efac'; }
+      else if (item.categoria === 'Mi Ciudad') { ico = '🏛️'; bg = '#e0e7ff'; bd = '#a5b4fc'; }
+      else if (t.includes('DGT')) {
+        if (t.includes('ACCIDENTE')) { ico = '🚑'; bg = '#fee2e2'; bd = '#ef4444'; }
+        else if (t.includes('CORTAD') || t.includes('CIERRE') || t.includes('OBSTÁCULO')) { ico = '<svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><path d="M4 7 L16 19 M16 7 L4 19" stroke="#dc2626" stroke-width="3.2" stroke-linecap="round"/><path d="M4 7 L16 19 M16 7 L4 19" stroke="#ffffff" stroke-width="1.2" stroke-dasharray="3 3"/><rect x="14" y="18" width="16" height="8" rx="2" fill="#1e293b"/><path d="M16 18 L18 13 H26 L28 18 Z" fill="#334155"/><circle cx="18" cy="27" r="2.2" fill="#0f172a"/><circle cx="26" cy="27" r="2.2" fill="#0f172a"/><circle cx="32.5" cy="16.5" r="2.2" fill="#dc2626"/><path d="M32.5 19.5 V25 M30.2 21.5 H34.8 M32.5 25 L30.8 29 M32.5 25 L34.2 29" stroke="#dc2626" stroke-width="1.8" stroke-linecap="round"/></svg>'; bg = '#fee2e2'; bd = '#dc2626'; }
+        else if (t.includes('NIEVE') || t.includes('HIELO')) { ico = '❄️'; bg = '#e0f2fe'; bd = '#38bdf8'; }
+        else if (t.includes('OBRAS') || t.includes('MANTENIMIENTO')) { ico = '🚧'; bg = '#fef3c7'; bd = '#f59e0b'; }
+        else if (t.includes('RETENCIÓN') || t.includes('TRÁFICO LENTO')) { ico = '🚙🚗'; bg = '#ffedd5'; bd = '#fb923c'; }
+        else { ico = '🚗'; bg = '#ffedd5'; bd = '#fb923c'; }
+      }
+      else if (t.includes('VIENTO')) { ico = '💨'; bg = '#fef08a'; bd = '#facc15'; }
+      else if (t.includes('NEVADA') || t.includes('NIEVE') || t.includes('HIELO')) { ico = '❄️'; bg = '#e0f2fe'; bd = '#38bdf8'; }
+      else if (t.includes('LLUVIA') || t.includes('TORMENTA')) { ico = '🌧️'; bg = '#dbeafe'; bd = '#60a5fa'; }
+      else if (t.includes('NIEBLA')) { ico = '🌫️'; bg = '#e2e8f0'; bd = '#94a3b8'; }
+      else if (t.includes('INCIBE') || t.includes('ESTAFA') || t.includes('FRAUDE') || t.includes('CIBER')) { ico = '🛡️'; bg = '#ede9fe'; bd = '#a78bfa'; }
+      else if (item.categoria === 'Alertas') { ico = '⚠️'; bg = '#fef3c7'; bd = '#f59e0b'; }
+
+      if (t.includes('NIVEL ROJO')) { bg = '#fee2e2'; bd = '#ef4444'; }
+      else if (t.includes('NIVEL NARANJA')) { bg = '#ffedd5'; bd = '#f97316'; }
+
+      const fSize = ico.includes('🚙') ? '1.2rem' : '1.85rem';
+      const lSpace = ico.includes('🚙') ? '-2px' : '0';
+      return `<span aria-hidden="true" style="flex-shrink:0; width:48px; height:48px; border-radius:12px; background:${bg}; border:1.5px solid ${bd}; display:inline-flex; align-items:center; justify-content:center; font-size:${fSize}; letter-spacing:${lSpace}; line-height:1; box-shadow:0 1px 2px rgba(0,0,0,0.06);">${ico}</span>`;
+    }
+
     function renderTarjeta(item) {
       const catClass = item.categoria.toLowerCase().replace(' ', '-').replace('í', 'i');
       const fechaTexto = formatearFechaCorta(extraerFechaItem(item));
       const descLimpia = (item.descripcion || '').startsWith('Publicado el ')
         ? 'Aviso oficial publicado en fuente verificada.'
         : item.descripcion;
+      const emblema = obtenerEmblemaTarjeta(item);
       return `
         <div class="tarjeta ${catClass}">
           <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:6px;">
@@ -886,7 +915,10 @@
           </div>
           <h2>${item.titulo}</h2>
           <p>${descLimpia}</p>
-          <a href="${item.enlace}" target="_blank" rel="noopener" class="accion-link">${item.accion}</a>
+          <div style="display:flex; justify-content:space-between; align-items:flex-end; gap:10px; margin-top:4px;">
+            <a href="${item.enlace}" target="_blank" rel="noopener" class="accion-link">${item.accion}</a>
+            ${emblema}
+          </div>
         </div>
       `;
     }
