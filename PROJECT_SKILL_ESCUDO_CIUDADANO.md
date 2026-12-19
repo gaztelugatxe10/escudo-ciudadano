@@ -23,3 +23,7 @@
 * **Regla de detalle:** Ninguna alerta local debe enlazar a un mapa nacional genérico.
   * **AEMET:** Usar parámetros de zona exacta de Burgos (`l=670901`, `670902`, `670904`, `670905`) o provincia (`p=6709`).
   * **DGT:** Extraer `latitude` / `longitude` de cada incidencia en `datex2_v37.xml` para abrir la vista centrada en el punto exacto de la carretera.
+
+## 5. Regla Anti-Recorte de URLs al Copiar Comandos
+* **Prohibido escribir URLs largas enteras de una pieza** dentro de bloques bash/Python que el usuario vaya a copiar desde el chat, porque el navegador las recorta al dominio raíz.
+* **Solución obligatoria:** Concatenar siempre el dominio y la ruta en Python (ejemplo: `'https://www.' + 'aemet.es/es/eltiempo/prediccion/avisos'`).
