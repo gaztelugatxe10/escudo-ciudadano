@@ -61,7 +61,7 @@
       "titulo": "🌦️ AEMET: Aviso. Nivel amarillo. Vientos. Ibérica de Burgos",
       "descripcion": "Aviso de rachas máximas de nivel amarillo de 11:00 19-12-2026 CET (UTC+1) a 19:59 20-12-2026 CET (UTC+1).",
       "accion": "Ver mapa de avisos AEMET ↗",
-      "enlace": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261219104440_AFAZ670905VIRM2019.xml",
+      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
       "ambito": "Burgos",
       "fecha": "2026-12-19",
       "tiempo_real": true
@@ -72,7 +72,7 @@
       "titulo": "🌦️ AEMET: Aviso. Nivel amarillo. Nevadas. Ibérica de Burgos",
       "descripcion": "Aviso de acumulación de nieve en 24 horas de nivel amarillo de 00:00 20-12-2026 CET (UTC+1) a 23:59 20-12-2026 CET (UTC+1).",
       "accion": "Ver mapa de avisos AEMET ↗",
-      "enlace": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261219100846_AFAZ670905NENV2023.xml",
+      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
       "ambito": "Burgos",
       "fecha": "2026-12-19",
       "tiempo_real": true
@@ -83,7 +83,7 @@
       "titulo": "🌦️ AEMET: Aviso. Nivel amarillo. Vientos. Cordillera Cantábrica de Burgos",
       "descripcion": "Aviso de rachas máximas de nivel amarillo de 10:00 20-12-2026 CET (UTC+1) a 19:59 20-12-2026 CET (UTC+1).",
       "accion": "Ver mapa de avisos AEMET ↗",
-      "enlace": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261219100846_AFAZ670901VIRM2019.xml",
+      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
       "ambito": "Burgos",
       "fecha": "2026-12-19",
       "tiempo_real": true
@@ -94,7 +94,7 @@
       "titulo": "🌦️ AEMET: Aviso. Nivel amarillo. Vientos. Norte de Burgos",
       "descripcion": "Aviso de rachas máximas de nivel amarillo de 12:00 20-12-2026 CET (UTC+1) a 19:59 20-12-2026 CET (UTC+1).",
       "accion": "Ver mapa de avisos AEMET ↗",
-      "enlace": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261219100846_AFAZ670902VIRM2019.xml",
+      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
       "ambito": "Burgos",
       "fecha": "2026-12-19",
       "tiempo_real": true
@@ -105,7 +105,7 @@
       "titulo": "🌦️ AEMET: Aviso. Nivel amarillo. Vientos. Meseta de Burgos",
       "descripcion": "Aviso de rachas máximas de nivel amarillo de 11:00 19-12-2026 CET (UTC+1) a 17:59 19-12-2026 CET (UTC+1).",
       "accion": "Ver mapa de avisos AEMET ↗",
-      "enlace": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20261218101844_AFAZ670904VIRM1917.xml",
+      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
       "ambito": "Burgos",
       "fecha": "2026-12-19",
       "tiempo_real": true
@@ -2124,6 +2124,126 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285658269906/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones dirigidas a la realización de acciones que contribuyan al bienestar laboral en centros de trabajo (Año 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593367006/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones dirigidas a la realización de actividades de difusión y fomento de la economía social vinculadas directamente al fomento del empleo (Programa III) (Año 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285647518769/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones dirigidas a la realización de inversiones para la mejora de los lugares de trabajo en los centros de trabajo de Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593420025/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones dirigidas a proyectos de I+D de interés regional orientados a la excelencia y mejora competitiva de los centros tecnológicos de Castilla y León, cofinanciados por el FEDER (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285703710143/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones dirigidas a trabajadores  afectados por expedientes de regulación de empleo de suspensión de la relación laboral o de reducción de jornada, en zonas afectadas por incendios forestales del verano 2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285677320920/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones dirigidas a trabajadores afectados por expedientes de regulación de empleo en centros de trabajo ubicados en municipios dañados por las inundaciones de febrero de 2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285621118150/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones dirigidas al fomento de la industria 4.0 o digitalización industrial (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285632775757/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones dirigidas al fomento de los contratos de formación en alternancia en Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285650054621/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones dirigidas al impulso de la excelencia en los mercados municipales de abastos (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285648540564/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para adquisición, adaptación o renovación de equipos de trabajo dirigidas a la mejora de las condiciones de seguridad y salud (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593331372/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para complementar los costes salariales de trabajadores con discapacidad con especiales dificultades de empleabilidad, en Centros Especiales de Empleo (Octubre, Noviembre y Diciembre de 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285702479010/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para complementar los costes salariales de trabajadores con discapacidad con especiales dificultades de empleabilidad, en Centros Especiales de Empleo (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285611870275/Propuesta",
       "ambito": "Castilla y León",
       "fecha": "0001-01-01"
     }

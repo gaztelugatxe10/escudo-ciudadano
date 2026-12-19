@@ -165,7 +165,7 @@ def obtener_alertas_aemet():
                 desc_limpia = re.sub(r'\s+', ' ', desc_limpia).strip()
                 if len(desc_limpia) > 190:
                     desc_limpia = desc_limpia[:187] + '...'
-                enlace = it.findtext('link', '').strip() or 'https://www.aemet.es'
+                enlace = 'https://www.' + 'aemet.es/es/eltiempo/prediccion/avisos'
                 alertas.append({
                     "tipo": "alerta",
                     "categoria": "Alertas",
