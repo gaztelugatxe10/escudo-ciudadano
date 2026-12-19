@@ -693,6 +693,49 @@
       }
     }
 
+    // ===== UTILIDADES DE FECHA =====
+    function extraerFechaItem(item) {
+      if (item.fecha && /^\d{4}-\d{2}-\d{2}/.test(item.fecha)) {
+        const [y, m, d] = item.fecha.slice(0, 10).split('-').map(Number);
+        return new Date(y, m - 1, d);
+      }
+      const matchEn = (item.descripcion || '').match(/(\d{1,2})\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s+(\d{4})/i);
+      if (matchEn) {
+        const meses = {jan:0,feb:1,mar:2,apr:3,may:4,jun:5,jul:6,aug:7,sep:8,oct:9,nov:10,dec:11};
+        return new Date(Number(matchEn[3]), meses[matchEn[2].toLowerCase()], Number(matchEn[1]));
+      }
+      const matchEs = (item.titulo || '').match(/(\d{2})\/(\d{2})\/(\d{4})/);
+      if (matchEs) {
+        return new Date(Number(matchEs[3]), Number(matchEs[2]) - 1, Number(matchEs[1]));
+      }
+      return null;
+    }
+
+    function formatearFechaCorta(fecha) {
+      if (!fecha) return 'Guía permanente';
+      const meses = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+      return '📅 ' + fecha.getDate() + ' ' + meses[fecha.getMonth()] + ' ' + fecha.getFullYear();
+    }
+
+    function grupoTemporal(fecha) {
+      if (!fecha) return 'Información destacada';
+      const hoy = new Date();
+      hoy.setHours(0, 0, 0, 0);
+      const diffDias = Math.round((hoy - fecha) / 86400000);
+      if (diffDias <= 0) return 'Hoy';
+      if (diffDias === 1) return 'Ayer';
+      if (diffDias <= 7) return 'Esta semana';
+      return 'Anteriores';
+    }
+
+    function enfocarBuscadorGlobal() {
+      const input = document.getElementById('buscador');
+      if (input) {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        setTimeout(() => input.focus(), 250);
+      }
+    }
+
     // ===== RENDERIZADO =====
     function renderizar(lista) {
       const contenedor = document.getElementById('contenedor-tarjetas');
@@ -702,11 +745,9 @@
         return;
       }
 
-      // Separar por categoría para Mi Ciudad (urgencias/farmacias arriba)
       let html = '';
       
       if (filtroActual === 'Mi Ciudad' && (!busquedaActual || busquedaActual.trim() === '')) {
-        // Tarjetas fijas de urgencias, farmacias y violencia de género
         html += renderTarjetaUrgencias();
         html += renderTarjetaPolicia();
         html += renderTarjetaFarmacias();
@@ -714,10 +755,8 @@
         html += '<div class="seccion-titulo ciudad">Noticias locales</div>';
       }
       
-      // Filtrar items normales
       const items = lista.filter(item => {
         if (filtroActual === 'Mi Ciudad') {
-          // En Mi Ciudad, solo mostrar items de categoría "Mi Ciudad" (no guías fijas)
           return item.categoria === 'Mi Ciudad';
         }
         return item.categoria === filtroActual;
@@ -727,9 +766,34 @@
         html += '<div class="vacio">No hay elementos en esta categoría</div>';
       }
 
-      html += items.map(item => renderTarjeta(item)).join('');
+      const LIMITE_VISTA = 10;
+      const visibles = items.slice(0, LIMITE_VISTA);
+      let grupoActual = '';
+
+      visibles.forEach(item => {
+        const fecha = extraerFechaItem(item);
+        const grupo = grupoTemporal(fecha);
+        if (grupo !== grupoActual && filtroActual !== 'Guías') {
+          grupoActual = grupo;
+          html += '<div class="seccion-titulo">' + grupo + '</div>';
+        }
+        html += renderTarjeta(item);
+      });
+
+      if (items.length > LIMITE_VISTA) {
+        html += `
+          <div class="tarjeta" style="background:#f8fafc; border-left:4px solid #2563eb; text-align:center;">
+            <p style="font-size:0.85rem; color:#334155; margin-bottom:10px;">
+              Mostrando las <strong>${LIMITE_VISTA} novedades más recientes</strong> (de ${items.length} guardadas).<br>
+              Si buscas un aviso o ayuda anterior (ej. <em>"cierre por obras"</em>), usa el buscador superior para rastrear en <strong>todas las secciones</strong>.
+            </p>
+            <button onclick="enfocarBuscadorGlobal()" style="background:#2563eb; color:white; border:none; border-radius:8px; padding:10px 16px; font-weight:700; font-size:0.85rem; cursor:pointer; width:100%;">
+              🔍 Buscar en todas las secciones
+            </button>
+          </div>
+        `;
+      }
       
-      // Añadir tarjeta 016 en Guías (siempre visible al final de Guías)
       if (filtroActual === 'Guías' && (!busquedaActual || busquedaActual.trim() === '')) {
         html += renderTarjetaViolencia();
       }
@@ -739,11 +803,18 @@
 
     function renderTarjeta(item) {
       const catClass = item.categoria.toLowerCase().replace(' ', '-').replace('í', 'i');
+      const fechaTexto = formatearFechaCorta(extraerFechaItem(item));
+      const descLimpia = (item.descripcion || '').startsWith('Publicado el ')
+        ? 'Aviso oficial publicado en fuente verificada.'
+        : item.descripcion;
       return `
         <div class="tarjeta ${catClass}">
-          <span class="etiqueta">${item.categoria}</span>
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:6px;">
+            <span class="etiqueta" style="margin-bottom:0;">${item.categoria}</span>
+            <span style="font-size:0.75rem; color:#64748b; font-weight:600;">${fechaTexto}</span>
+          </div>
           <h2>${item.titulo}</h2>
-          <p>${item.descripcion}</p>
+          <p>${descLimpia}</p>
           <a href="${item.enlace}" target="_blank" rel="noopener" class="accion-link">${item.accion}</a>
         </div>
       `;

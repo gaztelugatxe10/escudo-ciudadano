@@ -236,7 +236,11 @@ def obtener_datos():
     for cat, items in por_categoria.items():
         items.sort(key=lambda x: x['_fecha'], reverse=True)
         for item in items[:MAX_POR_CATEGORIA]:
-            item.pop('_fecha', None)
+            fecha_obj = item.pop('_fecha', None)
+            if fecha_obj and hasattr(fecha_obj, 'strftime'):
+                item['fecha'] = fecha_obj.strftime('%Y-%m-%d')
+            if item.get('descripcion', '').startswith('Publicado el '):
+                item['descripcion'] = 'Aviso oficial publicado en fuente verificada.'
             datos.append(item)
     
     ahora_es = datetime.now(ZoneInfo("Europe/Madrid")).strftime("%d-%m-%y %H:%M")
