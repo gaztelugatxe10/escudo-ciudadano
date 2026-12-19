@@ -44,3 +44,7 @@
 ### Refuerzo Regla 5 (Cero URLs literales en el chat)
 * **Causa del recorte:** El navegador acorta automáticamente cualquier cadena que contenga `https://dominio.tld` dentro de un bloque de código.
 * **Técnica obligatoria:** Separar siempre protocolo, nombre de dominio y extensión/ruta en variables distintas (`proto = "https" + "://"`, `dom = "www.google" + ".com/maps?q="`). Nunca escribir `https://dominio.com` seguido.
+
+## 9. Agrupación Inteligente de Alertas (Anti-Saturación)
+* **AEMET:** Agrupar siempre avisos activos por `(nivel, fenómeno)` dentro de la provincia para evitar repetir 4 o 5 tarjetas casi idénticas por comarca.
+* **DGT:** Agrupar incidencias por carretera (`roadName`/`roadNumber`) listando dentro de una sola tarjeta todos los tramos afectados (cortes, obras, accidentes, nieve) con enlace directo a las coordenadas GPS del corredor.
