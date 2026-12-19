@@ -526,6 +526,7 @@
 
   <!-- ===== CONTENIDO PRINCIPAL ===== -->
   <main id="contenedor-tarjetas"></main>
+  <footer id="pie-actualizacion" style="text-align:center; font-size:0.75rem; color:#64748b; padding:12px 16px 85px;">Última revisión automática: cargando...</footer>
 
   <!-- ===== NAV INFERIOR ===== -->
   <nav>
@@ -684,6 +685,8 @@
         const respuesta = await fetch('contenido.json');
         const json = await respuesta.json();
         datos = json.contenido || [];
+        const pie = document.getElementById('pie-actualizacion');
+        if (pie) pie.textContent = 'Última revisión automática: ' + (json.ultima_actualizacion || 'Recién actualizado');
       } catch (e) {
         console.error("Error al cargar datos:", e);
         datos = [];

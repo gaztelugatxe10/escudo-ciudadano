@@ -1,3 +1,4 @@
+from zoneinfo import ZoneInfo
 import urllib.request
 import xml.etree.ElementTree as ET
 import json
@@ -238,7 +239,8 @@ def obtener_datos():
             item.pop('_fecha', None)
             datos.append(item)
     
-    return {"contenido": datos}
+    ahora_es = datetime.now(ZoneInfo("Europe/Madrid")).strftime("%d/%m/%Y %H:%M")
+    return {"ultima_actualizacion": ahora_es, "contenido": datos}
 
 def guardar_datos(datos):
     with open(CONTENIDO_FILE, 'w', encoding='utf-8') as f:
