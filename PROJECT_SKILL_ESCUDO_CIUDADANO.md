@@ -18,3 +18,8 @@
 3. **Subfiltros por perfil en `Ayudas` (sin borrar nada):** Píldoras rápidas (`Todas`, `Hogar y Familia`, `Empleo y Autónomos`, `Campo y Empresas`).
 4. **Etiqueta `⏳ Plazo abierto` con fecha límite** en ayudas que indiquen fecha de cierre.
 5. **Botón `📲 Compartir` (WhatsApp/Nativo)** en cada tarjeta + botón **`📲 Instalar App`** dentro de *Mi Perfil*.
+
+## 4. Precisión de Enlaces Geográficos (Detectado en pruebas)
+* **Regla de detalle:** Ninguna alerta local debe enlazar a un mapa nacional genérico.
+  * **AEMET:** Usar parámetros de zona exacta de Burgos (`l=670901`, `670902`, `670904`, `670905`) o provincia (`p=6709`).
+  * **DGT:** Extraer `latitude` / `longitude` de cada incidencia en `datex2_v37.xml` para abrir la vista centrada en el punto exacto de la carretera.
