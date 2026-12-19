@@ -110,7 +110,8 @@ def cargar_contenido_existente():
             
             # Mantener siempre guías fijas y ayudas fijas (se reinyectarán después)
             cat = item.get('categoria', '')
-            if cat == 'Guías' or item.get('tiempo_real') or (cat == 'Ayudas' and any(f['enlace'] == enlace for f in AYUDAS_FIJAS)):
+            titulo_item = item.get('titulo', '')
+            if cat == 'Guías' or item.get('tiempo_real') or titulo_item.startswith('🌦️ AEMET:') or titulo_item.startswith('🚗 DGT ') or (cat == 'Ayudas' and any(f['enlace'] == enlace for f in AYUDAS_FIJAS)):
                 continue  # Se regeneran desde constantes
             
             # Para items con fecha: conservar solo < 30 días

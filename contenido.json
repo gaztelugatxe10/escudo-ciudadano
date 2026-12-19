@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "19-12-26 18:22",
+  "ultima_actualizacion": "19-12-26 18:33",
   "contenido": [
     {
       "tipo": "guia",
@@ -168,21 +168,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚗 DGT N-234: Vehículo detenido / averiado en Saldaña de Burgos (Burgos)",
-      "descripcion": "Incidencia activa registrada por DGT en N-234 · km 483.785 (Saldaña de Burgos (Burgos)).",
+      "titulo": "🚗 DGT BU-V-5021: Vehículo detenido / averiado en Hurones (Burgos)",
+      "descripcion": "Incidencia activa registrada por DGT en BU-V-5021 · km 6.595 (Hurones (Burgos)).",
       "accion": "Ver punto exacto en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.26388,-3.700006&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-19",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚗 DGT VS-BU-30-D: Vehículo detenido / averiado en Villagonzalo Pedernales (Burgos)",
-      "descripcion": "Incidencia activa registrada por DGT en VS-BU-30-D · km 2.986 (Villagonzalo Pedernales (Burgos)).",
-      "accion": "Ver punto exacto en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.307148,-3.732228&z=15",
+      "enlace": "https://www.google.com/maps?q=42.410458,-3.605836&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-19",
       "tiempo_real": true
