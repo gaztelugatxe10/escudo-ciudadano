@@ -158,7 +158,7 @@ def obtener_alertas_aemet():
         ('HIELO', '🧊', 'nieve')
     ]
     try:
-        headers = {'User-Agent': 'Mozilla/5.0 (EscudoCiudadano/1.0)', 'Accept-Encoding': 'gzip'}
+        headers = {'User-Agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:125.0) Gecko/20100101 Firefox/125.0', 'Accept-Encoding': 'gzip'}
         req = urllib.request.Request(proto + dom_aemet, headers=headers)
         with urllib.request.urlopen(req, timeout=15) as r:
             raw = r.read()
@@ -257,7 +257,7 @@ def obtener_alertas_dgt():
         'abnormalTraffic': 'Retención / Tráfico lento'
     }
     try:
-        headers = {'User-Agent': 'Mozilla/5.0 (EscudoCiudadano/1.0)', 'Accept-Encoding': 'gzip'}
+        headers = {'User-Agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:125.0) Gecko/20100101 Firefox/125.0', 'Accept-Encoding': 'gzip'}
         req = urllib.request.Request(proto + dom_dgt, headers=headers)
         with urllib.request.urlopen(req, timeout=25) as r:
             raw = r.read()
@@ -433,6 +433,15 @@ def obtener_datos():
     
     for cat, items in por_categoria.items():
         items.sort(key=lambda x: x['_fecha'], reverse=True)
+        titulos_cat = set()
+        unicos = []
+        for it in items:
+            t_norm = re.sub(r'\W+', '', it.get('titulo', '').lower())[:65]
+            if t_norm and t_norm in titulos_cat:
+                continue
+            titulos_cat.add(t_norm)
+            unicos.append(it)
+        items = unicos
         for item in items[:MAX_POR_CATEGORIA]:
             fecha_obj = item.pop('_fecha', None)
             if fecha_obj and hasattr(fecha_obj, 'strftime'):
@@ -454,7 +463,7 @@ def verificar_enlace_ligero(url):
     }
     try:
         req = urllib.request.Request(url, headers=headers, method='GET')
-        with urllib.request.urlopen(req, timeout=10) as r:
+        with urllib.request.urlopen(req, timeout=18) as r:
             return (r.status < 400), f"HTTP {r.status}"
     except urllib.error.HTTPError as he:
         # 403/406 suele ser firewall anti-bot pero la web funciona en navegador

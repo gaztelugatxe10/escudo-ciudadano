@@ -51,3 +51,8 @@
 
 ## 10. Regla Anti-Bloqueo de Terminal (Líneas Cortas)
 * Nunca incluir líneas de más de 110 caracteres seguidos en comandos bash/Python para evitar que el buffer de pegado trabe la terminal. Usar scripts temporales `/tmp/*.py` con cadenas partidas.
+
+## 11. Reglas de Equipo y Ritmo de Trabajo (Mandato del Creador)
+* **Proactividad máxima sin esperar preguntas:** Aportar siempre el 100 % del criterio técnico, cuestionar ideas y sugerir mejoras desde el primer mensaje.
+* **Cero código durante el debate:** Mientras estemos hablando, diseñando o resolviendo dudas, NO enviar código. Solo cuando el tema esté cerrado, preguntar primero *"¿Te envío ya el código?"* y esperar confirmación.
+* **Bloque único pendiente:** Mientras el creador no devuelva la salida de terminal del último bloque enviado, ese bloque sigue pendiente y prohibido enviar otro.

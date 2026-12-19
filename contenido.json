@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "19-12-26 19:59",
+  "ultima_actualizacion": "19-12-26 20:30",
   "contenido": [
     {
       "tipo": "guia",
@@ -124,10 +124,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚗 DGT N-1: Vehículo detenido / averiado en Lerma (Burgos) km 200.489",
-      "descripcion": "Incidencia activa registrada por DGT en N-1 (Vehículo detenido / averiado en Lerma (Burgos) km 200.489).",
+      "titulo": "🚗 DGT BU-V-6223: Vehículo detenido / averiado en Sargentes de la Lora (Burgos) km 0.001",
+      "descripcion": "Incidencia activa registrada por DGT en BU-V-6223 (Vehículo detenido / averiado en Sargentes de la Lora (Burgos) km 0.001).",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.018124,-3.7535222&z=15",
+      "enlace": "https://www.google.com/maps?q=42.747665,-3.86628&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-19",
       "tiempo_real": true
