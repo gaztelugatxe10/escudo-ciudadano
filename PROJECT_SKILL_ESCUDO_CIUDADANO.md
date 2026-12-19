@@ -56,3 +56,6 @@
 * **Proactividad máxima sin esperar preguntas:** Aportar siempre el 100 % del criterio técnico, cuestionar ideas y sugerir mejoras desde el primer mensaje.
 * **Cero código durante el debate:** Mientras estemos hablando, diseñando o resolviendo dudas, NO enviar código. Solo cuando el tema esté cerrado, preguntar primero *"¿Te envío ya el código?"* y esperar confirmación.
 * **Bloque único pendiente:** Mientras el creador no devuelva la salida de terminal del último bloque enviado, ese bloque sigue pendiente y prohibido enviar otro.
+
+## 12. Regla de Oro: Auditoría Obligatoria Antes de Cerrar un Tema
+* **Nunca pasar al siguiente punto sin auditar lo recién hecho:** Tras aplicar cualquier mejora, revisar de forma crítica qué puede fallar, qué datos antiguos quedaron arrastrando o qué queda por pulir en esa misma función antes de proponer nuevas tareas.
