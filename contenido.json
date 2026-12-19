@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "19-12-26 14:43",
+  "ultima_actualizacion": "19-12-26 16:31",
   "contenido": [
     {
       "tipo": "guia",
@@ -157,8 +157,8 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚗 DGT N-234: Vehículo detenido / averiado en Hontoria del Pinar (Burgos)",
-      "descripcion": "Incidencia activa registrada por DGT en N-234 · km 417.304 (Hontoria del Pinar (Burgos)).",
+      "titulo": "🚗 DGT N-627: Vehículo detenido / averiado en Merindad de Río Ubierna (Burgos)",
+      "descripcion": "Incidencia activa registrada por DGT en N-627 · km 10.389 (Merindad de Río Ubierna (Burgos)).",
       "accion": "Ver mapa tráfico DGT ↗",
       "enlace": "https://infocar.dgt.es/etraffic/",
       "ambito": "Burgos",
@@ -168,8 +168,8 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚗 DGT CL-628: Vehículo detenido / averiado en Villarcayo de Merindad de Castilla la Vieja (Burgos)",
-      "descripcion": "Incidencia activa registrada por DGT en CL-628 · km 7.463 (Villarcayo de Merindad de Castilla la Vieja (Burgos)).",
+      "titulo": "🚗 DGT CL-633: Vehículo detenido / averiado en Abajas (Burgos)",
+      "descripcion": "Incidencia activa registrada por DGT en CL-633 · km 18.787 (Abajas (Burgos)).",
       "accion": "Ver mapa tráfico DGT ↗",
       "enlace": "https://infocar.dgt.es/etraffic/",
       "ambito": "Burgos",
@@ -179,19 +179,8 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚗 DGT BU-11: Vehículo detenido / averiado en Burgos (Burgos)",
-      "descripcion": "Incidencia activa registrada por DGT en BU-11 · km 1.253 (Burgos (Burgos)).",
-      "accion": "Ver mapa tráfico DGT ↗",
-      "enlace": "https://infocar.dgt.es/etraffic/",
-      "ambito": "Burgos",
-      "fecha": "2026-12-19",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚗 DGT BU-V-7011: Vehículo detenido / averiado en Burgos (Burgos)",
-      "descripcion": "Incidencia activa registrada por DGT en BU-V-7011 · km 6.903 (Burgos (Burgos)).",
+      "titulo": "🚗 DGT N-234: Vehículo detenido / averiado en Saldaña de Burgos (Burgos)",
+      "descripcion": "Incidencia activa registrada por DGT en N-234 · km 483.761 (Saldaña de Burgos (Burgos)).",
       "accion": "Ver mapa tráfico DGT ↗",
       "enlace": "https://infocar.dgt.es/etraffic/",
       "ambito": "Burgos",
@@ -2246,6 +2235,126 @@
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285611870275/Propuesta",
       "ambito": "Castilla y León",
       "fecha": "0001-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para el desarrollo de proyectos para la promoción de la igualdad de oportunidades entre mujeres y hombres y de lucha contra la violencia de género en Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285673328733/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "1-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para el «Programa de voluntariado en cooperación internacional para el desarrollo» (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593407903/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "1-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para equipamiento compartido en el marco de la red de equipamiento científico-tecnológico «Infraestructuras en Red de Castilla y León (INFRARED)» cofinanciadas por el Fondo Europeo de Desarrollo Regional (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285613920541/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "1-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para financiar actividades de las federaciones y confederaciones de asociaciones de madres y padres de alumnos de enseñanza no universitaria (Curso Escolar 2026-2027)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705434434/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "1-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para financiar inversiones y gastos de Ayuntamientos con población inferior a 20.000 h para la creación, ampliación o mejora de suelo industrial de titularidad municipal (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285619935897/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "1-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para financiar proyectos empresariales de inversión (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285619475146/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "1-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para fomentar el emprendimiento y la contratación de mujeres jóvenes entre 18 y 30 años en los ámbitos laborales en los que exista infrarrepresentación femenina (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285692105075/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "1-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para intervenciones en la modalidad de cooperación económica en condiciones no reembolsables en países en desarrollo: Proyectos de desarrollo, microproyectos y microacciones complementarias en el exterior (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593384673/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "1-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para la adquisición de maquinaria industrial nueva en empresas industriales de Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593352047/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "1-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para la consolidación del trabajo autónomo mediante el pago de las cuotas de la Seguridad Social, con especial atención a la reincorporación de la mujer y de sectores con especiales dificultades de acceso al empleo (CONSOLIDACYL) (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285613925450/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "1-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para la contratación temporal de desempleados, por entidades sin ánimo de lucro, para la prestación de servicios de interés general y social (PRORGAN 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285665538704/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "1-01-01"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para la financiación de actividades de participación educativa llevadas a cabo por las asociaciones de madres y padres de alumnos de enseñanza no universitaria de la Comunidad de Castilla y León (Curso 2026-2027)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705338589/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "1-01-01"
     }
   ]
 }
