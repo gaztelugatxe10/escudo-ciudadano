@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "20-12-26 07:45",
+  "ultima_actualizacion": "20-12-26 13:58",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -23,7 +23,7 @@
       "tipo": "alerta",
       "categoria": "Alertas",
       "titulo": "🌧️ AEMET Burgos: Nivel amarillo por Lluvias (2 zonas)",
-      "descripcion": "Precipitación acumulada en 12 horas: 40 mm. Más probable en el norte de la zona. · Zonas: Cordillera Cantábrica de Burgos, Norte de Burgos. Aviso de precipitación acumulada en 12 horas de nivel amarillo de 00:00 20-12...",
+      "descripcion": "Precipitación acumulada en 12 horas: 40 mm. En el norte de la zona. · Zonas: Cordillera Cantábrica de Burgos, Norte de Burgos. Aviso de precipitación acumulada en 12 horas de nivel amarillo de 00:00 22-12-2026 CET (UT...",
       "accion": "Ver mapa AEMET (Lluvias) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709&f=lluvia",
       "ambito": "Burgos",
@@ -34,7 +34,7 @@
       "tipo": "alerta",
       "categoria": "Alertas",
       "titulo": "💨 AEMET Burgos: Nivel amarillo por Vientos (3 zonas)",
-      "descripcion": "Rachas máximas: 80 km/h. Viento del oeste y suroeste. · Zonas: Ibérica de Burgos, Cordillera Cantábrica de Burgos, Norte de Burgos. Aviso de rachas máximas de nivel amarillo de 19:00 19-12-2026 CET (UTC+1) a 19:59 20-...",
+      "descripcion": "Rachas máximas: 80 km/h. Del oeste y noroeste. · Zonas: Cordillera Cantábrica de Burgos, Ibérica de Burgos, Norte de Burgos. Aviso de rachas máximas de nivel amarillo de 11:00 20-12-2026 CET (UTC+1) a 19:59 20-12-2026...",
       "accion": "Ver mapa AEMET (Vientos) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709&f=viento",
       "ambito": "Burgos",
@@ -45,7 +45,7 @@
       "tipo": "alerta",
       "categoria": "Alertas",
       "titulo": "🌨️ AEMET: Nivel amarillo por Nevadas (Ibérica de Burgos)",
-      "descripcion": "Acumulación de nieve en 24 horas: 5 cm. Los acumulados se esperan por encima de 1200 metros. · Zonas: Ibérica de Burgos. Aviso de acumulación de nieve en 24 horas de nivel amarillo de 00:00 20-12-2026 CET (UTC+1) a 23...",
+      "descripcion": "Acumulación de nieve en 24 horas: 5 cm. Los acumulados se esperan por encima de 1200 metros. · Zonas: Ibérica de Burgos. Aviso de acumulación de nieve en 24 horas de nivel amarillo de 11:00 20-12-2026 CET (UTC+1) a 23...",
       "accion": "Ver mapa AEMET (Nevadas) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709&f=nieve",
       "ambito": "Burgos",
@@ -88,10 +88,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚗 DGT SC-BU-2: Vehículo detenido / averiado en Quintanapalla (Burgos) km 0.864",
-      "descripcion": "Incidencia activa registrada por DGT en SC-BU-2 (Vehículo detenido / averiado en Quintanapalla (Burgos) km 0.864).",
+      "titulo": "🚗 DGT BU-550: environmentalObstruction en Valle de Mena (Burgos) km 34.0",
+      "descripcion": "Incidencia activa registrada por DGT en BU-550 (environmentalObstruction en Valle de Mena (Burgos) km 34.0).",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.410038,-3.531496&z=15",
+      "enlace": "https://www.google.com/maps?q=43.033558,-3.1903322&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-20",
       "tiempo_real": true
@@ -99,10 +99,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚗 DGT A-73: Vehículo detenido / averiado en Quintanilla Vivar (Burgos) km 2.983",
-      "descripcion": "Incidencia activa registrada por DGT en A-73 (Vehículo detenido / averiado en Quintanilla Vivar (Burgos) km 2.983).",
+      "titulo": "🚗 DGT BU-P-1007: Vehículo detenido / averiado en Arcos (Burgos) km 0.038",
+      "descripcion": "Incidencia activa registrada por DGT en BU-P-1007 (Vehículo detenido / averiado en Arcos (Burgos) km 0.038).",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.40604,-3.697964&z=15",
+      "enlace": "https://www.google.com/maps?q=42.271008,-3.7560782&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-20",
       "tiempo_real": true
@@ -2451,26 +2451,6 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285695518131/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones para la financiación de programas formativos dirigidos a la capacitación para el desarrollo de funciones relacionadas con formación para el empleo, negociación colectiva y participación institucional (años 2026 y 2027)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285687929135/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones para proyectos del programa Aula Empresa en centros docentes de Castilla y León que impartan ciclos formativos de formación profesional en régimen de concierto en el curso 2026/2027",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285675176142/Propuesta",
       "ambito": "Castilla y León",
       "fecha": "2026-12-20"
     }
