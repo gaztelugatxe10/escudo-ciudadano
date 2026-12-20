@@ -822,6 +822,7 @@
     let subAyudaActiva = 'todas';
     let ultimaListaFiltrada = [];
     function filtrarSubAyuda(tipo, btn) {
+      window._mostrarTodoHoy = false;
       subAyudaActiva = tipo;
       document.querySelectorAll('.sub-pill').forEach(b => {
         b.style.background = '#fff';
@@ -839,19 +840,19 @@
       if (subAyudaActiva === 'todas') return true;
       const txt = ((item.titulo || '') + ' ' + (item.descripcion || '')).toLowerCase();
       if (subAyudaActiva === 'vivienda') {
-        return /vivienda|alquiler|rehabilitaci|hipoteca|habitabilidad/.test(txt);
+        return /vivienda|alquiler|arrendamiento|inquilin|rehabilitaci|hipoteca|habitabilidad|edificaci|accesibilidad|reforma|urbanismo/.test(txt);
       }
       if (subAyudaActiva === 'familia') {
-        return /familia|natalidad|conciliaci|ingreso m[ií]nimo|menor|infancia|social/.test(txt);
+        return /familia|natalidad|conciliaci|ingreso m[ií]nimo|menor|infancia|hijo|maternidad|paternidad|guarder|escolar|comedor|vulnerab|renta|social/.test(txt);
       }
       if (subAyudaActiva === 'mayores') {
-        return /mayor|dependencia|discapacidad|envejecimiento|residencia|teleasistencia/.test(txt);
+        return /mayor|dependencia|discapacidad|envejecimiento|residencia|teleasistencia|tercera edad|cuidador|autonom[ií]a personal|sociosanitari|pension/.test(txt);
       }
       if (subAyudaActiva === 'empleo') {
-        return /empleo|aut[oó]nomo|empresa|pyme|contrataci|emprend|comercio|industria|agricult|ganader/.test(txt);
+        return /empleo|aut[oó]nomo|empresa|pyme|contrataci|emprend|comercio|industria|agricult|ganader|trabajador|desempleo|formaci[oó]n|incentivo|cooperativa|turismo|hosteler/.test(txt);
       }
       if (subAyudaActiva === 'energia') {
-        return /energ[ií]a|el[eé]ctric|t[eé]rmic|beca|estudio|educaci|fotovoltaic|calefacci/.test(txt);
+        return /energ[ií]a|el[eé]ctric|t[eé]rmic|beca|estudio|educaci|fotovoltaic|calefacci|luz|gas|combustible|biomasa|autoconsumo|universidad|matricula/.test(txt);
       }
       return true;
     }
@@ -886,7 +887,9 @@
       }
 
       const LIMITE_VISTA = 10;
-      const visibles = items.slice(0, LIMITE_VISTA);
+      const hoyItems = items.filter(i => grupoTemporal(extraerFechaItem(i)) === 'Hoy');
+      const topeMostrar = window._mostrarTodoHoy ? Math.max(LIMITE_VISTA, hoyItems.length) : LIMITE_VISTA;
+      const visibles = items.slice(0, topeMostrar);
       let grupoActual = '';
 
       visibles.forEach(item => {
@@ -899,7 +902,19 @@
         html += renderTarjeta(item);
       });
 
-      if (items.length > LIMITE_VISTA) {
+      if (!window._mostrarTodoHoy && hoyItems.length > LIMITE_VISTA) {
+        const faltanHoy = hoyItems.length - LIMITE_VISTA;
+        html += `
+          <div style="padding:4px 14px 10px;">
+            <button onclick="window._mostrarTodoHoy = true; renderizar(ultimaListaFiltrada);"
+              style="width:100%; min-height:44px; background:#0f172a; color:#fff; border:none; border-radius:10px; font-weight:700; font-size:0.88rem; cursor:pointer; box-shadow:0 2px 4px rgba(0,0,0,0.12);">
+              ⬇️ Ver resto de novedades de hoy (quedan ${faltanHoy})
+            </button>
+          </div>
+        `;
+      }
+
+      if (items.length > visibles.length) {
         html += `
           <div class="tarjeta" style="background:#f8fafc; border-left:4px solid #2563eb; text-align:center;">
             <p style="font-size:0.85rem; color:#334155; margin-bottom:10px;">

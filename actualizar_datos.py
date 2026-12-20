@@ -103,7 +103,6 @@ def cargar_contenido_existente():
             data = json.load(f)
         existentes = data.get('contenido', [])
         
-        ayudas_cargadas = 0
         for item in existentes:
             enlace = item.get('enlace', '')
             if enlace:
@@ -126,11 +125,6 @@ def cargar_contenido_existente():
                 except:
                     pass
             
-            if cat == 'Ayudas':
-                if ayudas_cargadas >= 40:
-                    continue
-                ayudas_cargadas += 1
-
             if fecha_item and fecha_item >= limite_fecha:
                 items_validos.append(item)
             elif not fecha_item and cat in ['Alertas', 'Ayudas', 'Mi Ciudad']:
@@ -447,8 +441,7 @@ def obtener_datos():
             titulos_cat.add(t_norm)
             unicos.append(it)
         items = unicos
-        limite_cat = 40 if cat == 'Ayudas' else MAX_POR_CATEGORIA
-        for item in items[:limite_cat]:
+        for item in items:
             fecha_obj = item.pop('_fecha', None)
             if fecha_obj and hasattr(fecha_obj, 'strftime'):
                 item['fecha'] = fecha_obj.strftime('%Y-%m-%d')
@@ -469,7 +462,7 @@ def verificar_enlace_ligero(url):
     }
     try:
         req = urllib.request.Request(url, headers=headers, method='GET')
-        with urllib.request.urlopen(req, timeout=18) as r:
+        with urllib.request.urlopen(req, timeout=25) as r:
             return (r.status < 400), f"HTTP {r.status}"
     except urllib.error.HTTPError as he:
         # 403/406 suele ser firewall anti-bot pero la web funciona en navegador
