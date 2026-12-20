@@ -876,17 +876,6 @@
 
       let html = '';
 
-      if (infoSeccion && sinBusq) {
-        html += `
-          <div onclick="enfocarBuscadorGlobal()" style="margin:8px 14px 4px; background:#eff6ff; border:1.5px solid #3b82f6; border-radius:10px; padding:9px 12px; display:flex; align-items:center; justify-content:space-between; gap:8px; cursor:pointer;">
-            <span style="font-size:0.82rem; font-weight:700; color:#1e3a8a; line-height:1.3;">
-              💡 ¿Buscas ${infoSeccion.sust} (ej. "${infoSeccion.ej}")? Usa el buscador de arriba
-            </span>
-            <span style="background:#2563eb; color:#fff; font-size:0.76rem; font-weight:800; padding:5px 9px; border-radius:8px; flex-shrink:0;">🔍 Buscar</span>
-          </div>
-        `;
-      }
-
       if (!lista || lista.length === 0) {
         contenedor.innerHTML = html + '<div class="vacio">No hay resultados para mostrar</div>';
         return;
@@ -938,8 +927,11 @@
 
       if (infoSeccion && sinBusq) {
         html += `
-          <div class="tarjeta" style="background:#f8fafc; border-left:4px solid #2563eb; text-align:center;">
-            <p style="font-size:0.85rem; font-weight:700; color:#1e293b; margin-bottom:10px; line-height:1.4;">
+          <div class="tarjeta" style="background:#fffbeb; border:2px solid #f59e0b; border-left:6px solid #d97706; text-align:center;">
+            <div style="display:inline-block; background:#dc2626; color:#ffffff; font-size:0.82rem; font-weight:900; letter-spacing:0.6px; padding:4px 12px; border-radius:8px; margin-bottom:8px;">
+              ⚠️ IMPORTANTE
+            </div>
+            <p style="font-size:0.88rem; font-weight:800; color:#0f172a; margin-bottom:10px; line-height:1.45;">
               Mostrando las 10 novedades más recientes.<br>
               Si buscas ${infoSeccion.sust} (ej. "${infoSeccion.ej}"), usa el buscador superior para rastrear en ${infoSeccion.nombre}.
             </p>
