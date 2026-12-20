@@ -822,7 +822,7 @@
     let subAyudaActiva = 'todas';
     let ultimaListaFiltrada = [];
     function filtrarSubAyuda(tipo, btn) {
-      window._mostrarTodoHoy = false;
+      window._extraVisibles = 0;
       subAyudaActiva = tipo;
       document.querySelectorAll('.sub-pill').forEach(b => {
         b.style.background = '#fff';
@@ -863,19 +863,39 @@
       const barSub = document.getElementById('subfiltros-ayudas');
       const sinBusq = (!busquedaActual || busquedaActual.trim() === '');
       if (barSub) barSub.style.display = (filtroActual === 'Ayudas' && sinBusq) ? 'grid' : 'none';
-      
+      if (window._busqAnterior !== (busquedaActual || '')) {
+        window._busqAnterior = (busquedaActual || '');
+        window._extraVisibles = 0;
+      }
+
+      const infoSeccion = {
+        'Alertas': { nombre: 'Alertas', sust: 'una alerta anterior', ej: 'corte de carretera' },
+        'Ayudas': { nombre: 'Ayudas', sust: 'una ayuda anterior', ej: 'becas' },
+        'Mi Ciudad': { nombre: 'Miranda', sust: 'una noticia anterior', ej: 'cierre por obras' }
+      }[filtroActual];
+
+      let html = '';
+
+      if (infoSeccion && sinBusq) {
+        html += `
+          <div onclick="enfocarBuscadorGlobal()" style="margin:8px 14px 4px; background:#eff6ff; border:1.5px solid #3b82f6; border-radius:10px; padding:9px 12px; display:flex; align-items:center; justify-content:space-between; gap:8px; cursor:pointer;">
+            <span style="font-size:0.82rem; font-weight:700; color:#1e3a8a; line-height:1.3;">
+              💡 ¿Buscas ${infoSeccion.sust} (ej. "${infoSeccion.ej}")? Usa el buscador de arriba
+            </span>
+            <span style="background:#2563eb; color:#fff; font-size:0.76rem; font-weight:800; padding:5px 9px; border-radius:8px; flex-shrink:0;">🔍 Buscar</span>
+          </div>
+        `;
+      }
+
       if (!lista || lista.length === 0) {
-        contenedor.innerHTML = '<div class="vacio">No hay resultados para mostrar</div>';
+        contenedor.innerHTML = html + '<div class="vacio">No hay resultados para mostrar</div>';
         return;
       }
 
-      let html = '';
-      
-      if (filtroActual === 'Mi Ciudad' && (!busquedaActual || busquedaActual.trim() === '')) {
-
+      if (filtroActual === 'Mi Ciudad' && sinBusq) {
         html += '<div class="seccion-titulo ciudad">Noticias locales</div>';
       }
-      
+
       const items = lista.filter(item => {
         if (filtroActual === 'Mi Ciudad') return item.categoria === 'Mi Ciudad';
         if (filtroActual === 'Ayudas') return item.categoria === 'Ayudas' && coincideSubAyuda(item);
@@ -888,7 +908,8 @@
 
       const LIMITE_VISTA = 10;
       const hoyItems = items.filter(i => grupoTemporal(extraerFechaItem(i)) === 'Hoy');
-      const topeMostrar = window._mostrarTodoHoy ? Math.max(LIMITE_VISTA, hoyItems.length) : LIMITE_VISTA;
+      const maxDisponible = sinBusq ? Math.max(LIMITE_VISTA, hoyItems.length) : items.length;
+      const topeMostrar = Math.min(maxDisponible, LIMITE_VISTA + (window._extraVisibles || 0));
       const visibles = items.slice(0, topeMostrar);
       let grupoActual = '';
 
@@ -902,36 +923,48 @@
         html += renderTarjeta(item);
       });
 
-      if (!window._mostrarTodoHoy && hoyItems.length > LIMITE_VISTA) {
-        const faltanHoy = hoyItems.length - LIMITE_VISTA;
+      const quedanPorVer = maxDisponible - visibles.length;
+      if (quedanPorVer > 0) {
+        const siguienteLote = Math.min(10, quedanPorVer);
         html += `
           <div style="padding:4px 14px 10px;">
-            <button onclick="window._mostrarTodoHoy = true; renderizar(ultimaListaFiltrada);"
+            <button onclick="window._extraVisibles = (window._extraVisibles || 0) + 10; renderizar(ultimaListaFiltrada);"
               style="width:100%; min-height:44px; background:#0f172a; color:#fff; border:none; border-radius:10px; font-weight:700; font-size:0.88rem; cursor:pointer; box-shadow:0 2px 4px rgba(0,0,0,0.12);">
-              ⬇️ Ver resto de novedades de hoy (quedan ${faltanHoy})
+              ⬇️ Ver ${siguienteLote} más
             </button>
           </div>
         `;
       }
 
-      if (items.length > visibles.length) {
+      if (infoSeccion && sinBusq) {
         html += `
           <div class="tarjeta" style="background:#f8fafc; border-left:4px solid #2563eb; text-align:center;">
-            <p style="font-size:0.85rem; color:#334155; margin-bottom:10px;">
-              Mostrando las <strong>${LIMITE_VISTA} novedades más recientes</strong> (de ${items.length} guardadas).<br>
-              Si buscas un aviso o ayuda anterior (ej. <em>"cierre por obras"</em>), usa el buscador superior para rastrear en <strong>todas las secciones</strong>.
+            <p style="font-size:0.85rem; font-weight:700; color:#1e293b; margin-bottom:10px; line-height:1.4;">
+              Mostrando las 10 novedades más recientes.<br>
+              Si buscas ${infoSeccion.sust} (ej. "${infoSeccion.ej}"), usa el buscador superior para rastrear en ${infoSeccion.nombre}.
             </p>
             <button onclick="enfocarBuscadorGlobal()" style="background:#2563eb; color:white; border:none; border-radius:8px; padding:10px 16px; font-weight:700; font-size:0.85rem; cursor:pointer; width:100%;">
-              🔍 Buscar en todas las secciones
+              🔍 Buscar en ${infoSeccion.nombre}
             </button>
           </div>
         `;
       }
-      
-      if (filtroActual === 'Guías' && (!busquedaActual || busquedaActual.trim() === '')) {
+
+      if (filtroActual === 'Guías' && sinBusq) {
         html += renderTarjetaViolencia();
       }
-      
+
+      if (visibles.length > 0) {
+        html += `
+          <div style="padding:2px 14px 12px;">
+            <button onclick="window.scrollTo({ top: 0, behavior: 'smooth' });"
+              style="width:100%; min-height:42px; background:#e2e8f0; color:#0f172a; border:1.5px solid #cbd5e1; border-radius:10px; font-weight:800; font-size:0.86rem; cursor:pointer;">
+              ⬆️ Subir arriba
+            </button>
+          </div>
+        `;
+      }
+
       contenedor.innerHTML = html;
     }
 
