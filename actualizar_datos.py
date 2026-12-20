@@ -217,7 +217,7 @@ def obtener_alertas_aemet():
                 z_up = zonas_txt.upper()
                 cod = '670902' if 'NORTE' in z_up else ('670905' if 'IBÉRICA' in z_up else ('670901' if 'CANTÁBRICA' in z_up else ('670904' if 'MESETA' in z_up else '')))
                 param_fen = f"&f={filtro_f}" if filtro_f else ""
-                enlace = (proto + dom_web + '?w=mna&l=' + cod + param_fen) if cod else (proto + dom_web + '?w=hoy&p=6709' + param_fen)
+                enlace = proto + dom_web + '?w=hoy&p=6709' + param_fen
                 alertas.append({
                     "tipo": "alerta",
                     "categoria": "Alertas",
@@ -407,6 +407,16 @@ def obtener_datos():
                                 if not es_anio_aceptado(title):
                                     continue
                             
+                            # Evitar duplicar en Miranda avisos de AEMET o DGT (AP-1/N-1) ya activos en Alertas
+                            if feed['categoria'] == 'Mi Ciudad':
+                                txt_m = (titulo + ' ' + desc_limpia).lower()
+                                hay_aemet = any('AEMET' in a.get('titulo', '') for a in datos if a.get('categoria') == 'Alertas')
+                                hay_dgt = any('DGT' in a.get('titulo', '') for a in datos if a.get('categoria') == 'Alertas')
+                                es_dup_aemet = hay_aemet and any(k in txt_m for k in ('aemet', 'aviso amarillo', 'aviso naranja', 'aviso rojo', 'alerta meteorol', 'rachas de viento'))
+                                es_dup_dgt = hay_dgt and any(k in txt_m for k in ('ap-1', 'n-1', 'n-i', 'dgt', 'dirección general de tráfico'))
+                                if es_dup_aemet or es_dup_dgt:
+                                    continue
+
                             temporales.append({
                                 "tipo": feed['tipo'],
                                 "categoria": feed['categoria'],
