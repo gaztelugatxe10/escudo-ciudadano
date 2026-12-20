@@ -31,3 +31,4 @@
 6. **Líneas cortas (<110 caracteres) al pegar en terminal:** Usar scripts temporales `/tmp/*.py` con cadenas partidas para evitar bloqueos del buffer de terminal.
 7. **Sincronización con GitHub Actions:** Ejecutar siempre `git pull --no-rebase -X ours origin main` antes de `git push` para evitar rechazos `fetch first` por el robot automático cada 30 minutos.
 8. **Regla de Bloques Cortos (máximo ~45 líneas):** Nunca enviar scripts gigantes de golpe; dividir cambios grandes en micro-pasos cortos y atómicos.
+9. **Estilo de Trabajo por Defecto — Arquitectura Crítica e Infranqueable:** Proponer siempre soluciones con redundancia, auto-sanación, escritura atómica y resistencia a fallos externos (nunca parches mínimos), pensando 3 pasos por delante sin esperar a que el creador lo pida.
