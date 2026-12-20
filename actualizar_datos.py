@@ -1,3 +1,5 @@
+import os
+import shutil
 import gzip
 from zoneinfo import ZoneInfo
 import urllib.request
@@ -334,11 +336,6 @@ def obtener_datos():
     datos = []
     temporales = []
     
-    # 2. Añadir guías fijas
-    datos.extend(GUIAS_FIJAS)
-    for g in GUIAS_FIJAS:
-        enlaces_vistos.add(g['enlace'])
-    
     # 3. Añadir ayudas fijas (Bono Social + Convocatorias CyL)
     datos.extend(AYUDAS_FIJAS)
     for a in AYUDAS_FIJAS:
@@ -402,14 +399,15 @@ def obtener_datos():
                                 if fecha_item == datetime.min or fecha_item < limite_fecha:
                                     continue
                             
-                            # FILTRO 2: Feeds SIN fecha (Ayudas CyL) -> solo años 2026/2027
+                            # FILTRO 2: Feeds SIN fecha (Ayudas CyL) -> fecha real de hoy + años 2026/2027
                             else:
                                 if not es_anio_aceptado(title):
                                     continue
+                                fecha_item = ahora
                             
                             # Evitar duplicar en Miranda avisos de AEMET o DGT (AP-1/N-1) ya activos en Alertas
                             if feed['categoria'] == 'Mi Ciudad':
-                                txt_m = (titulo + ' ' + desc_limpia).lower()
+                                txt_m = (title + ' ' + pub).lower()
                                 hay_aemet = any('AEMET' in a.get('titulo', '') for a in datos if a.get('categoria') == 'Alertas')
                                 hay_dgt = any('DGT' in a.get('titulo', '') for a in datos if a.get('categoria') == 'Alertas')
                                 es_dup_aemet = hay_aemet and any(k in txt_m for k in ('aemet', 'aviso amarillo', 'aviso naranja', 'aviso rojo', 'alerta meteorol', 'rachas de viento'))
@@ -472,7 +470,7 @@ def verificar_enlace_ligero(url):
     }
     try:
         req = urllib.request.Request(url, headers=headers, method='GET')
-        with urllib.request.urlopen(req, timeout=25) as r:
+        with urllib.request.urlopen(req, timeout=8) as r:
             return (r.status < 400), f"HTTP {r.status}"
     except urllib.error.HTTPError as he:
         # 403/406 suele ser firewall anti-bot pero la web funciona en navegador
@@ -524,12 +522,38 @@ def auditar_enlaces_y_guardar_salud(datos, ahora_es):
         json.dump(estado, f, ensure_ascii=False, indent=2)
     print(f"🩺 Auditoría enlaces: {len(vistos_audit)} comprobados, {len(enlaces_caidos)} caídos.")
 
+def auto_sanar_contenido():
+    for ruta in [CONTENIDO_FILE, 'contenido.bak1.json', 'contenido.bak2.json']:
+        if os.path.exists(ruta) and os.path.getsize(ruta) > 500:
+            try:
+                with open(ruta, 'r', encoding='utf-8') as f:
+                    d = json.load(f)
+                if isinstance(d.get('contenido'), list) and len(d['contenido']) >= 10:
+                    if ruta != CONTENIDO_FILE:
+                        shutil.copy2(ruta, CONTENIDO_FILE)
+                        print(f"🚑 Auto-sanación: restaurado {CONTENIDO_FILE} desde {ruta}")
+                    return
+            except Exception:
+                continue
+
 def guardar_datos(datos):
-    with open(CONTENIDO_FILE, 'w', encoding='utf-8') as f:
+    items = datos.get('contenido', [])
+    cats = {i.get('categoria') for i in items}
+    if len(items) < 15 or not {'Alertas', 'Ayudas', 'Mi Ciudad'}.issubset(cats):
+        print(f"🛡️ Guardarraíl activado: lote anómalo ({len(items)} items), se conserva {CONTENIDO_FILE} intacto.")
+        return
+    if os.path.exists('contenido.bak1.json'):
+        shutil.copy2('contenido.bak1.json', 'contenido.bak2.json')
+    if os.path.exists(CONTENIDO_FILE):
+        shutil.copy2(CONTENIDO_FILE, 'contenido.bak1.json')
+    tmp_file = CONTENIDO_FILE + '.tmp'
+    with open(tmp_file, 'w', encoding='utf-8') as f:
         json.dump(datos, f, ensure_ascii=False, indent=2)
+    os.replace(tmp_file, CONTENIDO_FILE)
 
 if __name__ == '__main__':
     print(f"🔄 Actualizando datos... ({datetime.now().strftime('%Y-%m-%d %H:%M')})")
+    auto_sanar_contenido()
     data = obtener_datos()
     auditar_enlaces_y_guardar_salud(data['contenido'], data['ultima_actualizacion'])
     guardar_datos(data)

@@ -1,42 +1,6 @@
 {
-  "ultima_actualizacion": "20-12-26 04:43",
+  "ultima_actualizacion": "20-12-26 07:40",
   "contenido": [
-    {
-      "tipo": "guia",
-      "categoria": "Guías",
-      "titulo": "INCIBE: Teléfono 017 (Ciberseguridad)",
-      "descripcion": "Línea gratuita de ayuda en ciberseguridad para ciudadanos y empresas.",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.incibe.es",
-      "ambito": "Nacional"
-    },
-    {
-      "tipo": "guia",
-      "categoria": "Guías",
-      "titulo": "Robo de tarjeta bancaria",
-      "descripcion": "Pasos inmediatos: Bloquear en app, llamar al banco, revisar movimientos, denunciar.",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://clientebancario.bde.es",
-      "ambito": "Nacional"
-    },
-    {
-      "tipo": "guia",
-      "categoria": "Guías",
-      "titulo": "Tráfico DGT: Multas y estado carreteras",
-      "descripcion": "Consulta multas pendientes y estado del tráfico en tiempo real.",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://sede.dgt.gob.es",
-      "ambito": "Nacional"
-    },
-    {
-      "tipo": "guia",
-      "categoria": "Guías",
-      "titulo": "Farmacias de guardia (Burgos)",
-      "descripcion": "Localiza la farmacia de guardia más cercana en tu zona.",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.farmaceuticos.com",
-      "ambito": "Burgos"
-    },
     {
       "tipo": "ayuda",
       "categoria": "Ayudas",
@@ -117,6 +81,28 @@
       "descripcion": "Incidencia activa registrada por DGT en A-1 (Obras / Mantenimiento en Lerma (Burgos) km 203.3).",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.03924,-3.7537498&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-20",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚗 DGT SC-BU-2: Vehículo detenido / averiado en Quintanapalla (Burgos) km 0.864",
+      "descripcion": "Incidencia activa registrada por DGT en SC-BU-2 (Vehículo detenido / averiado en Quintanapalla (Burgos) km 0.864).",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.410038,-3.531496&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-20",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚗 DGT A-73: Vehículo detenido / averiado en Quintanilla Vivar (Burgos) km 2.983",
+      "descripcion": "Incidencia activa registrada por DGT en A-73 (Vehículo detenido / averiado en Quintanilla Vivar (Burgos) km 2.983).",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.40604,-3.697964&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-20",
       "tiempo_real": true
@@ -606,7 +592,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285640384884/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -616,7 +602,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285691286669/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -626,7 +612,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285694307874/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -636,7 +622,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285649584366/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -646,7 +632,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285649572734/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -656,7 +642,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285582647424/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -666,7 +652,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -676,7 +662,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285662962916/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -686,7 +672,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285644439785/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -696,7 +682,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285453174109/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -706,7 +692,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593477308/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -716,7 +702,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285623802150/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -726,7 +712,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285545561535/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -736,7 +722,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285671025674/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -746,7 +732,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285633285483/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -756,7 +742,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285704862892/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -766,7 +752,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285642225618/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -776,7 +762,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285558412762/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -786,7 +772,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285677302103/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -796,7 +782,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285625761087/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -806,7 +792,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285642201344/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -816,7 +802,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593702730/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -826,7 +812,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638691118/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -836,7 +822,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285680309258/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -846,7 +832,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285632728871/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -856,7 +842,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285611035100/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -866,7 +852,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285611020362/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -876,7 +862,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285691710151/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -886,7 +872,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285680486873/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -896,7 +882,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285611475254/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -906,7 +892,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285691018453/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -916,7 +902,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284255951950/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -926,7 +912,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285608637284/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -936,7 +922,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285482461711/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -946,7 +932,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285583501813/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -956,7 +942,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285634218404/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -966,7 +952,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285549397562/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -976,7 +962,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284872233274/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -986,7 +972,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285668277503/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -996,7 +982,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285632102223/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1006,7 +992,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285549470223/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1016,7 +1002,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284872232578/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1026,7 +1012,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285668322941/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1036,7 +1022,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285632185393/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1046,7 +1032,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285634219189/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1056,7 +1042,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284872230982/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1066,7 +1052,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285549492460/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1076,7 +1062,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285549454895/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1086,7 +1072,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285680466059/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1096,7 +1082,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285616562820/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1106,7 +1092,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285667875730/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1116,7 +1102,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285534789726/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1126,7 +1112,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284255982195/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1136,7 +1122,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284256002934/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1146,7 +1132,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284255957312/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1156,7 +1142,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285602207688/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1166,7 +1152,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285696572004/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1176,7 +1162,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285637826641/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1186,7 +1172,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285611449707/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1196,7 +1182,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285636371210/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1206,7 +1192,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285659296098/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1216,7 +1202,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285667175391/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1226,7 +1212,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285669228074/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1236,7 +1222,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285701584131/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1246,7 +1232,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285647165144/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1256,7 +1242,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285346880661/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1266,7 +1252,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285695241515/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1276,7 +1262,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285623718920/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1286,7 +1272,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285698692298/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1296,7 +1282,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285627951570/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1306,7 +1292,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285669343972/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1316,7 +1302,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285635474594/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1326,7 +1312,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285667151698/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1336,7 +1322,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285540150719/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1346,7 +1332,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285697977272/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1356,7 +1342,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285635296029/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1366,7 +1352,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285662790130/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1376,7 +1362,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285611870557/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1386,7 +1372,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285619064629/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1396,7 +1382,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285514784131/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1406,7 +1392,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638693406/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1416,7 +1402,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285700820585/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1426,7 +1412,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285536818648/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1436,7 +1422,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285539626814/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1446,7 +1432,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285608241162/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1456,7 +1442,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285612378800/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1466,7 +1452,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638258196/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1476,7 +1462,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638927094/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1486,7 +1472,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638275408/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1496,7 +1482,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285481889735/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1506,7 +1492,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285569488946/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1516,7 +1502,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285662388013/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1526,7 +1512,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285636341282/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1536,7 +1522,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285688506887/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1546,7 +1532,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285688534778/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1556,7 +1542,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285636081338/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1566,7 +1552,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285643049357/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1576,7 +1562,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285640438356/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1586,7 +1572,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638707227/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1596,7 +1582,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285663561098/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1606,7 +1592,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285660417593/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1616,7 +1602,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638917441/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1626,7 +1612,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285607805794/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1636,7 +1622,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285616195455/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1646,7 +1632,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285634673143/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1656,7 +1642,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285611892606/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1666,7 +1652,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285540069548/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1676,7 +1662,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285545902369/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1686,7 +1672,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285632086690/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1696,7 +1682,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285656795874/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1706,7 +1692,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285539267594/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1716,7 +1702,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285523131636/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1726,7 +1712,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285617527956/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1736,7 +1722,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285642601650/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1746,7 +1732,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285594047641/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1756,7 +1742,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285594048308/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1766,7 +1752,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285671970062/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1776,7 +1762,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285675595493/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1786,7 +1772,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285685651267/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1796,7 +1782,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285696962884/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1806,7 +1792,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285609073467/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1816,7 +1802,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285613418316/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1826,7 +1812,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285613390977/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1836,7 +1822,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285617842344/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1846,7 +1832,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285678913989/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1856,7 +1842,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285649037264/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1866,7 +1852,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285617551593/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1876,7 +1862,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285650075722/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1886,7 +1872,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285592445096/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1896,7 +1882,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285617542159/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1906,7 +1892,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285622258244/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1916,7 +1902,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285641257747/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1926,7 +1912,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285643030901/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1936,7 +1922,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285658269906/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1946,7 +1932,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593367006/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1956,7 +1942,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285647518769/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1966,7 +1952,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593420025/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1976,7 +1962,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285703710143/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1986,7 +1972,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285677320920/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -1996,7 +1982,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285632775757/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -2006,7 +1992,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285650054621/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -2016,7 +2002,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285648540564/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -2026,7 +2012,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593331372/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -2036,7 +2022,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285702479010/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -2046,7 +2032,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285673328733/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -2056,7 +2042,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593407903/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -2066,7 +2052,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285613920541/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -2076,7 +2062,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705434434/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -2086,7 +2072,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285619935897/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -2096,7 +2082,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285619475146/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -2106,7 +2092,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285692105075/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -2116,7 +2102,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593384673/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -2126,7 +2112,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593352047/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -2136,7 +2122,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285613925450/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -2146,7 +2132,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285665538704/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -2156,7 +2142,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705338589/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -2166,7 +2152,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285610474958/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -2176,7 +2162,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285540037988/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -2186,7 +2172,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285530038525/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -2196,7 +2182,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285636437111/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -2206,7 +2192,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285553033997/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -2216,7 +2202,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285647932900/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -2226,7 +2212,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285539278437/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -2236,7 +2222,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593352296/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -2246,7 +2232,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285675876357/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     },
     {
       "tipo": "ayuda",
@@ -2256,237 +2242,7 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285580871513/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Ayudas para la prestación del servicio de asesoramiento a las explotaciones agrarias y forestales (2027)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285564691223/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Ayudas para las actividades de promoción y comunicación de productos vinícolas en mercados de terceros países (2027)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285682240651/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Becas y Ayudas para trabajadores desempleados que participen en formación de oferta (oferta formativa prevista en la Orden TMS/368/2019) (2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593703478/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Declaración responsable para agricultores y ganaderos a efectos de valorar los daños en relación con las ayudas establecidas en el punto 9 del Acuerdo 135/2026, de actuaciones para la recuperación de zonas afectadas por incendios forestales verano 20...",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285680501124/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Selección de proyectos de investigación biosanitaria, gestión sanitaria y atención sociosanitaria a desarrollar en los centros de la Gerencia Regional de Salud en 2027",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285675899316/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones a la transformación y comercialización de los productos agrarios, silvícolas y de la alimentación amparadas por la intervención 6842.2 del Plan Estratégico Nacional de la PAC 2023-2027-Línea J02",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285695603062/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones a programas de formación para la adquisición y mejora de competencias profesionales relacionadas con cambios tecnológicos y transformación digital de la economía para trabajadores ocupados (PCD) (años 2026 y 2027)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638221503/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones cofinanciadas por el Fondo Social Europeo Plus (FSE+) para el desarrollo, por parte de entidades sin ánimo de lucro, del Programa de digitalización para jóvenes desempleados (2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285695297772/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones con cargo a las ayudas del Fondo Social Europeo Plus (FSE+)  en el Programa de orientación, formación e inserción (OFI) para el período 2026-2027",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285666787032/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones del Programa de formación de trabajadores ocupados en empresas que desarrollen proyectos o actividades con efecto incentivador (FORTRA) período 2026-2027",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638706518/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones del Programa de formación profesional específica con compromiso de contratación (FEMP) para el periodo 2026-2027",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285636339999/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones destinadas a financiar el desarrollo de proyectos singulares ligados a destinos turísticos de excelencia en los territorios afectados por el Fondo de Transición Justa de España 2021-2027 (provincias de León y Palencia) (2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285673323383/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones destinadas a financiar el Programa Público Mixto de Empleo-Formación (Ejercicio 2026-2027)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285660427822/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones destinadas a la financiación de programas de formación transversales para trabajadores ocupados en la Comunidad de Castilla y León (FC) (2026 y 2027)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638326621/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones destinadas a la oferta formativa asociada al Catálogo Nacional de Cualificaciones Profesionales para trabajadores desempleados (FOD) (2026 y 2027)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285640403378/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones destinadas a la realización en 2026 de programas de interés general para atender fines sociales en el ámbito de la Comunidad de Castilla y León, con cargo a la asignación tributaria del 0,7% del IRPF y Sociedades (Convocatoria 2025)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285523142068/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones destinadas a la realización en 2027 de programas de interés general para atender fines sociales en el ámbito de la Comunidad de Castilla y León, con cargo a la asignación tributaria del 0,7% del IRPF y Sociedades (Convocatoria 2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285617626736/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones dirigidas a empresas con trabajadores afectados por expedientes de regulación de empleo en centros de trabajo ubicados en municipios dañados por las inundaciones de febrero de 2026",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285627509677/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones dirigidas a trabajadores afectados por expedientes de regulación de empleo en centros de trabajo ubicados en municipios dañados por las inundaciones de febrero de 2026",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285621118150/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones para complementar los costes salariales de trabajadores con discapacidad con especiales dificultades de empleabilidad, en Centros Especiales de Empleo (2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285611870275/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones para la financiación de costes salariales de trabajadores con discapacidad en centros especiales de empleo (2027)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285695518131/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones para la financiación de programas formativos dirigidos a la capacitación para el desarrollo de funciones relacionadas con formación para el empleo, negociación colectiva y participación institucional (años 2026 y 2027)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285687929135/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones para proyectos del programa Aula Empresa en centros docentes de Castilla y León que impartan ciclos formativos de formación profesional en régimen de concierto en el curso 2026/2027",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285675176142/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "0001-01-01"
+      "fecha": "2026-12-20"
     }
   ]
 }

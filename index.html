@@ -717,7 +717,6 @@
       const categorias = [
         { key: 'Alertas', nombre: 'Alertas', desc: 'Seguridad', color: '🚨' },
         { key: 'Ayudas', nombre: 'Ayudas', desc: 'Subvenciones', color: '💰' },
-        { key: 'Guías', nombre: 'Guías', desc: 'Prácticas', color: '🧭' },
         { key: 'Mi Ciudad', nombre: 'Mi Ciudad', desc: 'Local', color: '🏙️' }
       ];
       contenedor.innerHTML = categorias.map(cat => `
@@ -892,6 +891,8 @@
     async function enviarBuzon() {
       const area = document.getElementById('txt-buzon');
       const est = document.getElementById('est-buzon');
+      const hp = document.getElementById('hp-buzon');
+      if (hp && hp.value) { est.innerHTML = ''; return; }
       const msg = (area ? area.value : '').trim();
       if (msg.length < 6) { est.innerHTML = '<p style="color:#b45309;font-weight:700;margin-top:8px;">⚠️ Escribe un poco más de detalle.</p>'; return; }
       const toks = tokensBuzon(msg);
@@ -923,7 +924,7 @@
 
     function vistaBuzon() {
       const b = 'min-height:42px;border-radius:10px;padding:8px 10px;font-size:0.83rem;font-weight:700;cursor:pointer;width:100%;text-align:left;';
-      return `<div class="tarjeta" style="margin-top:10px;border-top:4px solid #2563eb;"><h2 style="font-size:1.08rem;font-weight:800;color:#0f172a;margin-bottom:6px;">📬 Buzón Ciudadano</h2><p style="font-size:0.86rem;color:#334155;line-height:1.45;margin-bottom:12px;">¿Echas en falta alguna etiqueta (ej. transporte, cultura), quieres proponer una mejora o avisar de un fallo? Escríbenos aquí sin registro.</p><div style="display:flex;flex-direction:column;gap:7px;margin-bottom:12px;"><button type="button" class="btn-tb" onclick="selTipoBuzon('Propuesta / Nueva etiqueta', this)" style="${b}border:1.5px solid #2563eb;background:#2563eb;color:#fff;">💡 Propuesta o nueva etiqueta</button><button type="button" class="btn-tb" onclick="selTipoBuzon('Aviso de error o enlace roto', this)" style="${b}border:1.5px solid #cbd5e1;background:#fff;color:#1e293b;">⚠️ Avisar de un error o enlace roto</button><button type="button" class="btn-tb" onclick="selTipoBuzon('Otro comentario', this)" style="${b}border:1.5px solid #cbd5e1;background:#fff;color:#1e293b;">📢 Otro comentario</button></div><textarea id="txt-buzon" rows="4" placeholder="Escribe aquí tu propuesta o aviso..." style="width:100%;border:1.5px solid #cbd5e1;border-radius:10px;padding:10px;font-size:0.9rem;font-family:inherit;margin-bottom:10px;"></textarea><button type="button" onclick="enviarBuzon()" style="width:100%;min-height:46px;background:#2563eb;color:#fff;border:none;border-radius:10px;font-weight:800;font-size:0.92rem;cursor:pointer;">📩 Enviar al equipo</button><div id="est-buzon"></div></div>`;
+      return `<div class="tarjeta" style="margin-top:10px;border-top:4px solid #2563eb;"><h2 style="font-size:1.08rem;font-weight:800;color:#0f172a;margin-bottom:6px;">📬 Buzón Ciudadano</h2><p style="font-size:0.86rem;color:#334155;line-height:1.45;margin-bottom:12px;">¿Echas en falta alguna etiqueta (ej. transporte, cultura), quieres proponer una mejora o avisar de un fallo? Escríbenos aquí sin registro.</p><div style="display:flex;flex-direction:column;gap:7px;margin-bottom:12px;"><button type="button" class="btn-tb" onclick="selTipoBuzon('Propuesta / Nueva etiqueta', this)" style="${b}border:1.5px solid #2563eb;background:#2563eb;color:#fff;">💡 Propuesta o nueva etiqueta</button><button type="button" class="btn-tb" onclick="selTipoBuzon('Aviso de error o enlace roto', this)" style="${b}border:1.5px solid #cbd5e1;background:#fff;color:#1e293b;">⚠️ Avisar de un error o enlace roto</button><button type="button" class="btn-tb" onclick="selTipoBuzon('Otro comentario', this)" style="${b}border:1.5px solid #cbd5e1;background:#fff;color:#1e293b;">📢 Otro comentario</button></div><input type="text" id="hp-buzon" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;opacity:0;" aria-hidden="true"><textarea id="txt-buzon" rows="4" placeholder="Escribe aquí tu propuesta o aviso..." style="width:100%;border:1.5px solid #cbd5e1;border-radius:10px;padding:10px;font-size:0.9rem;font-family:inherit;margin-bottom:10px;"></textarea><button type="button" onclick="enviarBuzon()" style="width:100%;min-height:46px;background:#2563eb;color:#fff;border:none;border-radius:10px;font-weight:800;font-size:0.92rem;cursor:pointer;">📩 Enviar al equipo</button><div id="est-buzon"></div></div>`;
     }
 
     function renderizar(lista) {
@@ -1060,12 +1061,18 @@
       return `<span aria-hidden="true" style="flex-shrink:0; width:48px; height:48px; border-radius:12px; background:${bg}; border:1.5px solid ${bd}; display:inline-flex; align-items:center; justify-content:center; font-size:${fSize}; letter-spacing:${lSpace}; line-height:1; box-shadow:0 1px 2px rgba(0,0,0,0.06);">${ico}</span>`;
     }
 
+    function escHtml(s) {
+      return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+    }
+    function urlSegura(u) {
+      const s = String(u || '').trim();
+      return /^https?:\/\//i.test(s) ? escHtml(s) : '#';
+    }
     function renderTarjeta(item) {
-      const catClass = item.categoria.toLowerCase().replace(' ', '-').replace('í', 'i');
-      const fechaTexto = formatearFechaCorta(extraerFechaItem(item));
-      const descLimpia = (item.descripcion || '').startsWith('Publicado el ')
-        ? 'Aviso oficial publicado en fuente verificada.'
-        : item.descripcion;
+      const catClass = escHtml(item.categoria.toLowerCase().replace(' ', '-').replace('í', 'i'));
+      const fechaTexto = escHtml(formatearFechaCorta(extraerFechaItem(item)));
+      const descRaw = (item.descripcion || '').startsWith('Publicado el ') ? 'Aviso oficial publicado en fuente verificada.' : item.descripcion;
+      const descLimpia = escHtml(descRaw);
       const emblema = obtenerEmblemaTarjeta(item);
       return `
         <div class="tarjeta ${catClass}">
@@ -1073,10 +1080,10 @@
             <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;"><span class="etiqueta" style="margin-bottom:0;">${item.categoria}</span>${item.ambito ? `<span style="font-size:0.74rem; color:#475569; background:#f1f5f9; padding:2px 7px; border-radius:6px; font-weight:600;">${item.ambito}</span>` : ""}</div>
             <span style="font-size:0.75rem; color:#64748b; font-weight:600;">${fechaTexto}</span>
           </div>
-          <h2>${item.titulo}</h2>
+          <h2>${escHtml(item.titulo)}</h2>
           <p>${descLimpia}</p>
           <div style="display:flex; justify-content:space-between; align-items:flex-end; gap:10px; margin-top:4px;">
-            ${item.link_caido ? `<span style="font-size:0.8rem; color:#b45309; background:#fef3c7; border:1px solid #f59e0b; padding:5px 9px; border-radius:8px; font-weight:600;">⏳ Web oficial caída (reintentando solo)</span>` : `<a href="${item.enlace}" target="_blank" rel="noopener" class="accion-link">${item.accion}</a>`}
+            ${item.link_caido ? `<span style="font-size:0.8rem; color:#b45309; background:#fef3c7; border:1px solid #f59e0b; padding:5px 9px; border-radius:8px; font-weight:600;">⏳ Web oficial caída (reintentando solo)</span>` : `<a href="${urlSegura(item.enlace)}" target="_blank" rel="noopener" class="accion-link">${item.accion}</a>`}
             ${emblema}
           </div>
         </div>
