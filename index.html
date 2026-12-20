@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Escudo Ciudadano - Tu guía fácil y segura</title>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://formsubmit.co; img-src 'self' data: https:; object-src 'none'; base-uri 'self';">
   <link rel="manifest" href="manifest.json">
   <script>
     if ('serviceWorker' in navigator) {
@@ -895,6 +896,9 @@
       if (hp && hp.value) { est.innerHTML = ''; return; }
       const msg = (area ? area.value : '').trim();
       if (msg.length < 6) { est.innerHTML = '<p style="color:#b45309;font-weight:700;margin-top:8px;">⚠️ Escribe un poco más de detalle.</p>'; return; }
+      const ultTs = Number(localStorage.getItem('escudo_buzon_ts') || 0);
+      if (Date.now() - ultTs < 60000) { est.innerHTML = '<p style="color:#b45309;font-weight:700;margin-top:8px;">⏳ Espera un minuto antes de enviar otro mensaje.</p>'; return; }
+      localStorage.setItem('escudo_buzon_ts', String(Date.now()));
       const toks = tokensBuzon(msg);
       if (!esRepetidaBuzon(toks)) {
         try {
@@ -1274,27 +1278,28 @@
       
       // Buscar en TODAS las categorías, pero solo las activas en perfil
       const categoriasActivas = Object.keys(perfil.categorias).filter(k => perfil.categorias[k]);
+      const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+      const qNorm = norm(busquedaActual);
       const filtrados = datos.filter(item => 
         categoriasActivas.includes(item.categoria) &&
-        (item.titulo.toLowerCase().includes(busquedaActual) || 
-         item.descripcion.toLowerCase().includes(busquedaActual))
+        (norm(item.titulo).includes(qNorm) || norm(item.descripcion).includes(qNorm))
       );
       
       const contenedor = document.getElementById('contenedor-tarjetas');
       if (filtrados.length === 0) {
-        contenedor.innerHTML = '<div class="vacio">No se encontraron resultados para "' + termino + '"</div>';
+        contenedor.innerHTML = '<div class="vacio">No se encontraron resultados para "' + escHtml(termino) + '"</div>';
         return;
       }
       
       // Renderizar resultados agrupados por categoría
-      let html = '<div class="seccion-titulo">Resultados: ' + termino + ' (' + filtrados.length + ')</div>';
+      let html = '<div class="seccion-titulo">Resultados: ' + escHtml(termino) + ' (' + filtrados.length + ')</div>';
       const porCat = {};
       filtrados.forEach(item => {
         if (!porCat[item.categoria]) porCat[item.categoria] = [];
         porCat[item.categoria].push(item);
       });
       
-      const ordenCats = ['Alertas', 'Ayudas', 'Guías', 'Mi Ciudad', 'Buzón'];
+      const ordenCats = ['Alertas', 'Ayudas', 'Mi Ciudad'];
       ordenCats.forEach(cat => {
         if (porCat[cat]) {
           html += '<div class="seccion-titulo">' + cat + ' (' + porCat[cat].length + ')</div>';

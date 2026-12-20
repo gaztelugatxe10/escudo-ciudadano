@@ -458,6 +458,7 @@ def obtener_datos():
             datos.append(item)
     
     ahora_es = datetime.now(ZoneInfo("Europe/Madrid")).strftime("%d-%m-%y %H:%M")
+    datos = datos[:250]
     return {"ultima_actualizacion": ahora_es, "contenido": datos}
 
 
