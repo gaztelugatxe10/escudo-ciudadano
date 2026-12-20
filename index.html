@@ -897,7 +897,7 @@
       const toks = tokensBuzon(msg);
       if (!esRepetidaBuzon(toks)) {
         try {
-          await fetch('https://formsubmit.co', {
+          await fetch('https://formsubmit.co/ajax/gaztelugatxe.74@tutamail.com', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
             body: JSON.stringify({ _subject: '[ESCUDO CIUDADANO] ' + tipoBuzon, tipo: tipoBuzon, mensaje: msg, palabras: toks.join(', ') })
