@@ -30,3 +30,4 @@
 5. **Regla de Oro — Auditoría obligatoria antes de cerrar:** Revisar siempre fallos ocultos o datos viejos arrastrados después de cada cambio antes de pasar al siguiente punto.
 6. **Líneas cortas (<110 caracteres) al pegar en terminal:** Usar scripts temporales `/tmp/*.py` con cadenas partidas para evitar bloqueos del buffer de terminal.
 7. **Sincronización con GitHub Actions:** Ejecutar siempre `git pull --no-rebase -X ours origin main` antes de `git push` para evitar rechazos `fetch first` por el robot automático cada 30 minutos.
+8. **Regla de Bloques Cortos (máximo ~45 líneas):** Nunca enviar scripts gigantes de golpe; dividir cambios grandes en micro-pasos cortos y atómicos.

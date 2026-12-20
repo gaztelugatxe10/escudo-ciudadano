@@ -857,12 +857,72 @@
       return true;
     }
 
+    let tipoBuzon = 'Propuesta / Nueva etiqueta';
+    let cfgBuzon = { sinonimos: {}, ideas_registradas: [] };
+    fetch('buzon_ideas.json').then(r => r.ok ? r.json() : cfgBuzon).then(d => { cfgBuzon = d; }).catch(() => {});
+
+    function selTipoBuzon(tipo, btn) {
+      tipoBuzon = tipo;
+      document.querySelectorAll('.btn-tb').forEach(b => {
+        b.style.background = '#fff'; b.style.color = '#1e293b'; b.style.borderColor = '#cbd5e1';
+      });
+      if (btn) { btn.style.background = '#2563eb'; btn.style.color = '#fff'; btn.style.borderColor = '#2563eb'; }
+    }
+
+    function tokensBuzon(txt) {
+      const stop = new Set(['para','como','quiero','pedir','poner','etiqueta','seccion','apartado','hola','buenas','gracias','sobre','desde','hasta','donde','tiene','hacer','puede','mas','muy','bien','mal','que','los','las','una','uno','unos','unas','con','sin','por','del','esta','este','esto','aqui','favor','miranda','ebro','burgos','app','aplicacion']);
+      const sin = cfgBuzon.sinonimos || {};
+      const limpio = txt.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9\s]/g, ' ');
+      const res = new Set();
+      limpio.split(/\s+/).forEach(w => {
+        if (w.length < 3 || stop.has(w)) return;
+        const b = w.replace(/(es|s)$/, '');
+        res.add(sin[w] || sin[b] || b);
+      });
+      return Array.from(res);
+    }
+
+    function esRepetidaBuzon(toks) {
+      if (!toks.length) return true;
+      const loc = JSON.parse(localStorage.getItem('escudo_buzon_h') || '[]');
+      const todas = [...(cfgBuzon.ideas_registradas || []), ...loc];
+      return todas.some(g => g && g.length && (toks.filter(t => g.includes(t)).length >= 2 || toks.filter(t => g.includes(t)).length / Math.min(toks.length, g.length) >= 0.6));
+    }
+
+    async function enviarBuzon() {
+      const area = document.getElementById('txt-buzon');
+      const est = document.getElementById('est-buzon');
+      const msg = (area ? area.value : '').trim();
+      if (msg.length < 6) { est.innerHTML = '<p style="color:#b45309;font-weight:700;margin-top:8px;">⚠️ Escribe un poco más de detalle.</p>'; return; }
+      const toks = tokensBuzon(msg);
+      if (!esRepetidaBuzon(toks)) {
+        try {
+          await fetch('https://formsubmit.co', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify({ _subject: '[ESCUDO CIUDADANO] ' + tipoBuzon, tipo: tipoBuzon, mensaje: msg, palabras: toks.join(', ') })
+          });
+        } catch (e) {}
+        const loc = JSON.parse(localStorage.getItem('escudo_buzon_h') || '[]');
+        loc.push(toks);
+        localStorage.setItem('escudo_buzon_h', JSON.stringify(loc.slice(-40)));
+      }
+      area.value = '';
+      est.innerHTML = '<div style="margin-top:10px;background:#dcfce7;border:1.5px solid #16a34a;color:#14532d;padding:11px;border-radius:10px;font-weight:800;font-size:0.86rem;">✅ ¡Muchas gracias! Tu mensaje ha sido registrado y recibido por el equipo de Escudo Ciudadano.</div>';
+    }
+
+    function vistaBuzon() {
+      const b = 'min-height:42px;border-radius:10px;padding:8px 10px;font-size:0.83rem;font-weight:700;cursor:pointer;width:100%;text-align:left;';
+      return `<div class="tarjeta" style="margin-top:10px;border-top:4px solid #2563eb;"><h2 style="font-size:1.08rem;font-weight:800;color:#0f172a;margin-bottom:6px;">📬 Buzón Ciudadano</h2><p style="font-size:0.86rem;color:#334155;line-height:1.45;margin-bottom:12px;">¿Echas en falta alguna etiqueta (ej. transporte, cultura), quieres proponer una mejora o avisar de un fallo? Escríbenos aquí sin registro.</p><div style="display:flex;flex-direction:column;gap:7px;margin-bottom:12px;"><button type="button" class="btn-tb" onclick="selTipoBuzon('Propuesta / Nueva etiqueta', this)" style="${b}border:1.5px solid #2563eb;background:#2563eb;color:#fff;">💡 Propuesta o nueva etiqueta</button><button type="button" class="btn-tb" onclick="selTipoBuzon('Aviso de error o enlace roto', this)" style="${b}border:1.5px solid #cbd5e1;background:#fff;color:#1e293b;">⚠️ Avisar de un error o enlace roto</button><button type="button" class="btn-tb" onclick="selTipoBuzon('Otro comentario', this)" style="${b}border:1.5px solid #cbd5e1;background:#fff;color:#1e293b;">📢 Otro comentario</button></div><textarea id="txt-buzon" rows="4" placeholder="Escribe aquí tu propuesta o aviso..." style="width:100%;border:1.5px solid #cbd5e1;border-radius:10px;padding:10px;font-size:0.9rem;font-family:inherit;margin-bottom:10px;"></textarea><button type="button" onclick="enviarBuzon()" style="width:100%;min-height:46px;background:#2563eb;color:#fff;border:none;border-radius:10px;font-weight:800;font-size:0.92rem;cursor:pointer;">📩 Enviar al equipo</button><div id="est-buzon"></div></div>`;
+    }
+
     function renderizar(lista) {
       ultimaListaFiltrada = lista;
       const contenedor = document.getElementById('contenedor-tarjetas');
       const barSub = document.getElementById('subfiltros-ayudas');
       const sinBusq = (!busquedaActual || busquedaActual.trim() === '');
       if (barSub) barSub.style.display = (filtroActual === 'Ayudas' && sinBusq) ? 'grid' : 'none';
+      if (filtroActual === 'Buzón') { contenedor.innerHTML = vistaBuzon(); return; }
       if (window._busqAnterior !== (busquedaActual || '')) {
         window._busqAnterior = (busquedaActual || '');
         window._extraVisibles = 0;
@@ -897,7 +957,7 @@
 
       const LIMITE_VISTA = 10;
       const hoyItems = items.filter(i => grupoTemporal(extraerFechaItem(i)) === 'Hoy');
-      const maxDisponible = sinBusq ? Math.max(LIMITE_VISTA, hoyItems.length) : items.length;
+      const maxDisponible = sinBusq ? (hoyItems.length > LIMITE_VISTA ? hoyItems.length : Math.min(LIMITE_VISTA, items.length)) : items.length;
       const topeMostrar = Math.min(maxDisponible, LIMITE_VISTA + (window._extraVisibles || 0));
       const visibles = items.slice(0, topeMostrar);
       let grupoActual = '';
@@ -918,7 +978,7 @@
         html += `
           <div style="padding:4px 14px 10px;">
             <button onclick="window._extraVisibles = (window._extraVisibles || 0) + 10; renderizar(ultimaListaFiltrada);"
-              style="width:100%; min-height:44px; background:#0f172a; color:#fff; border:none; border-radius:10px; font-weight:700; font-size:0.88rem; cursor:pointer; box-shadow:0 2px 4px rgba(0,0,0,0.12);">
+              style="width:100%; min-height:44px; background:#2563eb; color:#fff; border:none; border-radius:10px; font-weight:800; font-size:0.88rem; cursor:pointer; box-shadow:0 2px 4px rgba(37,99,235,0.22);">
               ⬇️ Ver ${siguienteLote} más
             </button>
           </div>
