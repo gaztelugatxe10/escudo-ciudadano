@@ -897,7 +897,7 @@
       const toks = tokensBuzon(msg);
       if (!esRepetidaBuzon(toks)) {
         try {
-          await fetch('https://formsubmit.co/ajax/gaztelugatxe.74@tutamail.com', {
+          await fetch('https://formsubmit.co/ajax/a78b2502ec257c7c8af1f62655814cf6', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
             body: JSON.stringify({ _subject: '[ESCUDO CIUDADANO] ' + tipoBuzon, tipo: tipoBuzon, mensaje: msg, palabras: toks.join(', ') })
@@ -907,8 +907,18 @@
         loc.push(toks);
         localStorage.setItem('escudo_buzon_h', JSON.stringify(loc.slice(-40)));
       }
-      area.value = '';
-      est.innerHTML = '<div style="margin-top:10px;background:#dcfce7;border:1.5px solid #16a34a;color:#14532d;padding:11px;border-radius:10px;font-weight:800;font-size:0.86rem;">✅ ¡Muchas gracias! Tu mensaje ha sido registrado y recibido por el equipo de Escudo Ciudadano.</div>';
+      document.getElementById('contenedor-tarjetas').innerHTML = `
+        <div class="tarjeta" style="margin-top:16px; border-top:4px solid #16a34a; text-align:center; padding:24px 18px;">
+          <div style="font-size:2.4rem; margin-bottom:10px;">✅</div>
+          <h2 style="font-size:1.12rem; font-weight:800; color:#14532d; margin-bottom:10px;">¡Muchas gracias!</h2>
+          <p style="font-size:0.94rem; font-weight:700; color:#1e293b; line-height:1.5; margin-bottom:18px;">
+            Tu mensaje ha sido registrado y recibido por el equipo de Escudo Ciudadano.
+          </p>
+          <button type="button" onclick="renderizar(ultimaListaFiltrada)" style="width:100%; min-height:46px; background:#2563eb; color:#fff; border:none; border-radius:10px; font-weight:800; font-size:0.95rem; cursor:pointer;">
+            Cerrar
+          </button>
+        </div>
+      `;
     }
 
     function vistaBuzon() {

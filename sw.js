@@ -1,4 +1,4 @@
-const CACHE_NAME = 'escudo-ciudadano-v14';
+const CACHE_NAME = 'escudo-ciudadano-v15';
 const ASSETS = [
   './',
   './index.html',
