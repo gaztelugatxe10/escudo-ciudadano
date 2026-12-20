@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "20-12-26 18:35",
+  "ultima_actualizacion": "20-12-26 21:54",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -55,8 +55,8 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚗 DGT AP-1: 3 tramos afectados",
-      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca (Burgos) km 36.0 · Obras / Mantenimiento en Quintanapalla (Burgos) km 12.0 · Vehículo detenido / averiado en Rubena (Burgos) km 7.476.",
+      "titulo": "🚗 DGT AP-1: 2 tramos afectados",
+      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca (Burgos) km 36.0 · Obras / Mantenimiento en Quintanapalla (Burgos) km 12.0.",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
       "ambito": "Burgos",
@@ -66,10 +66,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚗 DGT N-623: Obras / Mantenimiento en Merindad de Río Ubierna (Burgos) km 17.3",
-      "descripcion": "Incidencia activa registrada por DGT en N-623 (Obras / Mantenimiento en Merindad de Río Ubierna (Burgos) km 17.3).",
+      "titulo": "🚗 DGT N-623: 2 tramos afectados",
+      "descripcion": "Incidencias activas en N-623: Obras / Mantenimiento en Merindad de Río Ubierna (Burgos) km 17.3 · Vehículo detenido / averiado en Burgos (Burgos) km 1.076.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
+      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=13",
       "ambito": "Burgos",
       "fecha": "2026-12-20",
       "tiempo_real": true
@@ -77,10 +77,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚗 DGT A-1: Obras / Mantenimiento en Lerma (Burgos) km 203.3",
-      "descripcion": "Incidencia activa registrada por DGT en A-1 (Obras / Mantenimiento en Lerma (Burgos) km 203.3).",
+      "titulo": "🚗 DGT A-1: 2 tramos afectados",
+      "descripcion": "Incidencias activas en A-1: Obras / Mantenimiento en Lerma (Burgos) km 203.3 · Vehículo detenido / averiado en Burgos (Burgos) km 238.86.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.03924,-3.7537498&z=15",
+      "enlace": "https://www.google.com/maps?q=42.03924,-3.7537498&z=13",
       "ambito": "Burgos",
       "fecha": "2026-12-20",
       "tiempo_real": true
@@ -99,10 +99,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚗 DGT BU-P-1001: Vehículo detenido / averiado en Burgos (Burgos) km 0.374",
-      "descripcion": "Incidencia activa registrada por DGT en BU-P-1001 (Vehículo detenido / averiado en Burgos (Burgos) km 0.374).",
+      "titulo": "🚗 DGT VS-A-1-C: Vehículo detenido / averiado en Sarracín (Burgos) km 227.423",
+      "descripcion": "Incidencia activa registrada por DGT en VS-A-1-C (Vehículo detenido / averiado en Sarracín (Burgos) km 227.423).",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.33329,-3.7041082&z=15",
+      "enlace": "https://www.google.com/maps?q=42.244606,-3.7052443&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-20",
       "tiempo_real": true
