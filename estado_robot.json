@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "21-12-26 08:21",
-  "total_items": 222,
+  "ultima_revision": "21-12-26 09:10",
+  "total_items": 230,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -8,12 +8,49 @@
     },
     "DGT": {
       "ok": true,
-      "items": 7
+      "items": 8
     },
     "Enlaces_Web": {
-      "ok": true,
-      "caidos": 0
+      "ok": false,
+      "caidos": 6
     }
   },
-  "enlaces_caidos": []
+  "enlaces_caidos": [
+    {
+      "titulo": "⚽ CD Mirandés: Los empresarios de Miranda de Ebro brindan por el cente",
+      "categoria": "Mi Ciudad",
+      "enlace": "https://cdmirandes.com/noticias/los-empresarios-de-miranda-brindan-por-el-centenario-del-club-deportivo-mirandes",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get l"
+    },
+    {
+      "titulo": "⚽ CD Mirandés: COMUNICADO OFICIAL, CLUB DEPORTIVO MIRANDÉS S.A.D.",
+      "categoria": "Mi Ciudad",
+      "enlace": "https://cdmirandes.com/noticias/comunicado-oficial-club-deportivo-mirandes-sad-1612",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get l"
+    },
+    {
+      "titulo": "⚽ CD Mirandés: A la venta las entradas para dieciseisavos de final de ",
+      "categoria": "Mi Ciudad",
+      "enlace": "https://cdmirandes.com/noticias/a-la-venta-las-entradas-para-dieciseisavos-de-final-de-copa",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get l"
+    },
+    {
+      "titulo": "⚽ CD Mirandés: El CD Mirandés presenta la camiseta del Centenario: 100",
+      "categoria": "Mi Ciudad",
+      "enlace": "https://cdmirandes.com/noticias/el-cd-mirandes-presenta-la-camiseta-del-centenario-100-anos-de-historia-un-sentimiento-eterno",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get l"
+    },
+    {
+      "titulo": "⚽ CD Mirandés: Fin de semana completo para nuestra cantera",
+      "categoria": "Mi Ciudad",
+      "enlace": "https://cdmirandes.com/noticias/fin-de-semana-completo-para-nuestra-cantera",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get l"
+    },
+    {
+      "titulo": "⚽ CD Mirandés: Entradas a la venta para el Pontevedra CF - CD Mirandés",
+      "categoria": "Mi Ciudad",
+      "enlace": "https://cdmirandes.com/noticias/entradas-a-la-venta-para-el-pontevedra-cf-cd-mirandes",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get l"
+    }
+  ]
 }

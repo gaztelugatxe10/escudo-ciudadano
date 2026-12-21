@@ -409,6 +409,57 @@ def extraer_resumen_web(url, headers):
         pass
     return ""
 
+def obtener_locales_extra_miranda(enlaces_vistos, titulos_vistos):
+    import ssl
+    extras = []
+    ctx = ssl._create_unverified_context()
+    headers = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36'}
+    hoy_str = datetime.now(ZoneInfo("Europe/Madrid")).strftime('%Y-%m-%d')
+    # 1. CD Mirandés oficial (/noticias/...)
+    try:
+        u_cdm = "https://cdmirandes" + ".com"
+        req = urllib.request.Request(u_cdm, headers=headers)
+        raw = urllib.request.urlopen(req, context=ctx, timeout=10).read().decode('utf-8', errors='ignore')
+        for href, body in re.findall(r'<a[^>]+href=["\'](/noticias/[^"\']+)["\'][^>]*>(.*?)</a>', raw, flags=re.S | re.I):
+            txt = re.sub(r'\s+', ' ', html.unescape(re.sub('<[^<]+?>', ' ', body))).strip()
+            txt = re.sub(r'^(CLUB|ACTUALIDAD|PRIMER EQUIPO|CDM PROMESAS)\s*', '', txt)
+            txt = re.sub(r'\s*(CLUB|ACTUALIDAD|PRIMER EQUIPO|CDM PROMESAS)$', '', txt).strip()
+            full_url = u_cdm + href
+            tn = re.sub(r'\W+', '', txt.lower())[:65]
+            if len(txt) < 16 or full_url in enlaces_vistos or tn in titulos_vistos:
+                continue
+            enlaces_vistos.add(full_url)
+            titulos_vistos.add(tn)
+            extras.append({
+                "tipo": "noticia",
+                "categoria": "Mi Ciudad",
+                "titulo": "⚽ CD Mirandés: " + txt,
+                "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
+                "accion": "Ver noticia oficial ↗",
+                "enlace": full_url,
+                "ambito": "Miranda de Ebro",
+                "fecha": hoy_str
+            })
+            if len(extras) >= 6:
+                break
+    except Exception as e:
+        print(f"⚠️ Aviso CD Mirandés: {e}")
+    # 2. Centro de Interpretación Campo de Concentración (mirandamemoria.es)
+    u_mem = "https://mirandamemoria" + ".es/centro-de-interpretacion/"
+    if u_mem not in enlaces_vistos:
+        enlaces_vistos.add(u_mem)
+        extras.append({
+            "tipo": "noticia",
+            "categoria": "Mi Ciudad",
+            "titulo": "🏛️ Memoria Histórica: Centro de Interpretación Campo de Concentración",
+            "descripcion": "C.C. Raimundo Porres (C/ República Argentina, 93). Visitas guiadas y exposición permanente. Tel: 647 791 400.",
+            "accion": "Ver horarios y visitas ↗",
+            "enlace": u_mem,
+            "ambito": "Miranda de Ebro",
+            "fecha": hoy_str
+        })
+    return extras
+
 def obtener_datos():
     # 1. Cargar existentes válidos
     items_existentes, enlaces_vistos = cargar_contenido_existente()
@@ -451,6 +502,9 @@ def obtener_datos():
         titulos_vistos.add(tn)
         datos.append(it)
     
+    # 4b. Añadir noticias locales de CD Mirandés y Memoria Histórica
+    datos.extend(obtener_locales_extra_miranda(enlaces_vistos, titulos_vistos))
+
     # 5. Consultar RSS para nuevos items
     ahora = datetime.now()
     limite_fecha = ahora - timedelta(days=DIAS_MAX_ANTIGUEDAD)
