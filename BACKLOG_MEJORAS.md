@@ -1,18 +1,17 @@
-# 📋 HOJA DE RUTA Y MEJORAS PENDIENTES — ESCUDO CIUDADANO
-*(Actualizado tras pruebas reales en móvil)*
+# ESTADO DEL PROYECTO — MIRANDA AL DÍA (`SW v67`)
+**Fecha de cierre:** 2026-12-21 15:25 CET
 
-1. **👁️ [PRIORIDAD 1] Ajuste de Vista / Tamaño (`Normal` · `Mediana +` · `Grande ++`):**
-   * Ampliar ligeramente el botón **Mi Perfil** en cabecera.
-   * Dentro de **Mi Perfil**, botón **`👁️ Ajustar vista / tamaño`** que abre una ventana modal fija y limpia (sin vista previa) con:
-     - Barra deslizante horizontal moderna de 3 posiciones (`Normal`, `Mediana +`, `Grande ++`) construida sobre 3 zonas táctiles grandes (funciona tanto tocando directamente en cada opción como deslizando, con margen lateral `>=28px` para no activar el gesto "atrás" del móvil).
-     - Botón grande **`✅ Aplicar y volver`** que guarda en `localStorage`, cierra los modales y devuelve directo a la pantalla principal ya adaptada.
-   * Aplicar tope máximo seguro (`clamp(12px, 3.6vw, 14px)`) en los 4 botones inferiores (**Alertas**, **Ayudas**, **Miranda**, **Buzón**) para que en `320px` nunca se partan ni pisen el contador rojo.
+## Completado y en Producción
+- **Cabecera:** Logo Puente de Carlos III blanco incrustado, título `Miranda al Día`, `⚙️ Mi Perfil`, ubicación `Miranda de Ebro · Burgos` alineada a la izquierda y desplegable `📞 Ayuda rápida ▾` en texto limpio a la derecha.
+- **Pie de página:** Barra azul con 4 iconos SVG vectoriales blancos (`Alertas`, `Ayudas`, `Miranda`, `Buzón`) y botón activo en `#3b82f6` sin borde blanco.
+- **Sub-filtros y Fechas Reales:** Botón `Nuevos` con icono SVG en `Ayudas` y `Miranda`; `extraer_fecha_web()` en `actualizar_datos.py` extrae la fecha real de publicación en Ayuntamiento de Miranda y CD Mirandés.
+- **Farmacia de Guardia Nativa (`💊 Farmacias`):** `obtener_farmacia_miranda()` guarda el turno diario en `contenido.json` y lo muestra en letra legible dentro de la propia ventana de la app sin enlaces externos diminutos.
+- **Mi Perfil Limpio:** Eliminada la selección de localidad/pueblos cercanos (fijado en Miranda de Ebro) y añadido botón `🔄 Buscar última versión de la app`.
+- **Estado de Datos:** 235 tarjetas activas (`Ayudas: 202`, `Alertas: 11`, `Mi Ciudad: 22`), 47 enlaces auditados, 0 caídos.
 
-2. **⚡ [PRIORIDAD 2] DGT y AEMET 100 % en Tiempo Real + Hora Exacta (`HH:MM`):**
-   * Sustituir en cada ciclo de 30 min las alertas DGT/AEMET por la foto real en vivo (manteniendo las anteriores solo si falla la descarga oficial) para que los accidentes resueltos desaparezcan en <30 min.
-   * Mostrar **Fecha + Hora** únicamente en alertas/avisos que traigan hora oficial real (no inventar hora en convocatorias sin hora).
-
-3. **🏙️ [PRIORIDAD 3] Sub-botones de Miranda (Biblioteca, Cultura, Cine, Bandos):**
-   * Desplegar los accesos directos municipales verificados dentro de la pestaña **Miranda**.
-
-4. **📤 [PRIORIDAD 4] Compartir por WhatsApp / Menú Nativo + Sello `NUEVO` (<24h) + Filtro de Ámbito (`Miranda/Burgos` vs `Castilla y León`).**
+## Próximo Paso al Reanudar (`SW v68`)
+1. Crear **Fine-grained Personal Access Token** en GitHub (`Contents: Read and write` solo sobre `escudo-ciudadano`).
+2. Instalar la **Zona Admin Privada** en `index.html` (acceso con 5 toques en el logo del Puente de Carlos III o `?admin=1`, token guardado solo en `localStorage` del dispositivo):
+   - Panel de salud del robot (`estado_robot.json`).
+   - Formulario para publicar avisos urgentes en Miranda directo en `contenido.json`.
+   - Listado para borrar avisos manuales con 1 toque.

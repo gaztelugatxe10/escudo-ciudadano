@@ -1,28 +1,17 @@
-# 📋 Recordatorio Completo · Miranda al Día (SW v31)
+# ESTADO DEL PROYECTO — MIRANDA AL DÍA (`SW v67`)
+**Fecha de cierre:** 2026-12-21 15:25 CET
 
-## ✅ Tareas antes de desconectar
-- [x] Terminal limpia y cambios subidos (`git push` completado).
-- [ ] Esperar 1-2 min a GitHub Pages, cerrar la app en el móvil y volver a abrir para cargar `Miranda al Día` (`SW v31`).
-- [ ] Probar en datos móviles reales durante el paseo con Ares: GPS Farmacias en calle, 6 sub-botones de `Miranda` (`⚽ Mirandés`, `🎭 Cultura/Mem.`), nuevo icono SVG de alerta y botones cortos.
-- [ ] Apuntar en notas del móvil cualquier detalle visual para pulirlo a la vuelta.
+## Completado y en Producción
+- **Cabecera:** Logo Puente de Carlos III blanco incrustado, título `Miranda al Día`, `⚙️ Mi Perfil`, ubicación `Miranda de Ebro · Burgos` alineada a la izquierda y desplegable `📞 Ayuda rápida ▾` en texto limpio a la derecha.
+- **Pie de página:** Barra azul con 4 iconos SVG vectoriales blancos (`Alertas`, `Ayudas`, `Miranda`, `Buzón`) y botón activo en `#3b82f6` sin borde blanco.
+- **Sub-filtros y Fechas Reales:** Botón `Nuevos` con icono SVG en `Ayudas` y `Miranda`; `extraer_fecha_web()` en `actualizar_datos.py` extrae la fecha real de publicación en Ayuntamiento de Miranda y CD Mirandés.
+- **Farmacia de Guardia Nativa (`💊 Farmacias`):** `obtener_farmacia_miranda()` guarda el turno diario en `contenido.json` y lo muestra en letra legible dentro de la propia ventana de la app sin enlaces externos diminutos.
+- **Mi Perfil Limpio:** Eliminada la selección de localidad/pueblos cercanos (fijado en Miranda de Ebro) y añadido botón `🔄 Buscar última versión de la app`.
+- **Estado de Datos:** 235 tarjetas activas (`Ayudas: 202`, `Alertas: 11`, `Mi Ciudad: 22`), 47 enlaces auditados, 0 caídos.
 
-## 💾 Protocolo de Copias de Seguridad (Antes de Cerrar Cada Sesión)
-Siempre guardar copia fechada en `backups/YYYYMMDD_HHMM_*` de:
-- **Código y PWA:** `index.html`, `actualizar_datos.py`, `sw.js`, `manifest.json`
-- **Datos y respaldos activos:** `contenido.json`, `contenido.bak1.json`, `contenido.bak2.json`, `estado_robot.json`, `buzon_ideas.json`
-- **Normas, Skills y Órdenes:** `REGLAS_PROYECTO.md`, `AGENTS.md`, `.opencode/skills/miranda-al-dia/SKILL.md`, `.github/workflows/actualizar.yml`, `RECORDATORIO_PENDIENTE.md`
-
-## 1. Revisión de Campo en Móviles (Redmi Note 9S y Redmi 7A)
-- Comprobar el nuevo **icono vectorial de alerta** (centrado y sin negro).
-- Verificar textos cortos de botones (`V. de Género`, `Trenes Renfe`, `Bus Urbano`, `Farmacias de Guardia`) y el plegado automático de `Teléfonos y ayudas rápidas`.
-- Revisar los **6 sub-botones en `🏙️ Miranda`**, noticias del **CD Mirandés**, ficha del **Centro de Interpretación del Campo de Concentración** y **`⬇️ Ver 10 más`** en todas las secciones.
-- Probar **Hospital Santiago Apóstol + Miranda Este/Oeste + SUAP** en `112 / 061`, **Bomberos + Ayuntamiento** en `Policía / G.C.`, **Buzón Ciudadano** con email opcional y **`📤 Compartir`**.
-- **Limpieza en `⚙️ Mi Perfil`:** Quitar las otras 8 provincias de Castilla y León que ya decidimos no mantener, dejando solo **Miranda de Ebro** (y opción *Burgos Provincia*).
-
-## 2. Prioridad #1 al Volver: Tu Zona Admin Privada
-- **Acceso discreto:** 5 toques en el escudo `🛡️` o `?admin=1` protegido con **PIN + Token GitHub guardado solo en `localStorage` del móvil** (nunca en código público).
-- **Funciones:** Ver estado del robot (`estado_robot.json`), publicar/borrar en 10 segundos **avisos locales urgentes manuales** en `contenido.json` y revisar `buzon_ideas.json`.
-
-## 3. Fase 2 Opcional (Último lugar del cajón)
-- Envoltorio nativo Android (`.apk`) para arranque en segundo plano y notificaciones Push.
-- Modo Voz en Ruta (`🔊 Escuchar`) para lectura de alertas críticas al volante.
+## Próximo Paso al Reanudar (`SW v68`)
+1. Crear **Fine-grained Personal Access Token** en GitHub (`Contents: Read and write` solo sobre `escudo-ciudadano`).
+2. Instalar la **Zona Admin Privada** en `index.html` (acceso con 5 toques en el logo del Puente de Carlos III o `?admin=1`, token guardado solo en `localStorage` del dispositivo):
+   - Panel de salud del robot (`estado_robot.json`).
+   - Formulario para publicar avisos urgentes en Miranda directo en `contenido.json`.
+   - Listado para borrar avisos manuales con 1 toque.
