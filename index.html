@@ -580,10 +580,6 @@
       </div>
       <button class="btn-perfil" onclick="togglePerfil()" aria-label="Mi Perfil">⚙️ Mi Perfil</button>
     </div>
-    <div class="ubicacion-franja" id="ubicacion-franja" style="justify-content:space-between; padding:6px 8px 6px 10px; gap:8px;">
-      <span id="ubicacion-texto" style="overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">Miranda de Ebro</span>
-      <button type="button" class="rapidos-btn" onclick="toggleRapidos()"><span>Ayuda rápida</span><span id="flecha-rapidos">▾</span></button>
-    </div>
   </header>
 
   <!-- ===== OVERLAY MODAL ===== -->
@@ -749,7 +745,7 @@
 
     function actualizarUbicacionFranja() {
       const loc = LOCALIDADES[perfil.localidad] || LOCALIDADES.miranda;
-      document.getElementById('ubicacion-texto').textContent = loc.texto;
+      const elU = document.getElementById('ubicacion-texto'); if (elU) elU.textContent = loc.texto;
     }
 
     function renderizarToggles() {
