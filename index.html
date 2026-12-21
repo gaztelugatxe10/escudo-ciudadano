@@ -703,7 +703,7 @@
     }
 
     function guardarPerfil() {
-      const loc = document.getElementById('localidad').value;
+      const loc = 'miranda';
       const toggles = document.querySelectorAll('#toggles-categorias .toggle-switch input');
       const cats = {};
       toggles.forEach(t => cats[t.dataset.cat] = t.checked);
