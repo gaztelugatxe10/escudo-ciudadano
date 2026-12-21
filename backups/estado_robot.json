@@ -1,0 +1,19 @@
+{
+  "ultima_revision": "21-12-26 09:14",
+  "total_items": 232,
+  "fuentes": {
+    "AEMET": {
+      "ok": true,
+      "items": 1
+    },
+    "DGT": {
+      "ok": true,
+      "items": 8
+    },
+    "Enlaces_Web": {
+      "ok": true,
+      "caidos": 0
+    }
+  },
+  "enlaces_caidos": []
+}
