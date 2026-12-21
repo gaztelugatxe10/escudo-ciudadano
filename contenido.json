@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "21-12-26 05:17",
+  "ultima_actualizacion": "21-12-26 05:38",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -27,62 +27,62 @@
       "accion": "Ver mapa AEMET (Lluvias) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=manana&p=6709",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 05:17",
+      "fecha": "2026-12-21 05:38",
       "tiempo_real": true
     },
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚗 DGT AP-1: 2 tramos afectados",
-      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca (Burgos) km 36.0 · Obras / Mantenimiento en Quintanapalla (Burgos) km 12.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
-      "ambito": "Burgos",
-      "fecha": "2026-12-21 05:17",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚗 DGT N-623: Obras / Mantenimiento en Merindad de Río Ubierna (Burgos) km 17.3",
-      "descripcion": "Incidencia activa registrada por DGT en N-623 (Obras / Mantenimiento en Merindad de Río Ubierna (Burgos) km 17.3).",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-21 05:17",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚗 DGT A-1: Obras / Mantenimiento en Lerma (Burgos) km 203.3",
-      "descripcion": "Incidencia activa registrada por DGT en A-1 (Obras / Mantenimiento en Lerma (Burgos) km 203.3).",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.03924,-3.7537498&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-21 05:17",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚗 DGT BU-550: Obstáculo en calzada en Valle de Mena (Burgos) km 34.0",
-      "descripcion": "Incidencia activa registrada por DGT en BU-550 (Obstáculo en calzada en Valle de Mena (Burgos) km 34.0).",
+      "titulo": "🚨 DGT BU-550: Obstáculo en calzada en Valle de Mena, Burgos km 34.0",
+      "descripcion": "Incidencia activa en BU-550: Obstáculo en calzada en Valle de Mena, Burgos km 34.0.",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=43.033558,-3.1903322&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 05:17",
+      "fecha": "2026-12-21 05:38",
       "tiempo_real": true
     },
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚗 DGT CL-632: Vehículo detenido / averiado en Los Barrios de Bureba (Burgos) km 14.629",
-      "descripcion": "Incidencia activa registrada por DGT en CL-632 (Vehículo detenido / averiado en Los Barrios de Bureba (Burgos) km 14.629).",
+      "titulo": "🚨 DGT N-232: Vehículo detenido / averiado en Oña, Burgos km 508.044",
+      "descripcion": "Incidencia activa en N-232: Vehículo detenido / averiado en Oña, Burgos km 508.044.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.645576,-3.3909583&z=15",
+      "enlace": "https://www.google.com/maps?q=42.73394,-3.418385&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 05:17",
+      "fecha": "2026-12-21 05:38",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT AP-1: 2 tramos afectados",
+      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-21 05:38",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3",
+      "descripcion": "Incidencia activa en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-21 05:38",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT A-1: Obras / Mantenimiento en Lerma, Burgos km 203.3",
+      "descripcion": "Incidencia activa en A-1: Obras / Mantenimiento en Lerma, Burgos km 203.3.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.03924,-3.7537498&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-21 05:38",
       "tiempo_real": true
     },
     {

@@ -310,25 +310,37 @@ def obtener_alertas_dgt():
                 km = next((el.text.strip() for el in rec.iter() if el.tag.endswith('kilometerPoint') and el.text), '')
                 lat = next((el.text.strip() for el in rec.iter() if el.tag.endswith('latitude') and el.text), '')
                 lon = next((el.text.strip() for el in rec.iter() if el.tag.endswith('longitude') and el.text), '')
+                sev = next((el.text.strip().lower() for el in rec.iter() if el.tag.endswith('severity') and el.text), '')
+                dir_raw = next((el.text.strip() for el in rec.iter() if (el.tag.endswith('directionBound') or el.tag.endswith('directionRelative')) and el.text), '')
+                dir_map = {'northBound': 'sentido norte', 'southBound': 'sentido sur', 'eastBound': 'sentido este', 'westBound': 'sentido oeste', 'bothWays': 'ambos sentidos'}
+                dir_txt = f", {dir_map.get(dir_raw, 'sentido ' + dir_raw)}" if dir_raw and dir_raw not in ('unknown', 'aligned', 'opposite') else ""
+                es_urg = sev in ('high', 'highest') or any(k in causa.lower() for k in ('accidente', 'nieve', 'hielo', 'niebla', 'obstáculo', 'retención', 'averiado', 'animales'))
+                es_mir = 'MIRANDA' in muni.upper() or road.upper() in ('AP-1', 'N-1', 'N-I', 'N-124', 'BU-730', 'BU-740')
+                prio = 0 if es_urg else (1 if es_mir else 2)
                 via_key = road.upper() if road else f"VÍA LOCAL ({muni or prov})"
-                lugar_txt = f"{muni} ({prov})" if muni else prov
+                lugar_txt = f"{muni}, {prov}" if muni else prov
                 km_txt = f" km {km}" if km else ""
-                tramo_txt = f"{causa} en {lugar_txt}{km_txt}"
+                tramo_txt = f"{causa} en {lugar_txt}{km_txt}{dir_txt}"
                 if via_key not in por_via:
-                    por_via[via_key] = {'via': road or 'Carretera local', 'tramos': [], 'lat': lat, 'lon': lon}
+                    por_via[via_key] = {'via': road or 'Carretera local', 'tramos': [], 'lat': lat, 'lon': lon, 'prio': prio, 'urg': es_urg}
+                else:
+                    por_via[via_key]['prio'] = min(por_via[via_key]['prio'], prio)
+                    por_via[via_key]['urg'] = por_via[via_key]['urg'] or es_urg
                 if tramo_txt not in por_via[via_key]['tramos']:
                     por_via[via_key]['tramos'].append(tramo_txt)
                 if not por_via[via_key]['lat'] and lat:
                     por_via[via_key]['lat'] = lat
                     por_via[via_key]['lon'] = lon
 
-            for via_key, info in list(por_via.items())[:8]:
+            vias_ord = sorted(por_via.items(), key=lambda x: x[1]['prio'])[:8]
+            for via_key, info in vias_ord:
+                ico_dgt = "🚨" if info['urg'] else "🚧"
                 n_tramos = len(info['tramos'])
                 if n_tramos == 1:
-                    titulo_dgt = f"🚗 DGT {info['via']}: {info['tramos'][0]}"
-                    desc_dgt = f"Incidencia activa registrada por DGT en {info['via']} ({info['tramos'][0]})."
+                    titulo_dgt = f"{ico_dgt} DGT {info['via']}: {info['tramos'][0]}"
+                    desc_dgt = f"Incidencia activa en {info['via']}: {info['tramos'][0]}."
                 else:
-                    titulo_dgt = f"🚗 DGT {info['via']}: {n_tramos} tramos afectados"
+                    titulo_dgt = f"{ico_dgt} DGT {info['via']}: {n_tramos} tramos afectados"
                     resumen_tramos = " · ".join(info['tramos'][:4])
                     if len(info['tramos']) > 4:
                         resumen_tramos += f" (+{len(info['tramos']) - 4} más)"
