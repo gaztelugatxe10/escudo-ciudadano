@@ -831,7 +831,7 @@
         const json = await respuesta.json();
         datos = json.contenido || [];
         const pie = document.getElementById('pie-actualizacion');
-        if (pie) pie.textContent = 'Última revisión: ' + (json.ultima_actualizacion || 'Recién actualizado');
+        if (pie) pie.textContent = '🟢 Revisado: ' + (json.ultima_actualizacion || 'Recién actualizado');
       } catch (e) {
         console.error("Error al cargar datos:", e);
         datos = [];
@@ -859,7 +859,7 @@
     function formatearFechaCorta(fecha) {
       if (!fecha) return 'Guía permanente';
       const meses = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
-      return '📅 ' + fecha.getDate() + ' ' + meses[fecha.getMonth()] + ' ' + fecha.getFullYear();
+      const hStr = (fecha.getHours() || fecha.getMinutes()) ? ' · ' + String(fecha.getHours()).padStart(2,'0') + ':' + String(fecha.getMinutes()).padStart(2,'0') : ''; return '📅 ' + fecha.getDate() + ' ' + meses[fecha.getMonth()] + (hStr || ' ' + fecha.getFullYear());
     }
 
     function grupoTemporal(fecha) {

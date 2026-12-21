@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "21-12-26 01:01",
+  "ultima_actualizacion": "21-12-26 04:17",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -27,7 +27,7 @@
       "accion": "Ver mapa AEMET (Lluvias) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709&f=lluvia",
       "ambito": "Burgos",
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-21 04:17",
       "tiempo_real": true
     },
     {
@@ -38,7 +38,7 @@
       "accion": "Ver mapa AEMET (Nevadas) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709&f=nieve",
       "ambito": "Burgos",
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-21 04:17",
       "tiempo_real": true
     },
     {
@@ -49,7 +49,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
       "ambito": "Burgos",
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-21 04:17",
       "tiempo_real": true
     },
     {
@@ -60,7 +60,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-21 04:17",
       "tiempo_real": true
     },
     {
@@ -71,7 +71,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.03924,-3.7537498&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-21 04:17",
       "tiempo_real": true
     },
     {
@@ -82,7 +82,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=43.033558,-3.1903322&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-21 04:17",
       "tiempo_real": true
     },
     {

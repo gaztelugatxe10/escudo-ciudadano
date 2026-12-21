@@ -228,7 +228,7 @@ def obtener_alertas_aemet():
                     "accion": f"Ver mapa AEMET ({g['fenomeno']}) ↗",
                     "enlace": enlace,
                     "ambito": "Burgos",
-                    "fecha": hoy_str,
+                    "fecha": datetime.now(ZoneInfo("Europe/Madrid")).strftime("%Y-%m-%d %H:%M"),
                     "tiempo_real": True
                 })
     except Exception as e:
@@ -321,7 +321,7 @@ def obtener_alertas_dgt():
                     "accion": accion_dgt,
                     "enlace": enlace_dgt,
                     "ambito": "Burgos",
-                    "fecha": hoy_str,
+                    "fecha": datetime.now(ZoneInfo("Europe/Madrid")).strftime("%Y-%m-%d %H:%M"),
                     "tiempo_real": True
                 })
     except Exception as e:
@@ -348,8 +348,12 @@ def obtener_datos():
     datos.extend(alertas_aemet)
     datos.extend(alertas_dgt)
 
-    # 4. Añadir items existentes válidos (ya filtrados < 30 días)
-    datos.extend(items_existentes)
+    # 4. Añadir items existentes válidos (excluyendo alertas tiempo_real caducadas; respaldo si falla feed)
+    ex_aemet = [i for i in items_existentes if i.get('tiempo_real') and 'AEMET' in i.get('titulo', '')]
+    ex_dgt = [i for i in items_existentes if i.get('tiempo_real') and 'DGT' in i.get('titulo', '')]
+    if not alertas_aemet and ex_aemet: datos.extend(ex_aemet[:2])
+    if not alertas_dgt and ex_dgt: datos.extend(ex_dgt[:4])
+    datos.extend([i for i in items_existentes if not i.get('tiempo_real')])
     
     # 5. Consultar RSS para nuevos items
     ahora = datetime.now()
