@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "21-12-26 23:32",
+  "ultima_actualizacion": "21-12-26 23:47",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -27,7 +27,7 @@
       "accion": "Ver mapa AEMET (Lluvias) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=mna&p=6709",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 23:30",
+      "fecha": "2026-12-21 23:45",
       "tiempo_real": true
     },
     {
@@ -38,7 +38,7 @@
       "accion": "Ver mapa AEMET (Nevadas) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=mna&p=6709",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 23:30",
+      "fecha": "2026-12-21 23:45",
       "tiempo_real": true
     },
     {
@@ -49,7 +49,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 23:30",
+      "fecha": "2026-12-21 23:45",
       "tiempo_real": true
     },
     {
@@ -60,7 +60,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=43.033558,-3.1903322&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 23:30",
+      "fecha": "2026-12-21 23:45",
       "tiempo_real": true
     },
     {
@@ -71,7 +71,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 23:30",
+      "fecha": "2026-12-21 23:45",
       "tiempo_real": true
     },
     {
@@ -82,7 +82,18 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.350914,-3.430141&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 23:30",
+      "fecha": "2026-12-21 23:45",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT BU-601: Vehículo detenido / averiado en Villadiego, Burgos km 23.455",
+      "descripcion": "Incidencia activa en BU-601: Vehículo detenido / averiado en Villadiego, Burgos km 23.455.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.518333,-4.0058565&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-21 23:45",
       "tiempo_real": true
     },
     {
@@ -93,7 +104,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 23:30",
+      "fecha": "2026-12-21 23:45",
       "tiempo_real": true
     },
     {
