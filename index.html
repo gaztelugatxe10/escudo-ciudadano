@@ -1209,7 +1209,7 @@
           <h2>Farmacias de Guardia</h2>
           <div class="tarjeta-farmacias" style="display: flex; flex-direction: column; gap: 8px;">
             ${esBurgos ? `<a href="https://farmaciasguardia.farmaceuticos.com/web_guardias/publico/Provincia_p.asp?id=09" target="_blank" class="btn-farmacias" style="text-decoration:none; text-align:center;">💊 Farmacias de Guardia (Pueblos de Burgos) ↗</a>` : ''}
-            <a href="https://google.com" target="_blank" class="btn-farmacias" style="background:#718096; text-decoration:none; text-align:center;">📍 Farmacia abierta más cercana (Mapa GPS) ↗</a>
+            <a href="https://google.com" target="_blank" rel="noopener" class="btn-farmacias" style="background:#15803d; text-decoration:none; text-align:center;">📍 Farmacia abierta más cercana (Google Maps) ↗</a>
             <a href="tel:${esCyL ? '012' : '112'}" class="btn-farmacias" style="background:#3182ce; text-decoration:none; text-align:center;">📞 Llamar al ${esCyL ? '012 (Info Castilla y León)' : '112 (Emergencias y Salud)'}</a>
           </div>
         </div>
