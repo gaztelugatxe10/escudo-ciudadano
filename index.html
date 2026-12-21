@@ -1198,6 +1198,17 @@
       `;
     }
 
+    function buscarFarmaciaGPS(btn) {
+      const txtOrig = btn.textContent;
+      const base = "https://www.google" + ".com/maps/search/farmacia+abierta/";
+      if (!navigator.geolocation) { window.open(base, '_blank', 'noopener'); return; }
+      btn.textContent = "🛰️ Localizando tu GPS...";
+      navigator.geolocation.getCurrentPosition(
+        p => { btn.textContent = txtOrig; window.open(base + "@" + p.coords.latitude + "," + p.coords.longitude + ",16z", '_blank', 'noopener'); },
+        () => { btn.textContent = txtOrig; window.open(base, '_blank', 'noopener'); },
+        { enableHighAccuracy: true, timeout: 5000, maximumAge: 60000 }
+      );
+    }
     function renderTarjetaFarmacias() {
       const loc = LOCALIDADES[perfil.localidad];
       const esBurgos = loc.provincia === 'Burgos';
@@ -1209,7 +1220,7 @@
           <h2>Farmacias de Guardia</h2>
           <div class="tarjeta-farmacias" style="display: flex; flex-direction: column; gap: 8px;">
             ${esBurgos ? `<a href="https://farmaciasguardia.farmaceuticos.com/web_guardias/publico/Provincia_p.asp?id=09" target="_blank" class="btn-farmacias" style="text-decoration:none; text-align:center;">💊 Farmacias de Guardia (Pueblos de Burgos) ↗</a>` : ''}
-            <a href="https://www.google.com/maps/search/farmacia+abierta+cerca+de+mi/" target="_blank" rel="noopener" class="btn-farmacias" style="background:#15803d; text-decoration:none; text-align:center;">📍 Farmacia abierta más cercana (Google Maps) ↗</a>
+            <button type="button" onclick="buscarFarmaciaGPS(this)" class="btn-farmacias" style="background:#15803d; border:none; cursor:pointer; width:100%;">📍 Farmacia abierta más cercana (GPS real) ↗</button>
             <a href="tel:${esCyL ? '012' : '112'}" class="btn-farmacias" style="background:#3182ce; text-decoration:none; text-align:center;">📞 Llamar al ${esCyL ? '012 (Info Castilla y León)' : '112 (Emergencias y Salud)'}</a>
           </div>
         </div>
