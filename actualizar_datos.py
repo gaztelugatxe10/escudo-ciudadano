@@ -155,6 +155,8 @@ def frase_horario_aemet(cap_txt):
             if diff == 0: return f"hoy {dias[d.weekday()]}"
             if diff == 1: return f"mañana {dias[d.weekday()]}"
             return f"el {dias[d.weekday()]} {d.day}"
+        if fin < datetime.now(ZoneInfo("Europe/Madrid")):
+            return "CADUCADO", ""
         h_ini = ini.strftime("%H:%M") + (" de la madrugada" if ini.hour == 0 and ini.minute == 0 else "")
         h_fin = fin.strftime("%H:%M")
         fin_str = h_fin if ini.date() == fin.date() else f"{dia_txt(fin.date())} a las {h_fin}"
@@ -238,7 +240,8 @@ def obtener_alertas_aemet():
                 titulo_fin = f"{ico} AEMET: {g['nivel']} por {g['fenomeno']} en {zonas_txt}"
                 dato_txt = f"{g['dato_extra']}. " if g['dato_extra'] else ""
                 hor_txt = f"{g['horario']} " if g['horario'] else ""
-                desc_fin = f"{dato_txt}{hor_txt}Zonas: {zonas_txt}.".strip()
+                if g['horario'] == 'CADUCADO': continue
+                desc_fin = f"{dato_txt}{hor_txt}Zonas: {zonas_txt}.".replace('..', '.').strip()
                 enlace = proto + dom_web + '?' + g['param_w'] + 'p=6709'
                 alertas.append({
                     "tipo": "alerta",

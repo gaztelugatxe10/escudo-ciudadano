@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "21-12-26 05:15",
+  "ultima_actualizacion": "21-12-26 05:17",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -23,22 +23,11 @@
       "tipo": "alerta",
       "categoria": "Alertas",
       "titulo": "🌧️ AEMET: Nivel amarillo por Lluvias en Cordillera Cantábrica de Burgos, Miranda y Norte de Burgos",
-      "descripcion": "Precipitación acumulada en 12 horas: 40 litros por metro cuadrado. En el norte de la zona.. Empieza mañana martes a las 00:00 de la madrugada y acaba a las 17:59. Zonas: Cordillera Cantábrica de Burgos, Miranda y Norte de Burgos.",
+      "descripcion": "Precipitación acumulada en 12 horas: 40 litros por metro cuadrado. En el norte de la zona. Empieza mañana martes a las 00:00 de la madrugada y acaba a las 17:59. Zonas: Cordillera Cantábrica de Burgos, Miranda y Norte de Burgos.",
       "accion": "Ver mapa AEMET (Lluvias) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=manana&p=6709",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 05:15",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🌨️ AEMET: Nivel amarillo por Nevadas en Ibérica de Burgos",
-      "descripcion": "Acumulación de nieve en 24 horas: 5 cm. Los acumulados se esperan por encima de 1200 metros.. Empieza el domingo 20 a las 00:00 de la madrugada y acaba a las 23:59. Zonas: Ibérica de Burgos.",
-      "accion": "Ver mapa AEMET (Nevadas) ↗",
-      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709",
-      "ambito": "Burgos",
-      "fecha": "2026-12-21 05:15",
+      "fecha": "2026-12-21 05:17",
       "tiempo_real": true
     },
     {
@@ -49,7 +38,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 05:15",
+      "fecha": "2026-12-21 05:17",
       "tiempo_real": true
     },
     {
@@ -60,7 +49,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 05:15",
+      "fecha": "2026-12-21 05:17",
       "tiempo_real": true
     },
     {
@@ -71,7 +60,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.03924,-3.7537498&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 05:15",
+      "fecha": "2026-12-21 05:17",
       "tiempo_real": true
     },
     {
@@ -82,7 +71,18 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=43.033558,-3.1903322&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 05:15",
+      "fecha": "2026-12-21 05:17",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚗 DGT CL-632: Vehículo detenido / averiado en Los Barrios de Bureba (Burgos) km 14.629",
+      "descripcion": "Incidencia activa registrada por DGT en CL-632 (Vehículo detenido / averiado en Los Barrios de Bureba (Burgos) km 14.629).",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.645576,-3.3909583&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-21 05:17",
       "tiempo_real": true
     },
     {
