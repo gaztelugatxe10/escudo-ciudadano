@@ -11,6 +11,7 @@ concurrency:
 jobs:
   actualizar:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
@@ -23,4 +24,8 @@ jobs:
           git config user.name "Robot Escudo Ciudadano"
           git config user.email "bot@escudociudadano.local"
           git add contenido.json contenido.bak1.json contenido.bak2.json estado_robot.json
-          git diff --staged --quiet || (git commit -m "Actualizacion automatica" && git push)
+          if ! git diff --staged --quiet; then
+            git commit -m "Actualizacion automatica"
+            git pull --rebase origin main || true
+            git push origin main
+          fi
