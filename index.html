@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Escudo Ciudadano - Tu guía fácil y segura</title>
+  <title>Miranda al Día · Alertas y Servicios</title>
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://formsubmit.co; img-src 'self' data: https:; object-src 'none'; base-uri 'self';">
   <link rel="manifest" href="manifest.json">
   <script>
@@ -550,7 +550,7 @@
       <div class="header-left">
         <div class="header-title-row">
           <span class="logo">🛡️</span>
-          <h1>Escudo Ciudadano</h1>
+          <h1>Miranda al Día</h1>
         </div>
         <p class="subtitulo">Información al día</p>
       </div>
@@ -626,7 +626,7 @@
       <span id="flecha-rapidos">▾</span>
     </button>
     <div class="rapidos-grid" id="grid-rapidos">
-      <button type="button" class="btn-r v016" onclick="abrirRapido('violencia')"><span>🆘</span><span>016 Violencia</span></button>
+      <button type="button" class="btn-r v016" onclick="abrirRapido('violencia')"><span>🆘</span><span>V. de Género</span></button>
       <button type="button" class="btn-r" onclick="abrirRapido('urgencias')"><span>🚨</span><span>112 / 061</span></button>
       <button type="button" class="btn-r" onclick="abrirRapido('policia')"><span>👮</span><span>Policía / G.C.</span></button>
       <button type="button" class="btn-r" onclick="abrirRapido('farmacias')"><span>💊</span><span>Farmacias</span></button>
@@ -1129,7 +1129,7 @@
       else if (t.includes('LLUVIA') || t.includes('TORMENTA')) { ico = '🌧️'; bg = '#dbeafe'; bd = '#60a5fa'; }
       else if (t.includes('NIEBLA')) { ico = '🌫️'; bg = '#e2e8f0'; bd = '#94a3b8'; }
       else if (t.includes('INCIBE') || t.includes('ESTAFA') || t.includes('FRAUDE') || t.includes('CIBER')) { ico = '🛡️'; bg = '#ede9fe'; bd = '#a78bfa'; }
-      else if (item.categoria === 'Alertas') { ico = '⚠️'; bg = '#fef3c7'; bd = '#f59e0b'; }
+      else if (item.categoria === 'Alertas') { ico = '<svg width="30" height="30" viewBox="0 0 36 36"><polygon points="18,5 32,29 4,29" fill="#f59e0b" stroke="#b45309" stroke-width="2" stroke-linejoin="round"/><rect x="16.6" y="13" width="2.8" height="8" rx="1.2" fill="#ffffff"/><circle cx="18" cy="24.5" r="1.7" fill="#ffffff"/></svg>'; bg = '#fef3c7'; bd = '#f59e0b'; }
 
       if (t.includes('NIVEL ROJO')) { bg = '#fee2e2'; bd = '#ef4444'; }
       else if (t.includes('NIVEL NARANJA')) { bg = '#ffedd5'; bd = '#f97316'; }
@@ -1239,7 +1239,7 @@
           <span class="etiqueta">Salud</span>
           <h2>Farmacias de Guardia</h2>
           <div class="tarjeta-farmacias" style="display: flex; flex-direction: column; gap: 10px;">
-            ${esBurgos ? `<a href="https://farmaciasguardia.farmaceuticos.com/web_guardias/publico/Provincia_p.asp?id=09" target="_blank" rel="noopener" class="btn-farmacias" style="text-decoration:none; text-align:center;">💊 Farmacias de Guardia · Provincia de Burgos ↗<span style="display:block;font-size:0.76rem;font-weight:400;opacity:0.95;margin-top:2px;">Buscador oficial 24 horas (día, noche y festivos)</span></a>` : ''}
+            ${esBurgos ? `<a href="https://farmaciasguardia.farmaceuticos.com/web_guardias/publico/Provincia_p.asp?id=09" target="_blank" rel="noopener" class="btn-farmacias" style="text-decoration:none; text-align:center;">💊 Farmacias de Guardia ↗<span style="display:block;font-size:0.76rem;font-weight:400;opacity:0.95;margin-top:2px;">Buscador oficial 24 horas (día, noche y festivos)</span></a>` : ''}
             <button type="button" onclick="buscarFarmaciaGPS(this)" class="btn-farmacias" style="background:#15803d; border:none; cursor:pointer; width:100%;">📍 Farmacia Abierta Más Cercana (GPS) ↗<span style="display:block;font-size:0.76rem;font-weight:400;opacity:0.95;margin-top:2px;">Información real de 09:30 a 21:30</span></button>
             ${esCyL ? `<a href="tel:012" class="btn-farmacias" style="background:#3182ce; text-decoration:none; text-align:center;">📞 Llamar al 012 · Info Castilla y León<span style="display:block;font-size:0.76rem;font-weight:400;opacity:0.95;margin-top:2px;">Atención: L-V 08:00 a 22:00 · Sáb 09:00 a 14:00</span></a>` : ''}
           </div>
@@ -1297,7 +1297,7 @@
         urgencias: renderTarjetaUrgencias(),
         policia: renderTarjetaPolicia(),
         farmacias: renderTarjetaFarmacias(),
-        transporte: '<div class="tarjeta" style="border-left-color:#0284c7;"><span class="etiqueta" style="background:#e0f2fe;color:#0369a1;">Transporte Miranda</span><h2>Trenes y Autobuses</h2><p>Consulta horarios oficiales en tiempo real:</p><div style="display:flex;flex-direction:column;gap:8px;"><a href="https://www.renfe.com/es/es/viajar/informacion-util/horarios" target="_blank" rel="noopener" class="btn-farmacias" style="background:#7e22ce;text-decoration:none;text-align:center;">🚆 Horarios Trenes Renfe (Miranda) ↗</a><a href="https://busmiranda.com/horarios/" target="_blank" rel="noopener" class="btn-farmacias" style="background:#0284c7;text-decoration:none;text-align:center;">🚌 Bus Urbano Miranda (Horarios y Líneas) ↗</a></div></div>',
+        transporte: '<div class="tarjeta" style="border-left-color:#0284c7;"><span class="etiqueta" style="background:#e0f2fe;color:#0369a1;">Transporte Miranda</span><h2>Trenes y Autobuses</h2><p>Consulta horarios oficiales en tiempo real:</p><div style="display:flex;flex-direction:column;gap:8px;"><a href="https://www.renfe.com/es/es/viajar/informacion-util/horarios" target="_blank" rel="noopener" class="btn-farmacias" style="background:#7e22ce;text-decoration:none;text-align:center;">🚆 Trenes Renfe (Horarios) ↗</a><a href="https://busmiranda.com/horarios/" target="_blank" rel="noopener" class="btn-farmacias" style="background:#0284c7;text-decoration:none;text-align:center;">🚌 Bus Urbano (Horarios) ↗</a></div></div>',
         paro: '<div class="tarjeta" style="border-left-color:#15803d;"><span class="etiqueta" style="background:#dcfce7;color:#166534;">Empleo y Prestaciones</span><h2>Paro: SEPE y ECYL Miranda</h2><p style="font-size:0.82rem;">Oficina ECYL Miranda: C/ Ronda del Ferrocarril, 31</p><div style="display:flex;flex-direction:column;gap:8px;"><a href="https://sede.sepe.gob.es/" target="_blank" rel="noopener" class="btn-farmacias" style="background:#15803d;text-decoration:none;text-align:center;">💼 Sede Electrónica SEPE (Prestaciones) ↗</a><a href="https://empleo.jcyl.es/" target="_blank" rel="noopener" class="btn-farmacias" style="background:#0369a1;text-decoration:none;text-align:center;">📋 Portal Empleo ECYL (Sellar Demanda) ↗</a><a href="tel:012" class="btn-farmacias" style="background:#475569;text-decoration:none;text-align:center;">📞 Información Empleo CyL: 012</a></div></div>',
         ciber: '<div class="tarjeta" style="border-left-color:#0284c7;"><span class="etiqueta" style="background:#e0f2fe;color:#0369a1;">Ciberseguridad</span><h2>INCIBE: Ayuda gratuita 017</h2><p>Atención confidencial ante estafas online, SMS falsos o robo de cuentas.</p><a href="tel:017" class="btn-farmacias" style="background:#0284c7;text-decoration:none;text-align:center;display:block;">📞 Llamar al 017 (Gratuito)</a></div>',
         tarjeta: '<div class="tarjeta" style="border-left-color:#dc2626;"><span class="etiqueta" style="background:#fee2e2;color:#b91c1c;">Urgencia Bancaria</span><h2>Robo o pérdida de tarjeta</h2><p>1. Bloquea la tarjeta en la app de tu banco.<br>2. Llama al teléfono de urgencias de tu banco.<br>3. Denuncia en Policía (091) o Guardia Civil (062).</p><a href="tel:091" class="btn-farmacias" style="background:#1e3a8a;text-decoration:none;text-align:center;display:block;">📞 Llamar Policía Nacional (091)</a></div>'
