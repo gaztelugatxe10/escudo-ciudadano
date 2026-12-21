@@ -107,3 +107,10 @@ Ejecutar en Ubuntu para comprobar que todo está sincronizado:
 - **Despertador externo `cron-job.org` operativo:** Ejecución verificada cada 15 minutos (`204 No Content`) disparando `actualizar.yml` al segundo.
 - **Descarga sin caché HTTP (`SW v73`):** `index.html` pide `contenido.json?t=Date.now()` con `cache: 'no-store'` y `sw.js` usa `ignoreSearch: true` para mantener el respaldo offline.
 - **Auditoría forense completada:** Descartadas falsas alarmas y planificadas 4 mejoras quirúrgicas para próxima sesión (límite `2 MB` descarga Python, timeout `3,5 s` en `sw.js`, sal en contraseña Admin y lotes de `35` tarjetas en `Ayudas`).
+
+---
+## 📋 Plan Prioritario para Mañana (4 Mejoras Quirúrgicas · Auditoría Forense OpenCode -> `SW v74`)
+1. **Límite estricto de descarga externa (`actualizar_datos.py`):** Añadir tope de `2 MB` (`resp.read(2 * 1024 * 1024)`) en todas las descargas HTTP/RSS/XML para evitar caídas por archivos gigantes o bombas XML.
+2. **Tiempo de espera corto en red móvil lenta (`sw.js` -> `SW v74`):** Añadir `AbortController` con límite de `3,5 segundos` en `fetch` para que en zonas de cobertura 2G/3G mala salte al instante a la copia offline sin dejar pantalla cargando.
+3. **Sal criptográfica (`salt`) en contraseña local de Zona Admin (`index.html`):** Guardar una sal aleatoria (`mad_admin_salt`) junto al hash `SHA-256` local y añadir casilla opcional *"Recordar clave GitHub en este móvil"*.
+4. **Pintado ultrarrápido por lotes en hardware antiguo (`Redmi 7A`, `index.html`):** Limitar el renderizado inicial de la pestaña `Ayudas` a las **35 primeras tarjetas** con un botón **`Ver todas las ayudas restantes`** para fluidez instantánea (`<15 ms`).
