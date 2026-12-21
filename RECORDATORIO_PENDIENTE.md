@@ -91,3 +91,11 @@ Ejecutar en Ubuntu para comprobar que todo está sincronizado:
   2. **CI/CD Supply Chain:** GitHub Actions fijado por hashes SHA-256 inmutables + `concurrency:` activo.
   3. **Motor de Datos SRE:** Escritura atómica (`os.replace`), auto-sanación, doble respaldo rotativo (`bak1`/`bak2`), límite de 250 ítems y cero registros `0001-01-01`.
   4. **Frontend & PWA:** CSP estricta, escudo anti-XSS (`escHtml` + `urlSegura`), buscador sin tildes, honeypot + rate-limit de 60s en Buzón y SW con validación JSON.
+
+---
+
+## Blindaje Total e Inmortalidad del Sistema (`SW v71` · 21/12/2026 20:45)
+- **Cajas estancas y herencia automática (`actualizar_datos.py`):** Cada fuente (`AEMET`, `DGT`, `Miranda`) corre aislada; si una cae, se heredan datos válidos de `contenido.bak1.json`, límite de `180` tarjetas y purga de `backups/` >15 días.
+- **Alarma automática y diagnóstico IA:** Freno de 2 fallos seguidos + aviso por correo cada 24 h si fallan enlaces oficiales + generación automática de `INFORME_FALLO_IA.txt`.
+- **Seguridad `CSP` y modo sin cobertura (`sw.js v71`):** `img-src 'self' data:`, enlaces `noopener noreferrer` y caché completa de `contenido.json` y `estado_robot.json`.
+- **Zona Admin Privada con contraseña:** 5 toques en el Puente de Carlos III, contraseña cifrada `SHA-256` local, botón `📋 Copiar informe completo para la IA`, `🔄 Forzar robot ahora` y publicación de avisos urgentes.
