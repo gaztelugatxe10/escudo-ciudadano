@@ -550,7 +550,7 @@
     <div class="header-top" style="padding-left:0;">
       <div class="header-left">
         <div class="header-title-row" style="display:flex;align-items:center;gap:10px;">
-          <span class="logo" style="display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;" aria-hidden="true"><svg width="38" height="32" viewBox="0 0 44 36" fill="none"><path d="M4 13 H40 V16.5 H4 Z" fill="#ffffff"/><path d="M5 11.2 H39" stroke="#bae6fd" stroke-width="1.6" stroke-linecap="round"/><path d="M6 16.5 H38 V25 H33.5 V21.5 C33.5 18.8 29.5 18.8 29.5 21.5 V25 H24 V21.2 C24 18.2 20 18.2 20 21.2 V25 H14.5 V21.5 C14.5 18.8 10.5 18.8 10.5 21.5 V25 H6 Z" fill="#ffffff"/><polygon points="14.5,17 16.2,25 12.8,25" fill="#bae6fd"/><polygon points="29.5,17 31.2,25 27.8,25" fill="#bae6fd"/><path d="M4 28.2 Q10 26.4 16 28.2 T28 28.2 T40 28.2" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round"/><path d="M8 32.2 Q13.5 30.8 19 32.2 T30 32.2 T38 32.2" stroke="#bae6fd" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+          <span class="logo" onclick="toquePuenteAdmin()" style="display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;cursor:pointer;" aria-hidden="true"><svg width="38" height="32" viewBox="0 0 44 36" fill="none"><path d="M4 13 H40 V16.5 H4 Z" fill="#ffffff"/><path d="M5 11.2 H39" stroke="#bae6fd" stroke-width="1.6" stroke-linecap="round"/><path d="M6 16.5 H38 V25 H33.5 V21.5 C33.5 18.8 29.5 18.8 29.5 21.5 V25 H24 V21.2 C24 18.2 20 18.2 20 21.2 V25 H14.5 V21.5 C14.5 18.8 10.5 18.8 10.5 21.5 V25 H6 Z" fill="#ffffff"/><polygon points="14.5,17 16.2,25 12.8,25" fill="#bae6fd"/><polygon points="29.5,17 31.2,25 27.8,25" fill="#bae6fd"/><path d="M4 28.2 Q10 26.4 16 28.2 T28 28.2 T40 28.2" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round"/><path d="M8 32.2 Q13.5 30.8 19 32.2 T30 32.2 T38 32.2" stroke="#bae6fd" stroke-width="1.8" stroke-linecap="round"/></svg></span>
           <h1>Miranda al Día</h1>
         </div>
               </div>
@@ -1308,5 +1308,97 @@
     init();
   </script>
 <script>if('serviceWorker' in navigator){navigator.serviceWorker.register('./sw.js').then(r=>{r.update();});}</script>
+
+<div id="modal-admin" style="display:none;position:fixed;inset:0;background:rgba(15,23,42,0.55);z-index:9999;align-items:center;justify-content:center;padding:16px;">
+  <div style="background:#ffffff;border-left:5px solid #2563eb;border-radius:14px;max-width:440px;width:100%;padding:18px;box-shadow:0 12px 30px rgba(0,0,0,0.25);max-height:88vh;overflow-y:auto;">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+      <span style="background:#eff6ff;color:#1d4ed8;font-weight:800;font-size:0.85rem;padding:4px 10px;border-radius:999px;">🛡️ Panel Privado · Miranda al Día</span>
+      <button type="button" onclick="cerrarAdmin()" style="background:#2563eb;color:#ffffff;border:none;border-radius:8px;padding:6px 12px;font-weight:700;cursor:pointer;">Cerrar ventana</button>
+    </div>
+    <div id="admin-cuerpo"></div>
+  </div>
+</div>
+<script>
+let _tPuente = 0, _tTimer = null, _adminOk = false;
+function toquePuenteAdmin() {
+  _tPuente++; clearTimeout(_tTimer);
+  _tTimer = setTimeout(() => { _tPuente = 0; }, 3000);
+  if (_tPuente >= 5) { _tPuente = 0; abrirAdmin(); }
+}
+async function _sha256(t) {
+  const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t));
+  return Array.from(new Uint8Array(b)).map(x => x.toString(16).padStart(2, '0')).join('');
+}
+function cerrarAdmin() { document.getElementById('modal-admin').style.display = 'none'; }
+async function abrirAdmin() {
+  const m = document.getElementById('modal-admin'), c = document.getElementById('admin-cuerpo');
+  m.style.display = 'flex';
+  const hashGuardado = localStorage.getItem('mad_admin_hash');
+  if (!_adminOk) {
+    c.innerHTML = hashGuardado ? `
+      <p style="font-size:0.9rem;color:#334155;">Introduce tu contraseña privada de administración:</p>
+      <input id="adm-pass" type="password" placeholder="Contraseña" style="width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;margin-bottom:10px;">
+      <button type="button" onclick="validarPassAdmin()" style="width:100%;background:#2563eb;color:#fff;border:none;padding:10px;border-radius:8px;font-weight:700;cursor:pointer;">Entrar</button>
+      <button type="button" onclick="if(confirm('¿Restablecer contraseña en este móvil?')){localStorage.removeItem('mad_admin_hash');abrirAdmin();}" style="margin-top:8px;background:transparent;border:none;color:#64748b;font-size:0.78rem;text-decoration:underline;cursor:pointer;">He olvidado mi contraseña en este móvil</button>
+    ` : `
+      <p style="font-size:0.9rem;color:#334155;"><b>Primera vez en este móvil:</b> crea tu contraseña privada (se guarda cifrada solo en tu teléfono):</p>
+      <input id="adm-new1" type="password" placeholder="Nueva contraseña (mín. 4 caracteres)" style="width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;margin-bottom:8px;">
+      <input id="adm-new2" type="password" placeholder="Repite la contraseña" style="width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;margin-bottom:10px;">
+      <button type="button" onclick="crearPassAdmin()" style="width:100%;background:#2563eb;color:#fff;border:none;padding:10px;border-radius:8px;font-weight:700;cursor:pointer;">Guardar contraseña y entrar</button>
+    `;
+    return;
+  }
+  c.innerHTML = '<p style="color:#475569;">Cargando salud del robot...</p>';
+  let st = {}, inf = '';
+  try { st = await (await fetch('./estado_robot.json?t=' + Date.now())).json(); } catch(e) {}
+  try { inf = await (await fetch('./INFORME_FALLO_IA.txt?t=' + Date.now())).text(); } catch(e) {}
+  window._ultimoInformeIA = inf || JSON.stringify(st);
+  const tok = localStorage.getItem('mad_gh_token') || '';
+  c.innerHTML = `
+    <div style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:10px;padding:10px;font-size:0.85rem;margin-bottom:10px;">
+      <div><b>Última revisión:</b> ${escHtml(st.ultima_revision || 'Desconocida')}</div>
+      <div><b>Tarjetas activas:</b> ${st.total_items || 0} · <b>Enlaces caídos:</b> ${st.fuentes?.Enlaces_Web?.caidos ?? 0}</div>
+    </div>
+    <button type="button" onclick="navigator.clipboard.writeText(window._ultimoInformeIA).then(()=>alert('✅ Informe copiado. Pégalo directo en el chat con tu IA.'))" style="width:100%;background:#1d4ed8;color:#fff;border:none;padding:10px;border-radius:8px;font-weight:700;margin-bottom:10px;cursor:pointer;">📋 Copiar informe completo para la IA</button>
+    <details style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:10px;padding:10px;font-size:0.84rem;">
+      <summary style="font-weight:700;color:#1d4ed8;cursor:pointer;">⚙️ Control remoto GitHub (Aviso urgente / Forzar robot)</summary>
+      <input id="adm-tok" type="password" value="${escHtml(tok)}" placeholder="Clave personal GitHub (solo en tu móvil)" style="width:100%;padding:8px;border:1px solid #cbd5e1;border-radius:8px;margin:8px 0;">
+      <button type="button" onclick="localStorage.setItem('mad_gh_token',document.getElementById('adm-tok').value.trim());alert('✅ Clave guardada solo en este móvil.');" style="background:#2563eb;color:#fff;border:none;padding:7px 10px;border-radius:8px;font-weight:700;margin-bottom:8px;cursor:pointer;">Guardar clave en móvil</button>
+      <button type="button" onclick="forzarRobotRemoto()" style="width:100%;background:#0f766e;color:#fff;border:none;padding:9px;border-radius:8px;font-weight:700;margin-bottom:8px;cursor:pointer;">🔄 Forzar ejecución del robot ahora</button>
+      <input id="adm-av-tit" type="text" placeholder="Título aviso urgente en Miranda" style="width:100%;padding:8px;border:1px solid #cbd5e1;border-radius:8px;margin-bottom:6px;">
+      <textarea id="adm-av-des" rows="2" placeholder="Detalle breve del aviso" style="width:100%;padding:8px;border:1px solid #cbd5e1;border-radius:8px;margin-bottom:6px;"></textarea>
+      <button type="button" onclick="publicarAvisoUrgente()" style="width:100%;background:#dc2626;color:#fff;border:none;padding:9px;border-radius:8px;font-weight:700;cursor:pointer;">🚨 Publicar aviso urgente en Miranda</button>
+    </details>
+  `;
+}
+async function crearPassAdmin() {
+  const p1 = document.getElementById('adm-new1').value, p2 = document.getElementById('adm-new2').value;
+  if (p1.length < 4 || p1 !== p2) { alert('⚠️ Mínimo 4 caracteres y deben coincidir.'); return; }
+  localStorage.setItem('mad_admin_hash', await _sha256(p1)); _adminOk = true; abrirAdmin();
+}
+async function validarPassAdmin() {
+  const h = await _sha256(document.getElementById('adm-pass').value);
+  if (h === localStorage.getItem('mad_admin_hash')) { _adminOk = true; abrirAdmin(); } else { alert('❌ Contraseña incorrecta.'); }
+}
+async function forzarRobotRemoto() {
+  const t = localStorage.getItem('mad_gh_token'); if (!t) return alert('⚠️ Guarda primero tu clave de GitHub.');
+  const u = 'https://api.' + 'https://github.com';
+  const r = await fetch(u, { method: 'POST', headers: { 'Authorization': 'Bearer ' + t, 'Accept': 'application/vnd.github+json' }, body: JSON.stringify({ ref: 'main' }) });
+  alert(r.ok ? '✅ Robot lanzado. En ~40s tendrás los datos frescos.' : '❌ Error (' + r.status + '). Revisa tu clave.');
+}
+async function publicarAvisoUrgente() {
+  const t = localStorage.getItem('mad_gh_token'), tit = document.getElementById('adm-av-tit').value.trim(), des = document.getElementById('adm-av-des').value.trim();
+  if (!t || !tit || !des) return alert('⚠️ Rellena clave, título y detalle.');
+  const u = 'https://api.' + 'https://github.com';
+  const g = await (await fetch(u, { headers: { 'Authorization': 'Bearer ' + t } })).json();
+  const raw = JSON.parse(decodeURIComponent(escape(atob(g.content.replace(/\n/g, '')))));
+  raw.contenido.unshift({ tipo: 'alerta', categoria: 'Alertas', titulo: '🚨 AVISO MIRANDA: ' + tit, descripcion: des, fecha: new Date().toISOString().slice(0,10), accion: 'Aviso oficial local', enlace: 'https://mirandadeebro.es', ambito: 'Miranda de Ebro', urgente: true });
+  const b64 = btoa(unescape(encodeURIComponent(JSON.stringify(raw, null, 2))));
+  const p = await fetch(u, { method: 'PUT', headers: { 'Authorization': 'Bearer ' + t, 'Content-Type': 'application/json' }, body: JSON.stringify({ message: 'Aviso urgente Miranda', content: b64, sha: g.sha }) });
+  alert(p.ok ? '✅ Aviso urgente publicado en Miranda.' : '❌ Error al publicar (' + p.status + ').');
+}
+if (location.search.includes('admin=1')) setTimeout(abrirAdmin, 400);
+</script>
+
 </body>
 </html>
