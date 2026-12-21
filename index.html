@@ -556,7 +556,7 @@
     html[data-vista="media"] { font-size: 18.5px; }
     html[data-vista="grande"] { font-size: 21px; }
     html[data-vista="media"] h1, html[data-vista="grande"] h1 { font-size: clamp(16px, 4.5vw, 19px); }
-    html[data-vista="media"] .btn-perfil, html[data-vista="grande"] .btn-perfil { font-size: clamp(12px, 3.4vw, 14px) !important; padding: 6px 9px !important; white-space: nowrap; }
+    html[data-vista="media"] .btn-perfil, html[data-vista="grande"] .btn-perfil, html[data-vista="media"] .rapidos-btn, html[data-vista="grande"] .rapidos-btn { font-size: clamp(12px, 3.4vw, 14px) !important; padding: 5px 10px !important; white-space: nowrap; }
     html[data-vista="media"] nav button, html[data-vista="grande"] nav button { font-size: clamp(11.5px, 3.5vw, 13.5px) !important; }
     #panel-perfil { max-height: 88vh; overflow-y: auto; }
     .vista-pills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
@@ -581,7 +581,7 @@
       <button class="btn-perfil" onclick="togglePerfil()" aria-label="Mi Perfil">⚙️ Mi Perfil</button>
     </div>
     <div class="ubicacion-franja" id="ubicacion-franja" style="justify-content:space-between; padding:6px 8px 6px 10px; gap:8px;">
-      <span id="ubicacion-texto" style="overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">Miranda de Ebro · Burgos</span>
+      <span id="ubicacion-texto" style="overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">Miranda de Ebro</span>
       <button type="button" class="rapidos-btn" onclick="toggleRapidos()"><span>Ayuda rápida</span><span id="flecha-rapidos">▾</span></button>
     </div>
   </header>
@@ -620,6 +620,14 @@
     <button class="btn-guardar-perfil" onclick="guardarPerfil()">✅ Guardar y cerrar</button>
   </div>
 
+  <section class="rapidos-wrap"><div class="rapidos-grid" id="grid-rapidos" style="margin-top:8px;">
+      <button type="button" class="btn-r" onclick="abrirRapido('urgencias')"><span>🚨</span><span>112 / 061</span></button>
+      <button type="button" class="btn-r" onclick="abrirRapido('policia')"><span>🛡️</span><span>Seguridad</span></button>
+      <button type="button" class="btn-r" onclick="abrirRapido('violencia')"><span>💜</span><span>V. de Género</span></button>
+      <button type="button" class="btn-r" onclick="abrirRapido('farmacias')"><span>💊</span><span>Farmacias</span></button>
+      <button type="button" class="btn-r" onclick="abrirRapido('transporte')"><span>🚆</span><span>Tren / Bus</span></button>
+      <button type="button" class="btn-r" onclick="abrirRapido('paro')"><span>💼</span><span>Paro SEPE</span></button>
+    </div></section>
   <!-- ===== BUSCADOR GLOBAL ===== -->
   <div class="buscador-wrapper">
     <input 
@@ -635,16 +643,6 @@
   </div>
 
   <!-- ===== CONTENIDO PRINCIPAL ===== -->
-  <section class="rapidos-wrap">
-    <div class="rapidos-grid" id="grid-rapidos">
-      <button type="button" class="btn-r" onclick="abrirRapido('urgencias')"><span>🚨</span><span>112 / 061</span></button>
-      <button type="button" class="btn-r" onclick="abrirRapido('policia')"><span>🛡️</span><span>Seguridad</span></button>
-      <button type="button" class="btn-r" onclick="abrirRapido('violencia')"><span>💜</span><span>V. de Género</span></button>
-      <button type="button" class="btn-r" onclick="abrirRapido('farmacias')"><span>💊</span><span>Farmacias</span></button>
-      <button type="button" class="btn-r" onclick="abrirRapido('transporte')"><span>🚆</span><span>Tren / Bus</span></button>
-      <button type="button" class="btn-r" onclick="abrirRapido('paro')"><span>💼</span><span>Paro SEPE</span></button>
-    </div>
-  </section>
   <div class="modal-r-bg" id="modal-rapido" onclick="if(event.target===this) cerrarRapido()">
     <div class="modal-r-box" style="padding-top:44px;"><button type="button" class="modal-r-x" onclick="cerrarRapido()" aria-label="Cerrar">✕</button><div id="modal-rapido-body"></div><button type="button" onclick="cerrarRapido()" style="width:100%; margin-top:10px; padding:11px; background:#2563eb; color:#ffffff; border:none; border-radius:10px; font-weight:700; font-size:0.9rem; cursor:pointer;">Cerrar ventana</button></div>
   </div>
@@ -687,7 +685,7 @@
     
     // Mapeo localidad -> datos ubicación + provincia farmacias
     const LOCALIDADES = {
-      miranda: { texto: 'Miranda de Ebro · Burgos', provincia: 'Burgos', codProv: '09' },
+      miranda: { texto: 'Miranda de Ebro', provincia: 'Burgos', codProv: '09' },
       avila: { texto: 'Ávila', provincia: 'Ávila', codProv: '05' },
       burgos: { texto: 'Burgos', provincia: 'Burgos', codProv: '09' },
       leon: { texto: 'León', provincia: 'León', codProv: '24' },
