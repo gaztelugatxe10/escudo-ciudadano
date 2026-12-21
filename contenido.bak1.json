@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "21-12-26 15:19",
+  "ultima_actualizacion": "21-12-26 20:35",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -27,7 +27,7 @@
       "accion": "Ver mapa AEMET (Lluvias) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=mna&p=6709",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 15:17",
+      "fecha": "2026-12-21 20:34",
       "tiempo_real": true
     },
     {
@@ -38,7 +38,18 @@
       "accion": "Ver mapa AEMET (Nevadas) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=mna&p=6709",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 15:17",
+      "fecha": "2026-12-21 20:34",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT AP-1: 3 tramos afectados",
+      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0 · Vehículo detenido / averiado en Santa Gadea del Cid, Burgos km 68.1.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-21 20:34",
       "tiempo_real": true
     },
     {
@@ -49,40 +60,62 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=43.033558,-3.1903322&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 15:17",
+      "fecha": "2026-12-21 20:34",
       "tiempo_real": true
     },
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT N-627: 2 tramos afectados",
-      "descripcion": "Incidencias activas en N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2 · Obras / Mantenimiento en Basconcillos del Tozo, Burgos km 44.0.",
+      "titulo": "🚨 DGT N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2",
+      "descripcion": "Incidencia activa en N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=13",
+      "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 15:17",
+      "fecha": "2026-12-21 20:34",
       "tiempo_real": true
     },
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-555: Vehículo detenido / averiado en Jurisdicción de San Zadornil, Burgos km 2.727",
-      "descripcion": "Incidencia activa en BU-555: Vehículo detenido / averiado en Jurisdicción de San Zadornil, Burgos km 2.727.",
+      "titulo": "🚨 DGT BU-601: Vehículo detenido / averiado en Villadiego, Burgos km 23.456",
+      "descripcion": "Incidencia activa en BU-601: Vehículo detenido / averiado en Villadiego, Burgos km 23.456.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.85512,-3.152802&z=15",
+      "enlace": "https://www.google.com/maps?q=42.517933,-4.0056386&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 15:17",
+      "fecha": "2026-12-21 20:34",
       "tiempo_real": true
     },
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚧 DGT AP-1: 2 tramos afectados",
-      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0.",
+      "titulo": "🚨 DGT N-1a: Vehículo detenido / averiado en Aranda de Duero, Burgos km 159.861",
+      "descripcion": "Incidencia activa en N-1a: Vehículo detenido / averiado en Aranda de Duero, Burgos km 159.861.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
+      "enlace": "https://www.google.com/maps?q=41.68601,-3.68516&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 15:17",
+      "fecha": "2026-12-21 20:34",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT N-1: Vehículo detenido / averiado en Pancorbo, Burgos km 302.401",
+      "descripcion": "Incidencia activa en N-1: Vehículo detenido / averiado en Pancorbo, Burgos km 302.401.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.62923,-3.1108842&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-21 20:34",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT A-1: Vehículo detenido / averiado en Burgos, Burgos km 237.516",
+      "descripcion": "Incidencia activa en A-1: Vehículo detenido / averiado en Burgos, Burgos km 237.516.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.325546,-3.683341&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-21 20:34",
       "tiempo_real": true
     },
     {
@@ -93,40 +126,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 15:17",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT A-1: 4 tramos afectados",
-      "descripcion": "Incidencias activas en A-1: Obras / Mantenimiento en Lerma, Burgos km 203.3 · Obras / Mantenimiento en Gumiel de Izán, Burgos km 171.8 · Obras / Mantenimiento en Bahabón de Esgueva, Burgos km 179.0 · Obras / Mantenimiento en Burgos, Burgos km 235.3.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.03924,-3.7537498&z=13",
-      "ambito": "Burgos",
-      "fecha": "2026-12-21 15:17",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT N-629: Obras / Mantenimiento en Medina de Pomar, Burgos km 25.3",
-      "descripcion": "Incidencia activa en N-629: Obras / Mantenimiento en Medina de Pomar, Burgos km 25.3.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.946377,-3.483201&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-21 15:17",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT N-122: Obras / Mantenimiento en Fuentecén, Burgos km 283.2",
-      "descripcion": "Incidencia activa en N-122: Obras / Mantenimiento en Fuentecén, Burgos km 283.2.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.632336,-3.8399887&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-21 15:17",
+      "fecha": "2026-12-21 20:34",
       "tiempo_real": true
     },
     {
