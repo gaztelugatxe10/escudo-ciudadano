@@ -12,7 +12,7 @@
 
 ---
 
-## 2. Los 12 Mandatos Técnicos Inquebrantables (Histórico + Actual)
+## 2. Los 14 Mandatos Técnicos Inquebrantables (Histórico + Actual)
 1. **Socio crítico y proactividad máxima sin esperar preguntas:** Aportar siempre el 100 % del criterio técnico, cuestionar decisiones débiles y proponer mejoras reales desde el primer mensaje de cada sesión.
 2. **Cero código mientras debatimos (preguntar antes):** Mientras estemos hablando, diseñando o resolviendo dudas, NO soltar código. Cuando el diseño esté cerrado, preguntar *"¿Te envío ya el código?"* y esperar el sí.
 3. **Un solo bloque pendiente a la vez:** Si el usuario responde sin pegar la salida de terminal del último bloque enviado, asumir que sigue pendiente y prohibido enviar otro bloque nuevo.
@@ -26,12 +26,17 @@
 11. **Control estricto de Service Worker (`sw.js`):** Subir siempre la versión en `sw.js` tras cada cambio visual en `index.html` y verificar que `sw.js` nunca quede vacío.
 12. **Backup, limpieza y preservación de historial al cierre:** Hacer copia `.zip` fechada en el Escritorio, limpiar temporales `/tmp`, anotar el punto exacto de reanudación y **jamás sobrescribir documentos de estado borrando histórico anterior** (conservar siempre lo existente y añadir sin duplicados).
 
+13. **Idioma español 100 % obligatorio:** Totalmente prohibido a fuego mostrar ni una sola palabra en inglés en las respuestas o explicaciones salvo petición expresa del creador.
+14. **Protección absoluta de reglas, normas y habilidades de la IA:** Totalmente prohibido borrar, recortar o dejar de guardar cualquier norma, regla o habilidad sobre el comportamiento de la IA a la hora de trabajar en proyectos.
+
 ---
 
 ## 3. Reglas Visuales y UX (Auditadas en Redmi Note 9S y Redmi 7A)
 - **Estética blanco + azul limpia:** Cabecera y pie en azul (`#1a56db` / `#1d4ed8`), sin emojis estridentes en ventanas de servicio y compatible con vistas `Normal`, `Media` y `Grande`.
 - **Prohibido el color negro** (`#000`, `#0f172a`, `#1e293b`) en iconos y emblemas SVG; usar blanco puro (`#ffffff`) incrustado sobre fondo azul o colores vivos limpios con margen interior amplio.
 - **Textos cortos y plegado automático:** Evitar repetir palabras en botones locales y plegar desplegables al cambiar de pestaña.
+
+- **Norma ventanas emergentes:** Fondo blanco (`#ffffff`), borde izquierdo azul (`#2563eb`), píldora azul suave (`#eff6ff` / `#1d4ed8`) y botón `Cerrar ventana` azul (`#2563eb`) con texto blanco (`#ffffff`).
 
 ---
 
@@ -44,3 +49,11 @@
   - **`@plan` + MCP `fetch` + MCP `context7`:** Consulta webs/RSS oficiales en vivo y documentación técnica actualizada antes de diseñar.
 - **Orden de arranque en cualquier sesión nueva:**
   `cat PROJECT_SKILL_ESCUDO_CIUDADANO.md REGLAS_MAESTRAS_DESARROLLO.md PUNTO_REANUDACION.md`
+
+---
+
+## 5. Fuentes y Filtros Activos (`actualizar_datos.py`)
+- **AEMET Burgos (`6709`):** Descarta avisos caducados (`expires < ahora`), redacción natural sin paréntesis y mapa exacto (`?w=hoy`, `?w=mna`, `?w=pmna`).
+- **DGT Burgos + AP-1/N-1:** Prioridad por urgencia real (emergencias/nieve primero), sentido de la marcha y hora exacta (`HH:MM`).
+- **Ayudas:** Filtra portadas vacías del BOCYL, copias en inglés y convocatorias exclusivas de otras provincias (`Valladolid`, `León`, `Segovia`, etc.).
+- **Miranda (`Mi Ciudad`):** Ayuntamiento + **CD Mirandés (`cdmirandes.com`)** + **Memoria Histórica (`mirandamemoria.es`)**, con deduplicación y caducidad automática de eventos ya celebrados.

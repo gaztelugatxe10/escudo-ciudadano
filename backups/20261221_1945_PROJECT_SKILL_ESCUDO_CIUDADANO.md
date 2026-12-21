@@ -1,0 +1,46 @@
+---
+name: miranda-al-dia
+description: Habilidad oficial, reglas de datos y mandatos de Miranda al Día (SW v67).
+---
+
+# 🛡️ SKILL OFICIAL: ESCUDO CIUDADANO (Miranda de Ebro / Burgos / CyL)
+
+## 1. Filosofía y Principios Innegociables
+* **Cero mantenimiento manual:** Automatización 100 % mediante `actualizar_datos.py` y GitHub Actions cada 30 minutos.
+* **Cero coste y sin dependencias externas:** Python estándar (`urllib`, `xml.etree`, `json`, `re`) + HTML/CSS/JS puro.
+* **Sin muros ni registro:** Uso inmediato para cualquier vecino, optimizado para móviles antiguos y pantallas pequeñas.
+* **Nunca ocultar información útil:** Si una web oficial cae temporalmente (`link_caido: true`), la noticia sigue visible con aviso amable y se auto-repara sola cuando vuelve la web.
+
+## 2. Arquitectura y Categorías
+* **Pestañas inferiores:** `🚨 Alertas` | `💰 Ayudas` | `🏛️ Miranda` (internamente `categoria: "Mi Ciudad"`) | `📖 Guías`.
+* **Botones de Emergencia y Acceso Rápido:** `112`, `061`, `091`, `062`, `016`, `017`, `Farmacias` y `Robo Tarjeta` en modal rápido.
+* **Subfiltros táctiles en `Ayudas`:** Rejilla de 6 botones grandes (`min-height: 42px`, 2 filas de 3): `🆕 Recientes`, `🏠 Vivienda`, `👨‍👩‍👧 Familia`, `👵 Mayores`, `💼 Empleo`, `⚡ Energía`.
+
+## 3. Reglas de Datos y Calidad
+* **AEMET:** Agrupado por fenómeno (`Vientos`, `Nevadas`, `Lluvias`, etc.), extrayendo dato exacto (`km/h`, `cm`) del XML CAP y enlace filtrado por comarca y fenómeno.
+* **DGT:** Agrupado por carretera (`AP-1`, `N-1`, etc.) con coordenadas GPS exactas (`maps?q=...`) y sin duplicar tramos.
+* **Ayudas:** Ámbito Castilla y León + Estatal (sin filtrar por palabra "Burgos"), deduplicadas por título normalizado y limitadas a 40 dinámicas + 4 fijas.
+* **Auditoría de enlaces y salud (`estado_robot.json`):** Comprobación automática sin falsos positivos (`400/401/403/406/429` institucionales aceptados).
+
+## 4. Diseño Visual y UX Móvil
+* **Emblemas de alto contraste (`48x48px`)** en la esquina inferior derecha de cada tarjeta con semáforo oficial AEMET (amarillo `#fef08a`, naranja `#ffedd5`, rojo `#fee2e2`), iconos viales específicos DGT (`🚑`, barrera con conductor SVG, `🚙🚗`, coche rojo de perfil con llave inglesa, `🚧`, `❄️`) y moneda `€` verde sobre fondo crema en `Ayudas`.
+* **Scroll automático arriba (`window.scrollTo({ top: 0, behavior: 'smooth' })`)** al cambiar de pestaña.
+* **Service Worker (`sw.js`):** Subir siempre versión de caché (`v9`, `v10`...) tras tocar `index.html`.
+
+## 5. Reglas de Equipo, Ritmo y Seguridad Técnica (Mandato del Creador)
+1. **Socio crítico y proactividad máxima:** Cuestionar ideas, detectar fallos ocultos y proponer la mejor solución desde el primer mensaje sin esperar preguntas.
+2. **Cero código durante el debate:** Mientras se habla o diseña, NO enviar código. Preguntar primero *"¿Te envío ya el código?"* y esperar confirmación.
+3. **Un solo bloque pendiente a la vez:** Si el usuario responde sin pegar la salida de terminal del último código enviado, asumir que sigue pendiente y no enviar otro paralelo.
+4. **Regla de Fuego — Inspección exacta antes de parchear:** Leer siempre antes las líneas exactas (`sed`/`grep`) del archivo a modificar para que el código encaje a la primera sin tiros a ciegas.
+5. **Regla de Oro — Auditoría obligatoria antes de cerrar:** Revisar siempre fallos ocultos o datos viejos arrastrados después de cada cambio antes de pasar al siguiente punto.
+6. **Líneas cortas (<110 caracteres) al pegar en terminal:** Usar scripts temporales `/tmp/*.py` con cadenas partidas para evitar bloqueos del buffer de terminal.
+7. **Sincronización con GitHub Actions:** Ejecutar siempre `git pull --no-rebase -X ours origin main` antes de `git push` para evitar rechazos `fetch first` por el robot automático cada 30 minutos.
+8. **Regla de Bloques Cortos (máximo ~45 líneas):** Nunca enviar scripts gigantes de golpe; dividir cambios grandes en micro-pasos cortos y atómicos.
+9. **Estilo de Trabajo por Defecto — Arquitectura Crítica e Infranqueable:** Proponer siempre soluciones con redundancia, auto-sanación, escritura atómica y resistencia a fallos externos (nunca parches mínimos), pensando 3 pasos por delante sin esperar a que el creador lo pida.
+
+## 6. Actualizaciones Incorporadas (`SW v67` y Mandatos Activos)
+* **Cabecera y Pie (`Miranda al Día`):** Puente de Carlos III blanco incrustado sobre fondo azul, desplegable `📞 Ayuda rápida ▾` y barra inferior azul con 4 iconos SVG blancos (`Alertas`, `Ayudas`, `Miranda`, `Buzón`).
+* **Farmacia de Guardia Nativa (`obtener_farmacia_miranda()`):** Extracción diaria automática de Miranda de Ebro mostrada en letra legible sin salir de la aplicación.
+* **Fechas Reales y Subfiltros:** `extraer_fecha_web()` en Ayuntamiento de Miranda y CD Mirandés + botón `Nuevos` adaptativo.
+* **Mandato #13 (Español 100 % obligatorio):** Totalmente prohibido mostrar ni una sola palabra en inglés salvo petición expresa del creador.
+* **Mandato #14 (Protección absoluta de reglas y habilidades):** Prohibido borrar, recortar o dejar de guardar cualquier norma, regla o habilidad de la IA.

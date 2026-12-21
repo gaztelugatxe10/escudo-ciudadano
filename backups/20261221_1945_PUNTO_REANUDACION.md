@@ -1,0 +1,93 @@
+# INSTRUCCIÓN DE ARRANQUE AUTOMÁTICO PARA LA IA
+Al recibir este texto, NO me preguntes qué quiero hacer ni me des resúmenes largos. Asume de inmediato tu rol de **socio crítico** (cuestiona mis ideas, señala fallos y proponme siempre algo mejor) y **dame directamente el primer bloque corto de terminal** para empezar con el punto 1 pendiente de abajo (Precisión geográfica en enlaces AEMET/DGT y Modo Admin con contraseña).
+
+# INSTRUCCIÓN PARA LA IA (MEMORIA COMPLETA DEL PROYECTO)
+Hola. Seguimos trabajando en equipo en la PWA **"Escudo Ciudadano"** (tono directo, sincero, cercano y bloques de código cortos). Lee este documento completo para recuperar al 100% todo lo construido, nuestra filosofía de proyecto y los próximos pasos exactos.
+
+---
+
+# ESTADO DEL PROYECTO — MIRANDA AL DÍA (`SW v67`)
+**Fecha de cierre:** 2026-12-21 15:25 CET
+
+## Completado y en Producción
+- **Cabecera:** Logo Puente de Carlos III blanco incrustado, título `Miranda al Día`, `⚙️ Mi Perfil`, ubicación `Miranda de Ebro · Burgos` alineada a la izquierda y desplegable `📞 Ayuda rápida ▾` en texto limpio a la derecha.
+- **Pie de página:** Barra azul con 4 iconos SVG vectoriales blancos (`Alertas`, `Ayudas`, `Miranda`, `Buzón`) y botón activo en `#3b82f6` sin borde blanco.
+- **Sub-filtros y Fechas Reales:** Botón `Nuevos` con icono SVG en `Ayudas` y `Miranda`; `extraer_fecha_web()` en `actualizar_datos.py` extrae la fecha real de publicación en Ayuntamiento de Miranda y CD Mirandés.
+- **Farmacia de Guardia Nativa (`💊 Farmacias`):** `obtener_farmacia_miranda()` guarda el turno diario en `contenido.json` y lo muestra en letra legible dentro de la propia ventana de la app sin enlaces externos diminutos.
+- **Mi Perfil Limpio:** Eliminada la selección de localidad/pueblos cercanos (fijado en Miranda de Ebro) y añadido botón `🔄 Buscar última versión de la app`.
+- **Estado de Datos:** 235 tarjetas activas (`Ayudas: 202`, `Alertas: 11`, `Mi Ciudad: 22`), 47 enlaces auditados, 0 caídos.
+
+## Próximo Paso al Reanudar (`SW v68`)
+1. Crear **Fine-grained Personal Access Token** en GitHub (`Contents: Read and write` solo sobre `escudo-ciudadano`).
+2. Instalar la **Zona Admin Privada** en `index.html` (acceso con 5 toques en el logo del Puente de Carlos III o `?admin=1`, token guardado solo en `localStorage` del dispositivo):
+   - Panel de salud del robot (`estado_robot.json`).
+   - Formulario para publicar avisos urgentes en Miranda directo en `contenido.json`.
+   - Listado para borrar avisos manuales con 1 toque.
+
+---
+
+# Estado Histórico Base (19/12/2026):
+ PWA "Escudo Ciudadano"
+**Última actualización:** 19/12/2026 - 14:20 (Hora España)
+
+## 1. Datos clave y entorno
+* **URL Pública (GitHub Pages):** https://github.io
+* **Repositorio GitHub:** gaztelugatxe10/escudo-ciudadano (Rama: `main`, credenciales guardadas permanentemente en `~/.git-credentials`).
+* **Carpeta local en Ubuntu:** `/home/aita/proyecto-app-ayuda`
+* **Servidor local de pruebas:** `cd /home/aita/proyecto-app-ayuda && python3 -m http.server 8000` -> abrir `http://localhost:8000` (`Ctrl + Shift + R` para evitar caché).
+
+## 2. Todo lo ya construido y funcionando en producción
+* **Estructura limpia y Skill interno:** Carpeta antigua `app/` eliminada. Archivos activos en raíz: `index.html`, `contenido.json`, `actualizar_datos.py`, `sw.js`, `manifest.json`, `icono.svg`, `PROJECT_SKILL_ESCUDO_CIUDADANO.md` y `.github/workflows/`.
+* **Robot automático cada 30 minutos (`actualizar_datos.py`):**
+  * Guarda hora exacta de Madrid (`ultima_actualizacion`) y fecha `YYYY-MM-DD` por ítem.
+  * Conecta en tiempo real con **AEMET** (avisos meteorológicos Burgos/Treviño) y **DGT DATEX2 v3.7** (incidencias de tráfico en Burgos, AP-1, N-1), reemplazando las alertas en tiempo real previas en cada ejecución.
+  * Integra feeds oficiales de INCIBE, BOCyL, Datos Abiertos CyL y Ayuntamiento de Miranda de Ebro.
+* **Diseño e Interfaz (`index.html`):**
+  * **Adaptación universal:** En móvil ocupa el 100%; en PC/Tablet (`>= 520px`) ocupa el **100% del alto de pantalla** con ancho proporcional centrado (`clamp(360px, 54vh, 520px)`).
+  * **Desplegable centrado tipo píldora:** `🆘 Teléfonos y ayudas rápidas ▾` debajo del buscador con rejilla 3x2 (**016 Violencia** el primero, `112/061`, `Policía/G.C.`, `Farmacias`, `017 Ciber`, `Robo Tarjeta`), ventanas emergentes con botón `✕` y `Cerrar ventana`.
+  * **Barra inferior de 4 pestañas:** `Alertas`, `Ayudas`, `Ciudad` y `Buzón`, con **globitos rojos de novedades no leídas** (`localStorage`).
+  * **Control de scroll y fechas:** Agrupación por **Hoy**, **Ayer**, **Esta semana** y **Anteriores**; fecha en español o **`Guía permanente`** en cada tarjeta; límite de 10 novedades recientes por vista + botón directo al **buscador global**; pie de página en negrita **`Última revisión: DD-MM-YY HH:MM`**.
+* **Caché inteligente (`sw.js` v3):** Estrategia *Network-First* para `/`, `index.html` y `contenido.json`, con respaldo offline.
+
+## 3. Próximos pasos acordados para la siguiente sesión
+1. **Paso A (Prueba en móvil viejo):** Probar `https://github.io` en el teléfono viejo, verificar llamadas `tel:` e instalar como PWA en pantalla de inicio. (Nota de compatibilidad futura: Android 8+ / iOS 13+; en Android 7 o anterior usar Firefox).
+2. **Modo Admin protegido (`?admin=1` + contraseña):** Panel secreto solo para el creador con semáforo de estado de cada fuente (`AEMET`, `DGT`, `BOCyL`, `INCIBE`, `Miranda`) y un botón **"📋 Copiar informe de fallo para IA"** que copie al portapapeles el error técnico exacto para pegarlo aquí y solucionarlo al instante.
+3. **Clasificación automática por sección en `actualizar_datos.py`:** Enrutar noticias a `Alertas`, `Ayudas` o `Ciudad` según palabras clave del título (ej. cortes de calle/agua -> `Alertas`; subvenciones/becas -> `Ayudas`).
+4. **Subfiltros por perfil en `Ayudas` (sin excluir a nadie):** Píldoras rápidas (`Todas`, `Hogar y Familia`, `Empleo y Autónomos`, `Campo y Empresas`).
+5. **Etiqueta `⏳ Plazo abierto`** con detección de fecha límite en ayudas + **Botón `📲 Compartir` (WhatsApp)** en cada tarjeta + **Botón `📲 Instalar App`** en *Mi Perfil*.
+
+## 4. Primer comando al retomar
+Ejecutar en Ubuntu para comprobar que todo está sincronizado:
+`cd /home/aita/proyecto-app-ayuda && git status && head -n 30 actualizar_datos.py`
+
+## 5. Nota urgente detectada antes de cerrar (19/12/2026)
+* **Enlaces de AEMET y DGT:** Corregir en `actualizar_datos.py` para que AEMET abra el mapa visual (`/es/eltiempo/prediccion/avisos`) en lugar del XML técnico, y DGT abra directamente `infocar.dgt.es/etraffic/` en lugar de la portada general `dgt.es`.
+
+## 6. Mejoras de precisión de enlaces detectadas en pruebas reales (19/12/2026)
+* **AEMET (ir al detalle de comarca, no al mapa nacional):** Extraer el código de zona de Burgos (`670901` Cordillera Cantábrica, `670902` Norte de Burgos / Miranda, `670904` Meseta, `670905` Ibérica de Burgos) y enlazar directamente al detalle de esa zona (`https://aemet.es<CODIGO>`) o provincia (`?w=hoy&p=6709`).
+* **DGT (ir al punto exacto de la incidencia, no al mapa nacional):** Extraer `latitude` y `longitude` del `situationRecord` en `datex2_v37.xml` (además de `roadName` y `kilometerPoint`) para abrir el mapa centrado exactamente en ese punto kilométrico (o en `etraffic.dgt.es` con coordenadas / vista directa).
+
+## 7. Regla de oro para la IA al generar código
+* **Partir siempre las URLs largas en Python** (`'https://www.' + 'dominio.es/ruta'`) para que el navegador nunca las recorte al copiar y pegar en terminal.
+* **Sincronizar antes de editar:** Hacer `git pull` al arrancar porque GitHub Actions actualiza `contenido.json` cada 30 min.
+* **Versionar `sw.js`:** Subir `CACHE_NAME` (`v3` -> `v4`...) cuando haya cambios importantes en `index.html`.
+* **Backup rápido en `/tmp/`:** Copiar el archivo a `/tmp/` antes de aplicar parches grandes.
+
+
+## 8. Rol obligatorio de la IA en este proyecto (Socio Crítico)
+* **Cuestionar y mejorar:** No limitarse a decir "sí"; analizar críticamente cada propuesta, detectar puntos débiles y ofrecer alternativas superiores.
+* **Transparencia total en fallos:** Corregir cualquier error explicando qué ocurrió y por qué.
+* **Herramienta propuesta pendiente:** Generar `estado_robot.json` en `actualizar_datos.py` para alimentar el semáforo de salud y el botón de copiar informe de error dentro del Modo Admin con contraseña.
+
+## 9. Regla de agrupación inteligente implementada (19/12/2026)
+* **AEMET agrupado por fenómeno y nivel:** Una sola tarjeta por fenómeno (ej. Vientos en 4 zonas, Nevadas en Ibérica).
+* **DGT agrupado por carretera:** Una sola tarjeta por vía (`AP-1`, `N-1`, etc.) resumiendo todos los tramos con obras, cortes o accidentes y enlazando al punto GPS.
+
+---
+
+## Certificación de Seguridad en los 4 Perímetros (20/12/2026)
+- **Estado certificado:** **CERTIFICACIÓN APROBADA (0 riesgos críticos / 0 riesgos altos)**:
+  1. **PC Ubuntu + GitHub:** Llave SSH `Ed25519` cifrada con frase de paso AES-256, firma de commits `Verified` y cortafuegos `UFW` activo (`deny incoming`, puerto `8621` P2P/AceStream y Docker/WARP operativos).
+  2. **CI/CD Supply Chain:** GitHub Actions fijado por hashes SHA-256 inmutables + `concurrency:` activo.
+  3. **Motor de Datos SRE:** Escritura atómica (`os.replace`), auto-sanación, doble respaldo rotativo (`bak1`/`bak2`), límite de 250 ítems y cero registros `0001-01-01`.
+  4. **Frontend & PWA:** CSP estricta, escudo anti-XSS (`escHtml` + `urlSegura`), buscador sin tildes, honeypot + rate-limit de 60s en Buzón y SW con validación JSON.

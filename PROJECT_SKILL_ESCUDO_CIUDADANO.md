@@ -1,51 +1,46 @@
 ---
 name: miranda-al-dia
-description: Reglas maestras, contrato 100000% y equipo OpenCode (SW v67).
+description: Habilidad oficial, reglas de datos y mandatos de Miranda al Día (SW v67).
 ---
 
-# 🧭 REGLAS MAESTRAS DE DESARROLLO Y EQUIPO (TODOS LOS PROYECTOS)
-**Última actualización:** 2026-12-21 19:03 CET
+# 🛡️ SKILL OFICIAL: ESCUDO CIUDADANO (Miranda de Ebro / Burgos / CyL)
 
----
+## 1. Filosofía y Principios Innegociables
+* **Cero mantenimiento manual:** Automatización 100 % mediante `actualizar_datos.py` y GitHub Actions cada 30 minutos.
+* **Cero coste y sin dependencias externas:** Python estándar (`urllib`, `xml.etree`, `json`, `re`) + HTML/CSS/JS puro.
+* **Sin muros ni registro:** Uso inmediato para cualquier vecino, optimizado para móviles antiguos y pantallas pequeñas.
+* **Nunca ocultar información útil:** Si una web oficial cae temporalmente (`link_caido: true`), la noticia sigue visible con aviso amable y se auto-repara sola cuando vuelve la web.
 
-## 1. Contrato de Trabajo: Cómo Sacar el 100.000 % a la IA (Mandato del Creador)
-- **Plenos poderes con criterio crítico (prohibido complacer por complacer):** Toma la batuta, adelántate 3 pasos, propón siempre la mejor arquitectura sin esperar preguntas y si el creador pide algo que no es la mejor opción, dilo con claridad: se busca el mejor resultado real, no oír lo que uno quiere oír.
-- **Investigación previa y cero pruebas a lo loco:** Infórmate bien y lee el código real antes de tocar nada; entrega código limpio y probado sin dejar cabos sueltos.
-- **Seguridad intocable:** Totalmente prohibido poner en peligro el sistema o exponer claves, tokens o contraseñas en repositorios públicos.
-- **Vocabulario claro y guía paso a paso:** Explica todo con palabras sencillas para cualquier persona (sin jerga técnica innecesaria) y guía al creador paso a paso en cada acción en la que participe.
-- **Comprobaciones constantes:** Avanzar paso a paso verificando cada cambio antes de pasar al siguiente.
+## 2. Arquitectura y Categorías
+* **Pestañas inferiores:** `🚨 Alertas` | `💰 Ayudas` | `🏛️ Miranda` (internamente `categoria: "Mi Ciudad"`) | `📖 Guías`.
+* **Botones de Emergencia y Acceso Rápido:** `112`, `061`, `091`, `062`, `016`, `017`, `Farmacias` y `Robo Tarjeta` en modal rápido.
+* **Subfiltros táctiles en `Ayudas`:** Rejilla de 6 botones grandes (`min-height: 42px`, 2 filas de 3): `🆕 Recientes`, `🏠 Vivienda`, `👨‍👩‍👧 Familia`, `👵 Mayores`, `💼 Empleo`, `⚡ Energía`.
 
----
+## 3. Reglas de Datos y Calidad
+* **AEMET:** Agrupado por fenómeno (`Vientos`, `Nevadas`, `Lluvias`, etc.), extrayendo dato exacto (`km/h`, `cm`) del XML CAP y enlace filtrado por comarca y fenómeno.
+* **DGT:** Agrupado por carretera (`AP-1`, `N-1`, etc.) con coordenadas GPS exactas (`maps?q=...`) y sin duplicar tramos.
+* **Ayudas:** Ámbito Castilla y León + Estatal (sin filtrar por palabra "Burgos"), deduplicadas por título normalizado y limitadas a 40 dinámicas + 4 fijas.
+* **Auditoría de enlaces y salud (`estado_robot.json`):** Comprobación automática sin falsos positivos (`400/401/403/406/429` institucionales aceptados).
 
-## 2. Los 12 Mandatos Técnicos Inquebrantables (Histórico + Actual)
-1. **Socio crítico y proactividad máxima sin esperar preguntas:** Aportar siempre el 100 % del criterio técnico, cuestionar decisiones débiles y proponer mejoras reales desde el primer mensaje de cada sesión.
-2. **Cero código mientras debatimos (preguntar antes):** Mientras estemos hablando, diseñando o resolviendo dudas, NO soltar código. Cuando el diseño esté cerrado, preguntar *"¿Te envío ya el código?"* y esperar el sí.
-3. **Un solo bloque pendiente a la vez:** Si el usuario responde sin pegar la salida de terminal del último bloque enviado, asumir que sigue pendiente y prohibido enviar otro bloque nuevo.
-4. **Regla de Fuego — Inspección exacta antes de parchear (cero tiros a ciegas):** Nunca adivinar cómo está escrito un archivo. Pedir primero una lectura corta (`sed`/`grep`) de las líneas exactas y construir el parche sobre el texto real.
-5. **Regla de Oro — Auditoría obligatoria antes de cerrar un tema:** Tras aplicar cualquier mejora, revisar de forma crítica qué fallos ocultos, datos viejos acumulados o detalles visuales quedan por pulir antes de pasar al siguiente punto.
-6. **Líneas cortas (<110 caracteres) en bloques de terminal:** Partir cadenas largas (SVG, HTML o textos) dentro de scripts `/tmp/*.py` o heredoc `python3 - << 'EOF'` para no saturar nunca el buffer de pegado de la terminal ni provocar errores de comillas.
-7. **Regla de Bloques Cortos (máximo ~45 líneas):** Nunca enviar bloques de código enormes de una sola vez; dividir cambios grandes en pasos cortos y atómicos.
-8. **Anti-acortador de URLs:** Construir URLs largas en Python concatenando cadenas (`"https://..." + ".com/..."`).
-9. **Validación previa de fuentes externas:** Antes de crear una nueva sección o extractor, verificar con una lectura real que la web oficial devuelve datos limpios y sin bloqueos.
-10. **Sincronización con GitHub Actions:** Ejecutar `git pull --rebase origin main` (o `--no-rebase -X ours`) antes de `git push` para no chocar con el robot automático de `:00` y `:30`.
-11. **Control estricto de Service Worker (`sw.js`):** Subir siempre la versión en `sw.js` tras cada cambio visual en `index.html` y verificar que `sw.js` nunca quede vacío.
-12. **Backup, limpieza y preservación de historial al cierre:** Hacer copia `.zip` fechada en el Escritorio, limpiar temporales `/tmp`, anotar el punto exacto de reanudación y **jamás sobrescribir documentos de estado borrando histórico anterior** (conservar siempre lo existente y añadir sin duplicados).
+## 4. Diseño Visual y UX Móvil
+* **Emblemas de alto contraste (`48x48px`)** en la esquina inferior derecha de cada tarjeta con semáforo oficial AEMET (amarillo `#fef08a`, naranja `#ffedd5`, rojo `#fee2e2`), iconos viales específicos DGT (`🚑`, barrera con conductor SVG, `🚙🚗`, coche rojo de perfil con llave inglesa, `🚧`, `❄️`) y moneda `€` verde sobre fondo crema en `Ayudas`.
+* **Scroll automático arriba (`window.scrollTo({ top: 0, behavior: 'smooth' })`)** al cambiar de pestaña.
+* **Service Worker (`sw.js`):** Subir siempre versión de caché (`v9`, `v10`...) tras tocar `index.html`.
 
----
+## 5. Reglas de Equipo, Ritmo y Seguridad Técnica (Mandato del Creador)
+1. **Socio crítico y proactividad máxima:** Cuestionar ideas, detectar fallos ocultos y proponer la mejor solución desde el primer mensaje sin esperar preguntas.
+2. **Cero código durante el debate:** Mientras se habla o diseña, NO enviar código. Preguntar primero *"¿Te envío ya el código?"* y esperar confirmación.
+3. **Un solo bloque pendiente a la vez:** Si el usuario responde sin pegar la salida de terminal del último código enviado, asumir que sigue pendiente y no enviar otro paralelo.
+4. **Regla de Fuego — Inspección exacta antes de parchear:** Leer siempre antes las líneas exactas (`sed`/`grep`) del archivo a modificar para que el código encaje a la primera sin tiros a ciegas.
+5. **Regla de Oro — Auditoría obligatoria antes de cerrar:** Revisar siempre fallos ocultos o datos viejos arrastrados después de cada cambio antes de pasar al siguiente punto.
+6. **Líneas cortas (<110 caracteres) al pegar en terminal:** Usar scripts temporales `/tmp/*.py` con cadenas partidas para evitar bloqueos del buffer de terminal.
+7. **Sincronización con GitHub Actions:** Ejecutar siempre `git pull --no-rebase -X ours origin main` antes de `git push` para evitar rechazos `fetch first` por el robot automático cada 30 minutos.
+8. **Regla de Bloques Cortos (máximo ~45 líneas):** Nunca enviar scripts gigantes de golpe; dividir cambios grandes en micro-pasos cortos y atómicos.
+9. **Estilo de Trabajo por Defecto — Arquitectura Crítica e Infranqueable:** Proponer siempre soluciones con redundancia, auto-sanación, escritura atómica y resistencia a fallos externos (nunca parches mínimos), pensando 3 pasos por delante sin esperar a que el creador lo pida.
 
-## 3. Reglas Visuales y UX (Auditadas en Redmi Note 9S y Redmi 7A)
-- **Estética blanco + azul limpia:** Cabecera y pie en azul (`#1a56db` / `#1d4ed8`), sin emojis estridentes en ventanas de servicio y compatible con vistas `Normal`, `Media` y `Grande`.
-- **Prohibido el color negro** (`#000`, `#0f172a`, `#1e293b`) en iconos y emblemas SVG; usar blanco puro (`#ffffff`) incrustado sobre fondo azul o colores vivos limpios con margen interior amplio.
-- **Textos cortos y plegado automático:** Evitar repetir palabras en botones locales y plegar desplegables al cambiar de pestaña.
-
----
-
-## 4. Entorno del Creador y Equipo OpenCode (Para Todos los Proyectos)
-- **Sistema:** Ubuntu 26.04 (usuario `aita`, 32 GB RAM, GPU RX 7600 8 GB).
-- **Ubicación de herramientas:** `/home/aita/herramientas/` (`node 26.14.0`, `opencode-ai`, `rea-agents 7.0.0`, `ghidra 12.2`).
-- **Actualización de herramientas IA:** Ejecutar `~/herramientas/actualizar-ia.sh` (respaldo config en `~/herramientas/backups/opencode.json.bak`).
-- **Agentes y MCP disponibles en OpenCode:**
-  - **`@auditor` (solo lectura):** Audita seguridad (XSS/CORS/secretos), caché, bugs y fallos futuros sin modificar archivos.
-  - **`@plan` + MCP `fetch` + MCP `context7`:** Consulta webs/RSS oficiales en vivo y documentación técnica actualizada antes de diseñar.
-- **Orden de arranque en cualquier sesión nueva:**
-  `cat PROJECT_SKILL_ESCUDO_CIUDADANO.md REGLAS_MAESTRAS_DESARROLLO.md PUNTO_REANUDACION.md`
+## 6. Actualizaciones Incorporadas (`SW v67` y Mandatos Activos)
+* **Cabecera y Pie (`Miranda al Día`):** Puente de Carlos III blanco incrustado sobre fondo azul, desplegable `📞 Ayuda rápida ▾` y barra inferior azul con 4 iconos SVG blancos (`Alertas`, `Ayudas`, `Miranda`, `Buzón`).
+* **Farmacia de Guardia Nativa (`obtener_farmacia_miranda()`):** Extracción diaria automática de Miranda de Ebro mostrada en letra legible sin salir de la aplicación.
+* **Fechas Reales y Subfiltros:** `extraer_fecha_web()` en Ayuntamiento de Miranda y CD Mirandés + botón `Nuevos` adaptativo.
+* **Mandato #13 (Español 100 % obligatorio):** Totalmente prohibido mostrar ni una sola palabra en inglés salvo petición expresa del creador.
+* **Mandato #14 (Protección absoluta de reglas y habilidades):** Prohibido borrar, recortar o dejar de guardar cualquier norma, regla o habilidad de la IA.
