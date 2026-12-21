@@ -1,0 +1,2280 @@
+{
+  "ultima_actualizacion": "21-12-26 09:10",
+  "contenido": [
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Bono Social Eléctrico - Descuento en factura de la luz para consumidores vulnerables",
+      "descripcion": "Ayuda fija: Descuento del 25%-100% en factura eléctrica para consumidores vulnerables, severamente vulnerables y en riesgo de exclusión. Renovado automáticamente cada 2 años.",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.bonosocial.gob.es",
+      "ambito": "Nacional"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Convocatorias de Ayudas y Subvenciones Castilla y León 2026-2027",
+      "descripcion": "Portal oficial de convocatorias vigentes de la Junta de Castilla y León para los ejercicios 2026 y 2027. Incluye ayudas agrarias, medioambientales, empleo, industria, cultura y servicios sociales.",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100/1284165764227/_/",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🌧️ AEMET: Nivel amarillo por Lluvias en Cordillera Cantábrica de Burgos, Miranda y Norte de Burgos",
+      "descripcion": "Precipitación acumulada en 12 horas: 40 litros por metro cuadrado. En el norte de la zona. Empieza mañana martes a las 00:00 de la madrugada y acaba a las 17:59. Zonas: Cordillera Cantábrica de Burgos, Miranda y Norte de Burgos.",
+      "accion": "Ver mapa AEMET (Lluvias) ↗",
+      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=mna&p=6709",
+      "ambito": "Burgos",
+      "fecha": "2026-12-21 09:10",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT AP-1: 4 tramos afectados",
+      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0 · Obras / Mantenimiento en Grisaleña, Burgos km 45.0 · Vehículo detenido / averiado en Quintanavides, Burgos km 25.393.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-21 09:10",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT A-1: 2 tramos afectados",
+      "descripcion": "Incidencias activas en A-1: Obras / Mantenimiento en Lerma, Burgos km 203.3 · Vehículo detenido / averiado en Cogollos, Burgos km 221.598.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.03924,-3.7537498&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-21 09:10",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT BU-550: Obstáculo en calzada en Valle de Mena, Burgos km 34.0",
+      "descripcion": "Incidencia activa en BU-550: Obstáculo en calzada en Valle de Mena, Burgos km 34.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=43.033558,-3.1903322&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-21 09:10",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT N-627: 2 tramos afectados",
+      "descripcion": "Incidencias activas en N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2 · Obras / Mantenimiento en Basconcillos del Tozo, Burgos km 44.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-21 09:10",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT N-1: Vehículo detenido / averiado en Milagros, Burgos km 147.962",
+      "descripcion": "Incidencia activa en N-1: Vehículo detenido / averiado en Milagros, Burgos km 147.962.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=41.583195,-3.696555&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-21 09:10",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3",
+      "descripcion": "Incidencia activa en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-21 09:10",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT N-629: Obras / Mantenimiento en Medina de Pomar, Burgos km 25.3",
+      "descripcion": "Incidencia activa en N-629: Obras / Mantenimiento en Medina de Pomar, Burgos km 25.3.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.946377,-3.483201&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-21 09:10",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT N-622: 2 tramos afectados",
+      "descripcion": "Incidencias activas en N-622: Obras / Mantenimiento en Santa María del Campo, Burgos km 72.5 · Obras / Mantenimiento en Santa María del Campo, Burgos km 70.5.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.082924,-4.017501&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-21 09:10",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "Un anuncio malicioso en Instagram puede comprometer un iPhone sin actualizar",
+      "descripcion": "Publicado el Wed, 16 Dec 2026",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.incibe.es/ciudadania/avisos/un-anuncio-malicioso-en-instagram-puede-comprometer-un-iphone-sin-actualizar",
+      "ambito": "Nacional"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Actuaciones de construcción de balsas comunitarias, destinadas al abastecimiento de ganado extensivo establecidas en el punto 23 del Acuerdo 135/2026, de actuaciones para la recuperación de zonas afectadas por incendios forestales verano 2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285680358186/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayuda para la reposición de contenedores u otras infraestructuras de residuos domésticos dañadas por los incendios (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285667818179/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas a Asociaciones Sectoriales Alimentarias para el desarrollo de programas voluntarios de fomento y divulgación de la calidad alimentaria (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285634209541/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas a inversiones con objetivos ambientales en transformación, comercialización y/o desarrollo de productos agroalimentarios del Plan Estratégico de la PAC 2023-2027 cofinanciadas por el FEADER - Línea MA1",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285512964803/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas a inversiones en tecnologías forestales y la transformación, movilización y comercialización de productos forestales, en el marco del Plan Estratégico de la Política Agrícola Común de España para el periodo 2023-2027, y cofinanciadas por el FE...",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285504921379/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas a la cosecha en verde de viñedos para la vendimia 2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285627503593/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas a la suscripción de pólizas de seguros agrarios incluidos en los Planes Anuales de Seguros Agrarios Combinados (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285644012206/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas a la vacunación frente a salmonela en avicultura de puesta (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285613951798/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas a la vacunación frente a salmonela en avicultura de puesta (2027)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705453642/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas a las actividades de control oficial del rendimiento lechero en Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285613374476/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "El Ayuntamiento aporta 5.500 euros a Miranda Protección Animal para el programada de adopciones y atención sanitaria",
+      "descripcion": "Publicado el Fri, 18 Dec 2026",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.mirandadeebro.es/el-ayuntamiento-aporta-5-500-euros-a-miranda-proteccion-animal-para-el-programada-de-adopciones-y-atencion-sanitaria/",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-21"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Rotonda José Luis Solana Sojo",
+      "descripcion": "Publicado el Thu, 17 Dec 2026",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.mirandadeebro.es/rotonda-jose-luis-solana-sojo/",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-21"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Vestir paredes para el Casco Histórico",
+      "descripcion": "Publicado el Wed, 16 Dec 2026",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.mirandadeebro.es/vestir-paredes-para-el-casco-historico/",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-21"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "`Una Navidad de cine´ofrece tres películas a 1 euros en el Cine Novedades",
+      "descripcion": "Publicado el Fri, 11 Dec 2026",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.mirandadeebro.es/una-navidad-de-cineofrece-tres-peliculas-a-1-euros-en-el-cine-novedades/",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-21"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Segundo trimestre curso de fotografía digital",
+      "descripcion": "Publicado el Wed, 09 Dec 2026",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.mirandadeebro.es/segundo-trimestre-curso-de-fotografia-digital/",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-21"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "AVISO – COTO DE CAZA BU-10.887 SAN JUAN DEL MONTE",
+      "descripcion": "Publicado el Fri, 04 Dec 2026",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.mirandadeebro.es/aviso-coto-de-caza-bu-10-887-san-juan-del-monte-3/",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-21"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Bases Concurso de Fachadas de Navidad",
+      "descripcion": "Publicado el Thu, 03 Dec 2026",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.mirandadeebro.es/bases-concurso-de-fachadas-de-navidad/",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-21"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Sesiones de cuentacuentos para crecer en igualdad, respeto y buen trato en los barrios",
+      "descripcion": "Publicado el Wed, 02 Dec 2026",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.mirandadeebro.es/sesiones-de-cuentacuentos-para-crecer-en-igualdad-respeto-y-buen-trato-en-los-barrios/",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-21"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Miranda ilumina de nuevo la Navidad",
+      "descripcion": "Publicado el Wed, 02 Dec 2026",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.mirandadeebro.es/miranda-ilumina-de-nuevo-la-navidad/",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-21"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas a las familias empadronadas en las localidades afectadas por los incendios que hayan sido desalojadas de sus viviendas en el verano de 2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285668930253/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas a los municipios cuyas localidades se haya visto afectadas por los incendios en infraestructuras y/o equipamientos vinculados a los servicios públicos municipales de carácter general (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285667947326/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas a municipios para reparar daños en edificios, sedes y maquinaria municipal ocasionados por inundaciones (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285612477939/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas al alumnado que realice su primera matrícula de primer curso de grado universitario en la Comunidad de Castilla y León (Curso Académico 2026/2027)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285680897587/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas al estudio al alumnado que curse estudios universitarios de Grado y Máster de las Universidades de Castilla y León (Curso 2026-2027)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285695495752/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas al estudio de idiomas para alumnos universitarios (curso académico 2025/2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285683715168/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas al fomento de la cría e inscripción de ejemplares de razas puras de Castilla y León en los libros genealógicos (Año 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285672653272/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas al fomento de plantaciones de especies con producciones forestales de alto valor en el marco del Plan Estratégico de la Política Agrícola Común de España 2023-2027 para el año 2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285665573063/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas al mantenimiento de producciones forestales de Alto Valor (Solicitud Única 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285602320430/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas cofinanciadas por el FEADER: agroambientales, de agricultura ecológica, ayudas a zonas de montaña y al mantenimiento de las superficies forestadas (Solicitud Única 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284255941268/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas, cofinanciadas por el FEADER, destinadas a la prevención de daños y selvicultura (2026) y sus pagos",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285602154458/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "AVISO – RECOGIDA DE BASURAS FIESTAS  NAVIDEÑAS",
+      "descripcion": "Publicado el Fri, 18 Dec 2026",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.mirandadeebro.es/aviso-recogida-de-basuras-fiestas-navidenas/",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-21"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas complementarias a alumnado de formación profesional de grado superior beneficiarios de becas Erasmus+ para realizar el módulo de “Formación en centros de trabajo” (curso escolar 2025/2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285680898764/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas complementarias a estudiantes universitarios beneficiarios de becas Erasmus+ (Curso Académico 2025/2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285579048902/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas de comedor escolar en centros docentes públicos (periodo extraordinario septiembre curso 2026/2027)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1209383392824/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas de la Cooperación Económica Local General 2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285611017649/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas de la intervención destinada a fomentar la cooperación para la sucesión de explotaciones agrarias en la Comunidad de Castilla y León, en el marco del Plan Estratégico de la PAC 2023-2027 (2024)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285453181763/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas de la Intervención Sectorial Apícola (campaña apícola año 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285637840206/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas destinadas a la realización de investigación industrial o de desarrollo experimental en el marco de la plataforma de dinamización de I-i agraria y agroalimentaria del ITACyL para promover la atracción de talento científico técnico (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285631574742/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas destinadas al fomento de las razas autóctonas españolas (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285662938941/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas directas a explotaciones agrícolas de cereal para compensar el incremento del coste del gasóleo agrícola en 2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705381397/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas directas a ganaderos para alimentación de ganado como consecuencia de pérdida de pastos en las zonas afectadas por los incendios forestales en el verano 2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285681928671/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas Directas a las Entidades Locales de Castilla y León por los gastos derivados de la Acogida Temporal de las personas desalojadas (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285670341375/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas directas de Cooperación Económica Local General (FCELG) 2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285697216741/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "El Ayuntamiento de Miranda licita obras por valor de casi un millón de euros",
+      "descripcion": "Publicado el Fri, 18 Dec 2026",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.mirandadeebro.es/el-ayuntamiento-de-miranda-licita-obras-por-valor-de-casi-un-millon-de-euros/",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-21"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas dirigidas a la adquisición de dispositivos digitales (Curso 2025-2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285582610583/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas individuales a las personas castellanas y leonesas en el exterior que se encuentran en condiciones de especial necesidad (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285609532128/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas para actuaciones silvopastorales (2026) y sus pagos",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285617811647/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas para centros privados concertados de educación especial destinadas a financiar el transporte de alumnado con pluridiscapacidad que necesite transporte adaptado durante el curso académico 2025/2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285627957127/Propuesta",
+      "ambito": "Castilla y León"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas para compensar gastos derivados de accidentes de tráfico en desplazamientos por razón de servicio del personal docente y laboral no docente destinado en centros públicos y servicios de apoyo de enseñanzas no universitarias (Curso 2025/2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285640384884/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas para el alumnado que curse bachillerato, formación profesional y determinadas enseñanzas de régimen especial (Curso 2026-2027)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285691286669/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas para el alumnado que curse enseñanzas artísticas superiores en centros públicos o privados de la Comunidad de Castilla y León (curso académico 2026-2027)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285694307874/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas para el apoyo a los emprendedores en Tierra de Campos (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285649584366/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas para financiar el transporte escolar de alumnos de segundo ciclo de educación infantil, educación primaria, ESO, bachillerato, formación profesional básica o educación especial (Curso escolar 2025/2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285582647424/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas para la compra de ganado bovino, ovino y caprino para la reposición de reses como consecuencia de su sacrificio en aplicación de programas sanitarios oficiales de enfermedades de los rumiantes (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285662962916/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas para la contratación de personal técnico de apoyo a la investigación, para jóvenes incluidos en el Sistema Nacional de Garantía Juvenil, cofinanciadas por la Unión Europea (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285644439785/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas para la prestación del servicio de asesoramiento a las explotaciones agrarias y forestales (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285453174109/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas para la realización de acciones de formación, información y demostración en materia agraria y agroalimentaria en el marco del Plan Estratégico de la PAC (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593477308/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas para la reestructuración y reconversión de viñedos (Año 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285623802150/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas para las actividades de promoción y comunicación de productos vinícolas en mercados de terceros países (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285545561535/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas para promover el dimensionamiento del cooperativismo agroalimentario en Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285671025674/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas \"Pasaporte de vuelta\" dirigidas a emigrantes castellanos y leoneses para apoyar y facilitar su retorno a la Comunidad de Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285633285483/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Becas de colaboradores en Residencias Deportivas (2ª Convocatoria curso 2026-2027)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285704862892/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Becas de colaboradores y tutores de estudios en Residencias Deportivas (Curso 2026-2027)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285642225618/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Becas de Comunicación (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285558412762/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Becas de Comunicación (2027)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285677302103/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Becas de formación práctica en materia de Cooperación Internacional para el Desarrollo (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285625761087/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Becas para deportistas en las Residencias Deportivas de Castilla y León (Curso 2026/2027)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285642201344/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Becas y Ayudas para trabajadores desempleados que participen en formación de oferta (oferta formativa prevista en la Orden EFP/942/2022) (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593702730/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Convocatoria para la concesión de incentivos a proyectos incluidos en el Programa de Incubación Aeroespacial de Castilla y León ESA BIC CyL (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638691118/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Declaración responsable para agricultores y ganaderos a efectos de valorar los daños en relación con las ayudas establecidas en el punto 10 del Acuerdo 135/2026, de actuaciones para la recuperación de  zonas afectadas por incendios forestales verano ...",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285680309258/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Fondo de Cohesión Territorial 2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285632728871/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Fondo de Cooperación Económica Local General (FCELG) 2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285611035100/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Fondo de Impuestos Propios (FIP) 2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285611020362/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Grants for students enrolled in baccalaureate, vocational training, and certain specialized educational programs (2026-2027 academic year)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285691710151/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Impulso a la concentración parcelaria en municipios afectados por incendios forestales verano 2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285680486873/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Incorporación a las medidas de agroambiente y clima y de agricultura ecológica (año 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285611475254/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Language study grants for university students (academic year 2025/2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285691018453/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Pagos directos a la agricultura y la ganadería (Solicitud Única 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284255951950/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Prima compensatoria para los expedientes de forestación de tierras agrícolas (periodos 1993-1999, 2000-2006 y 2007-2013) Anualidad 2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285608637284/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Prima de mantenimiento de forestación (Solicitud Única 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285482461711/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Programa de gratuidad de libros de texto «RELEO PLUS» y ayudas para la adquisición (Curso 2026/2027)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285583501813/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Programa I: Apoyo a la elaboración de estudios (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285634218404/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Programa I: Fomento de la contratación indefinida ordinaria (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285549397562/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Programa I: Fomento de la contratación indefinida y transformación en indefinidos de contratos de duración determinada, temporales y formativos suscritos con personas trabajadoras con discapacidad (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284872233274/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Programa I Subvenciones dirigidas a promover la comercialización y garantizar el abastecimiento en el medio rural (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285668277503/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Programa I: Subvenciones por la incorporación de socios trabajadores o socios de trabajo a cooperativas y sociedades laborales (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285632102223/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Programa II: Fomento de la contratación indefinida ordinaria del primer trabajador por parte de trabajadores por cuenta propia (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285549470223/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Programa II: Fomento del tránsito del empleo protegido desde los centros especiales de empleo al empleo en empresas del mercado ordinario, especialmente a través de enclaves laborales incentivando su contratación con carácter indefinido (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284872232578/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Programa II Subvenciones dirigidas a promover la comercialización y garantizar el abastecimiento en el medio rural (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285668322941/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Programa II: Subvenciones para la financiación de proyectos de inversión en cooperativas y sociedades laborales (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285632185393/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Programa III: Apoyo a las actividades de promoción de los productos agrícolas (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285634219189/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Programa III: Fomento de la adaptación del puesto de trabajo o dotación de medios de protección personal (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284872230982/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Programa III: Fomento de la transformación de determinados contratos temporales en indefinidos (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285549492460/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Programa IV: Fomento de la ampliación a tiempo completo de la jornada de los contratos indefinidos ordinarios a tiempo parcial formalizados con mujeres (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285549454895/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Reparación de caminos rurales afectados por incendios forestales verano 2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285680466059/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Selección de centros privados sostenidos con fondos públicos para la realización de intercambios escolares en centros educativos de países extranjeros para el curso académico 2026-2027",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285616562820/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Selección de personal para intensificar la actividad investigadora, y concesión de ayudas a los centros de la Gerencia Regional de Salud (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285667875730/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Selección de proyectos de investigación biosanitaria, gestión sanitaria y atención sociosanitaria a desarrollar en los centros de la Gerencia Regional de Salud en 2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285534789726/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Solicitud de cesión de derechos de pago básico (Solicitud Única 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284255982195/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Solicitud de derechos de pago básico a la reserva nacional (Solicitud Única 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284256002934/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Solicitud de MODIFICACIÓN del SIGPAC (Solicitud Única 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284255957312/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Solicitud Única de Ayudas PAC (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285602207688/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvención a la maternidad para mujeres árbitros, jueces, deportistas y entrenadoras de deporte de alto nivel y alto rendimiento (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285637826641/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones a ayuntamientos y diputaciones para la realización de obras y servicios de interés general y social por parte de desempleados (PLANIEL 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285611449707/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones a clubes deportivos y sociedades anónimas deportivas para el desarrollo de su actividad deportiva «Programa Cantera 2026»",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285636371210/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones a entidades locales, con población inferior a 20.000 habitantes, para financiar proyectos de interés turístico regional y de mejora de la señalización de los recursos turísticos (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285659296098/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones a Entidades Locales con una población inferior a 20.000 habitantes para financiar actuaciones en bienes inmuebles integrantes del patrimonio cultural (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285667175391/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones a entidades locales para la recuperación de bienes del patrimonio cultural de Castilla y León en zonas afectadas por incendios forestales (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285669228074/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones a entidades sin ánimo de lucro para la financiación de asistencia material básica (Programa Básico) (anualidades 2027-2028-2029)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285701584131/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones a la creación y/o mantenimiento de puestos de trabajo de personas en riesgo o situación de exclusión social en empresas de inserción (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285647165144/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones a la transformación y comercialización de los productos agrarios, silvícolas y de la alimentación amparadas por la intervención 6842.2 del Plan Estratégico Nacional de la PAC 2023-2027-Línea J01",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285346880661/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones a las Organizaciones Profesionales Agrarias más representativas en la Comunidad de Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285695241515/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones a las unidades de apoyo a la actividad profesional en el marco de los servicios de ajuste personal y social de los centros especiales de empleo (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285623718920/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones a los titulares de explotaciones ganaderas, para garantizar el suministro de alimentación por la pérdida de pastos ubicados en los municipios afectados por los incendios forestales acaecidos en Castilla y León durante el verano de 2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285698692298/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones a Mancomunidades y otras Entidades Asociativas 2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285627951570/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones a municipios con más de 5000 habitantes y Diputaciones Provinciales para la realización de obras y servicios de interés general y social por parte de jóvenes desempleados e inscritos como demandantes de empleo y en el SNGJ (JOVEL 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285669343972/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones a municipios para el mantenimiento de centros de ocio y convivencia 2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285635474594/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones a particulares y entidades sin ánimo de lucro para el fomento de actuaciones de conservación y restauración de bienes inmuebles integrantes del patrimonio cultural situados en municipios con población inferior a 20.000 habitantes (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285667151698/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones a programas de formación para la adquisición y mejora de competencias profesionales relacionadas con cambios tecnológicos y transformación digital de la economía para trabajadores ocupados (PCD) (años 2025 y 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285540150719/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones a titulares de inmuebles en los que se realojaron a residentes de centros de servicios sociales como consecuencia de los incendios forestales (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285697977272/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones a trabajadores afectados por expedientes de regulación de empleo de suspensión o de reducción de jornada o en aplicación del mecanismo red de flexibilidad y estabilización del empleo (Año 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285635296029/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones, cofinanciadas por el Fondo Social Europeo Plus (FSE+), dirigidas al fomento del empleo estable por cuenta ajena en el territorio de Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285662790130/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones, cofinanciadas por el Fondo Social Europeo Plus (FSE+), para el desarrollo de itinerarios para la capacitación e inserción laboral de mujeres en situación de especial vulnerabilidad (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285611870557/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones, cofinanciadas por el fondo social europeo plus (FSE+), para la financiación de itinerarios de inserción sociolaboral de personas en situación o riesgo de exclusión social (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285619064629/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones con cargo a las ayudas del Fondo Social Europeo Plus (FSE+)  en el Programa de orientación, formación e inserción (OFI) para el período 2025-2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285514784131/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones de apoyo a la inversión para la mejora de las capacidades científicas y tecnológicas de los centros tecnológicos de la Comunidad de Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638693406/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones del programa de apoyo a proyectos de investigación en ciencia aplicada, cofinanciadas por el Fondo Europeo de Desarrollo Regional (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285700820585/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones del Programa de formación de trabajadores ocupados en empresas que desarrollen proyectos o actividades con efecto incentivador (FORTRA) período 2025-2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285536818648/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones del Programa de formación profesional específica con compromiso de contratación (FEMP) para el periodo 2025-2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285539626814/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a apoyar el funcionamiento de las asociaciones juveniles y demás formas organizadas de participación juvenil de ámbito autonómico de Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285608241162/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a empresas para fomentar la promoción profesional de la mujer en Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285612378800/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a entidades locales, como apoyo a la contratación de personas con discapacidad, mediante la realización de obras y servicios de interés general y social (ELEX 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638258196/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a entidades sin ánimo de lucro para financiar actuaciones turísticas singulares de repercusión regional (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638927094/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a financiar al personal de fundaciones, asociaciones y entidades sin ánimo de lucro, que presten apoyo a trabajadores con discapacidad de empresas del mercado ordinario de trabajo (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638275408/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a financiar el desarrollo de proyectos singulares ligados a destinos turísticos de excelencia en los territorios afectados por el Fondo de Transición Justa de España 2021-2027 (provincias de León y Palencia)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285481889735/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a financiar el Programa Público Mixto de Empleo-Formación (Ejercicio 2025-2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285569488946/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a financiar la consolidación de los centros tecnológicos inscritos en el Registro de Centros Tecnológicos de Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285662388013/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a financiar la creación de empresas y la innovación tecnológica en el sector de la enseñanza del español para extranjeros (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285636341282/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a financiar la preproducción, producción y distribución de largometrajes, documentales y de ficción, y pilotos de series de animación y de televisión (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285688506887/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a financiar la realización de cortometrajes (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285688534778/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a financiar la realización de proyectos de producción editorial y la puesta en marcha de proyectos de internacionalización editorial mediante la asistencia a ferias o salones internacionales del sector del libro (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285636081338/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a financiar proyectos culturales en municipios de menos de 20.000 h. de Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285643049357/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a financiar proyectos culturales para la realización de festivales en Castilla y León y actividades culturales complementarias (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285640438356/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a financiar proyectos de creación de empresas (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638707227/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a financiar proyectos de expansión internacional de las PYMES de Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285663561098/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a fomentar el autoempleo en Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285660417593/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a fomentar la contratación temporal de personas desempleadas y personas beneficiarias de Renta Garantizada de Ciudadanía y/o del IMV, por entidades sin ánimo de lucro para obras y servicios de interés general y social (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638917441/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a fomentar la inserción laboral de mujeres víctimas de violencia de género de Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285607805794/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a la conciliación de la vida personal, familiar y laboral (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285616195455/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a la financiación de actuaciones innovadoras de educación ambiental (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285634673143/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a la financiación de inversiones en centros especiales de empleo (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285611892606/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a la financiación de programas de formación transversales para trabajadores ocupados en la Comunidad de Castilla y León (FC) (2025 y 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285540069548/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a la financiación del programa de itinerarios personalizados de inserción sociolaboral para jóvenes con discapacidad (Años 2025 y 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285545902369/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a la inserción laboral de personas con discapacidad en el mercado ordinario de trabajo (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285632086690/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a la inversión fija vinculada a la creación de nuevos puestos de trabajo en empresas de inserción (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285656795874/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a la oferta formativa asociada al Catálogo Nacional de Cualificaciones Profesionales para trabajadores desempleados (FOD) (2025 y 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285539267594/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a la realización en 2026 de programas de interés general para atender fines sociales en el ámbito de Castilla y León, con cargo a la asignación tributaria del 0,7% del IRPF y Sociedades, en el ámbito de Juventud (Convocatoria ...",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285523131636/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a la realización en 2027 de programas de interés general para atender fines sociales en el ámbito de Castilla y León, con cargo a la asignación tributaria del 0,7% del IRPF y Sociedades, en el ámbito de Juventud (Convocatoria ...",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285617527956/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas al fomento de la transición al empleo ordinario para personas con discapacidad y personas en situación o riesgo de exclusión social (TRAEMOR 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285642601650/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas al fomento del espíritu emprendedor para garantizar el relevo productivo, en especial el emprendimiento femenino (RELEVACyL Emprendimiento 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285594047641/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas al fomento del relevo en actividad por cuenta propia, con especial atención al impulsado por mujeres autónomas (RELEVACyL Autoempleo 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285594048308/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones directas por Orden AGR/776/2026 a los agricultores, ganaderos y apicultores profesionales titulares de explotaciones agrarias dañadas y ubicadas en los municipios afectados por los incendios forestales en el verano 2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285671970062/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones directas por Orden AGR/839/2026 a los agricultores, ganaderos y apicultores profesionales titulares de explotaciones agrarias dañadas y ubicadas en los municipios afectados por los incendios forestales en el verano 2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285675595493/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones directas por Orden AGR/984/2026 a los agricultores, ganaderos y apicultores profesionales titulares de explotaciones agrarias dañadas y ubicadas en los municipios afectados por los incendios forestales en el verano 2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285685651267/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones directas recogidas en la orden AGR/1206/2026 a los titulares de explotaciones agrarias dañadas y ubicadas en los municipios afectados por los incendios forestales en el verano 2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285696962884/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones directas recogidas en la orden AGR/135/2026 a 15 agricultores y 2 apicultores profesionales titulares de explotaciones agrarias en los municipios afectados por los incendios forestales en el verano 2025",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285609073467/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones directas recogidas en la orden AGR/188/2026 a 39 agricultores titulares de explotaciones agrarias en los municipios afectados por los incendios forestales en el verano 2025",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285613418316/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones directas recogidas en la orden AGR/189/2026 a 16 apicultores titulares de explotaciones agrarias en los municipios afectados por los incendios forestales en el verano 2025",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285613390977/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones directas recogidas en la orden AGR/244/2026 a 28 agricultores titulares de explotaciones agrarias en los municipios afectados por los incendios forestales en el verano 2025",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285617842344/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones dirigidas a empresas con trabajadores afectados por expedientes de regulación de empleo de suspensión de la relación laboral o de reducción de jornada, en zonas afectadas por incendios forestales del verano 2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285678913989/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones dirigidas a financiar proyectos de inversiones productivas de grandes empresas en los territorios incluidos en el programa del Fondo de Transición Justa 2021-2027, en la Comunidad de Castilla y León (provincias de León y Palencia)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285617551593/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones dirigidas a fomentar la contratación de duración determinada para la sustitución de persona trabajadora al objeto de facilitar la conciliación de la vida laboral y familiar (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285650075722/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones dirigidas a impulsar la ciberseguridad industrial en Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285592445096/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones dirigidas a la modernización de las Empresas Artesanas de Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285617542159/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones dirigidas a la modernización, digitalización y mejora de la gestión del comercio (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285622258244/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones dirigidas a la organización de ferias comerciales en Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285641257747/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones dirigidas a la promoción del sector comercial (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285643030901/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones dirigidas a la reactivación del comercio minorista de proximidad de Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285658269906/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones dirigidas a la realización de acciones que contribuyan al bienestar laboral en centros de trabajo (Año 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593367006/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones dirigidas a la realización de actividades de difusión y fomento de la economía social vinculadas directamente al fomento del empleo (Programa III) (Año 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285647518769/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones dirigidas a la realización de inversiones para la mejora de los lugares de trabajo en los centros de trabajo de Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593420025/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones dirigidas a proyectos de I+D de interés regional orientados a la excelencia y mejora competitiva de los centros tecnológicos de Castilla y León, cofinanciados por el FEDER (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285703710143/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones dirigidas a trabajadores  afectados por expedientes de regulación de empleo de suspensión de la relación laboral o de reducción de jornada, en zonas afectadas por incendios forestales del verano 2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285677320920/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones dirigidas al fomento de la industria 4.0 o digitalización industrial (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285632775757/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones dirigidas al fomento de los contratos de formación en alternancia en Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285650054621/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones dirigidas al impulso de la excelencia en los mercados municipales de abastos (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285648540564/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para adquisición, adaptación o renovación de equipos de trabajo dirigidas a la mejora de las condiciones de seguridad y salud (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593331372/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para complementar los costes salariales de trabajadores con discapacidad con especiales dificultades de empleabilidad, en Centros Especiales de Empleo (Octubre, Noviembre y Diciembre de 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285702479010/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para el desarrollo de proyectos para la promoción de la igualdad de oportunidades entre mujeres y hombres y de lucha contra la violencia de género en Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285673328733/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para el «Programa de voluntariado en cooperación internacional para el desarrollo» (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593407903/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para equipamiento compartido en el marco de la red de equipamiento científico-tecnológico «Infraestructuras en Red de Castilla y León (INFRARED)» cofinanciadas por el Fondo Europeo de Desarrollo Regional (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285613920541/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para financiar actividades de las federaciones y confederaciones de asociaciones de madres y padres de alumnos de enseñanza no universitaria (Curso Escolar 2026-2027)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705434434/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para financiar inversiones y gastos de Ayuntamientos con población inferior a 20.000 h para la creación, ampliación o mejora de suelo industrial de titularidad municipal (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285619935897/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para financiar proyectos empresariales de inversión (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285619475146/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para fomentar el emprendimiento y la contratación de mujeres jóvenes entre 18 y 30 años en los ámbitos laborales en los que exista infrarrepresentación femenina (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285692105075/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para intervenciones en la modalidad de cooperación económica en condiciones no reembolsables en países en desarrollo: Proyectos de desarrollo, microproyectos y microacciones complementarias en el exterior (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593384673/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para la adquisición de maquinaria industrial nueva en empresas industriales de Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593352047/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para la consolidación del trabajo autónomo mediante el pago de las cuotas de la Seguridad Social, con especial atención a la reincorporación de la mujer y de sectores con especiales dificultades de acceso al empleo (CONSOLIDACYL) (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285613925450/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para la contratación temporal de desempleados, por entidades sin ánimo de lucro, para la prestación de servicios de interés general y social (PRORGAN 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285665538704/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para la financiación de actividades de participación educativa llevadas a cabo por las asociaciones de madres y padres de alumnos de enseñanza no universitaria de la Comunidad de Castilla y León (Curso 2026-2027)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705338589/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para la financiación de costes salariales de trabajadores con discapacidad en centros especiales de empleo (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285610474958/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para la financiación de programas formativos dirigidos a la capacitación para el desarrollo de funciones relacionadas con formación para el empleo, negociación colectiva y participación institucional (años 2025 y 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285540037988/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para la financiación del programa específico de itinerarios personalizados de inserción sociolaboral para personas con discapacidad (Años 2025 y 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285530038525/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para la organización de eventos deportivos extraordinarios de carácter nacional e internacional (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285636437111/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para proyectos del programa Aula Empresa en centros docentes de Castilla y León que impartan ciclos formativos de formación profesional en régimen de concierto en el curso 2025/2026",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285553033997/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones por asistencia técnica en empresas de inserción (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285647932900/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones públicas destinadas a la financiación de acciones formativas de emprendimiento digital dirigidas a mujeres residentes en municipios de menos de 30.000 habitantes en la Comunidad de Castilla y León (Anualidades 2025 y 2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285539278437/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones públicas dirigidas a la retirada segura y la sustitución de cubiertas ligeras que contengan materiales con amianto en los centros de trabajo de Castilla y León (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593352296/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones públicas, en régimen de concurrencia competitiva, para la realización de acciones de Prevención de Riesgos Laborales (2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285675876357/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Supplementary grants for university students benefiting from Erasmus+ grants (academic year 2025/2026)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285580871513/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Mi Ciudad",
+      "titulo": "⚽ CD Mirandés: Los empresarios de Miranda de Ebro brindan por el centenario del Club Deportivo Mirandés",
+      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
+      "accion": "Ver noticia oficial ↗",
+      "enlace": "https://cdmirandes.com/noticias/los-empresarios-de-miranda-brindan-por-el-centenario-del-club-deportivo-mirandes",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-21",
+      "link_caido": true
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Mi Ciudad",
+      "titulo": "⚽ CD Mirandés: COMUNICADO OFICIAL, CLUB DEPORTIVO MIRANDÉS S.A.D.",
+      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
+      "accion": "Ver noticia oficial ↗",
+      "enlace": "https://cdmirandes.com/noticias/comunicado-oficial-club-deportivo-mirandes-sad-1612",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-21",
+      "link_caido": true
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Mi Ciudad",
+      "titulo": "⚽ CD Mirandés: A la venta las entradas para dieciseisavos de final de Copa",
+      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
+      "accion": "Ver noticia oficial ↗",
+      "enlace": "https://cdmirandes.com/noticias/a-la-venta-las-entradas-para-dieciseisavos-de-final-de-copa",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-21",
+      "link_caido": true
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Mi Ciudad",
+      "titulo": "⚽ CD Mirandés: El CD Mirandés presenta la camiseta del Centenario: 100 años de historia, un sentimiento eterno",
+      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
+      "accion": "Ver noticia oficial ↗",
+      "enlace": "https://cdmirandes.com/noticias/el-cd-mirandes-presenta-la-camiseta-del-centenario-100-anos-de-historia-un-sentimiento-eterno",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-21",
+      "link_caido": true
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Mi Ciudad",
+      "titulo": "⚽ CD Mirandés: Fin de semana completo para nuestra cantera",
+      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
+      "accion": "Ver noticia oficial ↗",
+      "enlace": "https://cdmirandes.com/noticias/fin-de-semana-completo-para-nuestra-cantera",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-21",
+      "link_caido": true
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Mi Ciudad",
+      "titulo": "⚽ CD Mirandés: Entradas a la venta para el Pontevedra CF - CD Mirandés",
+      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
+      "accion": "Ver noticia oficial ↗",
+      "enlace": "https://cdmirandes.com/noticias/entradas-a-la-venta-para-el-pontevedra-cf-cd-mirandes",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-21",
+      "link_caido": true
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Mi Ciudad",
+      "titulo": "🏛️ Memoria Histórica: Centro de Interpretación Campo de Concentración",
+      "descripcion": "C.C. Raimundo Porres (C/ República Argentina, 93). Visitas guiadas y exposición permanente. Tel: 647 791 400.",
+      "accion": "Ver horarios y visitas ↗",
+      "enlace": "https://mirandamemoria.es/centro-de-interpretacion/",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-21"
+    }
+  ]
+}

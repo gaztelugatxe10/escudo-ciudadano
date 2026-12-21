@@ -632,7 +632,8 @@ def verificar_enlace_ligero(url):
     }
     try:
         req = urllib.request.Request(url, headers=headers, method='GET')
-        with urllib.request.urlopen(req, timeout=8) as r:
+        import ssl
+        with urllib.request.urlopen(req, context=ssl._create_unverified_context(), timeout=8) as r:
             return (r.status < 400), f"HTTP {r.status}"
     except urllib.error.HTTPError as he:
         # 403/406 suele ser firewall anti-bot pero la web funciona en navegador

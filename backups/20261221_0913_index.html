@@ -1,0 +1,1415 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Miranda al Día · Alertas y Servicios</title>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://formsubmit.co; img-src 'self' data: https:; object-src 'none'; base-uri 'self';">
+  <link rel="manifest" href="manifest.json">
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('./sw.js');
+    }
+  </script>
+  <style>
+    :root {
+      --fondo: #f4f6f9;
+      --blanco: #ffffff;
+      --texto: #1a202c;
+      --gris: #4a5568;
+      --gris-claro: #a0aec0;
+      --rojo: #c53030;
+      --rojo-suave: #fff5f5;
+      --verde: #2f855a;
+      --verde-suave: #f0fff4;
+      --azul: #2b6cb0;
+      --azul-suave: #ebf8ff;
+      --azul-oscuro: #1a4d8c;
+      --morado: #6b46c1;
+      --naranja: #ed8936;
+      --naranja-suave: #fffaf0;
+    }
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+    body { margin: 0; background: var(--fondo); color: var(--texto); padding-bottom: 90px; }
+    
+    /* ===== CABECERA COMPACTA ===== */
+    header {
+      background: linear-gradient(135deg, var(--azul) 0%, var(--azul-oscuro) 100%);
+      color: var(--blanco);
+      padding: 12px 16px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+    }
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .header-left {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+    .header-title-row {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .logo { font-size: 1.5rem; line-height: 1; flex-shrink: 0; }
+    h1 { margin: 0; font-size: 1.15rem; font-weight: 700; line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .subtitulo { margin: 2px 0 0; font-size: 0.78rem; opacity: 0.95; color: #ffffff; font-weight: 400; white-space: nowrap; }
+    .btn-perfil {
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.3);
+      color: var(--blanco);
+      padding: 6px 12px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 0.8rem;
+      font-weight: 600;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: background 0.2s;
+    }
+    .btn-perfil:active { background: rgba(255,255,255,0.25); }
+    
+    /* Franja ubicación */
+    .ubicacion-franja {
+      margin-top: 10px;
+      padding: 8px 12px;
+      background: rgba(255,255,255,0.12);
+      border-radius: 8px;
+      font-size: 0.78rem;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      width: 100%;
+    }
+    .ubicacion-franja .icono { font-size: 0.9rem; }
+    .ubicacion-franja span { opacity: 0.95; }
+    
+    /* ===== BUSCADOR GLOBAL ===== */
+    .buscador-wrapper {
+      position: relative;
+      max-width: 600px;
+      margin: 12px auto 0;
+      padding: 0 16px;
+    }
+    .buscador-input {
+      width: 100%;
+      padding: 10px 44px 10px 14px;
+      border: none;
+      border-radius: 24px;
+      font-size: 0.95rem;
+      background: var(--blanco);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+      outline: none;
+      transition: box-shadow 0.2s;
+    }
+    .buscador-input:focus { box-shadow: 0 0 0 3px var(--azul-suave); }
+    .buscador-btn {
+      position: absolute;
+      right: 4px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: var(--azul);
+      color: var(--blanco);
+      border: none;
+      border-radius: 20px;
+      padding: 6px 14px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: none;
+    }
+    .buscador-btn.visible { display: inline-block; }
+    .buscador-clear {
+      position: absolute;
+      right: 84px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: none;
+      border: none;
+      color: var(--gris-claro);
+      font-size: 1.1rem;
+      cursor: pointer;
+      padding: 4px;
+      display: none;
+      line-height: 1;
+    }
+    .buscador-clear.visible { display: block; }
+    
+    main { max-width: 600px; margin: 0 auto; padding: 12px 16px 100px; }
+    
+    /* ===== TARJETAS ===== */
+    .tarjeta { 
+      background: var(--blanco); 
+      border-radius: 14px; 
+      padding: 16px; 
+      margin-bottom: 14px; 
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05); 
+      border-left: 5px solid var(--azul); 
+    }
+    .tarjeta.alerta { border-left-color: var(--rojo); background: var(--rojo-suave); }
+    .tarjeta.ayuda { border-left-color: var(--verde); background: var(--verde-suave); }
+    .tarjeta.guia { border-left-color: var(--azul); background: var(--azul-suave); }
+    .tarjeta.ciudad { border-left-color: var(--morado); background: #faf5ff; }
+    .tarjeta.buzon { border-left-color: var(--naranja); background: var(--naranja-suave); }
+    .tarjeta.urgencia { border-left-color: var(--rojo); background: #fff0f0; }
+    .tarjeta.farmacia { border-left-color: var(--verde); background: #f0fff8; }
+    
+    .etiqueta { 
+      display: inline-block; 
+      font-size: 0.7rem; 
+      font-weight: 700; 
+      text-transform: uppercase; 
+      padding: 3px 8px; 
+      border-radius: 12px; 
+      margin-bottom: 6px; 
+      letter-spacing: 0.3px;
+    }
+    .alerta .etiqueta, .tarjeta.alerta .etiqueta { background: var(--rojo); color: var(--blanco); }
+    .ayuda .etiqueta, .tarjeta.ayuda .etiqueta { background: var(--verde); color: var(--blanco); }
+    .guia .etiqueta, .tarjeta.guia .etiqueta { background: var(--azul); color: var(--blanco); }
+    .ciudad .etiqueta, .tarjeta.ciudad .etiqueta { background: var(--morado); color: var(--blanco); }
+    .buzon .etiqueta, .tarjeta.buzon .etiqueta { background: var(--naranja); color: var(--blanco); }
+    .urgencia .etiqueta, .tarjeta.urgencia .etiqueta { background: var(--rojo); color: var(--blanco); }
+    .farmacia .etiqueta, .tarjeta.farmacia .etiqueta { background: var(--verde); color: var(--blanco); }
+    
+    h2 { margin: 4px 0 8px; font-size: 1rem; line-height: 1.35; font-weight: 600; }
+    p { margin: 0 0 10px; font-size: 0.9rem; line-height: 1.5; color: var(--gris); }
+    .accion-link { 
+      display: inline-block; 
+      margin-top: 6px; 
+      color: var(--azul); 
+      font-weight: 600; 
+      font-size: 0.85rem; 
+      text-decoration: none; 
+    }
+    .accion-link:active { color: var(--azul-oscuro); }
+    
+    /* ===== TARJETAS URGENCIAS / FARMACIAS ===== */
+    .tarjeta-urgencias {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .btn-llamada {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      padding: 14px 10px;
+      border-radius: 12px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+      text-decoration: none;
+      text-align: center;
+      min-height: 72px;
+    }
+    .btn-112 { background: var(--rojo); color: var(--blanco); }
+    .btn-061 { background: var(--naranja); color: var(--blanco); }
+    .btn-llamada .num { font-size: 1.5rem; line-height: 1; }
+    .btn-llamada .label { font-size: 0.7rem; opacity: 0.9; text-transform: uppercase; letter-spacing: 0.5px; }
+    
+    .tarjeta-policia {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .policia-select-wrapper {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .policia-select-wrapper select {
+      flex: 1;
+      min-width: 140px;
+      padding: 12px;
+      font-size: 0.9rem;
+      border: 2px solid #cbd5e0;
+      border-radius: 10px;
+      background: var(--blanco);
+    }
+    .btn-policia-llamar {
+      flex: 1;
+      min-width: 100px;
+      padding: 12px;
+      background: var(--azul);
+      color: var(--blanco);
+      border: none;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    
+    .tarjeta-farmacias {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .farmacias-select-wrapper {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .farmacias-select-wrapper select {
+      flex: 1;
+      min-width: 140px;
+      padding: 12px;
+      font-size: 0.9rem;
+      border: 2px solid #cbd5e0;
+      border-radius: 10px;
+      background: var(--blanco);
+    }
+    .btn-farmacias {
+      flex: 1;
+      min-width: 100px;
+      padding: 12px;
+      background: var(--verde);
+      color: var(--blanco);
+      border: none;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    
+    /* Separador secciones */
+    .seccion-titulo {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--gris-claro);
+      margin: 8px 4px 12px;
+      padding-left: 4px;
+      border-left: 3px solid var(--azul);
+    }
+    .seccion-titulo.ciudad { border-left-color: var(--morado); }
+    
+    /* ===== NAV INFERIOR ===== */
+    nav { 
+      position: fixed; 
+      bottom: 0; 
+      left: 0; 
+      right: 0; 
+      background: var(--blanco); 
+      display: flex; 
+      border-top: 2px solid #e2e8f0; 
+      height: 76px; 
+      box-shadow: 0 -2px 10px rgba(0,0,0,0.05); 
+      z-index: 100; 
+    }
+    nav button { 
+      flex: 1; 
+      border: none; 
+      background: none; 
+      display: flex; 
+      flex-direction: column; 
+      align-items: center; 
+      justify-content: center; 
+      font-size: 0.7rem; 
+      font-weight: 600; 
+      color: var(--gris); 
+      cursor: pointer; 
+      gap: 2px; 
+      padding: 6px 4px; 
+      min-height: 76px; 
+    }
+    nav button.activo { color: var(--azul); background: var(--azul-suave); }
+    nav span.icono { font-size: 1.4rem; line-height: 1; }
+    
+    /* ===== MODAL PERFIL ===== */
+    .modal-overlay {
+      position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.45);
+      z-index: 200;
+      display: none; opacity: 0;
+      transition: opacity 0.2s ease;
+    }
+    .modal-overlay.activo { display: block; opacity: 1; }
+    
+    #panel-perfil {
+      position: fixed;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%) scale(0.95);
+      background: white;
+      border-radius: 16px;
+      padding: 12px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+      z-index: 201;
+      display: none;
+      width: 92%;
+      max-width: 420px;
+      max-height: 85vh;
+      overflow-y: auto;
+      opacity: 0;
+      transition: all 0.25s ease;
+    }
+    #panel-perfil.activo { 
+      display: block; 
+      opacity: 1; 
+      transform: translate(-50%, -50%) scale(1); 
+    }
+    #panel-perfil h2 { 
+      margin: 0 0 14px; 
+      font-size: 1.1rem; 
+      color: var(--azul); 
+      text-align: center; 
+    }
+    .perfil-grupo { margin-bottom: 12px; }
+    .perfil-grupo label { 
+      display: block; 
+      font-size: 0.8rem; 
+      font-weight: 600; 
+      color: var(--texto); 
+      margin-bottom: 8px; 
+    }
+    .perfil-grupo select {
+      width: 100%;
+      padding: 10px;
+      font-size: 0.9rem;
+      border-radius: 8px;
+      border: 2px solid #cbd5e0;
+      background: var(--blanco);
+    }
+    .toggle-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+    .toggle-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 14px;
+      background: var(--fondo);
+      border-radius: 10px;
+      border: 2px solid transparent;
+      transition: all 0.2s;
+    }
+    .toggle-item:has(input:checked) {
+      border-color: var(--azul);
+      background: var(--azul-suave);
+    }
+    .toggle-info { display: flex; flex-direction: column; gap: 2px; }
+    .toggle-info .nombre { font-size: 0.9rem; font-weight: 600; color: var(--texto); }
+    .toggle-info .desc { font-size: 0.7rem; color: var(--gris-claro); text-transform: uppercase; letter-spacing: 0.3px; }
+    .toggle-switch {
+      position: relative;
+      width: 52px;
+      height: 28px;
+      flex-shrink: 0;
+    }
+    .toggle-switch input { opacity: 0; width: 0; height: 0; }
+    .toggle-slider {
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: #cbd5e0;
+      border-radius: 28px;
+      transition: background 0.25s;
+    }
+    .toggle-slider::before {
+      content: '';
+      position: absolute;
+      left: 2px; top: 2px;
+      width: 24px; height: 24px;
+      background: white;
+      border-radius: 50%;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+      transition: transform 0.25s;
+    }
+    .toggle-switch input:checked + .toggle-slider { background: var(--azul); }
+    .toggle-switch input:checked + .toggle-slider::before { transform: translateX(24px); }
+    
+    .btn-guardar-perfil {
+      width: 100%;
+      padding: 14px;
+      background: var(--azul);
+      color: var(--blanco);
+      border: none;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      cursor: pointer;
+      margin-top: 6px;
+    }
+    .btn-guardar-perfil:active { background: var(--azul-oscuro); }
+    
+    /* ===== ESTADOS VACÍOS ===== */
+    .vacio { text-align: center; padding: 40px 20px; color: var(--gris-claro); font-size: 0.9rem; }
+    
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 380px) {
+      h1 { font-size: 1rem; }
+      .subtitulo { font-size: 0.72rem; }
+      .btn-perfil { padding: 5px 10px; font-size: 0.75rem; }
+      .ubicacion-franja { font-size: 0.72rem; padding: 6px 10px; }
+      nav button { font-size: 0.65rem; }
+      nav span.icono { font-size: 1.2rem; }
+    }
+    nav button { position: relative; }
+    .badge-nav { position: absolute; top: 4px; right: 18%; background: #dc2626; color: #fff; font-size: 0.65rem; font-weight: 800; min-width: 17px; height: 17px; padding: 0 4px; border-radius: 999px; display: none; align-items: center; justify-content: center; border: 1.5px solid #fff; }
+    .badge-nav.visible { display: flex; }
+    .rapidos-wrap { padding: 10px 12px 10px; max-width: 600px; margin: 0 auto; }
+    .rapidos-btn { width: fit-content; max-width: 100%; margin: 0 auto; gap: 8px; background: #fff1f2; border: 1.5px solid #fecdd3; color: #9f1239; border-radius: 999px; padding: 8px 16px; font-size: 0.82rem; font-weight: 700; display: flex; justify-content: center; align-items: center; cursor: pointer; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+    .rapidos-grid { display: none; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 8px; }
+    .rapidos-grid.abierto { display: grid; }
+    .btn-r { background: #fff; border: 1.5px solid #e2e8f0; border-radius: 9px; padding: 8px 4px; font-size: 0.75rem; font-weight: 700; color: #1e293b; display: flex; flex-direction: column; align-items: center; gap: 3px; cursor: pointer; }
+    .btn-r.v016 { background: #fff5f7; border-color: #f687b3; color: #97266d; }
+    .modal-r-bg { display: none; position: fixed; inset: 0; background: rgba(15,23,42,0.65); z-index: 1200; align-items: center; justify-content: center; padding: 16px; }
+    .modal-r-bg.activo { display: flex; }
+    .modal-r-box { background: #fff; border-radius: 14px; width: 100%; max-width: 440px; padding: 14px; position: relative; }
+    .modal-r-x { position: absolute; top: 10px; right: 10px; background: #f1f5f9; border: none; border-radius: 50%; width: 32px; height: 32px; font-weight: 700; cursor: pointer; }
+
+    /* ===== ASPECTO MOVIL CENTRADO EN PANTALLAS DE PC/TABLET ===== */
+    @media (min-width: 520px) {
+      html {
+        background: #cbd5e1;
+      }
+      body {
+        max-width: 430px;
+        min-height: 100vh;
+        margin: 0 auto;
+        background: #f1f5f9;
+        box-shadow: 0 0 32px rgba(15, 23, 42, 0.18);
+        position: relative;
+        overflow-x: hidden;
+      }
+      header, .buscador-wrapper, .rapidos-wrap, main, footer {
+        max-width: 430px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      nav {
+        max-width: 430px;
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%);
+        width: 100%;
+        border-left: 1px solid #e2e8f0;
+        border-right: 1px solid #e2e8f0;
+      }
+    }
+
+    /* ===== ASPECTO MOVIL A ALTO COMPLETO EN PANTALLAS DE PC ===== */
+    @media (min-width: 520px) {
+      html {
+        background: #cbd5e1;
+      }
+      body {
+        width: clamp(360px, 54vh, 520px);
+        max-width: 95vw;
+        min-height: 100vh;
+        margin: 0 auto;
+        background: #f1f5f9;
+        box-shadow: 0 0 36px rgba(15, 23, 42, 0.22);
+        position: relative;
+        overflow-x: hidden;
+      }
+      header, .buscador-wrapper, .rapidos-wrap, main, footer {
+        max-width: 100%;
+      }
+      nav {
+        width: clamp(360px, 54vh, 520px);
+        max-width: 95vw;
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%);
+        border-left: 1px solid #e2e8f0;
+        border-right: 1px solid #e2e8f0;
+      }
+    }
+    .btn-perfil { font-size: 0.92rem !important; padding: 8px 14px !important; font-weight: 700 !important; }
+    html[data-vista="media"] { font-size: 18.5px; }
+    html[data-vista="grande"] { font-size: 21px; }
+    html[data-vista="media"] h1, html[data-vista="grande"] h1 { font-size: clamp(16px, 4.5vw, 19px); }
+    html[data-vista="media"] .btn-perfil, html[data-vista="grande"] .btn-perfil { font-size: clamp(12px, 3.4vw, 14px) !important; padding: 6px 9px !important; white-space: nowrap; }
+    html[data-vista="media"] nav button, html[data-vista="grande"] nav button { font-size: clamp(11.5px, 3.5vw, 13.5px) !important; }
+    #panel-perfil { max-height: 88vh; overflow-y: auto; }
+    .vista-pills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .vista-pill { background: #f8fafc; border: 1.5px solid #e2e8f0; border-radius: 10px; padding: 10px 4px; text-align: center; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    .vista-pill .vp-t { display: block; font-size: 14px; font-weight: 700; color: #1e293b; white-space: nowrap; }
+    .vista-pill .vp-d { display: block; font-size: 11px; color: #64748b; margin-top: 2px; }
+    .vista-pill.activa { background: #eff6ff; border-color: #1d4ed8; box-shadow: 0 0 0 1px #1d4ed8; }
+    .vista-pill.activa .vp-t { color: #1d4ed8; }
+  </style>
+</head>
+<body>
+  <!-- ===== CABECERA ===== -->
+  <header>
+    <div class="header-top">
+      <div class="header-left">
+        <div class="header-title-row">
+          <span class="logo">🛡️</span>
+          <h1>Miranda al Día</h1>
+        </div>
+        <p class="subtitulo">Información al día</p>
+      </div>
+      <button class="btn-perfil" onclick="togglePerfil()" aria-label="Mi Perfil">⚙️ Mi Perfil</button>
+    </div>
+    <div class="ubicacion-franja" id="ubicacion-franja">
+      <span class="icono">📍</span>
+      <span id="ubicacion-texto">Cargando ubicación...</span>
+    </div>
+  </header>
+
+  <!-- ===== OVERLAY MODAL ===== -->
+  <div class="modal-overlay" id="modal-overlay" onclick="cerrarPerfil()" aria-hidden="true"></div>
+
+  <!-- ===== PANEL PERFIL ===== -->
+  <div id="panel-perfil" role="dialog" aria-modal="true" aria-labelledby="panel-titulo">
+    <h2 id="panel-titulo">⚙️ Mi Perfil</h2>
+    
+    <div class="perfil-grupo">
+      <label for="localidad">📍 Localidad</label>
+      <select id="localidad">
+        <option value="miranda">Miranda de Ebro (Burgos, Castilla y León)</option>
+        <option value="avila">Ávila (Castilla y León)</option>
+        <option value="burgos">Burgos (Castilla y León)</option>
+        <option value="leon">León (Castilla y León)</option>
+        <option value="palencia">Palencia (Castilla y León)</option>
+        <option value="salamanca">Salamanca (Castilla y León)</option>
+        <option value="segovia">Segovia (Castilla y León)</option>
+        <option value="soria">Soria (Castilla y León)</option>
+        <option value="valladolid">Valladolid (Castilla y León)</option>
+        <option value="zamora">Zamora (Castilla y León)</option>
+        <option value="resto">Resto de España (Solo avisos nacionales)</option>
+      </select>
+    </div>
+    
+    <div class="perfil-grupo">
+      <label>👁️ Tamaño de letra y pantalla</label>
+      <div class="vista-pills">
+        <button type="button" class="vista-pill" data-v="normal" onclick="cambiarVistaDirecto('normal')"><span class="vp-t">Normal</span><span class="vp-d">Estándar</span></button>
+        <button type="button" class="vista-pill" data-v="media" onclick="cambiarVistaDirecto('media')"><span class="vp-t">Media</span><span class="vp-d">Cómoda</span></button>
+        <button type="button" class="vista-pill" data-v="grande" onclick="cambiarVistaDirecto('grande')"><span class="vp-t">Grande</span><span class="vp-d">Lectura fácil</span></button>
+      </div>
+    </div>
+
+    <div class="perfil-grupo">
+      <label>📋 Categorías activas</label>
+      <div class="toggle-grid" id="toggles-categorias">
+        <!-- Se llena dinámicamente -->
+      </div>
+    </div>
+    
+    <button class="btn-guardar-perfil" onclick="guardarPerfil()">✅ Guardar y cerrar</button>
+  </div>
+
+  <!-- ===== BUSCADOR GLOBAL ===== -->
+  <div class="buscador-wrapper">
+    <input 
+      type="text" 
+      id="buscador" 
+      class="buscador-input" 
+      placeholder="🔍 Buscar en todas las categorías..." 
+      aria-label="Buscar"
+      autocomplete="off"
+    >
+    <button class="buscador-btn" id="btn-buscar" aria-label="Buscar">Buscar</button>
+    <button class="buscador-clear" id="btn-limpiar" aria-label="Limpiar búsqueda">✕</button>
+  </div>
+
+  <!-- ===== CONTENIDO PRINCIPAL ===== -->
+  <section class="rapidos-wrap">
+    <button type="button" class="rapidos-btn" onclick="toggleRapidos()">
+      <span>🆘 Teléfonos y ayudas rápidas</span>
+      <span id="flecha-rapidos">▾</span>
+    </button>
+    <div class="rapidos-grid" id="grid-rapidos">
+      <button type="button" class="btn-r v016" onclick="abrirRapido('violencia')"><span>🆘</span><span>V. de Género</span></button>
+      <button type="button" class="btn-r" onclick="abrirRapido('urgencias')"><span>🚨</span><span>112 / 061</span></button>
+      <button type="button" class="btn-r" onclick="abrirRapido('policia')"><span>👮</span><span>Policía / G.C.</span></button>
+      <button type="button" class="btn-r" onclick="abrirRapido('farmacias')"><span>💊</span><span>Farmacias</span></button>
+      <button type="button" class="btn-r" onclick="abrirRapido('transporte')"><span>🚆</span><span>Tren / Bus</span></button>
+      <button type="button" class="btn-r" onclick="abrirRapido('paro')"><span>💼</span><span>Paro SEPE</span></button>
+      <button type="button" class="btn-r" onclick="abrirRapido('ciber')"><span>🛡️</span><span>017 Ciber</span></button>
+      <button type="button" class="btn-r" onclick="abrirRapido('tarjeta')"><span>💳</span><span>Robo Tarjeta</span></button>
+    </div>
+  </section>
+  <div class="modal-r-bg" id="modal-rapido" onclick="if(event.target===this) cerrarRapido()">
+    <div class="modal-r-box" style="padding-top:44px;"><button type="button" class="modal-r-x" onclick="cerrarRapido()" aria-label="Cerrar">✕</button><div id="modal-rapido-body"></div><button type="button" onclick="cerrarRapido()" style="width:100%; margin-top:10px; padding:10px; background:#e2e8f0; color:#1e293b; border:none; border-radius:8px; font-weight:700; font-size:0.88rem; cursor:pointer;">Cerrar ventana</button></div>
+  </div>
+  <div id="subfiltros-ayudas" style="display:none; grid-template-columns:repeat(3, 1fr); gap:7px; padding:10px 14px 4px;">
+    <button class="sub-pill" onclick="filtrarSubAyuda('todas', this)" style="min-height:42px; border-radius:10px; padding:6px 8px; font-size:0.84rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:5px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #16a34a; background:#16a34a; color:#fff;">🆕 Recientes</button>
+    <button class="sub-pill" onclick="filtrarSubAyuda('vivienda', this)" style="min-height:42px; border-radius:10px; padding:6px 8px; font-size:0.84rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:5px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">🏠 Vivienda</button>
+    <button class="sub-pill" onclick="filtrarSubAyuda('familia', this)" style="min-height:42px; border-radius:10px; padding:6px 8px; font-size:0.84rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:5px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">👨‍👩‍👧 Familia</button>
+    <button class="sub-pill" onclick="filtrarSubAyuda('mayores', this)" style="min-height:42px; border-radius:10px; padding:6px 8px; font-size:0.84rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:5px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">👵 Mayores</button>
+    <button class="sub-pill" onclick="filtrarSubAyuda('empleo', this)" style="min-height:42px; border-radius:10px; padding:6px 8px; font-size:0.84rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:5px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">💼 Empleo</button>
+    <button class="sub-pill" onclick="filtrarSubAyuda('energia', this)" style="min-height:42px; border-radius:10px; padding:6px 8px; font-size:0.84rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:5px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">⚡ Energía</button>
+  </div>
+  <div id="subfiltros-miranda" style="display:none; grid-template-columns:repeat(3, 1fr); gap:7px; padding:10px 14px 4px;">
+    <button class="sub-pill-m" onclick="filtrarSubMiranda('todas', this)" style="min-height:42px; border-radius:10px; padding:6px 4px; font-size:0.8rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #1d4ed8; background:#1d4ed8; color:#fff;">📋 Todas</button>
+    <button class="sub-pill-m" onclick="filtrarSubMiranda('obras', this)" style="min-height:42px; border-radius:10px; padding:6px 4px; font-size:0.8rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">🚧 Obras/Tráfico</button>
+    <button class="sub-pill-m" onclick="filtrarSubMiranda('cultura', this)" style="min-height:42px; border-radius:10px; padding:6px 4px; font-size:0.8rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">🎭 Cultura/Mem.</button>
+    <button class="sub-pill-m" onclick="filtrarSubMiranda('ayudas', this)" style="min-height:42px; border-radius:10px; padding:6px 4px; font-size:0.8rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">💰 Ayudas/Empleo</button>
+    <button class="sub-pill-m" onclick="filtrarSubMiranda('bandos', this)" style="min-height:42px; border-radius:10px; padding:6px 4px; font-size:0.8rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">📢 Bandos</button>
+    <button class="sub-pill-m" onclick="filtrarSubMiranda('mirandes', this)" style="min-height:42px; border-radius:10px; padding:6px 4px; font-size:0.8rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">⚽ Mirandés</button>
+  </div>
+  <main id="contenedor-tarjetas"></main>
+  <footer id="pie-actualizacion" style="text-align:center; font-size:0.85rem; font-weight:700; color:#334155; position:relative; z-index:1; margin-top:-62px; padding:0 16px 85px;">Última revisión: cargando...</footer>
+
+  <!-- ===== NAV INFERIOR ===== -->
+  <nav>
+    <button onclick="filtrar('Alertas')" class="activo" data-cat="Alertas"><span class="badge-nav" id="badge-Alertas">0</span><span class="icono">🚨</span><span>Alertas</span></button>
+    <button onclick="filtrar('Ayudas')" data-cat="Ayudas"><span class="badge-nav" id="badge-Ayudas">0</span><span class="icono">💰</span><span>Ayudas</span></button>
+    <button onclick="filtrar('Mi Ciudad')" data-cat="Mi Ciudad"><span class="badge-nav" id="badge-Mi Ciudad">0</span><span class="icono">🏛️</span><span>Miranda</span></button>
+    <button onclick="filtrar('Buzón')" data-cat="Buzón"><span class="icono">💡</span><span>Buzón</span></button>
+  </nav>
+
+  <script>
+    // ===== DATOS Y ESTADO =====
+    let datos = [];
+    let filtroActual = 'Alertas';
+    let busquedaActual = '';
+    let perfil = {
+      localidad: 'miranda',
+      categorias: { Alertas: true, Ayudas: true, Guías: true, 'Mi Ciudad': true }
+    };
+    
+    // Mapeo localidad -> datos ubicación + provincia farmacias
+    const LOCALIDADES = {
+      miranda: { texto: 'Miranda de Ebro · Burgos · Castilla y León', provincia: 'Burgos', codProv: '09' },
+      avila: { texto: 'Ávila · Castilla y León', provincia: 'Ávila', codProv: '05' },
+      burgos: { texto: 'Burgos · Castilla y León', provincia: 'Burgos', codProv: '09' },
+      leon: { texto: 'León · Castilla y León', provincia: 'León', codProv: '24' },
+      palencia: { texto: 'Palencia · Castilla y León', provincia: 'Palencia', codProv: '34' },
+      salamanca: { texto: 'Salamanca · Castilla y León', provincia: 'Salamanca', codProv: '37' },
+      segovia: { texto: 'Segovia · Castilla y León', provincia: 'Segovia', codProv: '40' },
+      soria: { texto: 'Soria · Castilla y León', provincia: 'Soria', codProv: '42' },
+      valladolid: { texto: 'Valladolid · Castilla y León', provincia: 'Valladolid', codProv: '47' },
+      zamora: { texto: 'Zamora · Castilla y León', provincia: 'Zamora', codProv: '49' },
+      resto: { texto: 'Resto de España (Solo avisos nacionales)', provincia: '', codProv: '09' }
+    };
+
+    // Provincias CyL para farmacias
+    const PROVINCIAS_CYL = [
+      { codigo: '09', nombre: 'Burgos' },
+      { codigo: '47', nombre: 'Valladolid' },
+      { codigo: '24', nombre: 'León' },
+      { codigo: '37', nombre: 'Salamanca' },
+      { codigo: '34', nombre: 'Palencia' },
+      { codigo: '49', nombre: 'Zamora' },
+      { codigo: '05', nombre: 'Ávila' },
+      { codigo: '40', nombre: 'Segovia' },
+      { codigo: '42', nombre: 'Soria' }
+    ];
+
+    // ===== INICIALIZACIÓN =====
+    async function init() {
+      cargarPerfil();
+      await cargarDatos();
+      actualizarUbicacionFranja();
+      renderizarToggles();
+      marcarVisto(filtroActual);
+      renderizar(datos);
+      setupBuscador();
+    }
+
+    // ===== PERFIL LOCALSTORAGE =====
+    function cargarPerfil() {
+      try {
+        const guardado = localStorage.getItem('escudo_perfil');
+        if (guardado) {
+          perfil = { ...perfil, ...JSON.parse(guardado) };
+        }
+        document.getElementById('localidad').value = perfil.localidad;
+      } catch (e) { console.error('Error cargando perfil:', e); }
+    }
+
+    function guardarPerfil() {
+      const loc = document.getElementById('localidad').value;
+      const toggles = document.querySelectorAll('#toggles-categorias .toggle-switch input');
+      const cats = {};
+      toggles.forEach(t => cats[t.dataset.cat] = t.checked);
+      
+      perfil = { localidad: loc, categorias: cats };
+      localStorage.setItem('escudo_perfil', JSON.stringify(perfil));
+      
+      actualizarUbicacionFranja();
+      cerrarPerfil();
+      filtrar(filtroActual);
+    }
+
+    function actualizarUbicacionFranja() {
+      const loc = LOCALIDADES[perfil.localidad] || LOCALIDADES.miranda;
+      document.getElementById('ubicacion-texto').textContent = loc.texto;
+    }
+
+    function renderizarToggles() {
+      const contenedor = document.getElementById('toggles-categorias');
+      const categorias = [
+        { key: 'Alertas', nombre: 'Alertas', desc: 'Seguridad', color: '🚨' },
+        { key: 'Ayudas', nombre: 'Ayudas', desc: 'Subvenciones', color: '💰' },
+        { key: 'Mi Ciudad', nombre: 'Miranda', desc: 'Local', color: '🏙️' }
+      ];
+      contenedor.innerHTML = categorias.map(cat => `
+        <div class="toggle-item">
+          <div class="toggle-info">
+            <span class="nombre">${cat.color} ${cat.nombre}</span>
+            <span class="desc">${cat.desc}</span>
+          </div>
+          <label class="toggle-switch">
+            <input type="checkbox" data-cat="${cat.key}" ${perfil.categorias[cat.key] ? 'checked' : ''}>
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+      `).join('');
+    }
+
+    // ===== MODAL PERFIL =====
+    function togglePerfil() {
+      const panel = document.getElementById('panel-perfil');
+      const overlay = document.getElementById('modal-overlay');
+      const isOpen = panel.classList.contains('activo');
+      
+      if (isOpen) {
+        cerrarPerfil();
+      } else {
+        panel.classList.add('activo');
+        overlay.classList.add('activo');
+        document.body.style.overflow = 'hidden';
+        // Actualizar toggles por si cambió perfil
+        renderizarToggles();
+      }
+    }
+
+    let vistaTemp = localStorage.getItem('escudo_vista') || 'normal';
+    const POS_VISTA = { normal: '0%', media: '50%', grande: '100%' };
+    const NOM_VISTA = { normal: 'Normal ›', media: 'Media ›', grande: 'Grande ›' };
+    function pintarVistaUI(v) {
+      vistaTemp = POS_VISTA[v] ? v : 'normal';
+      const b = document.getElementById('vista-bola'), e = document.getElementById('etiqueta-vista-actual');
+      if (b) b.style.left = POS_VISTA[vistaTemp];
+      if (e) e.textContent = NOM_VISTA[localStorage.getItem('escudo_vista') || 'normal'];
+      document.querySelectorAll('.vista-zona').forEach(z => z.classList.toggle('activa', z.dataset.v === vistaTemp));
+    }
+    function abrirModalVista() { pintarVistaUI(localStorage.getItem('escudo_vista') || 'normal'); document.getElementById('modal-vista').classList.add('activo'); }
+    function cerrarModalVista() { const m = document.getElementById('modal-vista'); if (m) m.classList.remove('activo'); }
+    function selVista(v) { pintarVistaUI(v); }
+    function aplicarVistaYVolver() {
+      localStorage.setItem('escudo_vista', vistaTemp);
+      document.documentElement.setAttribute('data-vista', vistaTemp);
+      pintarVistaUI(vistaTemp); cerrarModalVista(); cerrarPerfil();
+    }
+    (function(){
+      const g = localStorage.getItem('escudo_vista') || 'normal';
+      document.documentElement.setAttribute('data-vista', g);
+      window.addEventListener('DOMContentLoaded', () => {
+        pintarVistaUI(g);
+        const s = document.getElementById('vista-slider');
+        if (s) s.addEventListener('pointermove', e => {
+          if (e.buttons !== 1 && e.pointerType === 'mouse') return;
+          const r = s.getBoundingClientRect(), x = (e.clientX - r.left) / r.width;
+          selVista(x < 0.33 ? 'normal' : (x < 0.67 ? 'media' : 'grande'));
+        });
+      });
+    })();
+    function cambiarVistaDirecto(v) { localStorage.setItem('escudo_vista', v); document.documentElement.setAttribute('data-vista', v); document.querySelectorAll('.vista-pill').forEach(p => p.classList.toggle('activa', p.dataset.v === v)); }
+    window.addEventListener('DOMContentLoaded', () => cambiarVistaDirecto(localStorage.getItem('escudo_vista') || 'normal'));
+    function cerrarPerfil() {
+      const panel = document.getElementById('panel-perfil');
+      const overlay = document.getElementById('modal-overlay');
+      panel.classList.remove('activo');
+      overlay.classList.remove('activo');
+      document.body.style.overflow = '';
+      // Forzar re-render
+      filtrar(filtroActual);
+    }
+
+    // ===== CARGA DATOS =====
+    async function cargarDatos() {
+      try {
+        const respuesta = await fetch('contenido.json');
+        const json = await respuesta.json();
+        datos = json.contenido || [];
+        const pie = document.getElementById('pie-actualizacion');
+        if (pie) pie.textContent = '🟢 Revisado: ' + (json.ultima_actualizacion || 'Recién actualizado');
+      } catch (e) {
+        console.error("Error al cargar datos:", e);
+        datos = [];
+      }
+    }
+
+    // ===== UTILIDADES DE FECHA =====
+    function extraerFechaItem(item) {
+      if (item.fecha && /^\d{4}-\d{2}-\d{2}/.test(item.fecha)) {
+        const [y, m, d] = item.fecha.slice(0, 10).split('-').map(Number);
+        return new Date(y, m - 1, d);
+      }
+      const matchEn = (item.descripcion || '').match(/(\d{1,2})\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s+(\d{4})/i);
+      if (matchEn) {
+        const meses = {jan:0,feb:1,mar:2,apr:3,may:4,jun:5,jul:6,aug:7,sep:8,oct:9,nov:10,dec:11};
+        return new Date(Number(matchEn[3]), meses[matchEn[2].toLowerCase()], Number(matchEn[1]));
+      }
+      const matchEs = (item.titulo || '').match(/(\d{2})\/(\d{2})\/(\d{4})/);
+      if (matchEs) {
+        return new Date(Number(matchEs[3]), Number(matchEs[2]) - 1, Number(matchEs[1]));
+      }
+      return null;
+    }
+
+    function formatearFechaCorta(fecha) {
+      if (!fecha) return 'Guía permanente';
+      const meses = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+      const hStr = (fecha.getHours() || fecha.getMinutes()) ? ' · ' + String(fecha.getHours()).padStart(2,'0') + ':' + String(fecha.getMinutes()).padStart(2,'0') : ''; return '📅 ' + fecha.getDate() + ' ' + meses[fecha.getMonth()] + (hStr || ' ' + fecha.getFullYear());
+    }
+
+    function grupoTemporal(fecha) {
+      if (!fecha) return 'Información destacada';
+      const hoy = new Date();
+      hoy.setHours(0, 0, 0, 0);
+      const diffDias = Math.round((hoy - fecha) / 86400000);
+      if (diffDias <= 0) return 'Hoy';
+      if (diffDias === 1) return 'Ayer';
+      if (diffDias <= 7) return 'Esta semana';
+      return 'Anteriores';
+    }
+
+    function enfocarBuscadorGlobal() {
+      const input = document.getElementById('buscador');
+      if (input) {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        setTimeout(() => input.focus(), 250);
+      }
+    }
+
+    // ===== RENDERIZADO =====
+    let subAyudaActiva = 'todas';
+    let ultimaListaFiltrada = [];
+    function filtrarSubAyuda(tipo, btn) {
+      window._extraVisibles = 0;
+      subAyudaActiva = tipo;
+      document.querySelectorAll('.sub-pill').forEach(b => {
+        b.style.background = '#fff';
+        b.style.color = '#1e293b';
+        b.style.borderColor = '#cbd5e1';
+      });
+      if (btn) {
+        btn.style.background = '#16a34a';
+        btn.style.color = '#fff';
+        btn.style.borderColor = '#16a34a';
+      }
+      renderizar(ultimaListaFiltrada);
+    }
+    let subMirandaActiva = 'todas';
+    function filtrarSubMiranda(tipo, btn) {
+      window._extraVisibles = 0; subMirandaActiva = tipo;
+      document.querySelectorAll('.sub-pill-m').forEach(b => { b.style.background = '#fff'; b.style.color = '#1e293b'; b.style.borderColor = '#cbd5e1'; });
+      if (btn) { btn.style.background = '#1d4ed8'; btn.style.color = '#fff'; btn.style.borderColor = '#1d4ed8'; }
+      renderizar(ultimaListaFiltrada);
+    }
+    function coincideSubMiranda(item) {
+      if (subMirandaActiva === 'todas') return true;
+      const txt = ((item.titulo || '') + ' ' + (item.descripcion || '')).toLowerCase();
+      if (subMirandaActiva === 'obras') return /obra|rotonda|calle|asfalt|tr[aá]fico|autobu|bus|basura|recogida|corte|agua|urban|luz|parque|paredes/.test(txt);
+      if (subMirandaActiva === 'cultura') return /cine|cultura|navidad|cuentacuento|teatro|m[uú]sica|coral|exposici|memoria|concentraci|fiesta|concurso|libro|biblioteca|fotograf/.test(txt);
+      if (subMirandaActiva === 'ayudas') return /ayuda|subvenci|bono|empleo|curso|formaci|beca|aporta|empresa|comercio|licita|oferta/.test(txt);
+      if (subMirandaActiva === 'bandos') return /aviso|bando|coto|ordenanza|edicto|tabl[oó]n|sede|tr[aá]mite|plazo/.test(txt);
+      if (subMirandaActiva === 'mirandes') return /mirand[eé]s|anduva|centenario|f[uú]tbol|cantera/.test(txt);
+      return true;
+    }
+    function coincideSubAyuda(item) {
+      if (subAyudaActiva === 'todas') return true;
+      const txt = ((item.titulo || '') + ' ' + (item.descripcion || '')).toLowerCase();
+      if (subAyudaActiva === 'vivienda') {
+        return /vivienda|alquiler|arrendamiento|inquilin|rehabilitaci|hipoteca|habitabilidad|edificaci|accesibilidad|reforma|urbanismo/.test(txt);
+      }
+      if (subAyudaActiva === 'familia') {
+        return /familia|natalidad|conciliaci|ingreso m[ií]nimo|menor|infancia|hijo|maternidad|paternidad|guarder|escolar|comedor|vulnerab|renta|social/.test(txt);
+      }
+      if (subAyudaActiva === 'mayores') {
+        return /mayor|dependencia|discapacidad|envejecimiento|residencia|teleasistencia|tercera edad|cuidador|autonom[ií]a personal|sociosanitari|pension/.test(txt);
+      }
+      if (subAyudaActiva === 'empleo') {
+        return /empleo|aut[oó]nomo|empresa|pyme|contrataci|emprend|comercio|industria|agricult|ganader|trabajador|desempleo|formaci[oó]n|incentivo|cooperativa|turismo|hosteler/.test(txt);
+      }
+      if (subAyudaActiva === 'energia') {
+        return /energ[ií]a|el[eé]ctric|t[eé]rmic|beca|estudio|educaci|fotovoltaic|calefacci|luz|gas|combustible|biomasa|autoconsumo|universidad|matricula/.test(txt);
+      }
+      return true;
+    }
+
+    let tipoBuzon = 'Propuesta / Nueva etiqueta';
+    let cfgBuzon = { sinonimos: {}, ideas_registradas: [] };
+    fetch('buzon_ideas.json').then(r => r.ok ? r.json() : cfgBuzon).then(d => { cfgBuzon = d; }).catch(() => {});
+
+    function selTipoBuzon(tipo, btn) {
+      tipoBuzon = tipo;
+      document.querySelectorAll('.btn-tb').forEach(b => {
+        b.style.background = '#fff'; b.style.color = '#1e293b'; b.style.borderColor = '#cbd5e1';
+      });
+      if (btn) { btn.style.background = '#2563eb'; btn.style.color = '#fff'; btn.style.borderColor = '#2563eb'; }
+    }
+
+    function tokensBuzon(txt) {
+      const stop = new Set(['para','como','quiero','pedir','poner','etiqueta','seccion','apartado','hola','buenas','gracias','sobre','desde','hasta','donde','tiene','hacer','puede','mas','muy','bien','mal','que','los','las','una','uno','unos','unas','con','sin','por','del','esta','este','esto','aqui','favor','miranda','ebro','burgos','app','aplicacion']);
+      const sin = cfgBuzon.sinonimos || {};
+      const limpio = txt.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9\s]/g, ' ');
+      const res = new Set();
+      limpio.split(/\s+/).forEach(w => {
+        if (w.length < 3 || stop.has(w)) return;
+        const b = w.replace(/(es|s)$/, '');
+        res.add(sin[w] || sin[b] || b);
+      });
+      return Array.from(res);
+    }
+
+    function esRepetidaBuzon(toks) {
+      if (!toks.length) return true;
+      const loc = JSON.parse(localStorage.getItem('escudo_buzon_h') || '[]');
+      const todas = [...(cfgBuzon.ideas_registradas || []), ...loc];
+      return todas.some(g => g && g.length && (toks.filter(t => g.includes(t)).length >= 2 || toks.filter(t => g.includes(t)).length / Math.min(toks.length, g.length) >= 0.6));
+    }
+
+    async function enviarBuzon() {
+      const area = document.getElementById('txt-buzon');
+      const est = document.getElementById('est-buzon');
+      const hp = document.getElementById('hp-buzon');
+      if (hp && hp.value) { est.innerHTML = ''; return; }
+      const msg = (area ? area.value : '').trim();
+      if (msg.length < 6) { est.innerHTML = '<p style="color:#b45309;font-weight:700;margin-top:8px;">⚠️ Escribe un poco más de detalle.</p>'; return; }
+      const ultTs = Number(localStorage.getItem('escudo_buzon_ts') || 0);
+      if (Date.now() - ultTs < 60000) { est.innerHTML = '<p style="color:#b45309;font-weight:700;margin-top:8px;">⏳ Espera un minuto antes de enviar otro mensaje.</p>'; return; }
+      localStorage.setItem('escudo_buzon_ts', String(Date.now()));
+      const toks = tokensBuzon(msg);
+      if (!esRepetidaBuzon(toks)) {
+        try {
+          await fetch('https://formsubmit.co/ajax/a78b2502ec257c7c8af1f62655814cf6', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify({ _subject: '[ESCUDO CIUDADANO] ' + tipoBuzon, tipo: tipoBuzon, email_contacto: (document.getElementById('email-buzon')?.value || 'No facilitado').trim(), mensaje: msg, palabras: toks.join(', ') })
+          });
+        } catch (e) {}
+        const loc = JSON.parse(localStorage.getItem('escudo_buzon_h') || '[]');
+        loc.push(toks);
+        localStorage.setItem('escudo_buzon_h', JSON.stringify(loc.slice(-40)));
+      }
+      document.getElementById('contenedor-tarjetas').innerHTML = `
+        <div class="tarjeta" style="margin-top:16px; border-top:4px solid #16a34a; text-align:center; padding:24px 18px;">
+          <div style="font-size:2.4rem; margin-bottom:10px;">✅</div>
+          <h2 style="font-size:1.12rem; font-weight:800; color:#14532d; margin-bottom:10px;">¡Muchas gracias!</h2>
+          <p style="font-size:0.94rem; font-weight:700; color:#1e293b; line-height:1.5; margin-bottom:18px;">
+            Tu mensaje ha sido registrado y recibido por el equipo de Escudo Ciudadano.
+          </p>
+          <button type="button" onclick="renderizar(ultimaListaFiltrada)" style="width:100%; min-height:46px; background:#2563eb; color:#fff; border:none; border-radius:10px; font-weight:800; font-size:0.95rem; cursor:pointer;">
+            Cerrar
+          </button>
+        </div>
+      `;
+    }
+
+    function vistaBuzon() {
+      const b = 'min-height:42px;border-radius:10px;padding:8px 10px;font-size:0.83rem;font-weight:700;cursor:pointer;width:100%;text-align:left;';
+      return `<div class="tarjeta" style="margin-top:10px;border-top:4px solid #2563eb;"><h2 style="font-size:1.08rem;font-weight:800;color:#0f172a;margin-bottom:6px;">📬 Buzón Ciudadano</h2><p style="font-size:0.86rem;color:#334155;line-height:1.45;margin-bottom:12px;">¿Echas en falta alguna etiqueta (ej. transporte, cultura), quieres proponer una mejora o avisar de un fallo? Escríbenos aquí sin registro.</p><div style="display:flex;flex-direction:column;gap:7px;margin-bottom:12px;"><button type="button" class="btn-tb" onclick="selTipoBuzon('Propuesta / Nueva etiqueta', this)" style="${b}border:1.5px solid #2563eb;background:#2563eb;color:#fff;">💡 Propuesta o nueva etiqueta</button><button type="button" class="btn-tb" onclick="selTipoBuzon('Aviso de error o enlace roto', this)" style="${b}border:1.5px solid #cbd5e1;background:#fff;color:#1e293b;">⚠️ Avisar de un error o enlace roto</button><button type="button" class="btn-tb" onclick="selTipoBuzon('Otro comentario', this)" style="${b}border:1.5px solid #cbd5e1;background:#fff;color:#1e293b;">📢 Otro comentario</button></div><input type="text" id="hp-buzon" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;opacity:0;" aria-hidden="true"><textarea id="txt-buzon" rows="4" placeholder="Escribe aquí tu propuesta o aviso..." style="width:100%;border:1.5px solid #cbd5e1;border-radius:10px;padding:10px;font-size:0.9rem;font-family:inherit;margin-bottom:8px;"></textarea><input type="email" id="email-buzon" placeholder="Déjanos un email de contacto por si tenemos dudas en tu petición (opcional)" style="width:100%;border:1.5px solid #cbd5e1;border-radius:10px;padding:10px;font-size:0.86rem;font-family:inherit;margin-bottom:10px;"><button type="button" onclick="enviarBuzon()" style="width:100%;min-height:46px;background:#2563eb;color:#fff;border:none;border-radius:10px;font-weight:800;font-size:0.92rem;cursor:pointer;">📩 Enviar al equipo</button><div id="est-buzon"></div></div>`;
+    }
+
+    function renderizar(lista) {
+      ultimaListaFiltrada = lista;
+      const contenedor = document.getElementById('contenedor-tarjetas');
+      const barSub = document.getElementById('subfiltros-ayudas');
+      const sinBusq = (!busquedaActual || busquedaActual.trim() === '');
+      if (barSub) barSub.style.display = (filtroActual === 'Ayudas' && sinBusq) ? 'grid' : 'none'; const bm = document.getElementById('subfiltros-miranda'); if (bm) bm.style.display = (filtroActual === 'Mi Ciudad' && sinBusq) ? 'grid' : 'none';
+      if (filtroActual === 'Buzón') { contenedor.innerHTML = vistaBuzon(); return; }
+      if (window._busqAnterior !== (busquedaActual || '')) {
+        window._busqAnterior = (busquedaActual || '');
+        window._extraVisibles = 0;
+      }
+
+      const infoSeccion = {
+        'Alertas': { nombre: 'Alertas', sust: 'una alerta anterior', ej: 'corte de carretera' },
+        'Ayudas': { nombre: 'Ayudas', sust: 'una ayuda anterior', ej: 'becas' },
+        'Mi Ciudad': { nombre: 'Miranda', sust: 'una noticia anterior', ej: 'cierre por obras' }
+      }[filtroActual];
+
+      let html = '';
+
+      if (!lista || lista.length === 0) {
+        contenedor.innerHTML = html + '<div class="vacio">No hay resultados para mostrar</div>';
+        return;
+      }
+
+      if (filtroActual === 'Mi Ciudad' && sinBusq) {
+        html += '<div class="seccion-titulo ciudad">Noticias locales</div>';
+      }
+
+      const items = lista.filter(item => {
+        if (filtroActual === 'Mi Ciudad') return item.categoria === 'Mi Ciudad' && coincideSubMiranda(item);
+        if (filtroActual === 'Ayudas') return item.categoria === 'Ayudas' && coincideSubAyuda(item);
+        return item.categoria === filtroActual;
+      });
+
+      if (items.length === 0 && filtroActual !== 'Mi Ciudad') {
+        html += '<div class="vacio">No hay elementos en esta categoría</div>';
+      }
+
+      const ordenados = [...items].sort((a, b) => String(extraerFechaItem(b) || '').localeCompare(String(extraerFechaItem(a) || '')));
+      const LIMITE_VISTA = 10;
+      const maxDisponible = ordenados.length;
+      const topeMostrar = Math.min(maxDisponible, LIMITE_VISTA + (window._extraVisibles || 0));
+      const visibles = ordenados.slice(0, topeMostrar);
+
+      visibles.forEach(item => {
+        html += renderTarjeta(item);
+      });
+
+      const quedanPorVer = maxDisponible - visibles.length;
+      if (quedanPorVer > 0) {
+        const siguienteLote = Math.min(10, quedanPorVer);
+        html += `
+          <div style="padding:4px 14px 10px;">
+            <button onclick="window._extraVisibles = (window._extraVisibles || 0) + 10; renderizar(ultimaListaFiltrada);"
+              style="width:100%; min-height:44px; background:#2563eb; color:#fff; border:none; border-radius:10px; font-weight:800; font-size:0.88rem; cursor:pointer; box-shadow:0 2px 4px rgba(37,99,235,0.22);">
+              ⬇️ Ver ${siguienteLote} más
+            </button>
+          </div>
+        `;
+      }
+
+      if (infoSeccion && sinBusq) {
+        html += `
+          <div class="tarjeta" style="background:#fffbeb; border:2px solid #f59e0b; border-left:6px solid #d97706; text-align:center;">
+            <div style="display:inline-block; background:#dc2626; color:#ffffff; font-size:0.82rem; font-weight:900; letter-spacing:0.6px; padding:4px 12px; border-radius:8px; margin-bottom:8px;">
+              ⚠️ IMPORTANTE
+            </div>
+            <p style="font-size:0.88rem; font-weight:800; color:#0f172a; margin-bottom:10px; line-height:1.45;">
+              Mostrando las 10 novedades más recientes.<br>
+              Si buscas ${infoSeccion.sust} (ej. "${infoSeccion.ej}"), usa el buscador superior para rastrear en ${infoSeccion.nombre}.
+            </p>
+            <button onclick="enfocarBuscadorGlobal()" style="background:#2563eb; color:white; border:none; border-radius:8px; padding:10px 16px; font-weight:700; font-size:0.85rem; cursor:pointer; width:100%;">
+              🔍 Buscar en ${infoSeccion.nombre}
+            </button>
+          </div>
+        `;
+      }
+
+      if (filtroActual === 'Guías' && sinBusq) {
+        html += renderTarjetaViolencia();
+      }
+
+      if (visibles.length > 0) {
+        html += `
+          <div style="padding:2px 14px 12px;">
+            <button onclick="window.scrollTo({ top: 0, behavior: 'smooth' });"
+              style="width:100%; min-height:42px; background:#e2e8f0; color:#0f172a; border:1.5px solid #cbd5e1; border-radius:10px; font-weight:800; font-size:0.86rem; cursor:pointer;">
+              ⬆️ Subir arriba
+            </button>
+          </div>
+        `;
+      }
+
+      contenedor.innerHTML = html;
+    }
+
+    function obtenerEmblemaTarjeta(item) {
+      const t = ((item.titulo || '') + ' ' + (item.descripcion || '')).toUpperCase();
+      let ico = '📌', bg = '#f1f5f9', bd = '#cbd5e1';
+      if (item.categoria === 'Ayudas') { ico = '<svg width="36" height="36" viewBox="0 0 36 36"><circle cx="18" cy="18" r="14" fill="#15803d"/><circle cx="18" cy="18" r="11" fill="none" stroke="#bbf7d0" stroke-width="1.5"/><text x="18" y="23.5" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="800" font-family="sans-serif">€</text></svg>'; bg = '#fef9c3'; bd = '#eab308'; }
+      else if (item.categoria === 'Mi Ciudad') { ico = '🏛️'; bg = '#e0e7ff'; bd = '#a5b4fc'; }
+      else if (t.includes('DGT')) {
+        if (t.includes('ACCIDENTE')) { ico = '🚑'; bg = '#fee2e2'; bd = '#ef4444'; }
+        else if (t.includes('CORTAD') || t.includes('CIERRE') || t.includes('OBSTÁCULO')) { ico = '<svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><polygon points="18,4 32,30 4,30" fill="#fff7ed" stroke="#ea580c" stroke-width="2.6" stroke-linejoin="round"/><polygon points="18,10 23,25 13,25" fill="#ea580c"/><rect x="15" y="16" width="6" height="3" fill="#ffffff"/><rect x="11" y="25" width="14" height="2.6" rx="1.2" fill="#c2410c"/></svg>'; bg = '#fee2e2'; bd = '#dc2626'; }
+        else if (t.includes('NIEVE') || t.includes('HIELO')) { ico = '❄️'; bg = '#e0f2fe'; bd = '#38bdf8'; }
+        else if (t.includes('AVERIADO') || t.includes('DETENIDO')) { ico = '<svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><path d="M5 23 H26 V19 L22 14 H12 L8 19 H5 Z" fill="#2563eb"/><path d="M12.5 15.5 H21 L23.5 19 H10 Z" fill="#dbeafe"/><circle cx="10" cy="24.5" r="2.6" fill="#1d4ed8"/><circle cx="10" cy="24.5" r="1.1" fill="#ffffff"/><circle cx="21" cy="24.5" r="2.6" fill="#1d4ed8"/><circle cx="21" cy="24.5" r="1.1" fill="#ffffff"/><polygon points="29,8 34,17 24,17" fill="#f97316"/></svg>'; bg = '#ffedd5'; bd = '#f97316'; }
+        else if (t.includes('OBRAS') || t.includes('MANTENIMIENTO')) { ico = '🚧'; bg = '#fef3c7'; bd = '#f59e0b'; }
+        else if (t.includes('RETENCIÓN') || t.includes('TRÁFICO LENTO')) { ico = '🚙🚗'; bg = '#ffedd5'; bd = '#fb923c'; }
+        else { ico = '🚗'; bg = '#ffedd5'; bd = '#fb923c'; }
+      }
+      else if (t.includes('VIENTO')) { ico = '💨'; bg = '#fef08a'; bd = '#facc15'; }
+      else if (t.includes('NEVADA') || t.includes('NIEVE') || t.includes('HIELO')) { ico = '❄️'; bg = t.includes('AMARILLO') ? '#fef08a' : '#e0f2fe'; bd = t.includes('AMARILLO') ? '#eab308' : '#38bdf8'; }
+      else if (t.includes('LLUVIA') || t.includes('TORMENTA')) { ico = '🌧️'; bg = '#dbeafe'; bd = '#60a5fa'; }
+      else if (t.includes('NIEBLA')) { ico = '🌫️'; bg = '#e2e8f0'; bd = '#94a3b8'; }
+      else if (t.includes('INCIBE') || t.includes('ESTAFA') || t.includes('FRAUDE') || t.includes('CIBER')) { ico = '🛡️'; bg = '#ede9fe'; bd = '#a78bfa'; }
+      else if (item.categoria === 'Alertas') { ico = '<svg width="30" height="30" viewBox="0 0 36 36"><polygon points="18,5 32,29 4,29" fill="#f59e0b" stroke="#b45309" stroke-width="2" stroke-linejoin="round"/><rect x="16.6" y="13" width="2.8" height="8" rx="1.2" fill="#ffffff"/><circle cx="18" cy="24.5" r="1.7" fill="#ffffff"/></svg>'; bg = '#fef3c7'; bd = '#f59e0b'; }
+
+      if (t.includes('NIVEL ROJO')) { bg = '#fee2e2'; bd = '#ef4444'; }
+      else if (t.includes('NIVEL NARANJA')) { bg = '#ffedd5'; bd = '#f97316'; }
+      else if (t.includes('NIVEL AMARILLO')) { bg = '#fef08a'; bd = '#eab308'; }
+
+      const fSize = ico.includes('🚙') ? '1.2rem' : '1.85rem';
+      const lSpace = ico.includes('🚙') ? '-2px' : '0';
+      return `<span aria-hidden="true" style="flex-shrink:0; width:48px; height:48px; border-radius:12px; background:${bg}; border:1.5px solid ${bd}; display:inline-flex; align-items:center; justify-content:center; font-size:${fSize}; letter-spacing:${lSpace}; line-height:1; box-shadow:0 1px 2px rgba(0,0,0,0.06);">${ico}</span>`;
+    }
+
+    function escHtml(s) {
+      return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+    }
+    function urlSegura(u) {
+      const s = String(u || '').trim();
+      return /^https?:\/\//i.test(s) ? escHtml(s) : '#';
+    }
+    function renderTarjeta(item) {
+      const catClass = escHtml(item.categoria.toLowerCase().replace(' ', '-').replace('í', 'i'));
+      const fechaTexto = escHtml(formatearFechaCorta(extraerFechaItem(item)));
+      const descRaw = (item.descripcion || '').startsWith('Publicado el ') ? 'Aviso oficial publicado en fuente verificada.' : item.descripcion;
+      const descLimpia = escHtml(descRaw);
+      const emblema = obtenerEmblemaTarjeta(item);
+      return `
+        <div class="tarjeta ${catClass}">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:6px;">
+            <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;"><span class="etiqueta" style="margin-bottom:0;">${item.categoria}</span>${item.ambito ? `<span style="font-size:0.74rem; color:#475569; background:#f1f5f9; padding:2px 7px; border-radius:6px; font-weight:600;">${item.ambito}</span>` : ""}</div>
+            <span style="font-size:0.75rem; color:#64748b; font-weight:600;">${fechaTexto}</span>
+          </div>
+          <h2>${escHtml(item.titulo)}</h2>
+          <p>${descLimpia}</p>
+          <div style="display:flex; justify-content:space-between; align-items:flex-end; gap:10px; margin-top:4px;">
+            <div style="display:flex; flex-wrap:wrap; gap:6px; align-items:center;">${item.link_caido ? `<span style="font-size:0.8rem; color:#b45309; background:#fef3c7; border:1px solid #f59e0b; padding:5px 9px; border-radius:8px; font-weight:600;">⏳ Web oficial caída</span>` : `<a href="${urlSegura(item.enlace)}" target="_blank" rel="noopener" class="accion-link">${item.accion}</a>`}<button type="button" onclick="compartirTarjeta(${JSON.stringify(item.titulo)}, ${JSON.stringify(item.enlace)})" style="background:#dcfce7; color:#166534; border:1px solid #86efac; border-radius:8px; padding:7px 10px; font-size:0.8rem; font-weight:700; cursor:pointer;">📤 Compartir</button></div>
+            ${emblema}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderTarjetaUrgencias() {
+      return `
+        <div class="tarjeta urgencia">
+          <span class="etiqueta">Urgencias</span>
+          <h2>Teléfonos de emergencia</h2>
+          <p>Llamada directa - Funciona sin cobertura en algunos casos</p>
+          <div class="tarjeta-urgencias">
+            <a href="tel:112" class="btn-llamada btn-112">
+              <span class="num">112</span>
+              <span class="label">Emergencias</span>
+            </a>
+            <a href="tel:061" class="btn-llamada btn-061">
+              <span class="num">061</span>
+              <span class="label">Urg. Sanitarias</span>
+            </a>
+          </div>
+          ${perfil.localidad === 'miranda' ? `<div style="margin-top:10px;padding-top:10px;border-top:1px solid #fecaca;display:flex;flex-direction:column;gap:6px;"><div style="font-size:0.78rem;font-weight:800;color:#991b1b;">🏥 Centros Sanitarios en Miranda de Ebro:</div><a href="tel:947349017" class="btn-farmacias" style="background:#b91c1c;text-decoration:none;text-align:center;padding:8px;">Hospital Santiago Apóstol (Urgencias): 947 34 90 17</a><a href="tel:947310967" class="btn-farmacias" style="background:#dc2626;text-decoration:none;text-align:center;padding:8px;">Urgencias Ambulatorio (SUAP Tardes/Festivos): 947 31 09 67</a><div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;"><a href="tel:947331212" class="btn-farmacias" style="background:#0369a1;text-decoration:none;text-align:center;font-size:0.78rem;padding:8px 4px;">🩺 C.S. Miranda Este<br>947 33 12 12</a><a href="tel:947331313" class="btn-farmacias" style="background:#0369a1;text-decoration:none;text-align:center;font-size:0.78rem;padding:8px 4px;">🩺 C.S. Miranda Oeste<br>947 33 13 13</a></div></div>` : ''}
+        </div>
+      `;
+    }
+
+    function renderTarjetaPolicia() {
+      const opciones = PROVINCIAS_CYL.map(p => 
+        `<option value="${p.codigo}">${p.nombre} (${p.codigo})</option>`
+      ).join('');
+      
+      // Policía local solo para Miranda, otras genéricas
+      const loc = LOCALIDADES[perfil.localidad];
+      let opcionesPolicia = '<option value="091">Policía Nacional - 091</option><option value="062">Guardia Civil - 062</option>';
+      if (perfil.localidad === 'miranda') {
+        opcionesPolicia = '<option value="947349130">Policía Local Miranda - 947 34 91 30</option><option value="947310080">Bomberos Miranda (Parque) - 947 31 00 80</option><option value="947349100">Ayuntamiento Miranda (010) - 947 34 91 00</option>' + opcionesPolicia;
+      }
+      
+      return `
+        <div class="tarjeta ayuda">
+          <span class="etiqueta">Seguridad</span>
+          <h2>Policía y Guardia Civil</h2>
+          <p>Selecciona el cuerpo y pulsa para llamar</p>
+          <div class="tarjeta-policia">
+            <div class="policia-select-wrapper">
+              <select id="select-policia">
+                ${opcionesPolicia}
+              </select>
+              <button class="btn-policia-llamar" onclick="llamarPolicia()">📞 Llamar</button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function buscarFarmaciaGPS(btn) {
+      const txtOrig = btn.textContent;
+      const base = "https://www.google" + ".com/maps/search/farmacia+abierta/";
+      if (!navigator.geolocation) { window.open(base, '_blank', 'noopener'); return; }
+      btn.textContent = "🛰️ Localizando tu GPS...";
+      navigator.geolocation.getCurrentPosition(
+        p => { btn.textContent = txtOrig; window.open(base + "@" + p.coords.latitude + "," + p.coords.longitude + ",16z", '_blank', 'noopener'); },
+        () => { btn.textContent = txtOrig; window.open(base, '_blank', 'noopener'); },
+        { enableHighAccuracy: true, timeout: 5000, maximumAge: 60000 }
+      );
+    }
+    function renderTarjetaFarmacias() {
+      const loc = LOCALIDADES[perfil.localidad];
+      const esBurgos = loc.provincia === 'Burgos';
+      const esCyL = perfil.localidad !== 'resto';
+      return `
+        <div class="tarjeta farmacia">
+          <span class="etiqueta">Salud</span>
+          <h2>Farmacias de Guardia</h2>
+          <div class="tarjeta-farmacias" style="display: flex; flex-direction: column; gap: 10px;">
+            ${esBurgos ? `<a href="https://farmaciasguardia.farmaceuticos.com/web_guardias/publico/Provincia_p.asp?id=09" target="_blank" rel="noopener" class="btn-farmacias" style="text-decoration:none; text-align:center;">💊 Farmacias de Guardia ↗<span style="display:block;font-size:0.76rem;font-weight:400;opacity:0.95;margin-top:2px;">Buscador oficial 24 horas (día, noche y festivos)</span></a>` : ''}
+            <button type="button" onclick="buscarFarmaciaGPS(this)" class="btn-farmacias" style="background:#15803d; border:none; cursor:pointer; width:100%;">📍 Farmacia Abierta Más Cercana (GPS) ↗<span style="display:block;font-size:0.76rem;font-weight:400;opacity:0.95;margin-top:2px;">Información real de 09:30 a 21:30</span></button>
+            ${esCyL ? `<a href="tel:012" class="btn-farmacias" style="background:#3182ce; text-decoration:none; text-align:center;">📞 Llamar al 012 · Info Castilla y León<span style="display:block;font-size:0.76rem;font-weight:400;opacity:0.95;margin-top:2px;">Atención: L-V 08:00 a 22:00 · Sáb 09:00 a 14:00</span></a>` : ''}
+          </div>
+        </div>
+      `;
+    }
+
+    // ===== ACCIONES TARJETAS FIJAS =====
+    function renderTarjetaViolencia() {
+      return `
+        <div class="tarjeta" style="border-left-color: #d53f8c; background: #fff5f7;">
+          <span class="etiqueta" style="background: #d53f8c; color: white;">Violencia de Género</span>
+          <h2>Apoyo 016</h2>
+          <p style="font-size: 0.8rem; color: #702459;">Atención confidencial. <strong>Importante:</strong> Borra la llamada de tu historial tras usar este servicio.</p>
+          <div style="display: flex; flex-direction: column; gap: 8px;">
+            <a href="tel:016" class="btn-farmacias" style="background: #d53f8c; text-decoration:none; text-align:center;">📞 Llamar al 016 (Gratuito 24h)</a>
+            <a href="https://wa.me/34600000016" target="_blank" class="btn-farmacias" style="background: #38a169; text-decoration:none; text-align:center;">💬 WhatsApp 016 (600 000 016)</a>
+          </div>
+        </div>
+      `;
+    }
+
+    // ===== FILTRADO Y BÚSQUEDA =====
+    function actualizarBadges() {
+      const vistos = JSON.parse(localStorage.getItem('escudo_vistos') || '{}');
+      ['Alertas', 'Ayudas', 'Mi Ciudad'].forEach(cat => {
+        const b = document.getElementById('badge-' + cat);
+        if (!b) return;
+        const items = datos.filter(i => i.categoria === cat);
+        if (!vistos[cat]) { vistos[cat] = items.map(i => i.titulo); localStorage.setItem('escudo_vistos', JSON.stringify(vistos)); return; }
+        const n = items.filter(i => !vistos[cat].includes(i.titulo)).length;
+        b.textContent = n > 9 ? '9+' : n;
+        b.classList.toggle('visible', n > 0);
+      });
+    }
+    function marcarVisto(cat) {
+      if (!['Alertas', 'Ayudas', 'Mi Ciudad'].includes(cat)) return;
+      const vistos = JSON.parse(localStorage.getItem('escudo_vistos') || '{}');
+      vistos[cat] = datos.filter(i => i.categoria === cat).map(i => i.titulo);
+      localStorage.setItem('escudo_vistos', JSON.stringify(vistos));
+      actualizarBadges();
+    }
+    function toggleRapidos() {
+      const g = document.getElementById('grid-rapidos');
+      const f = document.getElementById('flecha-rapidos');
+      const ok = g.classList.toggle('abierto');
+      if (f) f.textContent = ok ? '▴' : '▾';
+    }
+    function compartirTarjeta(t, u) { const s = '🛡️ Escudo Ciudadano: ' + t + '\n' + u; if (navigator.share) { navigator.share({ title: t, text: t, url: u }).catch(() => {}); } else { window.open('https://api.whatsapp' + '.com/send?text=' + encodeURIComponent(s), '_blank', 'noopener'); } }
+    function abrirRapido(tipo) {
+      const b = document.getElementById('modal-rapido-body');
+      const m = document.getElementById('modal-rapido');
+      const mapas = {
+        violencia: renderTarjetaViolencia(),
+        urgencias: renderTarjetaUrgencias(),
+        policia: renderTarjetaPolicia(),
+        farmacias: renderTarjetaFarmacias(),
+        transporte: '<div class="tarjeta" style="border-left-color:#0284c7;"><span class="etiqueta" style="background:#e0f2fe;color:#0369a1;">Transporte Miranda</span><h2>Trenes y Autobuses</h2><p>Consulta horarios oficiales en tiempo real:</p><div style="display:flex;flex-direction:column;gap:8px;"><a href="https://www.renfe.com/es/es/viajar/informacion-util/horarios" target="_blank" rel="noopener" class="btn-farmacias" style="background:#7e22ce;text-decoration:none;text-align:center;">🚆 Trenes Renfe (Horarios) ↗</a><a href="https://busmiranda.com/horarios/" target="_blank" rel="noopener" class="btn-farmacias" style="background:#0284c7;text-decoration:none;text-align:center;">🚌 Bus Urbano (Horarios) ↗</a></div></div>',
+        paro: '<div class="tarjeta" style="border-left-color:#15803d;"><span class="etiqueta" style="background:#dcfce7;color:#166534;">Empleo y Prestaciones</span><h2>Paro: SEPE y ECYL Miranda</h2><p style="font-size:0.82rem;">Oficina ECYL Miranda: C/ Ronda del Ferrocarril, 31</p><div style="display:flex;flex-direction:column;gap:8px;"><a href="https://sede.sepe.gob.es/" target="_blank" rel="noopener" class="btn-farmacias" style="background:#15803d;text-decoration:none;text-align:center;">💼 Sede Electrónica SEPE (Prestaciones) ↗</a><a href="https://empleo.jcyl.es/" target="_blank" rel="noopener" class="btn-farmacias" style="background:#0369a1;text-decoration:none;text-align:center;">📋 Portal Empleo ECYL (Sellar Demanda) ↗</a><a href="tel:012" class="btn-farmacias" style="background:#475569;text-decoration:none;text-align:center;">📞 Información Empleo CyL: 012</a></div></div>',
+        ciber: '<div class="tarjeta" style="border-left-color:#0284c7;"><span class="etiqueta" style="background:#e0f2fe;color:#0369a1;">Ciberseguridad</span><h2>INCIBE: Ayuda gratuita 017</h2><p>Atención confidencial ante estafas online, SMS falsos o robo de cuentas.</p><a href="tel:017" class="btn-farmacias" style="background:#0284c7;text-decoration:none;text-align:center;display:block;">📞 Llamar al 017 (Gratuito)</a></div>',
+        tarjeta: '<div class="tarjeta" style="border-left-color:#dc2626;"><span class="etiqueta" style="background:#fee2e2;color:#b91c1c;">Urgencia Bancaria</span><h2>Robo o pérdida de tarjeta</h2><p>1. Bloquea la tarjeta en la app de tu banco.<br>2. Llama al teléfono de urgencias de tu banco.<br>3. Denuncia en Policía (091) o Guardia Civil (062).</p><a href="tel:091" class="btn-farmacias" style="background:#1e3a8a;text-decoration:none;text-align:center;display:block;">📞 Llamar Policía Nacional (091)</a></div>'
+      };
+      b.innerHTML = mapas[tipo] || '';
+      m.classList.add('activo');
+    }
+    function cerrarRapido() { document.getElementById('modal-rapido').classList.remove('activo'); }
+    function filtrar(cat) {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      window._extraVisibles = 0;
+      filtroActual = cat;
+      const gr = document.getElementById('grid-rapidos');
+      const fl = document.getElementById('flecha-rapidos');
+      if (gr && gr.classList.contains('abierto')) { gr.classList.remove('abierto'); if (fl) fl.textContent = '▼'; }
+      busquedaActual = '';
+      document.getElementById('buscador').value = '';
+      marcarVisto(cat);
+      actualizarBotonesNav();
+      renderizar(datos);
+    }
+
+    function actualizarBotonesNav() {
+      document.querySelectorAll('nav button').forEach(btn => {
+        btn.classList.toggle('activo', btn.dataset.cat === filtroActual);
+      });
+    }
+
+    function setupBuscador() {
+      const input = document.getElementById('buscador');
+      const btnBuscar = document.getElementById('btn-buscar');
+      const btnLimpiar = document.getElementById('btn-limpiar');
+      
+      // Mostrar/ocultar botones
+      input.addEventListener('input', (e) => {
+        const val = e.target.value.trim();
+        btnBuscar.classList.toggle('visible', val.length > 0);
+        btnLimpiar.classList.toggle('visible', val.length > 0);
+      });
+      
+      // Buscar al pulsar Enter
+      input.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          realizarBusqueda(input.value.trim());
+        }
+      });
+      
+      // Botón buscar
+      btnBuscar.addEventListener('click', () => {
+        realizarBusqueda(input.value.trim());
+      });
+      
+      // Botón limpiar
+      btnLimpiar.addEventListener('click', () => {
+        input.value = '';
+        btnBuscar.classList.remove('visible');
+        btnLimpiar.classList.remove('visible');
+        busquedaActual = '';
+        renderizar(datos);
+        input.focus();
+      });
+    }
+
+    function realizarBusqueda(termino) {
+      busquedaActual = termino.toLowerCase();
+      if (!busquedaActual) {
+        renderizar(datos);
+        return;
+      }
+      
+      // Buscar en TODAS las categorías, pero solo las activas en perfil
+      const categoriasActivas = Object.keys(perfil.categorias).filter(k => perfil.categorias[k]);
+      const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+      const qNorm = norm(busquedaActual);
+      const filtrados = datos.filter(item => 
+        categoriasActivas.includes(item.categoria) &&
+        (norm(item.titulo).includes(qNorm) || norm(item.descripcion).includes(qNorm))
+      );
+      
+      const contenedor = document.getElementById('contenedor-tarjetas');
+      if (filtrados.length === 0) {
+        contenedor.innerHTML = '<div class="vacio">No se encontraron resultados para "' + escHtml(termino) + '"</div>';
+        return;
+      }
+      
+      // Renderizar resultados agrupados por categoría
+      let html = '<div class="seccion-titulo">Resultados: ' + escHtml(termino) + ' (' + filtrados.length + ')</div>';
+      const porCat = {};
+      filtrados.forEach(item => {
+        if (!porCat[item.categoria]) porCat[item.categoria] = [];
+        porCat[item.categoria].push(item);
+      });
+      
+      const ordenCats = ['Alertas', 'Ayudas', 'Mi Ciudad'];
+      ordenCats.forEach(cat => {
+        if (porCat[cat]) {
+          html += '<div class="seccion-titulo">' + cat + ' (' + porCat[cat].length + ')</div>';
+          html += porCat[cat].map(renderTarjeta).join('');
+        }
+      });
+      
+      contenedor.innerHTML = html;
+    }
+
+    // ===== TECLADO =====
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') { cerrarModalVista(); cerrarPerfil(); cerrarRapido(); }
+    });
+
+    // ===== INICIO =====
+    init();
+  </script>
+</body>
+</html>
