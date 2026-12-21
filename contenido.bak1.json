@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "21-12-26 05:38",
+  "ultima_actualizacion": "21-12-26 05:49",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -25,9 +25,9 @@
       "titulo": "🌧️ AEMET: Nivel amarillo por Lluvias en Cordillera Cantábrica de Burgos, Miranda y Norte de Burgos",
       "descripcion": "Precipitación acumulada en 12 horas: 40 litros por metro cuadrado. En el norte de la zona. Empieza mañana martes a las 00:00 de la madrugada y acaba a las 17:59. Zonas: Cordillera Cantábrica de Burgos, Miranda y Norte de Burgos.",
       "accion": "Ver mapa AEMET (Lluvias) ↗",
-      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=manana&p=6709",
+      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=mna&p=6709",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 05:38",
+      "fecha": "2026-12-21 05:49",
       "tiempo_real": true
     },
     {
@@ -38,18 +38,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=43.033558,-3.1903322&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 05:38",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT N-232: Vehículo detenido / averiado en Oña, Burgos km 508.044",
-      "descripcion": "Incidencia activa en N-232: Vehículo detenido / averiado en Oña, Burgos km 508.044.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.73394,-3.418385&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-21 05:38",
+      "fecha": "2026-12-21 05:49",
       "tiempo_real": true
     },
     {
@@ -60,7 +49,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 05:38",
+      "fecha": "2026-12-21 05:49",
       "tiempo_real": true
     },
     {
@@ -71,7 +60,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 05:38",
+      "fecha": "2026-12-21 05:49",
       "tiempo_real": true
     },
     {
@@ -82,7 +71,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.03924,-3.7537498&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 05:38",
+      "fecha": "2026-12-21 05:49",
       "tiempo_real": true
     },
     {
