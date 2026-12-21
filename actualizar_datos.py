@@ -69,8 +69,8 @@ AYUDAS_FIJAS = [
     {
         "tipo": "ayuda",
         "categoria": "Ayudas",
-        "titulo": "Convocatorias de Ayudas y Subvenciones Castilla y León 2026-2027",
-        "descripcion": "Portal oficial de convocatorias vigentes de la Junta de Castilla y León para los ejercicios 2026 y 2027. Incluye ayudas agrarias, medioambientales, empleo, industria, cultura y servicios sociales.",
+        "titulo": f"Convocatorias de Ayudas y Subvenciones Castilla y León {AÑO_ACTUAL}-{AÑO_ACTUAL + 1}",
+        "descripcion": f"Portal oficial de convocatorias vigentes de la Junta de Castilla y León para los ejercicios {AÑO_ACTUAL} y {AÑO_ACTUAL + 1}. Incluye ayudas agrarias, medioambientales, empleo, industria, cultura y servicios sociales.",
         "accion": "Ver en fuente oficial ↗",
         "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100/1284165764227/_/",
         "ambito": "Castilla y León"
@@ -745,8 +745,21 @@ def auto_sanar_contenido():
             except Exception:
                 continue
 
+def limpiar_backups_antiguos(dias=15):
+    if not os.path.isdir('backups'):
+        return
+    archivos = sorted(os.listdir('backups'))
+    if len(archivos) <= 20:
+        return
+    limite = datetime.now().timestamp() - (dias * 86400)
+    for fn in archivos[:-20]:
+        fp = os.path.join('backups', fn)
+        if os.path.isfile(fp) and os.path.getmtime(fp) < limite:
+            os.remove(fp)
+
 def guardar_datos(datos):
-    items = datos.get('contenido', [])
+    limpiar_backups_antiguos()
+    items = datos.get('contenido', [])[:180]
     cats = {i.get('categoria') for i in items}
     if len(items) < 15 or not {'Alertas', 'Ayudas', 'Mi Ciudad'}.issubset(cats):
         print(f"🛡️ Guardarraíl activado: lote anómalo ({len(items)} items), se conserva {CONTENIDO_FILE} intacto.")
