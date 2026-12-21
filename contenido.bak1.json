@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "21-12-26 20:35",
+  "ultima_actualizacion": "21-12-26 22:40",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -27,7 +27,7 @@
       "accion": "Ver mapa AEMET (Lluvias) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=mna&p=6709",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 20:34",
+      "fecha": "2026-12-21 22:39",
       "tiempo_real": true
     },
     {
@@ -38,7 +38,7 @@
       "accion": "Ver mapa AEMET (Nevadas) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=mna&p=6709",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 20:34",
+      "fecha": "2026-12-21 22:39",
       "tiempo_real": true
     },
     {
@@ -49,7 +49,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 20:34",
+      "fecha": "2026-12-21 22:39",
       "tiempo_real": true
     },
     {
@@ -60,7 +60,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=43.033558,-3.1903322&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 20:34",
+      "fecha": "2026-12-21 22:39",
       "tiempo_real": true
     },
     {
@@ -71,51 +71,29 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 20:34",
+      "fecha": "2026-12-21 22:39",
       "tiempo_real": true
     },
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-601: Vehículo detenido / averiado en Villadiego, Burgos km 23.456",
-      "descripcion": "Incidencia activa en BU-601: Vehículo detenido / averiado en Villadiego, Burgos km 23.456.",
+      "titulo": "🚨 DGT BU-601: Vehículo detenido / averiado en Villadiego, Burgos km 23.455",
+      "descripcion": "Incidencia activa en BU-601: Vehículo detenido / averiado en Villadiego, Burgos km 23.455.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.517933,-4.0056386&z=15",
+      "enlace": "https://www.google.com/maps?q=42.518326,-4.005848&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 20:34",
+      "fecha": "2026-12-21 22:39",
       "tiempo_real": true
     },
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT N-1a: Vehículo detenido / averiado en Aranda de Duero, Burgos km 159.861",
-      "descripcion": "Incidencia activa en N-1a: Vehículo detenido / averiado en Aranda de Duero, Burgos km 159.861.",
+      "titulo": "🚨 DGT N-120: Vehículo detenido / averiado en Arlanzón, Burgos km 89.329",
+      "descripcion": "Incidencia activa en N-120: Vehículo detenido / averiado en Arlanzón, Burgos km 89.329.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.68601,-3.68516&z=15",
+      "enlace": "https://www.google.com/maps?q=42.350914,-3.430141&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 20:34",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT N-1: Vehículo detenido / averiado en Pancorbo, Burgos km 302.401",
-      "descripcion": "Incidencia activa en N-1: Vehículo detenido / averiado en Pancorbo, Burgos km 302.401.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.62923,-3.1108842&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-21 20:34",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT A-1: Vehículo detenido / averiado en Burgos, Burgos km 237.516",
-      "descripcion": "Incidencia activa en A-1: Vehículo detenido / averiado en Burgos, Burgos km 237.516.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.325546,-3.683341&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-21 20:34",
+      "fecha": "2026-12-21 22:39",
       "tiempo_real": true
     },
     {
@@ -126,7 +104,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 20:34",
+      "fecha": "2026-12-21 22:39",
       "tiempo_real": true
     },
     {
