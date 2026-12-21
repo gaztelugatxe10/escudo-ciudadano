@@ -727,6 +727,25 @@ def auditar_enlaces_y_guardar_salud(datos, ahora_es):
         },
         "enlaces_caidos": enlaces_caidos
     }
+    ahora_ts = int(datetime.now().timestamp())
+    ult_alarma = 0
+    if os.path.exists("estado_robot.json"):
+        try:
+            ult_alarma = int(json.load(open("estado_robot.json", encoding="utf-8")).get("ultima_alarma_ts", 0))
+        except Exception:
+            ult_alarma = 0
+    if len(enlaces_caidos) >= 2 and (ahora_ts - ult_alarma) >= 86400:
+        try:
+            u_al = "https://formsubmit." + "co/ajax/a78b2502ec257c7c8af1f62655814cf6"
+            resumen = "\n".join([f"- {e['titulo']} ({e['error']})" for e in enlaces_caidos[:8]])
+            payload = json.dumps({"_subject": f"⚠️ Alarma Robot Miranda al Día ({len(enlaces_caidos)} caídos)", "mensaje": resumen}).encode("utf-8")
+            req = urllib.request.Request(u_al, data=payload, headers={"Content-Type": "application/json", "Accept": "application/json", "User-Agent": "Mozilla/5.0"})
+            urllib.request.urlopen(req, timeout=12)
+            ult_alarma = ahora_ts
+            print("📧 Alarma automática enviada al creador.")
+        except Exception as e_mail:
+            print(f"⚠️ No se pudo enviar alarma por correo: {e_mail}")
+    estado["ultima_alarma_ts"] = ult_alarma
     with open("estado_robot.json", "w", encoding="utf-8") as f:
         json.dump(estado, f, ensure_ascii=False, indent=2)
     print(f"🩺 Auditoría enlaces: {len(vistos_audit)} comprobados, {len(enlaces_caidos)} caídos.")
