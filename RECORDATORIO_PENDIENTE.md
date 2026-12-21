@@ -99,3 +99,4 @@ Ejecutar en Ubuntu para comprobar que todo está sincronizado:
 - **Alarma automática y diagnóstico IA:** Freno de 2 fallos seguidos + aviso por correo cada 24 h si fallan enlaces oficiales + generación automática de `INFORME_FALLO_IA.txt`.
 - **Seguridad `CSP` y modo sin cobertura (`sw.js v71`):** `img-src 'self' data:`, enlaces `noopener noreferrer` y caché completa de `contenido.json` y `estado_robot.json`.
 - **Zona Admin Privada con contraseña:** 5 toques en el Puente de Carlos III, contraseña cifrada `SHA-256` local, botón `📋 Copiar informe completo para la IA`, `🔄 Forzar robot ahora` y publicación de avisos urgentes.
+- **Despertador externo automático (`cron-job.org`):** Tarea `Robot Miranda al Día` activa (disparo directo `POST` a `workflow_dispatch` en `actualizar.yml` con cabecera `Authorization: Bearer [TOKEN_PRIVADO]`, `Accept: application/vnd.github+json` y cuerpo `{"ref":"main"}`; respuesta verificada `204 No Content`).

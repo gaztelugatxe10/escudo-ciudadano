@@ -833,7 +833,7 @@ if __name__ == '__main__':
     caidos_txt = "\n".join([f"- {c['titulo']} -> {c['error']}" for c in st.get("enlaces_caidos", [])]) or "Ninguno (0 caídos)"
     inf = (
         f"INFORME MIRANDA AL DIA | SW v68 | Revision: {st.get('ultima_revision','?')} | Items: {total}\n"
-        f"Repo: gaztelugatxe10/escudo-ciudadano | Archivos: index.html, actualizar_datos.py, sw.js\n"
+        f"Repo: gaztelugatxe10/escudo-ciudadano | Despertador: cron-job.org -> workflow_dispatch (actualizar.yml)\n"
         f"Fallos seguidos: {st.get('fallos_seguidos',0)} | Enlaces caidos:\n{caidos_txt}\n"
     )
     open("INFORME_FALLO_IA.txt", "w", encoding="utf-8").write(inf)
