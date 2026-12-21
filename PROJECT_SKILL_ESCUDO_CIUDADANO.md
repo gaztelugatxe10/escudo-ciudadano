@@ -44,3 +44,9 @@ description: Habilidad oficial, reglas de datos y mandatos de Miranda al Día (S
 * **Fechas Reales y Subfiltros:** `extraer_fecha_web()` en Ayuntamiento de Miranda y CD Mirandés + botón `Nuevos` adaptativo.
 * **Mandato #13 (Español 100 % obligatorio):** Totalmente prohibido mostrar ni una sola palabra en inglés salvo petición expresa del creador.
 * **Mandato #14 (Protección absoluta de reglas y habilidades):** Prohibido borrar, recortar o dejar de guardar cualquier norma, regla o habilidad de la IA.
+
+---
+## Protocolo de Auditoría Forense y Despertador Externo (Actualizado 21/12/2026)
+- **Despertador externo activo (`cron-job.org`):** Disparo `POST` cada 15 min a `workflow_dispatch` de `actualizar.yml` con cabecera `Authorization: Bearer [TOKEN_PRIVADO]`, `Accept: application/vnd.github+json` y cuerpo `{"ref":"main"}` (`204 No Content`).
+- **Diagnóstico en 1 toque:** `INFORME_FALLO_IA.txt` contiene siempre el contexto completo del proyecto y el estado en vivo de `estado_robot.json` para recuperación inmediata sin reexplicar arquitectura.
+- **Pendientes opcionales para siguiente sesión:** Límite `2 MB` en `resp.read()` de `actualizar_datos.py`, `AbortController` de `3,5 s` en `sw.js v74`, sal aleatoria en contraseña Admin y paginación inicial de `35` tarjetas en `Ayudas`.

@@ -100,3 +100,10 @@ Ejecutar en Ubuntu para comprobar que todo está sincronizado:
 - **Seguridad `CSP` y modo sin cobertura (`sw.js v71`):** `img-src 'self' data:`, enlaces `noopener noreferrer` y caché completa de `contenido.json` y `estado_robot.json`.
 - **Zona Admin Privada con contraseña:** 5 toques en el Puente de Carlos III, contraseña cifrada `SHA-256` local, botón `📋 Copiar informe completo para la IA`, `🔄 Forzar robot ahora` y publicación de avisos urgentes.
 - **Despertador externo automático (`cron-job.org`):** Tarea `Robot Miranda al Día` activa (disparo directo `POST` a `workflow_dispatch` en `actualizar.yml` con cabecera `Authorization: Bearer [TOKEN_PRIVADO]`, `Accept: application/vnd.github+json` y cuerpo `{"ref":"main"}`; respuesta verificada `204 No Content`).
+
+---
+
+## Cierre Auditoría Forense y Despertador Externo (`SW v73` · 21/12/2026 23:35)
+- **Despertador externo `cron-job.org` operativo:** Ejecución verificada cada 15 minutos (`204 No Content`) disparando `actualizar.yml` al segundo.
+- **Descarga sin caché HTTP (`SW v73`):** `index.html` pide `contenido.json?t=Date.now()` con `cache: 'no-store'` y `sw.js` usa `ignoreSearch: true` para mantener el respaldo offline.
+- **Auditoría forense completada:** Descartadas falsas alarmas y planificadas 4 mejoras quirúrgicas para próxima sesión (límite `2 MB` descarga Python, timeout `3,5 s` en `sw.js`, sal en contraseña Admin y lotes de `35` tarjetas en `Ayudas`).

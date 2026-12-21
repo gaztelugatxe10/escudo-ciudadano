@@ -61,3 +61,11 @@
 - **DGT Burgos + AP-1/N-1:** Prioridad por urgencia real (emergencias/nieve primero), sentido de la marcha y hora exacta (`HH:MM`).
 - **Ayudas:** Filtra portadas vacías del BOCYL, copias en inglés y convocatorias exclusivas de otras provincias (`Valladolid`, `León`, `Segovia`, etc.).
 - **Miranda (`Mi Ciudad`):** Ayuntamiento + **CD Mirandés (`cdmirandes.com`)** + **Memoria Histórica (`mirandamemoria.es`)**, con deduplicación y caducidad automática de eventos ya celebrados.
+
+---
+## 4. Nuevas Reglas de Oro Incorporadas tras Auditoría Forense (21/12/2026)
+16. **Límite estricto de lectura externa:** Toda descarga HTTP/RSS/XML en `actualizar_datos.py` debe limitarse en memoria (`resp.read(2 * 1024 * 1024)`) para evitar bloqueos por archivos gigantes.
+17. **Tiempo de espera corto en red móvil (`sw.js`):** Toda petición de red en `sw.js` debe llevar límite de espera (`AbortController` ~3,5 s) para saltar al instante al modo sin cobertura en zonas de mala señal.
+18. **Sal criptográfica en credenciales locales:** Ningún hash local (`SHA-256`) en `localStorage` se guarda sin sal aleatoria (`salt`).
+19. **Renderizado ligero en hardware antiguo (Redmi 7A):** Listados largos (>40 tarjetas) deben pintarse paginados o por lotes iniciales para garantizar fluidez instantánea.
+20. **Conservación íntegra de historial:** Ningún archivo de reglas, estado o habilidad se sobrescribe jamás destruyendo contenido previo; toda actualización se anexa conservando lo anterior.
