@@ -1213,15 +1213,14 @@
       const loc = LOCALIDADES[perfil.localidad];
       const esBurgos = loc.provincia === 'Burgos';
       const esCyL = perfil.localidad !== 'resto';
-      
       return `
         <div class="tarjeta farmacia">
           <span class="etiqueta">Salud</span>
           <h2>Farmacias de Guardia</h2>
-          <div class="tarjeta-farmacias" style="display: flex; flex-direction: column; gap: 8px;">
-            ${esBurgos ? `<a href="https://farmaciasguardia.farmaceuticos.com/web_guardias/publico/Provincia_p.asp?id=09" target="_blank" class="btn-farmacias" style="text-decoration:none; text-align:center;">💊 Farmacias de Guardia (Pueblos de Burgos) ↗</a>` : ''}
-            <button type="button" onclick="buscarFarmaciaGPS(this)" class="btn-farmacias" style="background:#15803d; border:none; cursor:pointer; width:100%;">📍 Farmacia abierta más cercana (GPS real) ↗</button>
-            <a href="tel:${esCyL ? '012' : '112'}" class="btn-farmacias" style="background:#3182ce; text-decoration:none; text-align:center;">📞 Llamar al ${esCyL ? '012 (Info Castilla y León)' : '112 (Emergencias y Salud)'}</a>
+          <div class="tarjeta-farmacias" style="display: flex; flex-direction: column; gap: 10px;">
+            ${esBurgos ? `<a href="https://farmaciasguardia.farmaceuticos.com/web_guardias/publico/Provincia_p.asp?id=09" target="_blank" rel="noopener" class="btn-farmacias" style="text-decoration:none; text-align:center;">💊 Farmacias de Guardia · Provincia de Burgos ↗<span style="display:block;font-size:0.76rem;font-weight:400;opacity:0.95;margin-top:2px;">Buscador oficial 24 horas (día, noche y festivos)</span></a>` : ''}
+            <button type="button" onclick="buscarFarmaciaGPS(this)" class="btn-farmacias" style="background:#15803d; border:none; cursor:pointer; width:100%;">📍 Farmacia Abierta Más Cercana (GPS) ↗<span style="display:block;font-size:0.76rem;font-weight:400;opacity:0.95;margin-top:2px;">Información real de 09:30 a 21:30</span></button>
+            ${esCyL ? `<a href="tel:012" class="btn-farmacias" style="background:#3182ce; text-decoration:none; text-align:center;">📞 Llamar al 012 · Info Castilla y León<span style="display:block;font-size:0.76rem;font-weight:400;opacity:0.95;margin-top:2px;">Atención: L-V 08:00 a 22:00 · Sáb 09:00 a 14:00</span></a>` : ''}
           </div>
         </div>
       `;
