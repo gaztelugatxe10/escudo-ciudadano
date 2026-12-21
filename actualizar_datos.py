@@ -363,6 +363,52 @@ def obtener_alertas_dgt():
         print(f"⚠️ Error obteniendo DGT: {e}")
     return alertas
 
+def es_ayuda_valida_burgos(titulo, desc=''):
+    t = (titulo or '').strip()
+    tl = t.lower()
+    if tl.startswith('boletín del día') or 'study grants for students' in tl:
+        return False
+    otras = ('valladolid', 'león', 'salamanca', 'palencia', 'zamora', 'ávila', 'segovia', 'soria', 'bierzo')
+    tiene_otra = any(p in tl for p in otras)
+    tiene_nuestra = any(p in tl for p in ('burgos', 'miranda', 'castilla y león', 'nacional', 'españa'))
+    if tiene_otra and not tiene_nuestra:
+        return False
+    return True
+
+def evento_ya_pasado(texto):
+    meses = {'enero':1,'febrero':2,'marzo':3,'abril':4,'mayo':5,'junio':6,'julio':7,'agosto':8,'septiembre':9,'setiembre':9,'octubre':10,'noviembre':11,'diciembre':12}
+    hoy = datetime.now(ZoneInfo("Europe/Madrid")).date()
+    m = re.search(r'(?:días?\s+\d{1,2}\s+y\s+|el\s+(?:día\s+)?)(\d{1,2})\s+de\s+(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|noviembre|diciembre)(?:\s+de\s+(\d{4}))?', (texto or '').lower())
+    if not m:
+        return False
+    dia, mes = int(m.group(1)), meses[m.group(2)]
+    anio = int(m.group(3)) if m.group(3) else hoy.year
+    try:
+        from datetime import date
+        f_ev = date(anio, mes, dia)
+        return (hoy - f_ev).days >= 1 and (hoy - f_ev).days <= 180
+    except Exception:
+        return False
+
+def extraer_resumen_web(url, headers):
+    if not url or not url.startswith('http'):
+        return ""
+    try:
+        req = urllib.request.Request(url, headers=headers)
+        with urllib.request.urlopen(req, timeout=7) as r:
+            raw = r.read().decode('utf-8', errors='ignore')
+        parrafos = re.findall(r'<p[^>]*>(.*?)</p>', raw, flags=re.S | re.I)
+        for p in parrafos:
+            txt = re.sub(r'\s+', ' ', html.unescape(re.sub('<[^<]+?>', ' ', p))).strip()
+            if len(txt) < 55:
+                continue
+            if any(k in txt.lower() for k in ('cookie', 'javascrip', 'política de privacidad', 'navegador', 'iniciar sesión', 'sede electrónica', 'todos los derechos')):
+                continue
+            return (txt[:217] + '...') if len(txt) > 220 else txt
+    except Exception:
+        pass
+    return ""
+
 def obtener_datos():
     # 1. Cargar existentes válidos
     items_existentes, enlaces_vistos = cargar_contenido_existente()
@@ -388,7 +434,22 @@ def obtener_datos():
     ex_dgt = [i for i in items_existentes if i.get('tiempo_real') and 'DGT' in i.get('titulo', '')]
     if not alertas_aemet and ex_aemet: datos.extend(ex_aemet[:2])
     if not alertas_dgt and ex_dgt: datos.extend(ex_dgt[:4])
-    datos.extend([i for i in items_existentes if not i.get('tiempo_real')])
+    titulos_vistos = set(re.sub(r'\W+', '', a.get('titulo', '').lower())[:65] for a in datos)
+    for it in items_existentes:
+        if it.get('tiempo_real'):
+            continue
+        if it.get('categoria') == 'Ayudas' and not es_ayuda_valida_burgos(it.get('titulo', ''), it.get('descripcion', '')):
+            continue
+        if it.get('categoria') == 'Mi Ciudad':
+            if evento_ya_pasado(it.get('titulo', '') + ' ' + it.get('descripcion', '')):
+                continue
+            if not it.get('fecha'):
+                it['fecha'] = datetime.now(ZoneInfo("Europe/Madrid")).strftime('%Y-%m-%d')
+        tn = re.sub(r'\W+', '', it.get('titulo', '').lower())[:65]
+        if tn and tn in titulos_vistos:
+            continue
+        titulos_vistos.add(tn)
+        datos.append(it)
     
     # 5. Consultar RSS para nuevos items
     ahora = datetime.now()
@@ -433,9 +494,11 @@ def obtener_datos():
                             
                             fecha_item = parse_fecha(pub)
                             
-                            # FILTRO 1: Feeds CON fecha -> descartar > 30 días
+                            # FILTRO 1: Feeds CON fecha -> si Miranda no trae fecha en RSS, asignar hoy; resto >30d descartar
                             if feed.get('tiene_fecha', True):
-                                if fecha_item == datetime.min or fecha_item < limite_fecha:
+                                if fecha_item == datetime.min and feed['categoria'] == 'Mi Ciudad':
+                                    fecha_item = ahora
+                                elif fecha_item == datetime.min or fecha_item < limite_fecha:
                                     continue
                             
                             # FILTRO 2: Feeds SIN fecha (Ayudas CyL) -> fecha real de hoy + años 2026/2027
@@ -454,11 +517,17 @@ def obtener_datos():
                                 if es_dup_aemet or es_dup_dgt:
                                     continue
 
+                            if feed['categoria'] == 'Ayudas' and not es_ayuda_valida_burgos(title):
+                                continue
+                            if feed['categoria'] == 'Mi Ciudad' and evento_ya_pasado(title):
+                                continue
+                            resumen_real = extraer_resumen_web(link, headers)
+                            desc_final = resumen_real if resumen_real else (f"Publicado el {pub[:16]}" if pub else "Aviso oficial publicado en fuente verificada.")
                             temporales.append({
                                 "tipo": feed['tipo'],
                                 "categoria": feed['categoria'],
                                 "titulo": title,
-                                "descripcion": f"Publicado el {pub[:16]}" if pub else "Actualidad oficial",
+                                "descripcion": desc_final,
                                 "accion": "Ver en fuente oficial ↗",
                                 "enlace": link,
                                 "ambito": feed['ambito'],
@@ -479,13 +548,12 @@ def obtener_datos():
     
     for cat, items in por_categoria.items():
         items.sort(key=lambda x: x['_fecha'], reverse=True)
-        titulos_cat = set()
         unicos = []
         for it in items:
             t_norm = re.sub(r'\W+', '', it.get('titulo', '').lower())[:65]
-            if t_norm and t_norm in titulos_cat:
+            if t_norm and t_norm in titulos_vistos:
                 continue
-            titulos_cat.add(t_norm)
+            titulos_vistos.add(t_norm)
             unicos.append(it)
         items = unicos
         for item in items:
