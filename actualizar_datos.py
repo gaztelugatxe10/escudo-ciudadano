@@ -144,7 +144,7 @@ def frase_horario_aemet(cap_txt):
     m_on = re.search(r'<onset>([^<]+)</onset>', cap_txt)
     m_ex = re.search(r'<expires>([^<]+)</expires>', cap_txt)
     if not m_on or not m_ex:
-        return ""
+        return "", ""
     try:
         ini = datetime.fromisoformat(m_on.group(1).strip()).astimezone(ZoneInfo("Europe/Madrid"))
         fin = datetime.fromisoformat(m_ex.group(1).strip()).astimezone(ZoneInfo("Europe/Madrid"))
@@ -158,9 +158,11 @@ def frase_horario_aemet(cap_txt):
         h_ini = ini.strftime("%H:%M") + (" de la madrugada" if ini.hour == 0 and ini.minute == 0 else "")
         h_fin = fin.strftime("%H:%M")
         fin_str = h_fin if ini.date() == fin.date() else f"{dia_txt(fin.date())} a las {h_fin}"
-        return f"Empieza {dia_txt(ini.date())} a las {h_ini} y acaba a las {fin_str}."
+        diff_ini = (ini.date() - hoy).days
+        pw = 'w=hoy&' if diff_ini <= 0 else ('w=manana&' if diff_ini == 1 else 'w=pasado&')
+        return f"Empieza {dia_txt(ini.date())} a las {h_ini} y acaba a las {fin_str}.", pw
     except Exception:
-        return ""
+        return "", ""
 
 def obtener_alertas_aemet():
     """Agrupa avisos AEMET por fenómeno, extrae dato exacto (km/h, cm) del CAP y filtra el mapa."""
@@ -203,7 +205,7 @@ def obtener_alertas_aemet():
                 link_cap = it.findtext('link', '').strip()
                 clave = (nivel.lower(), fenomeno.lower())
                 if clave not in grupos:
-                    grupos[clave] = {'nivel': nivel, 'fenomeno': fenomeno, 'zonas': [], 'detalles': [], 'dato_extra': '', 'horario': '', 'link_cap': link_cap}
+                    grupos[clave] = {'nivel': nivel, 'fenomeno': fenomeno, 'zonas': [], 'detalles': [], 'dato_extra': '', 'horario': '', 'param_w': '', 'link_cap': link_cap}
                 if zona not in grupos[clave]['zonas']:
                     grupos[clave]['zonas'].append(zona)
                 if desc_limpia and desc_limpia not in grupos[clave]['detalles']:
@@ -219,7 +221,7 @@ def obtener_alertas_aemet():
                             m_desc = re.search(r'<description>([^<]+)</description>', cap_txt)
                             if m_desc:
                                 g['dato_extra'] = html.unescape(m_desc.group(1)).strip().replace(' mm', ' litros por metro cuadrado')
-                            g['horario'] = frase_horario_aemet(cap_txt)
+                            g['horario'], g['param_w'] = frase_horario_aemet(cap_txt)
                     except Exception:
                         pass
 
@@ -237,7 +239,7 @@ def obtener_alertas_aemet():
                 dato_txt = f"{g['dato_extra']}. " if g['dato_extra'] else ""
                 hor_txt = f"{g['horario']} " if g['horario'] else ""
                 desc_fin = f"{dato_txt}{hor_txt}Zonas: {zonas_txt}.".strip()
-                enlace = proto + dom_web + '?p=6709' 
+                enlace = proto + dom_web + '?' + g['param_w'] + 'p=6709'
                 alertas.append({
                     "tipo": "alerta",
                     "categoria": "Alertas",
