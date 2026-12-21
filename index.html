@@ -1077,15 +1077,11 @@
 
       if (infoSeccion && sinBusq) {
         html += `
-          <div class="tarjeta" style="background:#fffbeb; border:2px solid #f59e0b; border-left:6px solid #d97706; text-align:center;">
-            <div style="display:inline-block; background:#dc2626; color:#ffffff; font-size:0.82rem; font-weight:900; letter-spacing:0.6px; padding:4px 12px; border-radius:8px; margin-bottom:8px;">
-              ⚠️ IMPORTANTE
-            </div>
-            <p style="font-size:0.88rem; font-weight:800; color:#0f172a; margin-bottom:10px; line-height:1.45;">
-              Mostrando las 10 novedades más recientes.<br>
-              Si buscas ${infoSeccion.sust} (ej. "${infoSeccion.ej}"), usa el buscador superior para rastrear en ${infoSeccion.nombre}.
+          <div class="tarjeta" style="background:#ffffff; border:1px solid #e2e8f0; border-top:3px solid #cbd5e1; text-align:center;">
+            <p style="font-size:0.86rem; color:#475569; margin-bottom:10px;">
+              ¿Buscas ${infoSeccion.sust} (ej. "${infoSeccion.ej}")? Usa el buscador superior para rastrear en ${infoSeccion.nombre}.
             </p>
-            <button onclick="enfocarBuscadorGlobal()" style="background:#2563eb; color:white; border:none; border-radius:8px; padding:10px 16px; font-weight:700; font-size:0.85rem; cursor:pointer; width:100%;">
+            <button onclick="enfocarBuscadorGlobal()" style="background:#f8fafc; color:#1e293b; border:1.5px solid #cbd5e1; border-radius:10px; padding:10px 16px; font-weight:700; font-size:0.86rem; cursor:pointer; width:100%;">
               🔍 Buscar en ${infoSeccion.nombre}
             </button>
           </div>
