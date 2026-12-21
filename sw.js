@@ -1,4 +1,4 @@
-const CACHE_NAME = 'miranda-al-dia-v60';
+const CACHE_NAME = 'miranda-al-dia-v61';
 const ASSETS = ['./', './index.html', './manifest.json'];
 
 self.addEventListener('install', e => {
