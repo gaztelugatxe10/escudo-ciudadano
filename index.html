@@ -960,7 +960,7 @@
           await fetch('https://formsubmit.co/ajax/a78b2502ec257c7c8af1f62655814cf6', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-            body: JSON.stringify({ _subject: '[ESCUDO CIUDADANO] ' + tipoBuzon, tipo: tipoBuzon, mensaje: msg, palabras: toks.join(', ') })
+            body: JSON.stringify({ _subject: '[ESCUDO CIUDADANO] ' + tipoBuzon, tipo: tipoBuzon, email_contacto: (document.getElementById('email-buzon')?.value || 'No facilitado').trim(), mensaje: msg, palabras: toks.join(', ') })
           });
         } catch (e) {}
         const loc = JSON.parse(localStorage.getItem('escudo_buzon_h') || '[]');
@@ -983,7 +983,7 @@
 
     function vistaBuzon() {
       const b = 'min-height:42px;border-radius:10px;padding:8px 10px;font-size:0.83rem;font-weight:700;cursor:pointer;width:100%;text-align:left;';
-      return `<div class="tarjeta" style="margin-top:10px;border-top:4px solid #2563eb;"><h2 style="font-size:1.08rem;font-weight:800;color:#0f172a;margin-bottom:6px;">📬 Buzón Ciudadano</h2><p style="font-size:0.86rem;color:#334155;line-height:1.45;margin-bottom:12px;">¿Echas en falta alguna etiqueta (ej. transporte, cultura), quieres proponer una mejora o avisar de un fallo? Escríbenos aquí sin registro.</p><div style="display:flex;flex-direction:column;gap:7px;margin-bottom:12px;"><button type="button" class="btn-tb" onclick="selTipoBuzon('Propuesta / Nueva etiqueta', this)" style="${b}border:1.5px solid #2563eb;background:#2563eb;color:#fff;">💡 Propuesta o nueva etiqueta</button><button type="button" class="btn-tb" onclick="selTipoBuzon('Aviso de error o enlace roto', this)" style="${b}border:1.5px solid #cbd5e1;background:#fff;color:#1e293b;">⚠️ Avisar de un error o enlace roto</button><button type="button" class="btn-tb" onclick="selTipoBuzon('Otro comentario', this)" style="${b}border:1.5px solid #cbd5e1;background:#fff;color:#1e293b;">📢 Otro comentario</button></div><input type="text" id="hp-buzon" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;opacity:0;" aria-hidden="true"><textarea id="txt-buzon" rows="4" placeholder="Escribe aquí tu propuesta o aviso..." style="width:100%;border:1.5px solid #cbd5e1;border-radius:10px;padding:10px;font-size:0.9rem;font-family:inherit;margin-bottom:10px;"></textarea><button type="button" onclick="enviarBuzon()" style="width:100%;min-height:46px;background:#2563eb;color:#fff;border:none;border-radius:10px;font-weight:800;font-size:0.92rem;cursor:pointer;">📩 Enviar al equipo</button><div id="est-buzon"></div></div>`;
+      return `<div class="tarjeta" style="margin-top:10px;border-top:4px solid #2563eb;"><h2 style="font-size:1.08rem;font-weight:800;color:#0f172a;margin-bottom:6px;">📬 Buzón Ciudadano</h2><p style="font-size:0.86rem;color:#334155;line-height:1.45;margin-bottom:12px;">¿Echas en falta alguna etiqueta (ej. transporte, cultura), quieres proponer una mejora o avisar de un fallo? Escríbenos aquí sin registro.</p><div style="display:flex;flex-direction:column;gap:7px;margin-bottom:12px;"><button type="button" class="btn-tb" onclick="selTipoBuzon('Propuesta / Nueva etiqueta', this)" style="${b}border:1.5px solid #2563eb;background:#2563eb;color:#fff;">💡 Propuesta o nueva etiqueta</button><button type="button" class="btn-tb" onclick="selTipoBuzon('Aviso de error o enlace roto', this)" style="${b}border:1.5px solid #cbd5e1;background:#fff;color:#1e293b;">⚠️ Avisar de un error o enlace roto</button><button type="button" class="btn-tb" onclick="selTipoBuzon('Otro comentario', this)" style="${b}border:1.5px solid #cbd5e1;background:#fff;color:#1e293b;">📢 Otro comentario</button></div><input type="text" id="hp-buzon" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;opacity:0;" aria-hidden="true"><textarea id="txt-buzon" rows="4" placeholder="Escribe aquí tu propuesta o aviso..." style="width:100%;border:1.5px solid #cbd5e1;border-radius:10px;padding:10px;font-size:0.9rem;font-family:inherit;margin-bottom:8px;"></textarea><input type="email" id="email-buzon" placeholder="Déjanos un email de contacto por si tenemos dudas en tu petición (opcional)" style="width:100%;border:1.5px solid #cbd5e1;border-radius:10px;padding:10px;font-size:0.86rem;font-family:inherit;margin-bottom:10px;"><button type="button" onclick="enviarBuzon()" style="width:100%;min-height:46px;background:#2563eb;color:#fff;border:none;border-radius:10px;font-weight:800;font-size:0.92rem;cursor:pointer;">📩 Enviar al equipo</button><div id="est-buzon"></div></div>`;
     }
 
     function renderizar(lista) {
@@ -1025,20 +1025,13 @@
         html += '<div class="vacio">No hay elementos en esta categoría</div>';
       }
 
+      const ordenados = [...items].sort((a, b) => String(extraerFechaItem(b) || '').localeCompare(String(extraerFechaItem(a) || '')));
       const LIMITE_VISTA = 10;
-      const hoyItems = items.filter(i => grupoTemporal(extraerFechaItem(i)) === 'Hoy');
-      const maxDisponible = sinBusq ? (hoyItems.length > LIMITE_VISTA ? hoyItems.length : Math.min(LIMITE_VISTA, items.length)) : items.length;
+      const maxDisponible = ordenados.length;
       const topeMostrar = Math.min(maxDisponible, LIMITE_VISTA + (window._extraVisibles || 0));
-      const visibles = items.slice(0, topeMostrar);
-      let grupoActual = '';
+      const visibles = ordenados.slice(0, topeMostrar);
 
       visibles.forEach(item => {
-        const fecha = extraerFechaItem(item);
-        const grupo = grupoTemporal(fecha);
-        if (grupo !== grupoActual && filtroActual !== 'Guías') {
-          grupoActual = grupo;
-          html += '<div class="seccion-titulo">' + grupo + '</div>';
-        }
         html += renderTarjeta(item);
       });
 
@@ -1097,9 +1090,9 @@
       else if (item.categoria === 'Mi Ciudad') { ico = '🏛️'; bg = '#e0e7ff'; bd = '#a5b4fc'; }
       else if (t.includes('DGT')) {
         if (t.includes('ACCIDENTE')) { ico = '🚑'; bg = '#fee2e2'; bd = '#ef4444'; }
-        else if (t.includes('CORTAD') || t.includes('CIERRE') || t.includes('OBSTÁCULO')) { ico = '<svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><path d="M4 7 L16 19 M16 7 L4 19" stroke="#dc2626" stroke-width="3.2" stroke-linecap="round"/><path d="M4 7 L16 19 M16 7 L4 19" stroke="#ffffff" stroke-width="1.2" stroke-dasharray="3 3"/><rect x="14" y="18" width="16" height="8" rx="2" fill="#1e293b"/><path d="M16 18 L18 13 H26 L28 18 Z" fill="#334155"/><circle cx="18" cy="27" r="2.2" fill="#0f172a"/><circle cx="26" cy="27" r="2.2" fill="#0f172a"/><circle cx="32.5" cy="16.5" r="2.2" fill="#dc2626"/><path d="M32.5 19.5 V25 M30.2 21.5 H34.8 M32.5 25 L30.8 29 M32.5 25 L34.2 29" stroke="#dc2626" stroke-width="1.8" stroke-linecap="round"/></svg>'; bg = '#fee2e2'; bd = '#dc2626'; }
+        else if (t.includes('CORTAD') || t.includes('CIERRE') || t.includes('OBSTÁCULO')) { ico = '<svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><polygon points="18,4 32,30 4,30" fill="#fff7ed" stroke="#ea580c" stroke-width="2.6" stroke-linejoin="round"/><polygon points="18,10 23,25 13,25" fill="#ea580c"/><rect x="15" y="16" width="6" height="3" fill="#ffffff"/><rect x="11" y="25" width="14" height="2.6" rx="1.2" fill="#c2410c"/></svg>'; bg = '#fee2e2'; bd = '#dc2626'; }
         else if (t.includes('NIEVE') || t.includes('HIELO')) { ico = '❄️'; bg = '#e0f2fe'; bd = '#38bdf8'; }
-        else if (t.includes('AVERIADO') || t.includes('DETENIDO')) { ico = '<svg width="38" height="38" viewBox="0 0 38 38"><path d="M3 23 H24 V19 L20 14 H10 L6 19 H3 Z" fill="#dc2626"/><path d="M10.5 15.5 H19 L21.5 19 H8 Z" fill="#fecaca"/><circle cx="8" cy="24.5" r="2.7" fill="#0f172a"/><circle cx="8" cy="24.5" r="1.1" fill="#e2e8f0"/><circle cx="19" cy="24.5" r="2.7" fill="#0f172a"/><circle cx="19" cy="24.5" r="1.1" fill="#e2e8f0"/><path d="M33 8a4.8 4.8 0 0 0-5.8 5.8L22 19l2.4 2.4 5.2-5.2a4.8 4.8 0 0 0 5.8-5.8l-2.8 2.8-2.4-2.4 2.8-2.8z" fill="#334155"/></svg>'; bg = '#ffedd5'; bd = '#f97316'; }
+        else if (t.includes('AVERIADO') || t.includes('DETENIDO')) { ico = '<svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><path d="M5 23 H26 V19 L22 14 H12 L8 19 H5 Z" fill="#2563eb"/><path d="M12.5 15.5 H21 L23.5 19 H10 Z" fill="#dbeafe"/><circle cx="10" cy="24.5" r="2.6" fill="#1d4ed8"/><circle cx="10" cy="24.5" r="1.1" fill="#ffffff"/><circle cx="21" cy="24.5" r="2.6" fill="#1d4ed8"/><circle cx="21" cy="24.5" r="1.1" fill="#ffffff"/><polygon points="29,8 34,17 24,17" fill="#f97316"/></svg>'; bg = '#ffedd5'; bd = '#f97316'; }
         else if (t.includes('OBRAS') || t.includes('MANTENIMIENTO')) { ico = '🚧'; bg = '#fef3c7'; bd = '#f59e0b'; }
         else if (t.includes('RETENCIÓN') || t.includes('TRÁFICO LENTO')) { ico = '🚙🚗'; bg = '#ffedd5'; bd = '#fb923c'; }
         else { ico = '🚗'; bg = '#ffedd5'; bd = '#fb923c'; }
@@ -1284,7 +1277,11 @@
     function cerrarRapido() { document.getElementById('modal-rapido').classList.remove('activo'); }
     function filtrar(cat) {
       window.scrollTo({ top: 0, behavior: 'smooth' });
+      window._extraVisibles = 0;
       filtroActual = cat;
+      const gr = document.getElementById('grid-rapidos');
+      const fl = document.getElementById('flecha-rapidos');
+      if (gr && gr.classList.contains('abierto')) { gr.classList.remove('abierto'); if (fl) fl.textContent = '▼'; }
       busquedaActual = '';
       document.getElementById('buscador').value = '';
       marcarVisto(cat);
