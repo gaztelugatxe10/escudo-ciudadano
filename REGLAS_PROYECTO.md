@@ -27,3 +27,5 @@ Actualizado: 2026-12-21 09:13 (SW v31)
 ## 5. Backlog Pendiente (Próxima Sesión)
 1. **Zona Admin privada** (acceso discreto con PIN + Token GitHub en `localStorage` del móvil para revisar Buzón, estado del robot y publicar/borrar avisos locales urgentes).
 2. *(Fase futura opcional):* Envoltorio `.apk` nativo para arranque en segundo plano/notificaciones Push + Modo Voz en ruta (`🔊 Escuchar`).
+
+- **Norma ventanas emergentes:** Fondo blanco (`#ffffff`), borde izquierdo azul (`#2563eb`), píldora azul suave (`#eff6ff` / `#1d4ed8`) y botón `Cerrar ventana` azul (`#2563eb`) con texto blanco (`#ffffff`).

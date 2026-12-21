@@ -637,7 +637,7 @@
     </div>
   </section>
   <div class="modal-r-bg" id="modal-rapido" onclick="if(event.target===this) cerrarRapido()">
-    <div class="modal-r-box" style="padding-top:44px;"><button type="button" class="modal-r-x" onclick="cerrarRapido()" aria-label="Cerrar">✕</button><div id="modal-rapido-body"></div><button type="button" onclick="cerrarRapido()" style="width:100%; margin-top:10px; padding:10px; background:#e2e8f0; color:#1e293b; border:none; border-radius:8px; font-weight:700; font-size:0.88rem; cursor:pointer;">Cerrar ventana</button></div>
+    <div class="modal-r-box" style="padding-top:44px;"><button type="button" class="modal-r-x" onclick="cerrarRapido()" aria-label="Cerrar">✕</button><div id="modal-rapido-body"></div><button type="button" onclick="cerrarRapido()" style="width:100%; margin-top:10px; padding:11px; background:#2563eb; color:#ffffff; border:none; border-radius:10px; font-weight:700; font-size:0.9rem; cursor:pointer;">Cerrar ventana</button></div>
   </div>
   <div id="subfiltros-ayudas" style="display:none; grid-template-columns:repeat(3, 1fr); gap:7px; padding:10px 14px 4px;">
     <button class="sub-pill" onclick="filtrarSubAyuda('todas', this)" style="min-height:42px; border-radius:10px; padding:6px 8px; font-size:0.84rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:5px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #16a34a; background:#16a34a; color:#fff;">🆕 Recientes</button>
@@ -1076,18 +1076,8 @@
       }
 
       if (infoSeccion && sinBusq) {
-        html += `
-          <div class="tarjeta" style="background:#ffffff; border:1px solid #e2e8f0; border-top:3px solid #cbd5e1; text-align:center;">
-            <p style="font-size:0.86rem; color:#475569; margin-bottom:10px;">
-              ¿Buscas ${infoSeccion.sust} (ej. "${infoSeccion.ej}")? Usa el buscador superior para rastrear en ${infoSeccion.nombre}.
-            </p>
-            <button onclick="enfocarBuscadorGlobal()" style="background:#f8fafc; color:#1e293b; border:1.5px solid #cbd5e1; border-radius:10px; padding:10px 16px; font-weight:700; font-size:0.86rem; cursor:pointer; width:100%;">
-              🔍 Buscar en ${infoSeccion.nombre}
-            </button>
-          </div>
-        `;
+        html += `<div class="tarjeta" style="background:#ffffff; border:1px solid #e2e8f0; border-top:3px solid #cbd5e1; text-align:center;"><p style="font-size:0.86rem; color:#475569; margin-bottom:10px;">¿Buscas ${infoSeccion.sust} (ej. "${infoSeccion.ej}")? Usa el buscador superior para rastrear en ${infoSeccion.nombre}.</p><button onclick="enfocarBuscadorGlobal()" style="background:#f8fafc; color:#1e293b; border:1.5px solid #cbd5e1; border-radius:10px; padding:10px 16px; font-weight:700; font-size:0.86rem; cursor:pointer; width:100%;">🔍 Buscar en ${infoSeccion.nombre}</button></div>`;
       }
-
       if (filtroActual === 'Guías' && sinBusq) {
         html += renderTarjetaViolencia();
       }
@@ -1173,19 +1163,19 @@
     }
     function renderTarjetaUrgencias() {
       const mir = perfil.localidad === 'miranda' ? filaTel('Hospital Santiago Apóstol (Urgencias)', '947 34 90 17 · Ctra. Orón', '947349017') + filaTel('Urgencias Ambulatorio (SUAP)', '947 31 09 67 · Tardes, noches y festivos', '947310967') + filaTel('Centro de Salud Miranda Este', '947 33 12 12 · Cita previa', '947331212') + filaTel('Centro de Salud Miranda Oeste', '947 33 13 13 · Cita previa', '947331313') : '';
-      return `<div class="tarjeta urgencia"><span class="etiqueta">Salud y Emergencias</span><h2>Urgencias y Centros Sanitarios</h2><div style="margin-top:6px;">${filaTel('Emergencias 112', 'Atención gratuita 24 horas', '112')}${filaTel('Urgencias Sanitarias 061', 'Ambulancias y emergencias médicas', '061')}${mir}</div></div>`;
+      return `<div class="tarjeta" style="background:#ffffff;border-left:4px solid #2563eb;"><span class="etiqueta" style="background:#eff6ff;color:#1d4ed8;">Salud y Emergencias</span><h2>Urgencias y Centros Sanitarios</h2><div style="margin-top:6px;">${filaTel('Emergencias 112', 'Atención gratuita 24 horas', '112')}${filaTel('Urgencias Sanitarias 061', 'Ambulancias y emergencias médicas', '061')}${mir}</div></div>`;
     }
     function renderTarjetaPolicia() {
       const locM = perfil.localidad === 'miranda' ? filaTel('Policía Local Miranda', '947 34 91 30', '947349130') + filaTel('Bomberos Miranda (Parque)', '947 31 00 80', '947310080') + filaTel('Ayuntamiento Miranda (010)', '947 34 91 00 · Atención ciudadana', '947349100') : '';
-      return `<div class="tarjeta ayuda"><span class="etiqueta">Seguridad</span><h2>Seguridad y Protección</h2><div style="margin-top:6px;">${locM}${filaTel('Policía Nacional', '091 · Urgencias seguridad ciudadana', '091')}${filaTel('Guardia Civil', '062 · Urgencias y carreteras', '062')}${filaTel('INCIBE Ciberseguridad (017)', '017 · Estafas online, SMS falsos y cuentas', '017')}<div class="fila-rapida" style="cursor:default;"><div><div style="font-weight:700;font-size:0.9rem;color:#1e293b;">Robo o pérdida de tarjeta</div><div style="font-size:0.78rem;color:#64748b;margin-top:2px;">Bloquéala en la app de tu banco y denuncia en 091 / 062</div></div></div></div></div>`;
+      return `<div class="tarjeta" style="background:#ffffff;border-left:4px solid #2563eb;"><span class="etiqueta" style="background:#eff6ff;color:#1d4ed8;">Seguridad</span><h2>Seguridad y Protección</h2><div style="margin-top:6px;">${locM}${filaTel('Policía Nacional', '091 · Urgencias seguridad ciudadana', '091')}${filaTel('Guardia Civil', '062 · Urgencias y carreteras', '062')}${filaTel('INCIBE Ciberseguridad (017)', '017 · Estafas online, SMS falsos y cuentas', '017')}<div class="fila-rapida" style="cursor:default;"><div><div style="font-weight:700;font-size:0.9rem;color:#1e293b;">Robo o pérdida de tarjeta</div><div style="font-size:0.78rem;color:#64748b;margin-top:2px;">Bloquéala en la app de tu banco y denuncia en 091 / 062</div></div></div></div></div>`;
     }
     function renderTarjetaFarmacias() {
       const esBurgos = (LOCALIDADES[perfil.localidad] || LOCALIDADES.miranda).provincia === 'Burgos';
       const esCyL = perfil.localidad !== 'resto';
-      return `<div class="tarjeta farmacia"><span class="etiqueta">Salud</span><h2>Farmacias de Guardia</h2><div style="margin-top:6px;">${esBurgos ? filaLink('Farmacias de Guardia · Burgos', 'Buscador oficial 24h (día, noche y festivos)', 'https://farmaciasguardia.farmaceuticos.com/web_guardias/publico/Provincia_p.asp?id=09') : ''}<button type="button" onclick="buscarFarmaciaGPS(this)" class="fila-rapida"><div><div style="font-weight:700;font-size:0.9rem;color:#1e293b;">Farmacia Abierta Más Cercana (GPS)</div><div style="font-size:0.78rem;color:#64748b;margin-top:2px;">Información real de 09:30 a 21:30</div></div><span class="fila-rapida-ico" aria-hidden="true">↗</span></button>${esCyL ? filaTel('Llamar al 012 · Info Castilla y León', 'Atención: L-V 08:00 a 22:00 · Sáb 09:00 a 14:00', '012') : ''}</div></div>`;
+      return `<div class="tarjeta" style="background:#ffffff;border-left:4px solid #2563eb;"><span class="etiqueta" style="background:#eff6ff;color:#1d4ed8;">Salud</span><h2>Farmacias de Guardia</h2><div style="margin-top:6px;">${esBurgos ? filaLink('Farmacias de Guardia · Burgos', 'Buscador oficial 24h (día, noche y festivos)', 'https://farmaciasguardia.farmaceuticos.com/web_guardias/publico/Provincia_p.asp?id=09') : ''}<button type="button" onclick="buscarFarmaciaGPS(this)" class="fila-rapida"><div><div style="font-weight:700;font-size:0.9rem;color:#1e293b;">Farmacia Abierta Más Cercana (GPS)</div><div style="font-size:0.78rem;color:#64748b;margin-top:2px;">Información real de 09:30 a 21:30</div></div><span class="fila-rapida-ico" aria-hidden="true">↗</span></button>${esCyL ? filaTel('Llamar al 012 · Info Castilla y León', 'Atención: L-V 08:00 a 22:00 · Sáb 09:00 a 14:00', '012') : ''}</div></div>`;
     }
     function renderTarjetaViolencia() {
-      return `<div class="tarjeta" style="border-top:4px solid #d53f8c;"><span class="etiqueta" style="background:#fce7f3;color:#9d174d;">Violencia de Género</span><h2>Apoyo Confidencial 016</h2><p style="font-size:0.8rem;color:#64748b;margin-bottom:4px;">Atención gratuita 24h. Borra la llamada de tu historial tras usar este servicio.</p><div>${filaTel('Llamar al 016', 'Teléfono gratuito y confidencial 24 horas', '016')}${filaLink('WhatsApp 016', '600 000 016 · Chat confidencial', 'https://wa.me/34600000016')}</div></div>`;
+      return `<div class="tarjeta" style="border-left:4px solid #2563eb;background:#ffffff;"><span class="etiqueta" style="background:#eff6ff;color:#1d4ed8;">Violencia de Género</span><h2>Apoyo Confidencial 016</h2><p style="font-size:0.8rem;color:#64748b;margin-bottom:4px;">Atención gratuita 24h. Borra la llamada de tu historial tras usar este servicio.</p><div>${filaTel('Llamar al 016', 'Teléfono gratuito y confidencial 24 horas', '016')}${filaLink('WhatsApp 016', '600 000 016 · Chat confidencial', 'https://wa.me/34600000016')}</div></div>`;
     }
     function actualizarBadges() {
       const vistos = JSON.parse(localStorage.getItem('escudo_vistos') || '{}');
@@ -1225,8 +1215,8 @@
         urgencias: renderTarjetaUrgencias(),
         policia: renderTarjetaPolicia(),
         farmacias: renderTarjetaFarmacias(),
-        transporte: `<div class="tarjeta" style="border-top:4px solid #0284c7;"><span class="etiqueta" style="background:#e0f2fe;color:#0369a1;">Transporte</span><h2>Trenes y Autobuses</h2><div style="margin-top:6px;">${filaLink('Trenes Renfe (Horarios)', 'Estación de Miranda de Ebro · Consulta oficial', 'https://www.renfe.com/es/es/viajar/informacion-util/horarios')}${filaLink('Bus Urbano (Horarios)', 'Líneas y frecuencias en tiempo real', 'https://busmiranda.com/horarios/')}</div></div>`,
-        paro: `<div class="tarjeta" style="border-top:4px solid #15803d;"><span class="etiqueta" style="background:#dcfce7;color:#166534;">Empleo y Prestaciones</span><h2>Paro: SEPE y ECYL</h2><div style="margin-top:6px;">${filaLink('Sede Electrónica SEPE', 'Prestaciones y subsidios por desempleo', 'https://sede.sepe.gob.es/')}${filaLink('Portal Empleo ECYL', 'Sellar demanda · Oficina C/ Ronda del Ferrocarril, 31', 'https://empleo.jcyl.es/')}${filaTel('Información Empleo CyL (012)', 'Atención telefónica autonómica', '012')}</div></div>`
+        transporte: `<div class="tarjeta" style="border-left:4px solid #2563eb;background:#ffffff;"><span class="etiqueta" style="background:#eff6ff;color:#1d4ed8;">Transporte</span><h2>Trenes y Autobuses</h2><div style="margin-top:6px;">${filaLink('Trenes Renfe (Horarios)', 'Estación de Miranda de Ebro · Consulta oficial', 'https://www.renfe.com/es/es/viajar/informacion-util/horarios')}${filaLink('Bus Urbano (Horarios)', 'Líneas y frecuencias en tiempo real', 'https://busmiranda.com/horarios/')}</div></div>`,
+        paro: `<div class="tarjeta" style="border-left:4px solid #2563eb;background:#ffffff;"><span class="etiqueta" style="background:#eff6ff;color:#1d4ed8;">Empleo y Prestaciones</span><h2>Paro: SEPE y ECYL</h2><div style="margin-top:6px;">${filaLink('Sede Electrónica SEPE', 'Prestaciones y subsidios por desempleo', 'https://sede.sepe.gob.es/')}${filaLink('Portal Empleo ECYL', 'Sellar demanda · Oficina C/ Ronda del Ferrocarril, 31', 'https://empleo.jcyl.es/')}${filaTel('Información Empleo CyL (012)', 'Atención telefónica autonómica', '012')}</div></div>`
       };
       b.innerHTML = mapas[tipo] || '';
       m.classList.add('activo');
