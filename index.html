@@ -585,7 +585,8 @@
       </div>
     </div>
     
-    <button class="btn-guardar-perfil" onclick="guardarPerfil()">✅ Guardar y cerrar</button>
+        <button class="btn-guardar-perfil" onclick="guardarPerfil()">✅ Guardar y cerrar</button>
+    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:8px;padding:9px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-size:0.8rem;font-weight:700;cursor:pointer;">🔄 Buscar última versión de la app</button>
   </div>
 
   <section class="rapidos-wrap"><div class="rapidos-grid" id="grid-rapidos" style="margin-top:8px;">
@@ -702,6 +703,11 @@
       } catch (e) { console.error('Error cargando perfil:', e); }
     }
 
+    function forzarActualizacionApp() {
+      if ('caches' in window) caches.keys().then(ks => Promise.all(ks.map(k => caches.delete(k))));
+      if ('serviceWorker' in navigator) navigator.serviceWorker.getRegistrations().then(rs => Promise.all(rs.map(r => r.unregister())).then(() => location.reload(true)));
+      else location.reload(true);
+    }
     function guardarPerfil() {
       const loc = 'miranda';
       const toggles = document.querySelectorAll('#toggles-categorias .toggle-switch input');
