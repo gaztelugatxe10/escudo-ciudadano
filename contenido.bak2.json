@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "21-12-26 14:46",
+  "ultima_actualizacion": "21-12-26 14:49",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -27,7 +27,7 @@
       "accion": "Ver mapa AEMET (Lluvias) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=mna&p=6709",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 14:46",
+      "fecha": "2026-12-21 14:49",
       "tiempo_real": true
     },
     {
@@ -38,7 +38,7 @@
       "accion": "Ver mapa AEMET (Nevadas) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=mna&p=6709",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 14:46",
+      "fecha": "2026-12-21 14:49",
       "tiempo_real": true
     },
     {
@@ -49,7 +49,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=43.033558,-3.1903322&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 14:46",
+      "fecha": "2026-12-21 14:49",
       "tiempo_real": true
     },
     {
@@ -60,7 +60,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=13",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 14:46",
+      "fecha": "2026-12-21 14:49",
       "tiempo_real": true
     },
     {
@@ -71,7 +71,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 14:46",
+      "fecha": "2026-12-21 14:49",
       "tiempo_real": true
     },
     {
@@ -82,7 +82,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 14:46",
+      "fecha": "2026-12-21 14:49",
       "tiempo_real": true
     },
     {
@@ -93,7 +93,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.03924,-3.7537498&z=13",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 14:46",
+      "fecha": "2026-12-21 14:49",
       "tiempo_real": true
     },
     {
@@ -104,7 +104,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.946377,-3.483201&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 14:46",
+      "fecha": "2026-12-21 14:49",
       "tiempo_real": true
     },
     {
@@ -115,7 +115,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.082924,-4.017501&z=13",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 14:46",
+      "fecha": "2026-12-21 14:49",
       "tiempo_real": true
     },
     {
@@ -126,7 +126,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=41.632336,-3.8399887&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-21 14:46",
+      "fecha": "2026-12-21 14:49",
       "tiempo_real": true
     },
     {
@@ -2321,5 +2321,11 @@
       "ambito": "Miranda de Ebro",
       "fecha": "2026-12-22"
     }
-  ]
+  ],
+  "farmacia_guardia": {
+    "fecha_texto": "Lunes 21/12/2026",
+    "nombre": "Lda. MªA. Antolin Abad",
+    "direccion": "Condado de Treviño 36-B",
+    "horario": "De 9:30h a 9:30h del día siguiente"
+  }
 }

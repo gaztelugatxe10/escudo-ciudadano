@@ -1,0 +1,4 @@
+INFORME MIRANDA AL DIA | SW v68 | Revision: 21-12-26 20:35 | Items: 235
+Repo: gaztelugatxe10/escudo-ciudadano | Archivos: index.html, actualizar_datos.py, sw.js
+Fallos seguidos: 0 | Enlaces caidos:
+Ninguno (0 caídos)

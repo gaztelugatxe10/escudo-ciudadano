@@ -519,8 +519,14 @@ def obtener_datos():
         enlaces_vistos.add(a['enlace'])
     
     # 3b. Añadir alertas en tiempo real de AEMET y DGT (siempre arriba en Alertas)
-    alertas_aemet = obtener_alertas_aemet()
-    alertas_dgt = obtener_alertas_dgt()
+    try:
+        alertas_aemet = obtener_alertas_aemet()
+    except Exception as e:
+        print('⚠️ Caja estanca AEMET:', e); alertas_aemet = []
+    try:
+        alertas_dgt = obtener_alertas_dgt()
+    except Exception as e:
+        print('⚠️ Caja estanca DGT:', e); alertas_dgt = []
     print(f"🌦️ Alertas AEMET activas (Burgos): {len(alertas_aemet)} | 🚗 DGT activas: {len(alertas_dgt)}")
     datos.extend(alertas_aemet)
     datos.extend(alertas_dgt)
@@ -549,7 +555,10 @@ def obtener_datos():
         datos.append(it)
     
     # 4b. Añadir noticias locales de CD Mirandés y Memoria Histórica
-    datos.extend(obtener_locales_extra_miranda(enlaces_vistos, titulos_vistos))
+    try:
+        datos.extend(obtener_locales_extra_miranda(enlaces_vistos, titulos_vistos))
+    except Exception as e:
+        print('⚠️ Caja estanca Miranda extra:', e)
 
     # 5. Consultar RSS para nuevos items
     ahora = datetime.now()
@@ -729,12 +738,16 @@ def auditar_enlaces_y_guardar_salud(datos, ahora_es):
     }
     ahora_ts = int(datetime.now().timestamp())
     ult_alarma = 0
+    prev_st = {}
     if os.path.exists("estado_robot.json"):
         try:
-            ult_alarma = int(json.load(open("estado_robot.json", encoding="utf-8")).get("ultima_alarma_ts", 0))
+            prev_st = json.load(open("estado_robot.json", encoding="utf-8"))
+            ult_alarma = int(prev_st.get("ultima_alarma_ts", 0))
         except Exception:
             ult_alarma = 0
-    if len(enlaces_caidos) >= 2 and (ahora_ts - ult_alarma) >= 86400:
+    fallos_seg = (prev_st.get("fallos_seguidos", 0) + 1) if len(enlaces_caidos) >= 2 else 0
+    estado["fallos_seguidos"] = fallos_seg
+    if fallos_seg >= 2 and (ahora_ts - ult_alarma) >= 86400:
         try:
             u_al = "https://formsubmit." + "co/ajax/a78b2502ec257c7c8af1f62655814cf6"
             resumen = "\n".join([f"- {e['titulo']} ({e['error']})" for e in enlaces_caidos[:8]])
@@ -778,7 +791,16 @@ def limpiar_backups_antiguos(dias=15):
 
 def guardar_datos(datos):
     limpiar_backups_antiguos()
-    items = datos.get('contenido', [])[:180]
+    items = datos.get('contenido', [])
+    if os.path.exists('contenido.bak1.json'):
+        try:
+            bak = json.load(open('contenido.bak1.json', encoding='utf-8')).get('contenido', [])
+            for cat_req in ('Alertas', 'Ayudas', 'Mi Ciudad', 'Guías'):
+                if not any(i.get('categoria') == cat_req for i in items):
+                    items.extend([i for i in bak if i.get('categoria') == cat_req][:15])
+        except Exception:
+            pass
+    items = items[:180]
     cats = {i.get('categoria') for i in items}
     if len(items) < 15 or not {'Alertas', 'Ayudas', 'Mi Ciudad'}.issubset(cats):
         print(f"🛡️ Guardarraíl activado: lote anómalo ({len(items)} items), se conserva {CONTENIDO_FILE} intacto.")
@@ -807,3 +829,11 @@ if __name__ == '__main__':
         cats[c] = cats.get(c, 0) + 1
     print("📊 Por categoría:", cats)
     print("🔗 Enlaces únicos:", len(set(i['enlace'] for i in data['contenido'] if i.get('enlace'))))
+    st = json.load(open("estado_robot.json", encoding="utf-8")) if os.path.exists("estado_robot.json") else {}
+    caidos_txt = "\n".join([f"- {c['titulo']} -> {c['error']}" for c in st.get("enlaces_caidos", [])]) or "Ninguno (0 caídos)"
+    inf = (
+        f"INFORME MIRANDA AL DIA | SW v68 | Revision: {st.get('ultima_revision','?')} | Items: {total}\n"
+        f"Repo: gaztelugatxe10/escudo-ciudadano | Archivos: index.html, actualizar_datos.py, sw.js\n"
+        f"Fallos seguidos: {st.get('fallos_seguidos',0)} | Enlaces caidos:\n{caidos_txt}\n"
+    )
+    open("INFORME_FALLO_IA.txt", "w", encoding="utf-8").write(inf)

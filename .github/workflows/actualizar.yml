@@ -20,10 +20,13 @@ jobs:
         with:
           python-version: '3.12'
       - run: python3 actualizar_datos.py
+      - name: Test de humo de integridad antes de publicar
+        run: |
+          python3 -c "import json, os; assert os.path.getsize('contenido.json') > 10000; d = json.load(open('contenido.json', encoding='utf-8')); assert len(d.get('contenido', [])) >= 15"
       - run: |
           git config user.name "Robot Escudo Ciudadano"
           git config user.email "bot@escudociudadano.local"
-          git add contenido.json contenido.bak1.json contenido.bak2.json estado_robot.json
+          git add contenido.json contenido.bak1.json contenido.bak2.json estado_robot.json INFORME_FALLO_IA.txt
           if ! git diff --staged --quiet; then
             git commit -m "Actualizacion automatica"
             git pull --rebase origin main || true
