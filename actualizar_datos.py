@@ -480,6 +480,31 @@ def extraer_fecha_web(url):
         pass
     return ""
 
+def obtener_farmacia_miranda():
+    import urllib.parse, ssl
+    try:
+        ctx = ssl._create_unverified_context()
+        u = "https://www.farmaciaraullosa" + ".com/farmacias-de-guardia-miranda-de-ebro/"
+        raw = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), context=ctx, timeout=10).read().decode('utf-8', errors='ignore')
+        m = re.search(r'api\.whatsapp\.com/send\?text=([^"\'<>]+)', raw)
+        if m:
+            txt = urllib.parse.unquote(m.group(1))
+            m_fecha = re.search(r'hoy\s+([^\n*]+?)\s+es', txt, flags=re.I)
+            m_farm = re.search(r'\*([^*]+)\*', txt)
+            if m_farm:
+                completo = m_farm.group(1).strip()
+                nombre = completo.split('(')[0].strip()
+                direccion = completo.split('(')[1].rstrip(')').strip() if '(' in completo else ''
+                return {
+                    "fecha_texto": m_fecha.group(1).strip() if m_fecha else datetime.now(ZoneInfo("Europe/Madrid")).strftime('%d/%m/%Y'),
+                    "nombre": nombre,
+                    "direccion": direccion,
+                    "horario": "De 9:30h a 9:30h del día siguiente"
+                }
+    except Exception as e:
+        print(f"⚠️ Farmacia guardia Miranda: {e}")
+    return {}
+
 def obtener_datos():
     # 1. Cargar existentes válidos
     items_existentes, enlaces_vistos = cargar_contenido_existente()
@@ -739,6 +764,7 @@ if __name__ == '__main__':
     print(f"🔄 Actualizando datos... ({datetime.now().strftime('%Y-%m-%d %H:%M')})")
     auto_sanar_contenido()
     data = obtener_datos()
+    data['farmacia_guardia'] = obtener_farmacia_miranda()
     auditar_enlaces_y_guardar_salud(data['contenido'], data['ultima_actualizacion'])
     guardar_datos(data)
     total = len(data['contenido'])
