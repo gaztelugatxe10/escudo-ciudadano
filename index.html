@@ -811,7 +811,7 @@
     // ===== CARGA DATOS =====
     async function cargarDatos() {
       try {
-        const respuesta = await fetch('contenido.json');
+        const respuesta = await fetch('contenido.json?t=' + Date.now(), { cache: 'no-store' });
         const json = await respuesta.json();
         datos = json.contenido || [];
         farmaciaGuardia = json.farmacia_guardia || null;
