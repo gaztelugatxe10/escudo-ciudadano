@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "20-12-26 21:54",
+  "ultima_actualizacion": "21-12-26 01:01",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -27,18 +27,7 @@
       "accion": "Ver mapa AEMET (Lluvias) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709&f=lluvia",
       "ambito": "Burgos",
-      "fecha": "2026-12-20",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "💨 AEMET Burgos: Nivel amarillo por Vientos (3 zonas)",
-      "descripcion": "Rachas máximas: 80 km/h. Del oeste y noroeste. · Zonas: Cordillera Cantábrica de Burgos, Ibérica de Burgos, Norte de Burgos. Aviso de rachas máximas de nivel amarillo de 11:00 20-12-2026 CET (UTC+1) a 19:59 20-12-2026...",
-      "accion": "Ver mapa AEMET (Vientos) ↗",
-      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709&f=viento",
-      "ambito": "Burgos",
-      "fecha": "2026-12-20",
+      "fecha": "2026-12-21",
       "tiempo_real": true
     },
     {
@@ -49,7 +38,7 @@
       "accion": "Ver mapa AEMET (Nevadas) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709&f=nieve",
       "ambito": "Burgos",
-      "fecha": "2026-12-20",
+      "fecha": "2026-12-21",
       "tiempo_real": true
     },
     {
@@ -60,29 +49,29 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
       "ambito": "Burgos",
-      "fecha": "2026-12-20",
+      "fecha": "2026-12-21",
       "tiempo_real": true
     },
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚗 DGT N-623: 2 tramos afectados",
-      "descripcion": "Incidencias activas en N-623: Obras / Mantenimiento en Merindad de Río Ubierna (Burgos) km 17.3 · Vehículo detenido / averiado en Burgos (Burgos) km 1.076.",
+      "titulo": "🚗 DGT N-623: Obras / Mantenimiento en Merindad de Río Ubierna (Burgos) km 17.3",
+      "descripcion": "Incidencia activa registrada por DGT en N-623 (Obras / Mantenimiento en Merindad de Río Ubierna (Burgos) km 17.3).",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=13",
+      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-20",
+      "fecha": "2026-12-21",
       "tiempo_real": true
     },
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚗 DGT A-1: 2 tramos afectados",
-      "descripcion": "Incidencias activas en A-1: Obras / Mantenimiento en Lerma (Burgos) km 203.3 · Vehículo detenido / averiado en Burgos (Burgos) km 238.86.",
+      "titulo": "🚗 DGT A-1: Obras / Mantenimiento en Lerma (Burgos) km 203.3",
+      "descripcion": "Incidencia activa registrada por DGT en A-1 (Obras / Mantenimiento en Lerma (Burgos) km 203.3).",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.03924,-3.7537498&z=13",
+      "enlace": "https://www.google.com/maps?q=42.03924,-3.7537498&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-20",
+      "fecha": "2026-12-21",
       "tiempo_real": true
     },
     {
@@ -93,18 +82,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=43.033558,-3.1903322&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-20",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚗 DGT VS-A-1-C: Vehículo detenido / averiado en Sarracín (Burgos) km 227.423",
-      "descripcion": "Incidencia activa registrada por DGT en VS-A-1-C (Vehículo detenido / averiado en Sarracín (Burgos) km 227.423).",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.244606,-3.7052443&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-20",
+      "fecha": "2026-12-21",
       "tiempo_real": true
     },
     {
@@ -2453,6 +2431,26 @@
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285695518131/Propuesta",
       "ambito": "Castilla y León",
       "fecha": "2026-12-20"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para la financiación de programas formativos dirigidos a la capacitación para el desarrollo de funciones relacionadas con formación para el empleo, negociación colectiva y participación institucional (años 2026 y 2027)",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285687929135/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-21"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para proyectos del programa Aula Empresa en centros docentes de Castilla y León que impartan ciclos formativos de formación profesional en régimen de concierto en el curso 2026/2027",
+      "descripcion": "Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285675176142/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-21"
     }
   ]
 }

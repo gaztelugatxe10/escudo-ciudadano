@@ -140,6 +140,28 @@ def cargar_contenido_existente():
     return items_validos, enlaces_vistos
 
 
+def frase_horario_aemet(cap_txt):
+    m_on = re.search(r'<onset>([^<]+)</onset>', cap_txt)
+    m_ex = re.search(r'<expires>([^<]+)</expires>', cap_txt)
+    if not m_on or not m_ex:
+        return ""
+    try:
+        ini = datetime.fromisoformat(m_on.group(1).strip()).astimezone(ZoneInfo("Europe/Madrid"))
+        fin = datetime.fromisoformat(m_ex.group(1).strip()).astimezone(ZoneInfo("Europe/Madrid"))
+        hoy = datetime.now(ZoneInfo("Europe/Madrid")).date()
+        dias = ['lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado', 'domingo']
+        def dia_txt(d):
+            diff = (d - hoy).days
+            if diff == 0: return f"hoy {dias[d.weekday()]}"
+            if diff == 1: return f"mañana {dias[d.weekday()]}"
+            return f"el {dias[d.weekday()]} {d.day}"
+        h_ini = ini.strftime("%H:%M") + (" de la madrugada" if ini.hour == 0 and ini.minute == 0 else "")
+        h_fin = fin.strftime("%H:%M")
+        fin_str = h_fin if ini.date() == fin.date() else f"{dia_txt(fin.date())} a las {h_fin}"
+        return f"Empieza {dia_txt(ini.date())} a las {h_ini} y acaba a las {fin_str}."
+    except Exception:
+        return ""
+
 def obtener_alertas_aemet():
     """Agrupa avisos AEMET por fenómeno, extrae dato exacto (km/h, cm) del CAP y filtra el mapa."""
     alertas = []
@@ -181,7 +203,7 @@ def obtener_alertas_aemet():
                 link_cap = it.findtext('link', '').strip()
                 clave = (nivel.lower(), fenomeno.lower())
                 if clave not in grupos:
-                    grupos[clave] = {'nivel': nivel, 'fenomeno': fenomeno, 'zonas': [], 'detalles': [], 'dato_extra': '', 'link_cap': link_cap}
+                    grupos[clave] = {'nivel': nivel, 'fenomeno': fenomeno, 'zonas': [], 'detalles': [], 'dato_extra': '', 'horario': '', 'link_cap': link_cap}
                 if zona not in grupos[clave]['zonas']:
                     grupos[clave]['zonas'].append(zona)
                 if desc_limpia and desc_limpia not in grupos[clave]['detalles']:
@@ -196,7 +218,8 @@ def obtener_alertas_aemet():
                             cap_txt = rc.read().decode('utf-8', errors='ignore')
                             m_desc = re.search(r'<description>([^<]+)</description>', cap_txt)
                             if m_desc:
-                                g['dato_extra'] = html.unescape(m_desc.group(1)).strip()
+                                g['dato_extra'] = html.unescape(m_desc.group(1)).strip().replace(' mm', ' litros por metro cuadrado')
+                            g['horario'] = frase_horario_aemet(cap_txt)
                     except Exception:
                         pass
 
@@ -208,18 +231,13 @@ def obtener_alertas_aemet():
                 if 'naranja' in niv_l or 'rojo' in niv_l:
                     ico = '🚨'
 
-                zonas_txt = ", ".join(g['zonas'])
-                num_z = len(g['zonas'])
-                titulo_fin = f"{ico} AEMET Burgos: {g['nivel']} por {g['fenomeno']} ({num_z} zonas)" if num_z > 1 else f"{ico} AEMET: {g['nivel']} por {g['fenomeno']} ({zonas_txt})"
-                dato_txt = f"{g['dato_extra']} · " if g['dato_extra'] else ""
-                detalle_txt = g['detalles'][0] if g['detalles'] else ''
-                desc_fin = f"{dato_txt}Zonas: {zonas_txt}. {detalle_txt}".strip()
-                if len(desc_fin) > 220:
-                    desc_fin = desc_fin[:217] + '...'
-                z_up = zonas_txt.upper()
-                cod = '670902' if 'NORTE' in z_up else ('670905' if 'IBÉRICA' in z_up else ('670901' if 'CANTÁBRICA' in z_up else ('670904' if 'MESETA' in z_up else '')))
-                param_fen = f"&f={filtro_f}" if filtro_f else ""
-                enlace = proto + dom_web + '?w=hoy&p=6709' + param_fen
+                zonas_limpias = [z.replace('Norte de Burgos', 'Miranda y Norte de Burgos') for z in g['zonas']]
+                zonas_txt = ", ".join(zonas_limpias)
+                titulo_fin = f"{ico} AEMET: {g['nivel']} por {g['fenomeno']} en {zonas_txt}"
+                dato_txt = f"{g['dato_extra']}. " if g['dato_extra'] else ""
+                hor_txt = f"{g['horario']} " if g['horario'] else ""
+                desc_fin = f"{dato_txt}{hor_txt}Zonas: {zonas_txt}.".strip()
+                enlace = proto + dom_web + '?p=6709' 
                 alertas.append({
                     "tipo": "alerta",
                     "categoria": "Alertas",
@@ -283,7 +301,7 @@ def obtener_alertas_dgt():
                     el.tag.endswith('obstructionType') or
                     el.tag.endswith('causeType')
                 ) and el.text), 'Incidencia vial')
-                causa = traducciones.get(causa_raw, causa_raw)
+                trad_extra = {'environmentalObstruction': 'Obstáculo en calzada', 'animalPresenceOnTheRoad': 'Animales en la calzada', 'vehicleObstruction': 'Vehículo averiado en calzada'}; causa = traducciones.get(causa_raw, trad_extra.get(causa_raw, causa_raw))
                 km = next((el.text.strip() for el in rec.iter() if el.tag.endswith('kilometerPoint') and el.text), '')
                 lat = next((el.text.strip() for el in rec.iter() if el.tag.endswith('latitude') and el.text), '')
                 lon = next((el.text.strip() for el in rec.iter() if el.tag.endswith('longitude') and el.text), '')
