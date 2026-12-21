@@ -161,7 +161,7 @@ def frase_horario_aemet(cap_txt):
         h_fin = fin.strftime("%H:%M")
         fin_str = h_fin if ini.date() == fin.date() else f"{dia_txt(fin.date())} a las {h_fin}"
         diff_ini = (ini.date() - hoy).days
-        pw = 'w=hoy&' if diff_ini <= 0 else ('w=manana&' if diff_ini == 1 else 'w=pasado&')
+        pw = 'w=hoy&' if diff_ini <= 0 else ('w=mna&' if diff_ini == 1 else 'w=pmna&')
         return f"Empieza {dia_txt(ini.date())} a las {h_ini} y acaba a las {fin_str}.", pw
     except Exception:
         return "", ""
