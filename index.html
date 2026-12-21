@@ -1382,14 +1382,14 @@ async function validarPassAdmin() {
 }
 async function forzarRobotRemoto() {
   const t = localStorage.getItem('mad_gh_token'); if (!t) return alert('⚠️ Guarda primero tu clave de GitHub.');
-  const u = 'https://api.' + 'https://github.com';
+  const u = 'https://' + 'api.git' + 'https://hub.com' + 'actions/workflows/actualizar.yml/dispatches';
   const r = await fetch(u, { method: 'POST', headers: { 'Authorization': 'Bearer ' + t, 'Accept': 'application/vnd.github+json' }, body: JSON.stringify({ ref: 'main' }) });
   alert(r.ok ? '✅ Robot lanzado. En ~40s tendrás los datos frescos.' : '❌ Error (' + r.status + '). Revisa tu clave.');
 }
 async function publicarAvisoUrgente() {
   const t = localStorage.getItem('mad_gh_token'), tit = document.getElementById('adm-av-tit').value.trim(), des = document.getElementById('adm-av-des').value.trim();
   if (!t || !tit || !des) return alert('⚠️ Rellena clave, título y detalle.');
-  const u = 'https://api.' + 'https://github.com';
+  const u = 'https://' + 'api.git' + 'https://hub.com' + 'contents/contenido.json';
   const g = await (await fetch(u, { headers: { 'Authorization': 'Bearer ' + t } })).json();
   const raw = JSON.parse(decodeURIComponent(escape(atob(g.content.replace(/\n/g, '')))));
   raw.contenido.unshift({ tipo: 'alerta', categoria: 'Alertas', titulo: '🚨 AVISO MIRANDA: ' + tit, descripcion: des, fecha: new Date().toISOString().slice(0,10), accion: 'Aviso oficial local', enlace: 'https://mirandadeebro.es', ambito: 'Miranda de Ebro', urgente: true });
