@@ -1,4 +1,4 @@
-const CACHE_NAME = 'miranda-al-dia-v72';
+const CACHE_NAME = 'miranda-al-dia-v73';
 const ASSETS = ['./', './index.html', './manifest.json', './contenido.json', './estado_robot.json'];
 
 self.addEventListener('install', e => {
@@ -14,5 +14,5 @@ self.addEventListener('activate', e => {
 });
 
 self.addEventListener('fetch', e => {
-  e.respondWith(fetch(e.request).catch(() => caches.match(e.request)));
+  e.respondWith(fetch(e.request).catch(() => caches.match(e.request, { ignoreSearch: true })));
 });
