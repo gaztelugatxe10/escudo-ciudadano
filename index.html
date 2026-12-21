@@ -630,6 +630,8 @@
       <button type="button" class="btn-r" onclick="abrirRapido('urgencias')"><span>🚨</span><span>112 / 061</span></button>
       <button type="button" class="btn-r" onclick="abrirRapido('policia')"><span>👮</span><span>Policía / G.C.</span></button>
       <button type="button" class="btn-r" onclick="abrirRapido('farmacias')"><span>💊</span><span>Farmacias</span></button>
+      <button type="button" class="btn-r" onclick="abrirRapido('transporte')"><span>🚆</span><span>Tren / Bus</span></button>
+      <button type="button" class="btn-r" onclick="abrirRapido('paro')"><span>💼</span><span>Paro SEPE</span></button>
       <button type="button" class="btn-r" onclick="abrirRapido('ciber')"><span>🛡️</span><span>017 Ciber</span></button>
       <button type="button" class="btn-r" onclick="abrirRapido('tarjeta')"><span>💳</span><span>Robo Tarjeta</span></button>
     </div>
@@ -644,6 +646,14 @@
     <button class="sub-pill" onclick="filtrarSubAyuda('mayores', this)" style="min-height:42px; border-radius:10px; padding:6px 8px; font-size:0.84rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:5px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">👵 Mayores</button>
     <button class="sub-pill" onclick="filtrarSubAyuda('empleo', this)" style="min-height:42px; border-radius:10px; padding:6px 8px; font-size:0.84rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:5px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">💼 Empleo</button>
     <button class="sub-pill" onclick="filtrarSubAyuda('energia', this)" style="min-height:42px; border-radius:10px; padding:6px 8px; font-size:0.84rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:5px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">⚡ Energía</button>
+  </div>
+  <div id="subfiltros-miranda" style="display:none; grid-template-columns:repeat(3, 1fr); gap:7px; padding:10px 14px 4px;">
+    <button class="sub-pill-m" onclick="filtrarSubMiranda('todas', this)" style="min-height:42px; border-radius:10px; padding:6px 4px; font-size:0.8rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #1d4ed8; background:#1d4ed8; color:#fff;">📋 Todas</button>
+    <button class="sub-pill-m" onclick="filtrarSubMiranda('obras', this)" style="min-height:42px; border-radius:10px; padding:6px 4px; font-size:0.8rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">🚧 Obras/Tráfico</button>
+    <button class="sub-pill-m" onclick="filtrarSubMiranda('cultura', this)" style="min-height:42px; border-radius:10px; padding:6px 4px; font-size:0.8rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">🎭 Cultura/Mem.</button>
+    <button class="sub-pill-m" onclick="filtrarSubMiranda('ayudas', this)" style="min-height:42px; border-radius:10px; padding:6px 4px; font-size:0.8rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">💰 Ayudas/Empleo</button>
+    <button class="sub-pill-m" onclick="filtrarSubMiranda('bandos', this)" style="min-height:42px; border-radius:10px; padding:6px 4px; font-size:0.8rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">📢 Bandos</button>
+    <button class="sub-pill-m" onclick="filtrarSubMiranda('mirandes', this)" style="min-height:42px; border-radius:10px; padding:6px 4px; font-size:0.8rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">⚽ Mirandés</button>
   </div>
   <main id="contenedor-tarjetas"></main>
   <footer id="pie-actualizacion" style="text-align:center; font-size:0.85rem; font-weight:700; color:#334155; position:relative; z-index:1; margin-top:-62px; padding:0 16px 85px;">Última revisión: cargando...</footer>
@@ -891,6 +901,23 @@
       }
       renderizar(ultimaListaFiltrada);
     }
+    let subMirandaActiva = 'todas';
+    function filtrarSubMiranda(tipo, btn) {
+      window._extraVisibles = 0; subMirandaActiva = tipo;
+      document.querySelectorAll('.sub-pill-m').forEach(b => { b.style.background = '#fff'; b.style.color = '#1e293b'; b.style.borderColor = '#cbd5e1'; });
+      if (btn) { btn.style.background = '#1d4ed8'; btn.style.color = '#fff'; btn.style.borderColor = '#1d4ed8'; }
+      renderizar(ultimaListaFiltrada);
+    }
+    function coincideSubMiranda(item) {
+      if (subMirandaActiva === 'todas') return true;
+      const txt = ((item.titulo || '') + ' ' + (item.descripcion || '')).toLowerCase();
+      if (subMirandaActiva === 'obras') return /obra|rotonda|calle|asfalt|tr[aá]fico|autobu|bus|basura|recogida|corte|agua|urban|luz|parque|paredes/.test(txt);
+      if (subMirandaActiva === 'cultura') return /cine|cultura|navidad|cuentacuento|teatro|m[uú]sica|coral|exposici|memoria|concentraci|fiesta|concurso|libro|biblioteca|fotograf/.test(txt);
+      if (subMirandaActiva === 'ayudas') return /ayuda|subvenci|bono|empleo|curso|formaci|beca|aporta|empresa|comercio|licita|oferta/.test(txt);
+      if (subMirandaActiva === 'bandos') return /aviso|bando|coto|ordenanza|edicto|tabl[oó]n|sede|tr[aá]mite|plazo/.test(txt);
+      if (subMirandaActiva === 'mirandes') return /mirand[eé]s|anduva|centenario|f[uú]tbol|cantera/.test(txt);
+      return true;
+    }
     function coincideSubAyuda(item) {
       if (subAyudaActiva === 'todas') return true;
       const txt = ((item.titulo || '') + ' ' + (item.descripcion || '')).toLowerCase();
@@ -991,7 +1018,7 @@
       const contenedor = document.getElementById('contenedor-tarjetas');
       const barSub = document.getElementById('subfiltros-ayudas');
       const sinBusq = (!busquedaActual || busquedaActual.trim() === '');
-      if (barSub) barSub.style.display = (filtroActual === 'Ayudas' && sinBusq) ? 'grid' : 'none';
+      if (barSub) barSub.style.display = (filtroActual === 'Ayudas' && sinBusq) ? 'grid' : 'none'; const bm = document.getElementById('subfiltros-miranda'); if (bm) bm.style.display = (filtroActual === 'Mi Ciudad' && sinBusq) ? 'grid' : 'none';
       if (filtroActual === 'Buzón') { contenedor.innerHTML = vistaBuzon(); return; }
       if (window._busqAnterior !== (busquedaActual || '')) {
         window._busqAnterior = (busquedaActual || '');
@@ -1016,7 +1043,7 @@
       }
 
       const items = lista.filter(item => {
-        if (filtroActual === 'Mi Ciudad') return item.categoria === 'Mi Ciudad';
+        if (filtroActual === 'Mi Ciudad') return item.categoria === 'Mi Ciudad' && coincideSubMiranda(item);
         if (filtroActual === 'Ayudas') return item.categoria === 'Ayudas' && coincideSubAyuda(item);
         return item.categoria === filtroActual;
       });
@@ -1135,7 +1162,7 @@
           <h2>${escHtml(item.titulo)}</h2>
           <p>${descLimpia}</p>
           <div style="display:flex; justify-content:space-between; align-items:flex-end; gap:10px; margin-top:4px;">
-            ${item.link_caido ? `<span style="font-size:0.8rem; color:#b45309; background:#fef3c7; border:1px solid #f59e0b; padding:5px 9px; border-radius:8px; font-weight:600;">⏳ Web oficial caída (reintentando solo)</span>` : `<a href="${urlSegura(item.enlace)}" target="_blank" rel="noopener" class="accion-link">${item.accion}</a>`}
+            <div style="display:flex; flex-wrap:wrap; gap:6px; align-items:center;">${item.link_caido ? `<span style="font-size:0.8rem; color:#b45309; background:#fef3c7; border:1px solid #f59e0b; padding:5px 9px; border-radius:8px; font-weight:600;">⏳ Web oficial caída</span>` : `<a href="${urlSegura(item.enlace)}" target="_blank" rel="noopener" class="accion-link">${item.accion}</a>`}<button type="button" onclick="compartirTarjeta(${JSON.stringify(item.titulo)}, ${JSON.stringify(item.enlace)})" style="background:#dcfce7; color:#166534; border:1px solid #86efac; border-radius:8px; padding:7px 10px; font-size:0.8rem; font-weight:700; cursor:pointer;">📤 Compartir</button></div>
             ${emblema}
           </div>
         </div>
@@ -1158,6 +1185,7 @@
               <span class="label">Urg. Sanitarias</span>
             </a>
           </div>
+          ${perfil.localidad === 'miranda' ? `<div style="margin-top:10px;padding-top:10px;border-top:1px solid #fecaca;display:flex;flex-direction:column;gap:6px;"><div style="font-size:0.78rem;font-weight:800;color:#991b1b;">🏥 Centros Sanitarios en Miranda de Ebro:</div><a href="tel:947349017" class="btn-farmacias" style="background:#b91c1c;text-decoration:none;text-align:center;padding:8px;">Hospital Santiago Apóstol (Urgencias): 947 34 90 17</a><a href="tel:947310967" class="btn-farmacias" style="background:#dc2626;text-decoration:none;text-align:center;padding:8px;">Urgencias Ambulatorio (SUAP Tardes/Festivos): 947 31 09 67</a><div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;"><a href="tel:947331212" class="btn-farmacias" style="background:#0369a1;text-decoration:none;text-align:center;font-size:0.78rem;padding:8px 4px;">🩺 C.S. Miranda Este<br>947 33 12 12</a><a href="tel:947331313" class="btn-farmacias" style="background:#0369a1;text-decoration:none;text-align:center;font-size:0.78rem;padding:8px 4px;">🩺 C.S. Miranda Oeste<br>947 33 13 13</a></div></div>` : ''}
         </div>
       `;
     }
@@ -1171,7 +1199,7 @@
       const loc = LOCALIDADES[perfil.localidad];
       let opcionesPolicia = '<option value="091">Policía Nacional - 091</option><option value="062">Guardia Civil - 062</option>';
       if (perfil.localidad === 'miranda') {
-        opcionesPolicia = '<option value="947349130">Policía Local Miranda - 947 34 91 30</option>' + opcionesPolicia;
+        opcionesPolicia = '<option value="947349130">Policía Local Miranda - 947 34 91 30</option><option value="947310080">Bomberos Miranda (Parque) - 947 31 00 80</option><option value="947349100">Ayuntamiento Miranda (010) - 947 34 91 00</option>' + opcionesPolicia;
       }
       
       return `
@@ -1260,6 +1288,7 @@
       const ok = g.classList.toggle('abierto');
       if (f) f.textContent = ok ? '▴' : '▾';
     }
+    function compartirTarjeta(t, u) { const s = '🛡️ Escudo Ciudadano: ' + t + '\n' + u; if (navigator.share) { navigator.share({ title: t, text: t, url: u }).catch(() => {}); } else { window.open('https://api.whatsapp' + '.com/send?text=' + encodeURIComponent(s), '_blank', 'noopener'); } }
     function abrirRapido(tipo) {
       const b = document.getElementById('modal-rapido-body');
       const m = document.getElementById('modal-rapido');
@@ -1268,6 +1297,8 @@
         urgencias: renderTarjetaUrgencias(),
         policia: renderTarjetaPolicia(),
         farmacias: renderTarjetaFarmacias(),
+        transporte: '<div class="tarjeta" style="border-left-color:#0284c7;"><span class="etiqueta" style="background:#e0f2fe;color:#0369a1;">Transporte Miranda</span><h2>Trenes y Autobuses</h2><p>Consulta horarios oficiales en tiempo real:</p><div style="display:flex;flex-direction:column;gap:8px;"><a href="https://www.renfe.com/es/es/viajar/informacion-util/horarios" target="_blank" rel="noopener" class="btn-farmacias" style="background:#7e22ce;text-decoration:none;text-align:center;">🚆 Horarios Trenes Renfe (Miranda) ↗</a><a href="https://busmiranda.com/horarios/" target="_blank" rel="noopener" class="btn-farmacias" style="background:#0284c7;text-decoration:none;text-align:center;">🚌 Bus Urbano Miranda (Horarios y Líneas) ↗</a></div></div>',
+        paro: '<div class="tarjeta" style="border-left-color:#15803d;"><span class="etiqueta" style="background:#dcfce7;color:#166534;">Empleo y Prestaciones</span><h2>Paro: SEPE y ECYL Miranda</h2><p style="font-size:0.82rem;">Oficina ECYL Miranda: C/ Ronda del Ferrocarril, 31</p><div style="display:flex;flex-direction:column;gap:8px;"><a href="https://sede.sepe.gob.es/" target="_blank" rel="noopener" class="btn-farmacias" style="background:#15803d;text-decoration:none;text-align:center;">💼 Sede Electrónica SEPE (Prestaciones) ↗</a><a href="https://empleo.jcyl.es/" target="_blank" rel="noopener" class="btn-farmacias" style="background:#0369a1;text-decoration:none;text-align:center;">📋 Portal Empleo ECYL (Sellar Demanda) ↗</a><a href="tel:012" class="btn-farmacias" style="background:#475569;text-decoration:none;text-align:center;">📞 Información Empleo CyL: 012</a></div></div>',
         ciber: '<div class="tarjeta" style="border-left-color:#0284c7;"><span class="etiqueta" style="background:#e0f2fe;color:#0369a1;">Ciberseguridad</span><h2>INCIBE: Ayuda gratuita 017</h2><p>Atención confidencial ante estafas online, SMS falsos o robo de cuentas.</p><a href="tel:017" class="btn-farmacias" style="background:#0284c7;text-decoration:none;text-align:center;display:block;">📞 Llamar al 017 (Gratuito)</a></div>',
         tarjeta: '<div class="tarjeta" style="border-left-color:#dc2626;"><span class="etiqueta" style="background:#fee2e2;color:#b91c1c;">Urgencia Bancaria</span><h2>Robo o pérdida de tarjeta</h2><p>1. Bloquea la tarjeta en la app de tu banco.<br>2. Llama al teléfono de urgencias de tu banco.<br>3. Denuncia en Policía (091) o Guardia Civil (062).</p><a href="tel:091" class="btn-farmacias" style="background:#1e3a8a;text-decoration:none;text-align:center;display:block;">📞 Llamar Policía Nacional (091)</a></div>'
       };
