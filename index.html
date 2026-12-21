@@ -300,36 +300,10 @@
     .seccion-titulo.ciudad { border-left-color: var(--morado); }
     
     /* ===== NAV INFERIOR ===== */
-    nav { 
-      position: fixed; 
-      bottom: 0; 
-      left: 0; 
-      right: 0; 
-      background: var(--blanco); 
-      display: flex; 
-      border-top: 2px solid #e2e8f0; 
-      height: 76px; 
-      box-shadow: 0 -2px 10px rgba(0,0,0,0.05); 
-      z-index: 100; 
-    }
-    nav button { 
-      flex: 1; 
-      border: none; 
-      background: none; 
-      display: flex; 
-      flex-direction: column; 
-      align-items: center; 
-      justify-content: center; 
-      font-size: 0.7rem; 
-      font-weight: 600; 
-      color: var(--gris); 
-      cursor: pointer; 
-      gap: 2px; 
-      padding: 6px 4px; 
-      min-height: 76px; 
-    }
-    nav button.activo { color: var(--azul); background: var(--azul-suave); }
-    nav span.icono { font-size: 1.4rem; line-height: 1; }
+    nav { position: fixed; bottom: 0; left: 0; right: 0; background: linear-gradient(135deg, #1a56db, #1d4ed8); display: flex; border-top: 1px solid rgba(255,255,255,0.2); height: 74px; box-shadow: 0 -2px 10px rgba(0,0,0,0.12); z-index: 100; }
+    nav button { flex: 1; border: none; border-top: 3px solid transparent; background: transparent; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 0.72rem; font-weight: 700; color: rgba(255,255,255,0.84); cursor: pointer; gap: 4px; padding: 6px 4px; min-height: 74px; }
+    nav button.activo { color: #ffffff; background: rgba(255,255,255,0.18); border-top-color: #ffffff; }
+    nav span.icono { display: inline-flex; align-items: center; justify-content: center; height: 24px; line-height: 1; }
     
     /* ===== MODAL PERFIL ===== */
     .modal-overlay {
@@ -580,7 +554,7 @@
       <button class="btn-perfil" onclick="togglePerfil()" aria-label="Mi Perfil">⚙️ Mi Perfil</button>
     </div>
     <div class="ubicacion-franja" id="ubicacion-franja" style="background:transparent !important; border:none !important; border-radius:0; justify-content:space-between; padding:6px 0 2px 14px; margin-top:6px; gap:12px;">
-      <span id="ubicacion-texto" style="font-weight:600; opacity:0.95; white-space:nowrap;">Miranda de Ebro</span>
+      <span id="ubicacion-texto" style="font-weight:600; opacity:0.95; white-space:nowrap;">Miranda de Ebro · Burgos</span>
       <button type="button" class="rapidos-btn" onclick="toggleRapidos()"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.07 21 3 13.93 3 5a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/></svg><span>Ayuda rápida</span><span id="flecha-rapidos">▾</span></button>
     </div>
   </header>
@@ -666,10 +640,10 @@
 
   <!-- ===== NAV INFERIOR ===== -->
   <nav>
-    <button onclick="filtrar('Alertas')" class="activo" data-cat="Alertas"><span class="badge-nav" id="badge-Alertas">0</span><span class="icono">🚨</span><span>Alertas</span></button>
-    <button onclick="filtrar('Ayudas')" data-cat="Ayudas"><span class="badge-nav" id="badge-Ayudas">0</span><span class="icono">💰</span><span>Ayudas</span></button>
-    <button onclick="filtrar('Mi Ciudad')" data-cat="Mi Ciudad"><span class="badge-nav" id="badge-Mi Ciudad">0</span><span class="icono">🏛️</span><span>Miranda</span></button>
-    <button onclick="filtrar('Buzón')" data-cat="Buzón"><span class="icono">💡</span><span>Buzón</span></button>
+    <button onclick="filtrar('Alertas')" class="activo" data-cat="Alertas"><span class="badge-nav" id="badge-Alertas">0</span><span class="icono"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></span><span>Alertas</span></button>
+    <button onclick="filtrar('Ayudas')" data-cat="Ayudas"><span class="badge-nav" id="badge-Ayudas">0</span><span class="icono"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M14.5 9.5a3.5 3.5 0 1 0 0 5M8.5 11h5M8.5 13h5"/></svg></span><span>Ayudas</span></button>
+    <button onclick="filtrar('Mi Ciudad')" data-cat="Mi Ciudad"><span class="badge-nav" id="badge-Mi Ciudad">0</span><span class="icono"><svg width="24" height="22" viewBox="0 0 44 36" fill="none" aria-hidden="true"><path d="M4 13 H40 V16.5 H4 Z" fill="#ffffff"/><path d="M6 16.5 H38 V25 H33.5 V21.5 C33.5 18.8 29.5 18.8 29.5 21.5 V25 H24 V21.2 C24 18.2 20 18.2 20 21.2 V25 H14.5 V21.5 C14.5 18.8 10.5 18.8 10.5 21.5 V25 H6 Z" fill="#ffffff"/><path d="M4 29 Q10 27.2 16 29 T28 29 T40 29" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/></svg></span><span>Miranda</span></button>
+    <button onclick="filtrar('Buzón')" data-cat="Buzón"><span class="icono"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg></span><span>Buzón</span></button>
   </nav>
 
   <script>
@@ -684,7 +658,7 @@
     
     // Mapeo localidad -> datos ubicación + provincia farmacias
     const LOCALIDADES = {
-      miranda: { texto: 'Miranda de Ebro', provincia: 'Burgos', codProv: '09' },
+      miranda: { texto: 'Miranda de Ebro · Burgos', provincia: 'Burgos', codProv: '09' },
       avila: { texto: 'Ávila', provincia: 'Ávila', codProv: '05' },
       burgos: { texto: 'Burgos', provincia: 'Burgos', codProv: '09' },
       leon: { texto: 'León', provincia: 'León', codProv: '24' },
