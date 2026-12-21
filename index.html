@@ -528,6 +528,20 @@
         border-right: 1px solid #e2e8f0;
       }
     }
+    .btn-perfil { font-size: 0.92rem !important; padding: 8px 14px !important; font-weight: 700 !important; }
+    html[data-vista="media"] { font-size: 18.5px; }
+    html[data-vista="grande"] { font-size: 21px; }
+    html[data-vista="media"] nav button, html[data-vista="grande"] nav button { font-size: clamp(11.5px, 3.5vw, 13.5px) !important; }
+    .btn-abrir-vista { width: 100%; padding: 12px; margin-bottom: 12px; border: 1.5px solid #cbd5e1; border-radius: 10px; background: #f8fafc; color: #0f172a; font-size: 0.95rem; font-weight: 700; cursor: pointer; display: flex; justify-content: space-between; align-items: center; }
+    #modal-vista { display: none; position: fixed; inset: 0; z-index: 1200; background: rgba(15,23,42,0.72); align-items: center; justify-content: center; padding: 16px; }
+    #modal-vista.activo { display: flex; }
+    .vista-caja { background: #fff; width: 100%; max-width: 400px; border-radius: 16px; padding: 22px 18px; box-shadow: 0 20px 40px rgba(0,0,0,0.3); text-align: center; }
+    .vista-slider { position: relative; margin: 26px 28px 22px; touch-action: pan-x; user-select: none; }
+    .vista-pista { height: 10px; background: #e2e8f0; border-radius: 999px; position: relative; }
+    .vista-bola { position: absolute; top: 50%; width: 32px; height: 32px; border-radius: 50%; background: #1d4ed8; border: 4px solid #fff; box-shadow: 0 3px 10px rgba(29,78,216,0.45); transform: translate(-50%, -50%); transition: left 0.2s ease; left: 0%; pointer-events: none; }
+    .vista-zonas { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 12px; }
+    .vista-zona { background: none; border: none; padding: 10px 2px; font-size: 0.88rem; font-weight: 700; color: #475569; cursor: pointer; }
+    .vista-zona.activa { color: #1d4ed8; }
   </style>
 </head>
 <body>
@@ -580,8 +594,23 @@
       </div>
     </div>
     
+    <button type="button" class="btn-abrir-vista" onclick="abrirModalVista()"><span>👁️ Ajustar vista / tamaño</span><span id="etiqueta-vista-actual">Normal ›</span></button>
     <button class="btn-guardar-perfil" onclick="guardarPerfil()">✅ Guardar y cerrar</button>
   </div>
+  <div id="modal-vista" role="dialog" aria-modal="true" aria-labelledby="titulo-vista">
+    <div class="vista-caja">
+      <h2 id="titulo-vista" style="margin-top:0">👁️ Tamaño de pantalla</h2>
+      <p style="margin-bottom:6px">Toca o desliza para elegir tu lectura cómoda:</p>
+      <div class="vista-slider" id="vista-slider">
+        <div class="vista-pista"><div class="vista-bola" id="vista-bola"></div></div>
+        <div class="vista-zonas">
+          <button type="button" class="vista-zona" data-v="normal" onclick="selVista('normal')">Normal</button>
+          <button type="button" class="vista-zona" data-v="media" onclick="selVista('media')">Mediana +</button>
+          <button type="button" class="vista-zona" data-v="grande" onclick="selVista('grande')">Grande ++</button>
+        </div>
+      </div>
+      <button type="button" class="btn-guardar-perfil" onclick="aplicarVistaYVolver()">✅ Aplicar y volver</button>
+    </div>
 
   <!-- ===== BUSCADOR GLOBAL ===== -->
   <div class="buscador-wrapper">
@@ -751,6 +780,37 @@
       }
     }
 
+    let vistaTemp = localStorage.getItem('escudo_vista') || 'normal';
+    const POS_VISTA = { normal: '0%', media: '50%', grande: '100%' };
+    const NOM_VISTA = { normal: 'Normal ›', media: 'Mediana + ›', grande: 'Grande ++ ›' };
+    function pintarVistaUI(v) {
+      vistaTemp = POS_VISTA[v] ? v : 'normal';
+      const b = document.getElementById('vista-bola'), e = document.getElementById('etiqueta-vista-actual');
+      if (b) b.style.left = POS_VISTA[vistaTemp];
+      if (e) e.textContent = NOM_VISTA[localStorage.getItem('escudo_vista') || 'normal'];
+      document.querySelectorAll('.vista-zona').forEach(z => z.classList.toggle('activa', z.dataset.v === vistaTemp));
+    }
+    function abrirModalVista() { pintarVistaUI(localStorage.getItem('escudo_vista') || 'normal'); document.getElementById('modal-vista').classList.add('activo'); }
+    function cerrarModalVista() { const m = document.getElementById('modal-vista'); if (m) m.classList.remove('activo'); }
+    function selVista(v) { pintarVistaUI(v); }
+    function aplicarVistaYVolver() {
+      localStorage.setItem('escudo_vista', vistaTemp);
+      document.documentElement.setAttribute('data-vista', vistaTemp);
+      pintarVistaUI(vistaTemp); cerrarModalVista(); cerrarPerfil();
+    }
+    (function(){
+      const g = localStorage.getItem('escudo_vista') || 'normal';
+      document.documentElement.setAttribute('data-vista', g);
+      window.addEventListener('DOMContentLoaded', () => {
+        pintarVistaUI(g);
+        const s = document.getElementById('vista-slider');
+        if (s) s.addEventListener('pointermove', e => {
+          if (e.buttons !== 1 && e.pointerType === 'mouse') return;
+          const r = s.getBoundingClientRect(), x = (e.clientX - r.left) / r.width;
+          selVista(x < 0.33 ? 'normal' : (x < 0.67 ? 'media' : 'grande'));
+        });
+      });
+    })();
     function cerrarPerfil() {
       const panel = document.getElementById('panel-perfil');
       const overlay = document.getElementById('modal-overlay');
@@ -1312,7 +1372,7 @@
 
     // ===== TECLADO =====
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') { cerrarPerfil(); cerrarRapido(); }
+      if (e.key === 'Escape') { cerrarModalVista(); cerrarPerfil(); cerrarRapido(); }
     });
 
     // ===== INICIO =====

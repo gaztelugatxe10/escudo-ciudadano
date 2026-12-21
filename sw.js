@@ -1,4 +1,4 @@
-const CACHE_NAME = 'escudo-ciudadano-v17';
+const CACHE_NAME = 'escudo-ciudadano-v18';
 const ASSETS = ['./', './index.html', './contenido.json', './buzon_ideas.json', './manifest.json', './icono.svg'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE_NAME).then(c => c.addAll(ASSETS))); self.skipWaiting(); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE_NAME).map(k => caches.delete(k))))); self.clients.claim(); });
