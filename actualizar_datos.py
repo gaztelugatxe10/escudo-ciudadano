@@ -438,7 +438,7 @@ def obtener_locales_extra_miranda(enlaces_vistos, titulos_vistos):
                 "accion": "Ver noticia oficial ↗",
                 "enlace": full_url,
                 "ambito": "Miranda de Ebro",
-                "fecha": hoy_str
+                "fecha": extraer_fecha_web(full_url) or hoy_str
             })
             if len(extras) >= 6:
                 break
@@ -459,6 +459,26 @@ def obtener_locales_extra_miranda(enlaces_vistos, titulos_vistos):
             "fecha": hoy_str
         })
     return extras
+
+def extraer_fecha_web(url):
+    import ssl
+    meses = {'enero':1,'febrero':2,'marzo':3,'abril':4,'mayo':5,'junio':6,'julio':7,'agosto':8,'septiembre':9,'setiembre':9,'octubre':10,'noviembre':11,'diciembre':12}
+    try:
+        ctx = ssl._create_unverified_context()
+        req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+        raw = urllib.request.urlopen(req, context=ctx, timeout=7).read().decode('utf-8', errors='ignore')
+        m_iso = re.search(r'datetime=["\'](202\d-\d{2}-\d{2})', raw)
+        if m_iso:
+            return m_iso.group(1)
+        m_es = re.search(r'(\d{1,2})\s+(?:de\s+)?(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|noviembre|diciembre)[,\s]+(?:de\s+)?(202\d)', raw.lower())
+        if m_es:
+            return f"{int(m_es.group(3)):04d}-{meses[m_es.group(2)]:02d}-{int(m_es.group(1)):02d}"
+        m_num = re.search(r'(\d{2})/(\d{2})/(202\d)', raw)
+        if m_num:
+            return f"{m_num.group(3)}-{m_num.group(2)}-{m_num.group(1)}"
+    except Exception:
+        pass
+    return ""
 
 def obtener_datos():
     # 1. Cargar existentes válidos
@@ -494,8 +514,9 @@ def obtener_datos():
         if it.get('categoria') == 'Mi Ciudad':
             if evento_ya_pasado(it.get('titulo', '') + ' ' + it.get('descripcion', '')):
                 continue
-            if not it.get('fecha'):
-                it['fecha'] = datetime.now(ZoneInfo("Europe/Madrid")).strftime('%Y-%m-%d')
+            if not it.get('fecha') or it.get('fecha') == datetime.now(ZoneInfo("Europe/Madrid")).strftime('%Y-%m-%d'):
+                f_real = extraer_fecha_web(it.get('enlace', ''))
+                it['fecha'] = f_real if f_real else (it.get('fecha') or datetime.now(ZoneInfo("Europe/Madrid")).strftime('%Y-%m-%d'))
         tn = re.sub(r'\W+', '', it.get('titulo', '').lower())[:65]
         if tn and tn in titulos_vistos:
             continue
