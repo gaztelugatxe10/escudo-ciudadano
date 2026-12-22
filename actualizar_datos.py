@@ -194,7 +194,7 @@ def obtener_alertas_aemet():
             root = ET.fromstring(raw.decode('utf-8', errors='ignore'))
             hoy_str = datetime.now(ZoneInfo("Europe/Madrid")).strftime('%Y-%m-%d')
             for it in root.findall('.//item'):
-                titulo = html.unescape(it.findtext('title', '').strip())
+                titulo = html.unescape(html.unescape(it.findtext('title', '').strip())
                 if not any(z in titulo.upper() for z in zonas_clave):
                     continue
                 partes = [p.strip().rstrip('.') for p in titulo.split('.') if p.strip()]
@@ -202,7 +202,7 @@ def obtener_alertas_aemet():
                 fenomeno = partes[2] if len(partes) > 2 else 'Meteorología'
                 zona = partes[3] if len(partes) > 3 else 'Burgos'
                 desc_raw = it.findtext('description', '')
-                desc_limpia = re.sub('<[^<]+?>', ' ', html.unescape(desc_raw))
+                desc_limpia = re.sub('<[^<]+?>', ' ', html.unescape(html.unescape(desc_raw))
                 desc_limpia = re.sub(r'\s+', ' ', desc_limpia).strip()
                 link_cap = it.findtext('link', '').strip()
                 clave = (nivel.lower(), fenomeno.lower())
@@ -222,7 +222,7 @@ def obtener_alertas_aemet():
                             cap_txt = rc.read(2 * 1024 * 1024).decode('utf-8', errors='ignore')
                             m_desc = re.search(r'<description>([^<]+)</description>', cap_txt)
                             if m_desc:
-                                g['dato_extra'] = html.unescape(m_desc.group(1)).strip().replace(' mm', ' litros por metro cuadrado')
+                                g['dato_extra'] = html.unescape(html.unescape(m_desc.group(1))).replace('\xa0', ' ').strip().replace(' mm', ' litros por metro cuadrado')
                             g['horario'], g['param_w'] = frase_horario_aemet(cap_txt)
                     except Exception:
                         pass
@@ -242,7 +242,7 @@ def obtener_alertas_aemet():
                 hor_txt = f"{g['horario']} " if g['horario'] else ""
                 if g['horario'] == 'CADUCADO': continue
                 desc_fin = f"{dato_txt}{hor_txt}Zonas: {zonas_txt}.".replace('..', '.').strip()
-                enlace = proto + dom_web + '?' + g['param_w'] + 'p=6709'
+                enlace = proto + dom_web + '?' + g['param_w'] + 'p=6709#' + re.sub(r'[^a-z0-9]+', '-', g['fenomeno'].lower()).strip('-')
                 alertas.append({
                     "tipo": "alerta",
                     "categoria": "Alertas",
@@ -399,7 +399,7 @@ def extraer_resumen_web(url, headers):
             raw = r.read(2 * 1024 * 1024).decode('utf-8', errors='ignore')
         parrafos = re.findall(r'<p[^>]*>(.*?)</p>', raw, flags=re.S | re.I)
         for p in parrafos:
-            txt = re.sub(r'\s+', ' ', html.unescape(re.sub('<[^<]+?>', ' ', p))).strip()
+            txt = re.sub(r'\s+', ' ', html.unescape(html.unescape(re.sub('<[^<]+?>', ' ', p)))).replace('\xa0', ' ').strip()
             if len(txt) < 55:
                 continue
             if any(k in txt.lower() for k in ('cookie', 'javascrip', 'política de privacidad', 'navegador', 'iniciar sesión', 'sede electrónica', 'todos los derechos')):
@@ -421,7 +421,7 @@ def obtener_locales_extra_miranda(enlaces_vistos, titulos_vistos):
         req = urllib.request.Request(u_cdm, headers=headers)
         raw = urllib.request.urlopen(req, context=ctx, timeout=10).read(2 * 1024 * 1024).decode('utf-8', errors='ignore')
         for href, body in re.findall(r'<a[^>]+href=["\'](/noticias/[^"\']+)["\'][^>]*>(.*?)</a>', raw, flags=re.S | re.I):
-            txt = re.sub(r'\s+', ' ', html.unescape(re.sub('<[^<]+?>', ' ', body))).strip()
+            txt = re.sub(r'\s+', ' ', html.unescape(html.unescape(re.sub('<[^<]+?>', ' ', body)))).replace('\xa0', ' ').strip()
             txt = re.sub(r'^(CLUB|ACTUALIDAD|PRIMER EQUIPO|CDM PROMESAS)\s*', '', txt)
             txt = re.sub(r'\s*(CLUB|ACTUALIDAD|PRIMER EQUIPO|CDM PROMESAS)$', '', txt).strip()
             full_url = u_cdm + href
@@ -587,7 +587,7 @@ def obtener_datos():
                     pub_elem = item.find('pubDate')
                     
                     if title_elem is not None and link_elem is not None:
-                        title = html.unescape(title_elem.text.strip()) if title_elem.text else ""
+                        title = html.unescape(html.unescape(title_elem.text.strip()) if title_elem.text else ""
                         link = link_elem.text.strip() if link_elem.text else ""
                         pub = pub_elem.text.strip() if pub_elem is not None and pub_elem.text else ""
                         
@@ -837,7 +837,7 @@ def obtener_documentacion_oculta_miranda(existentes):
                 enlace = m_href.group(1) if m_href else (base + ruta)
                 if enlace.startswith('/'):
                     enlace = base + enlace
-                tit = html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', b))).strip()
+                tit = html.unescape(html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', b)))).replace('\xa0', ' ').strip()
                 if len(tit) < 12 or 'categorías' in tit.lower() or 'filtra para' in tit.lower():
                     continue
                 if ('...' in tit or '…' in tit) and '/documentacion/' in enlace:
@@ -880,7 +880,7 @@ def obtener_documentacion_oculta_miranda(existentes):
                 he = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), timeout=6).read(200000).decode('utf-8', errors='ignore')
                 mh = re.search(r'<h1[^>]*>(.*?)</h1>', he, re.I | re.S)
                 if mh:
-                    t_real = html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', mh.group(1)))).strip()
+                    t_real = html.unescape(html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', mh.group(1))))).replace('\xa0', ' ').strip()
                     if len(t_real) > 6:
                         slug = t_real
             except Exception:
@@ -923,7 +923,7 @@ if __name__ == '__main__':
     st = json.load(open("estado_robot.json", encoding="utf-8")) if os.path.exists("estado_robot.json") else {}
     caidos_txt = "\n".join([f"- {c['titulo']} -> {c['error']}" for c in st.get("enlaces_caidos", [])]) or "Ninguno (0 caídos)"
     inf = (
-        f"INFORME MIRANDA AL DIA | SW v82 | Revision: {st.get('ultima_revision','?')} | Items: {total}\n"
+        f"INFORME MIRANDA AL DIA | SW v83 | Revision: {st.get('ultima_revision','?')} | Items: {total}\n"
         f"Repo: gaztelugatxe10/escudo-ciudadano | Despertador: cron-job.org -> workflow_dispatch (actualizar.yml)\n"
         f"Fallos seguidos: {st.get('fallos_seguidos',0)} | Enlaces caidos:\n{caidos_txt}\n"
     )
