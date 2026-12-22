@@ -171,3 +171,10 @@ Para que nunca se cruce ninguna categoría, botón ni preferencia entre lo que v
 2. **Barreras cruzadas:** Las ayudas agrarias, ganaderas, forestales o empresariales no entran en `'familia'` ni en `'empleo'` (se consultan en `'Nuevos'`), y las becas escolares/universitarias no entran en `'empleo'`.
 3. **Filtro ciudadano:** Se descartan en origen transferencias exclusivas entre administraciones (fondos a ayuntamientos, diputaciones o mancomunidades) y copias duplicadas en inglés.
 4. **Identidad visual instalada (`manifest.json` + `icono.svg`):** Nombre corto `'Miranda'` e icono del **Puente de Carlos III** blanco sobre azul `#2563eb`.
+
+---
+
+## Regla de Fuego #25 — Auditoría Profunda del Cuerpo Web y Candado Anti-Pantalla Blanca (v101)
+1. **Lectura interior obligatoria (`auditar_web_item`):** El robot entra en el cuerpo real de cada convocatoria para verificar la fecha límite de solicitud (`¿Qué plazo tengo para solicitarlo?`), descartar convocatorias con plazo cerrado o restringidas a personal interno de la Administración/SACyL, y mostrar `⏳ Plazo hasta DD/MM/AAAA` en la tarjeta.
+2. **Estrategia Red-Primero (`sw.js`):** El trabajador de servicio descarga siempre primero la página nueva desde internet y solo usa la caché local si no hay cobertura, evitando pantallas blancas atrapadas en Firefox o Android.
+3. **Gancho automático de integridad (`.git/hooks/pre-commit` y `pre-push`):** Bloquea automáticamente cualquier subida si `index.html` (<1.400 líneas), `sw.js` (<20 líneas), `actualizar_datos.py` (<350 líneas) o `contenido.json` estuvieran recortados o vacíos.
