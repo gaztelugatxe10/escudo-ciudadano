@@ -80,3 +80,11 @@ Para que nunca se cruce ninguna categoría, botón ni preferencia entre lo que v
 2. **`Trámites`** *(en pantalla)* = **`'Guías'`** *(en el código interno de `index.html` y en las preferencias de `Mi Perfil`)*.
 3. **`⚡ Energía`** *(5º botón de `Ayudas`)* = **`'energia'`** *(sin tilde en el código interno, y agrupa tanto energía como becas/estudios)*.
 4. **`⚽ Mirandés`** *(5º botón de `Miranda`)* = **`'mirandes'`** *(sin tilde en el código interno)*.
+
+---
+
+## Regla de Fuego #24 — Motor Semántico Ponderado (v90) y Cero Transferencias Internas
+1. **Clasificación desde origen (`actualizar_datos.py`):** Cada ficha se clasifica por bloques temáticos ponderados (**título x3 + descripción x1**), con umbral mínimo de **3 puntos** para `'familia'` y `'empleo'`, y **2 puntos** para `'vivienda'`, `'mayores'` y `'energia'`.
+2. **Barreras cruzadas:** Las ayudas agrarias, ganaderas, forestales o empresariales no entran en `'familia'` ni en `'empleo'` (se consultan en `'Nuevos'`), y las becas escolares/universitarias no entran en `'empleo'`.
+3. **Filtro ciudadano:** Se descartan en origen transferencias exclusivas entre administraciones (fondos a ayuntamientos, diputaciones o mancomunidades) y copias duplicadas en inglés.
+4. **Identidad visual instalada (`manifest.json` + `icono.svg`):** Nombre corto `'Miranda'` e icono del **Puente de Carlos III** blanco sobre azul `#2563eb`.
