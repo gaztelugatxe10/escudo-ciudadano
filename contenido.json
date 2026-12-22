@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "22-12-26 19:22",
+  "ultima_actualizacion": "22-12-26 20:00",
   "contenido": [
     {
       "tipo": "alerta",
@@ -412,6 +412,66 @@
       "subcategoria": "mirandes",
       "subcategorias": [
         "mirandes"
+      ]
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones del programa de formación a la carta en empresas con carácter dual (FORCAREM II)",
+      "descripcion": "⏳ Plazo hasta 31/03/2027 · Convocar para el año 2026, en régimen de concesión directa, las subvenciones del Programa de formación a la carta en empresas con carácter dual (FORCAREM II) que tienen por objeto promover la formalización de contrato...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285632140652/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones del Programa de formación de trabajadores ocupados en empresas que desarrollen proyectos o actividades con efecto incentivador (FORTRA) período 2026-2027",
+      "descripcion": "⏳ Plazo hasta 31/05/2027 · Convocar, para los años 2026 y 2027, subvenciones del Programa de formación de personas trabajadoras ocupadas, con la finalidad de financiar acciones de formación profesional para el empleo organizadas por empresas qu...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638706518/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Miranda",
+      "titulo": "Miranda de Ebro arranca 2027 con una completa programación cultural para todos los públicos",
+      "descripcion": "Buscar Trámites Inicio Noticias Miranda de Ebro arranca 2027 con una completa programación cultural para todos los públicos Miranda de Ebro arranca 2027 con una completa programación cultural para todos los públicos 2...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.mirandadeebro.es/miranda-de-ebro-arranca-2027-con-una-completa-programacion-cultural-para-todos-los-publicos/",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategoria": "cultura",
+      "subcategorias": [
+        "cultura"
+      ]
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Miranda",
+      "titulo": "Miranda de Ebro, protagonista en los premios a la transformación empresarial del año 2026, al recibir dos premios a nivel estatal",
+      "descripcion": "Buscar Trámites Inicio Noticias Miranda de Ebro, protagonista en los premios a la transformación empresarial del año 2026, al recibir dos premios a nivel estatal Miranda de Ebro, protagonista en los premios a la trans...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.mirandadeebro.es/miranda-de-ebro-protagonista-en-los-premios-a-la-transformacion-empresarial-del-ano-2026-al-recibir-dos-premios-a-nivel-estatal/",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategoria": "ayudas",
+      "subcategorias": [
+        "ayudas"
       ]
     },
     {

@@ -1,6 +1,17 @@
 {
-  "ultima_actualizacion": "22-12-26 18:59",
+  "ultima_actualizacion": "22-12-26 19:57",
   "contenido": [
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🌨️ AEMET: Nivel amarillo por Nevadas en Ibérica de Burgos",
+      "descripcion": "Acumulación de nieve en 24 horas: 10 cm. Cota de nieve entre 1100-1200 metros. Esta acumulación se espera por encima de 1200-1300 metros. Empieza hoy martes a las 10:00 y acaba a las 23:59. Zonas: Ibérica de Burgos.",
+      "accion": "Ver mapa AEMET (Nevadas) ↗",
+      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#nevadas",
+      "ambito": "Burgos",
+      "fecha": "2026-12-22",
+      "tiempo_real": true
+    },
     {
       "tipo": "ayuda",
       "categoria": "Miranda",
@@ -217,16 +228,6 @@
       "subcategoria": "empleo"
     },
     {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "Recomendaciones de ciberseguridad ante ciberincidentes",
-      "descripcion": "Cualquier persona que reciba una comunicación sobre un supuesto incidente, especialmente si utiliza los servicios de la entidad suplantada o si esta le ha informado de que sus datos han quedado expuestos.",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.incibe.es/ciudadania/avisos/recomendaciones-de-ciberseguridad-ante-ciberincidentes",
-      "ambito": "Nacional",
-      "fecha": "2026-12-22"
-    },
-    {
       "tipo": "ayuda",
       "categoria": "Ayudas",
       "titulo": "Subvenciones destinadas a financiar proyectos de expansión internacional de las PYMES de Castilla y León (2026)",
@@ -383,6 +384,34 @@
       "subcategoria": "cultura",
       "subcategorias": [
         "cultura"
+      ]
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Miranda",
+      "titulo": "⚽ CD Mirandés: COMUNICADO OFICIAL, CLUB DEPORTIVO MIRANDÉS S.A.D.",
+      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
+      "accion": "Ver noticia oficial ↗",
+      "enlace": "https://cdmirandes.com/noticias/comunicado-oficial-club-deportivo-mirandes-sad-1612",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-22",
+      "subcategoria": "mirandes",
+      "subcategorias": [
+        "mirandes"
+      ]
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Miranda",
+      "titulo": "⚽ CD Mirandés: Entradas a la venta para el Pontevedra CF - CD Mirandés",
+      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
+      "accion": "Ver noticia oficial ↗",
+      "enlace": "https://cdmirandes.com/noticias/entradas-a-la-venta-para-el-pontevedra-cf-cd-mirandes",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-22",
+      "subcategoria": "mirandes",
+      "subcategorias": [
+        "mirandes"
       ]
     },
     {

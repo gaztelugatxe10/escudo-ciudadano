@@ -371,7 +371,7 @@ def obtener_alertas_dgt():
                     "tiempo_real": True
                 })
     except Exception as e:
-        print(f"⚠️ Error obteniendo DGT (se conservan últimas activas): {e}")
+        print(f"⚠️ Error obteniendo DGT (se conservan últimas activas): {e}"); registrar_fallo_fuente("DGT Tráfico Burgos", "obtener_alertas_dgt", str(e))
         try:
             prev = json.load(open("contenido.json", encoding="utf-8")).get("contenido", [])
             hoy_s = datetime.now(ZoneInfo("Europe/Madrid")).strftime("%Y-%m-%d")
@@ -539,11 +539,11 @@ def obtener_datos():
     try:
         alertas_aemet = obtener_alertas_aemet()
     except Exception as e:
-        print('⚠️ Caja estanca AEMET:', e); alertas_aemet = []
+        print('⚠️ Caja estanca AEMET:', e); registrar_fallo_fuente('AEMET Burgos', 'obtener_alertas_aemet', str(e)); alertas_aemet = []
     try:
         alertas_dgt = obtener_alertas_dgt()
     except Exception as e:
-        print('⚠️ Caja estanca DGT:', e); alertas_dgt = []
+        print('⚠️ Caja estanca DGT:', e); registrar_fallo_fuente('DGT Tráfico Burgos', 'obtener_alertas_dgt', str(e)); alertas_dgt = []
     print(f"🌦️ Alertas AEMET activas (Burgos): {len(alertas_aemet)} | 🚗 DGT activas: {len(alertas_dgt)}")
     datos.extend(alertas_aemet)
     datos.extend(alertas_dgt)
@@ -575,12 +575,13 @@ def obtener_datos():
     try:
         datos.extend(obtener_locales_extra_miranda(enlaces_vistos, titulos_vistos))
     except Exception as e:
-        print('⚠️ Caja estanca Miranda extra:', e)
+        print('⚠️ Caja estanca Miranda extra:', e); registrar_fallo_fuente('CD Mirandés / Memoria Histórica', 'obtener_locales_extra_miranda', str(e))
 
     # 5. Consultar RSS para nuevos items
     ahora = datetime.now()
     limite_fecha = ahora - timedelta(days=DIAS_MAX_ANTIGUEDAD)
     
+    cache_rss_desc = _cargar_cache_descartados()
     for feed in FEEDS:
         try:
             headers = {
@@ -648,6 +649,8 @@ def obtener_datos():
                             if feed['categoria'] == 'Ayudas' and not es_ayuda_valida_burgos(title):
                                 continue
                             if feed['categoria'] == 'Miranda' and evento_ya_pasado(title):
+                                continue
+                            if link in cache_rss_desc:
                                 continue
                             resumen_real = extraer_resumen_web(link, headers)
                             desc_final = resumen_real if resumen_real else (f"Publicado el {pub[:16]}" if pub else "Aviso oficial publicado en fuente verificada.")
@@ -778,9 +781,11 @@ def auditar_enlaces_y_guardar_salud(datos, ahora_es):
         except Exception as e_mail:
             print(f"⚠️ No se pudo enviar alarma por correo: {e_mail}")
     estado["ultima_alarma_ts"] = ult_alarma
+    estado["urls_descartadas"] = _cargar_cache_descartados()
     with open("estado_robot.json", "w", encoding="utf-8") as f:
         json.dump(estado, f, ensure_ascii=False, indent=2)
     print(f"🩺 Auditoría enlaces: {len(vistos_audit)} comprobados, {len(enlaces_caidos)} caídos.")
+    escribir_informe_salud_ia()
 
 def auto_sanar_contenido():
     for ruta in [CONTENIDO_FILE, 'contenido.bak1.json', 'contenido.bak2.json']:
@@ -989,11 +994,73 @@ def auditar_web_item(it):
     except Exception:
         return it
 
+
+FALLOS_FUENTES = []
+
+def registrar_fallo_fuente(fuente, funcion, detalle):
+    hora = datetime.now(ZoneInfo("Europe/Madrid")).strftime("%Y-%m-%d %H:%M:%S")
+    FALLOS_FUENTES.append(f"- [{hora}] FUENTE: {fuente} | FUNCIÓN: {funcion} | ERROR: {detalle}")
+
+def escribir_informe_salud_ia():
+    ruta = "INFORME_FALLO_IA.txt"
+    if not FALLOS_FUENTES:
+        if os.path.exists(ruta):
+            open(ruta, "w", encoding="utf-8").write("ESTADO: OK (Todas las fuentes oficiales operativas)\n")
+        return
+    guia = (
+        "====================================================================\n"
+        "🚨 ALERTA DE SALUD — MIRANDA AL DÍA (INFORME LISTO PARA COPIAR A IA)\n"
+        "====================================================================\n"
+        "El robot NO se ha detenido y la aplicación sigue operativa con el resto\n"
+        "de fuentes sanas, pero se ha detectado el siguiente fallo técnico:\n\n"
+        + "\n".join(FALLOS_FUENTES) +
+        "\n\n--- FICHA MAESTRA DE CONTEXTO DEL PROYECTO (PARA LA IA) ---\n"
+        "1. Proyecto: PWA 'Miranda al Día' (repo: gaztelugatxe10/escudo-ciudadano).\n"
+        "2. Archivos clave: index.html (UI congelada, Regla #22), sw.js (Service Worker),\n"
+        "   actualizar_datos.py (scraper + filtros), contenido.json (datos), estado_robot.json.\n"
+        "3. Categorías unificadas: 'Alertas', 'Ayudas' (todo_el_ano, vivienda, familia,\n"
+        "   mayores, empleo, energia), 'Miranda' (info_local, obras, cultura, ayudas, bandos, mirandes).\n"
+        "4. Reglas de oro activas: 100% castellano, honestidad técnica radical (Regla #29),\n"
+        "   tolerancia a fallos parciales (Regla #27), permiso previo antes de dar código,\n"
+        "   candados .git/hooks obligatorios y nunca abrir un fichero en 'w' y 'r' en la misma línea.\n"
+        "5. Instrucción para la IA: Analiza el error de arriba, pide permiso antes de\n"
+        "   modificar código y entrega el parche quirúrgico verificado con py_compile/node --check.\n"
+    )
+    open(ruta, "w", encoding="utf-8").write(guia)
+    print(f"🚨 Centinela: {len(FALLOS_FUENTES)} fallo(s) anotados en {ruta}.")
+
+def _cargar_cache_descartados():
+    try:
+        est = json.load(open("estado_robot.json", encoding="utf-8"))
+        raw = est.get("urls_descartadas", {})
+        hoy = datetime.now().date()
+        return {u: f for u, f in raw.items() if (hoy - datetime.strptime(f[:10], "%Y-%m-%d").date()).days < 7}
+    except Exception:
+        return {}
+
+def _guardar_cache_descartados(cache):
+    try:
+        est = json.load(open("estado_robot.json", encoding="utf-8")) if os.path.exists("estado_robot.json") else {}
+        est["urls_descartadas"] = cache
+        with open("estado_robot.json", "w", encoding="utf-8") as f:
+            json.dump(est, f, ensure_ascii=False, indent=2)
+    except Exception:
+        pass
+
 def clasificar_y_etiquetar_todo(items):
+    cache_desc = _cargar_cache_descartados()
+    hoy_s = datetime.now().strftime("%Y-%m-%d")
     rx_no = re.compile(r"^(assistance for|financial assistance|grants for|language study|study grants|supplementary grants|convocatorias de ayudas)|\ba \d+\s+(agricultor|ganader|apicultor|titular|beneficiari)|por orden agr/\d+/2026 a los|ejecuci[oó]n de sentencia|oposici[oó]n|concurso-oposici[oó]n|plaza vacante|plazas vacantes|jefaturas de negociado|^(ayudas a los municipios|ayudas a municipios|ayudas de la cooperaci[oó]n|ayudas directas de cooperaci[oó]n|fondo de cohesi[oó]n|fondo de impuestos propios|subvenciones a entidades locales|subvenciones destinadas a financiar proyectos de dinamizaci[oó]n|selecci[oó]n de proyectos de investigaci[oó]n biosanitaria|subvenciones directas / aportaci[oó]n|subvenciones directas de la direcci[oó]n|subvenciones nominativas|subvenciones a titulares de inmuebles)|centros tecnol[oó]gicos de castilla|agrupaciones empresariales innovadoras|coto de caza", re.I)
+    items[:] = [x for x in items if x.get("enlace") not in cache_desc and not rx_no.search(x.get("titulo", ""))]
     from concurrent.futures import ThreadPoolExecutor
+    def _auditar_con_cache(it):
+        r = auditar_web_item(it)
+        if r is None and it.get("enlace"):
+            cache_desc[it["enlace"]] = hoy_s
+        return r
     with ThreadPoolExecutor(max_workers=12) as ex:
-        items[:] = [x for x in ex.map(auditar_web_item, items) if x is not None]
+        items[:] = [x for x in ex.map(_auditar_con_cache, items) if x is not None]
+    _guardar_cache_descartados(cache_desc)
     anio_act = datetime.now().year
     items[:] = [x for x in items if not rx_no.search(x.get('titulo', '')) and not plazo_caducado(x.get('titulo', '') + ' ' + x.get('descripcion', '')) and not (any(str(y) in x.get('titulo', '') for y in range(2020, anio_act)) and 'Miranda' in x.get('titulo', ''))]
     r_mir = re.compile(r"mirand[eé]s|anduva|centenario|f[uú]tbol|cantera|jabatos|segunda divisi[oó]n|primera federaci[oó]n|laliga")
