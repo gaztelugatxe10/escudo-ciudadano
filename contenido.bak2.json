@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "22-12-26 20:00",
+  "ultima_actualizacion": "22-12-26 20:32",
   "contenido": [
     {
       "tipo": "alerta",
@@ -473,6 +473,36 @@
       "subcategorias": [
         "ayudas"
       ]
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para la financiación de costes salariales de trabajadores con discapacidad en centros especiales de empleo (2027)",
+      "descripcion": "⏳ Plazo hasta 31/12/2026 · Convocatoria de subvenciones dirigidas a la financiación de los costes salariales de los trabajadores con discapacidad en los centros especiales de empleo para el año 2027. Serán subvencionables los costes salariales ...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285695518131/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas a inversiones materiales e inmateriales en instalaciones de transformación y en infraestructuras vitivinícolas así como en estructuras e instrumentos de comercialización (Línea V13)",
+      "descripcion": "⏳ Plazo hasta 31/03/2027 · Prestar apoyo financiero a las inversiones materiales e inmateriales en instalaciones de transformación e infraestructuras vinícolas, así como en estructuras e instrumentos de comercialización, incluso con el fin de m...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285692494937/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
