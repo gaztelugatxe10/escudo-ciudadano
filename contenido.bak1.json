@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "22-12-26 07:41",
+  "ultima_actualizacion": "22-12-26 07:50",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -37,7 +37,7 @@
       "accion": "Ver mapa AEMET (Lluvias) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#lluvias",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 07:40",
+      "fecha": "2026-12-22 07:50",
       "tiempo_real": true
     },
     {
@@ -48,7 +48,7 @@
       "accion": "Ver mapa AEMET (Nevadas) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#nevadas",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 07:40",
+      "fecha": "2026-12-22 07:50",
       "tiempo_real": true
     },
     {
@@ -59,7 +59,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 07:40",
+      "fecha": "2026-12-22 07:50",
       "tiempo_real": true
     },
     {
@@ -70,7 +70,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=43.033558,-3.1903322&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 07:40",
+      "fecha": "2026-12-22 07:50",
       "tiempo_real": true
     },
     {
@@ -81,18 +81,18 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 07:40",
+      "fecha": "2026-12-22 07:50",
       "tiempo_real": true
     },
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT A-1: Vehículo detenido / averiado en Burgos, Burgos km 239.075",
-      "descripcion": "Incidencia activa en A-1: Vehículo detenido / averiado en Burgos, Burgos km 239.075.",
+      "titulo": "🚨 DGT A-1: 2 tramos afectados",
+      "descripcion": "Incidencias activas en A-1: Vehículo detenido / averiado en Burgos, Burgos km 239.075 · Vehículo detenido / averiado en Burgos, Burgos km 240.929.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.325195,-3.664547&z=15",
+      "enlace": "https://www.google.com/maps?q=42.325195,-3.664547&z=13",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 07:40",
+      "fecha": "2026-12-22 07:50",
       "tiempo_real": true
     },
     {
@@ -103,7 +103,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 07:40",
+      "fecha": "2026-12-22 07:50",
       "tiempo_real": true
     },
     {
@@ -657,8 +657,10 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285582610583/Propuesta",
       "ambito": "Castilla y León",
-      "subcategorias": [],
-      "subcategoria": "general"
+      "subcategorias": [
+        "energia"
+      ],
+      "subcategoria": "energia"
     },
     {
       "tipo": "ayuda",
@@ -691,10 +693,9 @@
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285627957127/Propuesta",
       "ambito": "Castilla y León",
       "subcategorias": [
-        "mayores",
         "energia"
       ],
-      "subcategoria": "mayores"
+      "subcategoria": "energia"
     },
     {
       "tipo": "ayuda",
@@ -719,8 +720,10 @@
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285691286669/Propuesta",
       "ambito": "Castilla y León",
       "fecha": "2026-12-20",
-      "subcategorias": [],
-      "subcategoria": "general"
+      "subcategorias": [
+        "energia"
+      ],
+      "subcategoria": "energia"
     },
     {
       "tipo": "ayuda",
@@ -731,8 +734,10 @@
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285694307874/Propuesta",
       "ambito": "Castilla y León",
       "fecha": "2026-12-20",
-      "subcategorias": [],
-      "subcategoria": "general"
+      "subcategorias": [
+        "energia"
+      ],
+      "subcategoria": "energia"
     },
     {
       "tipo": "ayuda",
@@ -1053,18 +1058,6 @@
     {
       "tipo": "ayuda",
       "categoria": "Ayudas",
-      "titulo": "Grants for students enrolled in baccalaureate, vocational training, and certain specialized educational programs (2026-2027 academic year)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285691710151/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [],
-      "subcategoria": "general"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
       "titulo": "Impulso a la concentración parcelaria en municipios afectados por incendios forestales verano 2026",
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
@@ -1089,18 +1082,6 @@
         "empleo"
       ],
       "subcategoria": "empleo"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Language study grants for university students (academic year 2025/2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285691018453/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [],
-      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1149,8 +1130,10 @@
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285583501813/Propuesta",
       "ambito": "Castilla y León",
       "fecha": "2026-12-20",
-      "subcategorias": [],
-      "subcategoria": "general"
+      "subcategorias": [
+        "energia"
+      ],
+      "subcategoria": "energia"
     },
     {
       "tipo": "ayuda",
@@ -1190,10 +1173,9 @@
       "ambito": "Castilla y León",
       "fecha": "2026-12-20",
       "subcategorias": [
-        "mayores",
         "empleo"
       ],
-      "subcategoria": "mayores"
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1833,7 +1815,6 @@
       "fecha": "2026-12-20",
       "subcategorias": [
         "familia",
-        "mayores",
         "empleo"
       ],
       "subcategoria": "familia"
@@ -1860,10 +1841,9 @@
       "ambito": "Castilla y León",
       "fecha": "2026-12-20",
       "subcategorias": [
-        "mayores",
         "empleo"
       ],
-      "subcategoria": "mayores"
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -2111,10 +2091,8 @@
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285545902369/Propuesta",
       "ambito": "Castilla y León",
       "fecha": "2026-12-20",
-      "subcategorias": [
-        "mayores"
-      ],
-      "subcategoria": "mayores"
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -2125,10 +2103,8 @@
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285632086690/Propuesta",
       "ambito": "Castilla y León",
       "fecha": "2026-12-20",
-      "subcategorias": [
-        "mayores"
-      ],
-      "subcategoria": "mayores"
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -2197,7 +2173,6 @@
       "fecha": "2026-12-20",
       "subcategorias": [
         "familia",
-        "mayores",
         "empleo"
       ],
       "subcategoria": "familia"
@@ -2594,10 +2569,9 @@
       "ambito": "Castilla y León",
       "fecha": "2026-12-20",
       "subcategorias": [
-        "mayores",
         "empleo"
       ],
-      "subcategoria": "mayores"
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -2770,10 +2744,9 @@
       "ambito": "Castilla y León",
       "fecha": "2026-12-20",
       "subcategorias": [
-        "mayores",
         "empleo"
       ],
-      "subcategoria": "mayores"
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -2798,10 +2771,8 @@
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285530038525/Propuesta",
       "ambito": "Castilla y León",
       "fecha": "2026-12-20",
-      "subcategorias": [
-        "mayores"
-      ],
-      "subcategoria": "mayores"
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -2866,8 +2837,10 @@
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593352296/Propuesta",
       "ambito": "Castilla y León",
       "fecha": "2026-12-20",
-      "subcategorias": [],
-      "subcategoria": "general"
+      "subcategorias": [
+        "vivienda"
+      ],
+      "subcategoria": "vivienda"
     },
     {
       "tipo": "ayuda",
@@ -2876,18 +2849,6 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285675876357/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [],
-      "subcategoria": "general"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Supplementary grants for university students benefiting from Erasmus+ grants (academic year 2025/2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285580871513/Propuesta",
       "ambito": "Castilla y León",
       "fecha": "2026-12-20",
       "subcategorias": [],
@@ -3013,17 +2974,6 @@
       "ambito": "Miranda de Ebro",
       "fecha": "2026-12-22",
       "subcategoria": "mirandes"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Ayudas y subvenciones 2025 (Subvención Municipal · Miranda)",
-      "descripcion": "Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Subvención Municipal · Miranda).",
-      "fecha": "2026-12-22",
-      "accion": "Consultar bases en el Ayuntamiento de Miranda",
-      "enlace": "https://www.mirandadeebro.es/documentacion/ayudas-y-subvenciones/",
-      "ambito": "Miranda de Ebro",
-      "subcategoria": "ayudas"
     },
     {
       "tipo": "ayuda",

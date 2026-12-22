@@ -933,7 +933,7 @@ def clasificar_y_etiquetar_todo(items):
             it['subcategoria'] = sub
             res[f"Mi Ciudad -> {sub}"] = res.get(f"Mi Ciudad -> {sub}", 0) + 1
         elif cat == 'Ayudas':
-            subs = [k for k, rx in [('vivienda', r_viv), ('familia', r_fam), ('mayores', r_ger), ('energia', r_ene)] if rx.search(t)]
+            subs = [k for k, rx in [('vivienda', r_viv), ('familia', r_fam), ('mayores', re.compile(r"^(?!.*expedientes de regulaci).*(dependencia|envejecimiento|residencia.*mayor|residencia.*ancian|residencia.*tercera|teleasistencia|tercera edad|cuidador|autonom[ií]a personal|sociosanitari|pensi[oó]n|personas mayores)")), ('energia', r_ene)] if rx.search(t)]
             if not r_esc.search(t) and r_emp.search(t): subs.append('empleo')
             it['subcategorias'] = subs
             it['subcategoria'] = subs[0] if subs else 'general'
@@ -960,7 +960,7 @@ if __name__ == '__main__':
     st = json.load(open("estado_robot.json", encoding="utf-8")) if os.path.exists("estado_robot.json") else {}
     caidos_txt = "\n".join([f"- {c['titulo']} -> {c['error']}" for c in st.get("enlaces_caidos", [])]) or "Ninguno (0 caídos)"
     inf = (
-        f"INFORME MIRANDA AL DIA | SW v85 | Revision: {st.get('ultima_revision','?')} | Items: {total}\n"
+        f"INFORME MIRANDA AL DIA | SW v86 | Revision: {st.get('ultima_revision','?')} | Items: {total}\n"
         f"Repo: gaztelugatxe10/escudo-ciudadano | Despertador: cron-job.org -> workflow_dispatch (actualizar.yml)\n"
         f"Fallos seguidos: {st.get('fallos_seguidos',0)} | Enlaces caidos:\n{caidos_txt}\n"
     )
