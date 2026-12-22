@@ -907,37 +907,73 @@ def obtener_documentacion_oculta_miranda(existentes):
     return nuevos
 
 def clasificar_y_etiquetar_todo(items):
-    items[:] = [x for x in items if not re.match(r"^(Grants for|Language study grants|Supplementary grants)", x.get('titulo', '')) and not (any(str(y) in x.get('titulo', '') for y in range(2020, datetime.now().year)) and 'Miranda' in x.get('titulo', '')) and not re.search(r"a ayuntamientos|a entidades locales|a municipios|mancomunidades|diputaciones provinciales|fondo de cohesi[oó]n territorial|fondo de cooperaci[oó]n econ[oó]mica local|fondo de impuestos propios|destinadas a entidades locales", x.get('titulo', ''), re.I)]
-    r_mir = re.compile(r"mirand[eé]s|anduva|centenario|f[uú]tbol|cantera|jabatos|segunda divisi[oó]n|laliga")
+    rx_no_ciudadano = re.compile(
+        r"^(Grants for|Language study grants|Supplementary grants)|"
+        r"a ayuntamientos|entidades locales|a municipios|mancomunidades|"
+        r"diputaciones provinciales|fondo de cohesi[oó]n territorial|"
+        r"fondo de cooperaci[oó]n econ[oó]mica local|fondo de impuestos propios|"
+        r"destinadas a entidades locales|reparar da[ñn]os en edificios, sedes y maquinaria municipal",
+        re.I
+    )
+    anio_actual = datetime.now().year
+    items[:] = [
+        x for x in items
+        if not rx_no_ciudadano.search(x.get('titulo', ''))
+        and not (any(str(y) in x.get('titulo', '') for y in range(2020, anio_actual)) and 'Miranda' in x.get('titulo', ''))
+    ]
+
+    r_mir = re.compile(r"mirand[eé]s|anduva|centenario|f[uú]tbol|cantera|jabatos|segunda divisi[oó]n|primera federaci[oó]n|laliga")
     r_may = re.compile(r"ayuda|subvenci|bono|empleo|autoempleo|aut[oó]nomo|empresa|pyme|comercio|emprend|industria|hosteler|turismo|formaci|beca|aporta|oferta de empleo|bolsa de trabajo|oposici[oó]n|proceso selectivo")
     r_mob = re.compile(r"obra|rotonda|calle|asfalt|tr[aá]fico|autobu|bus|basura|recogida|corte|agua|urban|luz|parque|rehabilitaci|acera|puente|alcantarill")
     r_mcu = re.compile(r"cine|cultura|navid|reyes|cabalgata|cuentacuento|teatro|m[uú]sica|coral|exposici|memoria|concentraci|fiesta|concurso|libro|biblioteca|fotograf|deporte|torneo|carrera|patrimonio|museo|agenda miranda|vestir paredes")
-    r_viv = re.compile(r"vivienda|alquiler|arrendamiento|inquilin|rehabilitaci|hipoteca|habitabilidad|edificaci|accesibilidad|reforma|urbanismo|eficiencia energ[eé]tica|amianto|cubierta")
-    r_fam = re.compile(r"familia|natalidad|conciliaci|ingreso m[ií]nimo|menor|infancia|hijo|maternidad|paternidad|guarder|escolar|comedor|vulnerab|renta|social|familia numerosa|juventud|juvenil|igualdad|voluntariado|cultura|cultural|educativ|juventud|juvenil|igualdad|voluntariado|cultura|cultural|educativ")
-    r_ger = re.compile(r"dependencia|envejecimiento|residencia.*mayor|residencia.*ancian|residencia.*tercera|teleasistencia|tercera edad|cuidador|autonom[ií]a personal|sociosanitari|pensi[oó]n|personas mayores")
-    r_esc = re.compile(r"bachillerato|escolar|alumnado|segundo ciclo|educaci[oó]n infantil|transporte escolar|dispositivos digitales")
-    r_emp = re.compile(r"empleo|autoempleo|aut[oó]nomo|empresa|pyme|contrataci|emprend|comercio|industria|agricult|agrari|ganad|agroaliment|forestal|viñed|ap[ií]col|avicult|lecher|trabajador|desempleo|\bformaci[oó]n\b|incentivo|cooperativa|turismo|hosteler|kit digital|modernizaci[oó]n|digital|innovaci|rural|transporte|medio ambiente|investigaci|tecnol[oó]gic|equipamiento|cohesi[oó]n|local|investigaci|tecnol[oó]gic|equipamiento|cohesi[oó]n|local")
-    r_ene = re.compile(r"energ[ií]a|el[eé]ctric|t[eé]rmic|beca|estudio|educaci|fotovoltaic|calefacci|luz|gas|combustible|biomasa|autoconsumo|universidad|matr[ií]cula|caldera|aislamiento|movilidad el[eé]ctrica|releo|libros de texto|alumnado|enseñanzas|dispositivos digitales")
+
+    bloques = {
+        'vivienda': (2, re.compile(r"vivienda|alquiler|arrendamiento|inquilin|rehabilitaci[oó]n de edifici|hipoteca|habitabilidad|accesibilidad|amianto|cubierta")),
+        'familia': (3, re.compile(r"familia|natalidad|conciliaci|ingreso m[ií]nimo|menor|infancia|hijo|maternidad|paternidad|guarder|comedor escolar|transporte escolar|vulnerab|renta garantizada|familia numerosa|juventud|juvenil|igualdad|voluntariado")),
+        'mayores': (2, re.compile(r"^(?!.*expedientes de regulaci).*(dependencia|envejecimiento|residencia.*mayor|residencia.*ancian|residencia.*tercera|teleasistencia|tercera edad|cuidador|autonom[ií]a personal|sociosanitari|pensi[oó]n|personas mayores)")),
+        'energia': (2, re.compile(r"bono social|factura de la luz|energ[ií]a|el[eé]ctric|t[eé]rmic|fotovoltaic|calefacci|gas|combustible|biomasa|autoconsumo|caldera|aislamiento|movilidad el[eé]ctrica|beca|estudio|universidad|matr[ií]cula|releo|libros de texto|alumnado|enseñanzas|dispositivos digitales|bachillerato|formaci[oó]n profesional")),
+        'empleo': (3, re.compile(r"empleo|autoempleo|aut[oó]nomo|empresa|pyme|contrataci|contrato|emprend|comercio|comercial|mercado|industria|trabajador|desempleo|inserci[oó]n laboral|itinerarios personalizad|cooperativa|turismo|hosteler|kit digital|modernizaci[oó]n|ciberseguridad|maquinaria|artesana|formaci[oó]n profesional espec[ií]fica|formaci[oó]n de trabajadores|oferta formativa"))
+    }
 
     res = {}
     for it in items:
-        t = (it.get('titulo', '') + ' ' + it.get('descripcion', '')).lower()
+        tit = it.get('titulo', '').lower()
+        desc = it.get('descripcion', '').lower()
+        t_full = tit + ' ' + desc
         cat = it.get('categoria', '')
+
         if cat == 'Mi Ciudad' or (it.get('ambito') == 'Miranda de Ebro' and cat != 'Alertas'):
             it['categoria'] = 'Mi Ciudad'
-            if r_mir.search(t): sub = 'mirandes'
-            elif r_may.search(t) and not re.search(r"licita.*obra|obra.*licita", t): sub = 'ayudas'
-            elif r_mob.search(t) and 'vestir paredes' not in t: sub = 'obras'
-            elif r_mcu.search(t): sub = 'cultura'
+            if r_mir.search(t_full): sub = 'mirandes'
+            elif r_may.search(t_full) and not re.search(r"licita.*obra|obra.*licita", t_full): sub = 'ayudas'
+            elif r_mob.search(t_full) and 'vestir paredes' not in t_full: sub = 'obras'
+            elif r_mcu.search(t_full): sub = 'cultura'
             else: sub = 'bandos'
             it['subcategoria'] = sub
             res[f"Mi Ciudad -> {sub}"] = res.get(f"Mi Ciudad -> {sub}", 0) + 1
+
         elif cat == 'Ayudas':
-            subs = [k for k, rx in [('vivienda', r_viv), ('familia', r_fam), ('mayores', re.compile(r"^(?!.*expedientes de regulaci).*(dependencia|envejecimiento|residencia.*mayor|residencia.*ancian|residencia.*tercera|teleasistencia|tercera edad|cuidador|autonom[ií]a personal|sociosanitari|pensi[oó]n|personas mayores)")), ('energia', r_ene)] if rx.search(t)]
-            if not r_esc.search(t) and r_emp.search(t): subs.append('empleo')
+            es_campo = bool(re.search(r"agricult|agr[ií]col|agrari|ganad|avicult|ap[ií]col|viñed|forestal|feader|pac\b|sigpac|silvopastor|razas aut[oó]ctonas|razas puras", tit))
+            es_empresa = bool(re.search(r"empresa|pyme|industrial|aut[oó]nomo|contrataci|contrato|desempleo|comercio", tit))
+            es_escolar = bool(re.search(r"bachillerato|alumnado|comedor escolar|transporte escolar|releo|libros de texto|universidad|matr[ií]cula|dispositivos digitales|educaci[oó]n infantil", tit))
+
+            puntos = {}
+            for clave, (umbral, rx) in bloques.items():
+                if clave == 'familia' and (es_campo or es_empresa):
+                    continue
+                if clave == 'empleo' and (es_campo or es_escolar):
+                    continue
+                p = len(rx.findall(tit)) * 3 + len(rx.findall(desc))
+                if p >= umbral:
+                    puntos[clave] = p
+
+            ordenados = sorted(puntos.items(), key=lambda x: x[1], reverse=True)
+            subs = [k for k, _ in ordenados[:2]]
             it['subcategorias'] = subs
             it['subcategoria'] = subs[0] if subs else 'general'
-            for s in (subs or ['general']): res[f"Ayudas -> {s}"] = res.get(f"Ayudas -> {s}", 0) + 1
+            for s in (subs or ['general']):
+                res[f"Ayudas -> {s}"] = res.get(f"Ayudas -> {s}", 0) + 1
+
     return res
 
 if __name__ == '__main__':
@@ -960,7 +996,7 @@ if __name__ == '__main__':
     st = json.load(open("estado_robot.json", encoding="utf-8")) if os.path.exists("estado_robot.json") else {}
     caidos_txt = "\n".join([f"- {c['titulo']} -> {c['error']}" for c in st.get("enlaces_caidos", [])]) or "Ninguno (0 caídos)"
     inf = (
-        f"INFORME MIRANDA AL DIA | SW v88 | Revision: {st.get('ultima_revision','?')} | Items: {total}\n"
+        f"INFORME MIRANDA AL DIA | SW v90 | Revision: {st.get('ultima_revision','?')} | Items: {total}\n"
         f"Repo: gaztelugatxe10/escudo-ciudadano | Despertador: cron-job.org -> workflow_dispatch (actualizar.yml)\n"
         f"Fallos seguidos: {st.get('fallos_seguidos',0)} | Enlaces caidos:\n{caidos_txt}\n"
     )
