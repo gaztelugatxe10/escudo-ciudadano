@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "22-12-26 18:26",
+  "ultima_actualizacion": "22-12-26 18:59",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -13,7 +13,8 @@
       "subcategoria": "cultura",
       "subcategorias": [
         "cultura"
-      ]
+      ],
+      "auditado_web": true
     },
     {
       "tipo": "alerta",
@@ -34,9 +35,9 @@
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285644012206/Propuesta",
       "ambito": "Castilla y León",
       "subcategorias": [
-        "todo_el_ano"
+        "empleo"
       ],
-      "subcategoria": "todo_el_ano",
+      "subcategoria": "empleo",
       "fecha": "2026-12-22",
       "auditado_web": true
     },
@@ -49,9 +50,9 @@
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705453642/Propuesta",
       "ambito": "Castilla y León",
       "subcategorias": [
-        "todo_el_ano"
+        "empleo"
       ],
-      "subcategoria": "todo_el_ano",
+      "subcategoria": "empleo",
       "fecha": "2026-12-22",
       "auditado_web": true
     },
@@ -66,9 +67,9 @@
       "fecha": "2026-12-22",
       "auditado_web": true,
       "subcategorias": [
-        "empleo"
+        "todo_el_ano"
       ],
-      "subcategoria": "empleo"
+      "subcategoria": "todo_el_ano"
     },
     {
       "tipo": "alerta",
@@ -91,9 +92,9 @@
       "fecha": "2026-12-22",
       "auditado_web": true,
       "subcategorias": [
-        "familia"
+        "todo_el_ano"
       ],
-      "subcategoria": "familia"
+      "subcategoria": "todo_el_ano"
     },
     {
       "tipo": "ayuda",
@@ -106,9 +107,9 @@
       "fecha": "2026-12-22",
       "auditado_web": true,
       "subcategorias": [
-        "familia"
+        "todo_el_ano"
       ],
-      "subcategoria": "familia"
+      "subcategoria": "todo_el_ano"
     },
     {
       "tipo": "ayuda",
@@ -136,9 +137,9 @@
       "fecha": "2026-12-22",
       "auditado_web": true,
       "subcategorias": [
-        "mayores"
+        "todo_el_ano"
       ],
-      "subcategoria": "mayores"
+      "subcategoria": "todo_el_ano"
     },
     {
       "tipo": "ayuda",
@@ -166,9 +167,9 @@
       "fecha": "2026-12-22",
       "auditado_web": true,
       "subcategorias": [
-        "empleo"
+        "todo_el_ano"
       ],
-      "subcategoria": "empleo"
+      "subcategoria": "todo_el_ano"
     },
     {
       "tipo": "ayuda",
@@ -241,9 +242,9 @@
       "fecha": "2026-12-22",
       "auditado_web": true,
       "subcategorias": [
-        "empleo"
+        "todo_el_ano"
       ],
-      "subcategoria": "empleo"
+      "subcategoria": "todo_el_ano"
     },
     {
       "tipo": "ayuda",
@@ -276,59 +277,98 @@
       "subcategoria": "familia"
     },
     {
-      "tipo": "ayuda",
+      "tipo": "noticia",
       "categoria": "Miranda",
-      "titulo": "BECAS CONSERVATORIO 2026-2027 (Subvención Municipal · Miranda)",
-      "descripcion": "Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Subvención Municipal · Miranda).",
-      "fecha": "2026-12-22",
-      "accion": "Consultar bases en el Ayuntamiento de Miranda",
-      "enlace": "https://www.mirandadeebro.es/documentacion/becas-conservatorio-2026-2027/",
+      "titulo": "⚽ CD Mirandés: El primer equipo regresa a los entrenamientos el 28 de diciembre",
+      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
+      "accion": "Ver noticia oficial ↗",
+      "enlace": "https://cdmirandes.com/noticias/el-primer-equipo-regresa-a-los-entrenamientos-el-28-de-diciembre",
       "ambito": "Miranda de Ebro",
-      "auditado_web": true,
-      "subcategoria": "ayudas",
-      "subcategorias": [
-        "ayudas"
-      ]
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Miranda",
-      "titulo": "Bases que han de regir la constitucion de una bolsa de empleo de tecnico a en cultura del ayuntamiento de miranda de ebro (Empleo Público · Miranda)",
-      "descripcion": "Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
       "fecha": "2026-12-22",
-      "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
-      "enlace": "https://www.mirandadeebro.es/documentacion/bases-que-han-de-regir-la-constitucion-de-una-bolsa-de-empleo-de-tecnico-a-en-cultura-del-ayuntamiento-de-miranda-de-ebro/",
-      "ambito": "Miranda de Ebro",
-      "auditado_web": true,
-      "subcategoria": "ayudas",
+      "subcategoria": "mirandes",
       "subcategorias": [
-        "ayudas"
+        "mirandes"
       ]
     },
     {
       "tipo": "noticia",
       "categoria": "Miranda",
-      "titulo": "Agenda Miranda: Taller fotografia digital enero marzo 2027",
-      "descripcion": "Actividad o taller municipal publicado en la agenda oficial de eventos de Miranda de Ebro.",
-      "fecha": "2026-12-22",
-      "accion": "Consultar horarios e inscripción",
-      "enlace": "https://www.mirandadeebro.es/evento/taller-fotografia-digital-enero-marzo-2027/",
+      "titulo": "⚽ CD Mirandés: JUNTA GENERAL ORDINARIA",
+      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
+      "accion": "Ver noticia oficial ↗",
+      "enlace": "https://cdmirandes.com/noticias/junta-general-ordinaria_2026",
       "ambito": "Miranda de Ebro",
-      "auditado_web": true,
-      "subcategoria": "cultura",
+      "fecha": "2026-12-22",
+      "subcategoria": "mirandes",
       "subcategorias": [
-        "cultura"
+        "mirandes"
       ]
     },
     {
       "tipo": "noticia",
       "categoria": "Miranda",
-      "titulo": "Agenda Miranda: Talleres municipales 2026 2027",
-      "descripcion": "Actividad o taller municipal publicado en la agenda oficial de eventos de Miranda de Ebro.",
-      "fecha": "2026-12-22",
-      "accion": "Consultar horarios e inscripción",
-      "enlace": "https://www.mirandadeebro.es/evento/talleres-municipales-2026-2027/",
+      "titulo": "⚽ CD Mirandés: Los empresarios de Miranda de Ebro brindan por el centenario del Club Deportivo Mirandés",
+      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
+      "accion": "Ver noticia oficial ↗",
+      "enlace": "https://cdmirandes.com/noticias/los-empresarios-de-miranda-brindan-por-el-centenario-del-club-deportivo-mirandes",
       "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-22",
+      "subcategoria": "mirandes",
+      "subcategorias": [
+        "mirandes"
+      ]
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Miranda",
+      "titulo": "⚽ CD Mirandés: El CD Mirandés presenta la camiseta del Centenario: 100 años de historia, un sentimiento eterno",
+      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
+      "accion": "Ver noticia oficial ↗",
+      "enlace": "https://cdmirandes.com/noticias/el-cd-mirandes-presenta-la-camiseta-del-centenario-100-anos-de-historia-un-sentimiento-eterno",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-22",
+      "subcategoria": "mirandes",
+      "subcategorias": [
+        "mirandes"
+      ]
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Miranda",
+      "titulo": "⚽ CD Mirandés: Cinco victorias en este fin de semana de cantera Nuestra cantera sumó cinco victorias en los ocho partidos disputados este fin de semana, en una jornada marcada por las suspensiones por la climatología. Destacaron la primera victoria de la temporada de nuestro filial, la quinta consecutiva del Juvenil 1ª Regional y la goleada del Benjamín 1ª Provincial a domicilio.",
+      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
+      "accion": "Ver noticia oficial ↗",
+      "enlace": "https://cdmirandes.com/noticias/cinco-victorias-en-este-fin-de-semana-de-cantera",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-22",
+      "subcategoria": "mirandes",
+      "subcategorias": [
+        "mirandes"
+      ]
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Miranda",
+      "titulo": "⚽ CD Mirandés: Fin de semana completo para nuestra cantera",
+      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
+      "accion": "Ver noticia oficial ↗",
+      "enlace": "https://cdmirandes.com/noticias/fin-de-semana-completo-para-nuestra-cantera",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-22",
+      "subcategoria": "mirandes",
+      "subcategorias": [
+        "mirandes"
+      ]
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Miranda",
+      "titulo": "🏛️ Memoria Histórica: Centro de Interpretación Campo de Concentración",
+      "descripcion": "C.C. Raimundo Porres (C/ República Argentina, 93). Visitas guiadas y exposición permanente. Tel: 647 791 400.",
+      "accion": "Ver horarios y visitas ↗",
+      "enlace": "https://mirandamemoria.es/centro-de-interpretacion/",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-22",
       "auditado_web": true,
       "subcategoria": "cultura",
       "subcategorias": [
@@ -360,10 +400,9 @@
       "ambito": "Castilla y León",
       "fecha": "2026-12-20",
       "subcategorias": [
-        "empleo",
-        "familia"
+        "todo_el_ano"
       ],
-      "subcategoria": "empleo",
+      "subcategoria": "todo_el_ano",
       "auditado_web": true
     },
     {
@@ -376,9 +415,9 @@
       "ambito": "Castilla y León",
       "fecha": "2026-12-20",
       "subcategorias": [
-        "todo_el_ano"
+        "empleo"
       ],
-      "subcategoria": "todo_el_ano",
+      "subcategoria": "empleo",
       "auditado_web": true
     },
     {
@@ -468,7 +507,8 @@
       "subcategoria": "cultura",
       "subcategorias": [
         "cultura"
-      ]
+      ],
+      "auditado_web": true
     },
     {
       "tipo": "ayuda",
@@ -482,7 +522,8 @@
       "subcategoria": "bandos",
       "subcategorias": [
         "bandos"
-      ]
+      ],
+      "auditado_web": true
     },
     {
       "tipo": "ayuda",
@@ -496,7 +537,8 @@
       "subcategoria": "obras",
       "subcategorias": [
         "obras"
-      ]
+      ],
+      "auditado_web": true
     },
     {
       "tipo": "ayuda",
@@ -507,6 +549,37 @@
       "enlace": "https://www.mirandadeebro.es/una-navidad-de-cineofrece-tres-peliculas-a-1-euros-en-el-cine-novedades/",
       "ambito": "Miranda de Ebro",
       "fecha": "2026-12-11",
+      "subcategoria": "cultura",
+      "subcategorias": [
+        "cultura"
+      ],
+      "auditado_web": true
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Miranda",
+      "titulo": "Bases que han de regir la constitucion de una bolsa de empleo de tecnico a en cultura del ayuntamiento de miranda de ebro (Empleo Público · Miranda)",
+      "descripcion": "Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
+      "fecha": "2026-12-10",
+      "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
+      "enlace": "https://www.mirandadeebro.es/documentacion/bases-que-han-de-regir-la-constitucion-de-una-bolsa-de-empleo-de-tecnico-a-en-cultura-del-ayuntamiento-de-miranda-de-ebro/",
+      "ambito": "Miranda de Ebro",
+      "auditado_web": true,
+      "subcategoria": "ayudas",
+      "subcategorias": [
+        "ayudas"
+      ]
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Miranda",
+      "titulo": "Agenda Miranda: Taller fotografia digital enero marzo 2027",
+      "descripcion": "Actividad o taller municipal publicado en la agenda oficial de eventos de Miranda de Ebro.",
+      "fecha": "2026-12-09",
+      "accion": "Consultar horarios e inscripción",
+      "enlace": "https://www.mirandadeebro.es/evento/taller-fotografia-digital-enero-marzo-2027/",
+      "ambito": "Miranda de Ebro",
+      "auditado_web": true,
       "subcategoria": "cultura",
       "subcategorias": [
         "cultura"
@@ -524,7 +597,8 @@
       "subcategoria": "cultura",
       "subcategorias": [
         "cultura"
-      ]
+      ],
+      "auditado_web": true
     },
     {
       "tipo": "ayuda",
@@ -538,7 +612,8 @@
       "subcategoria": "cultura",
       "subcategorias": [
         "cultura"
-      ]
+      ],
+      "auditado_web": true
     },
     {
       "tipo": "ayuda",
@@ -552,7 +627,8 @@
       "subcategoria": "cultura",
       "subcategorias": [
         "cultura"
-      ]
+      ],
+      "auditado_web": true
     },
     {
       "tipo": "ayuda",
@@ -566,6 +642,37 @@
       "subcategoria": "bandos",
       "subcategorias": [
         "bandos"
+      ],
+      "auditado_web": true
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Miranda",
+      "titulo": "BECAS CONSERVATORIO 2026-2027 (Subvención Municipal · Miranda)",
+      "descripcion": "Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Subvención Municipal · Miranda).",
+      "fecha": "2026-11-13",
+      "accion": "Consultar bases en el Ayuntamiento de Miranda",
+      "enlace": "https://www.mirandadeebro.es/documentacion/becas-conservatorio-2026-2027/",
+      "ambito": "Miranda de Ebro",
+      "auditado_web": true,
+      "subcategoria": "ayudas",
+      "subcategorias": [
+        "ayudas"
+      ]
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Miranda",
+      "titulo": "Agenda Miranda: Talleres municipales 2026 2027",
+      "descripcion": "Actividad o taller municipal publicado en la agenda oficial de eventos de Miranda de Ebro.",
+      "fecha": "2026-08-26",
+      "accion": "Consultar horarios e inscripción",
+      "enlace": "https://www.mirandadeebro.es/evento/talleres-municipales-2026-2027/",
+      "ambito": "Miranda de Ebro",
+      "auditado_web": true,
+      "subcategoria": "cultura",
+      "subcategorias": [
+        "cultura"
       ]
     }
   ],

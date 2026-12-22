@@ -589,7 +589,7 @@
     </div>
     
         <button class="btn-guardar-perfil" onclick="guardarPerfil()">✅ Guardar y cerrar</button>
-    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:8px;padding:9px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-size:0.8rem;font-weight:700;cursor:pointer;">🔄 Buscar última versión (v103)</button>
+    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:8px;padding:9px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-size:0.8rem;font-weight:700;cursor:pointer;">🔄 Buscar última versión (v104)</button>
   </div>
 
   <section class="rapidos-wrap"><div class="rapidos-grid" id="grid-rapidos" style="margin-top:8px;">
@@ -870,11 +870,12 @@
     }
 
     // ===== RENDERIZADO =====
-    let subAyudaActiva = 'todas';
+    let subAyudaActiva = 'todo_el_ano';
     let ultimaListaFiltrada = [];
     function filtrarSubAyuda(tipo, btn) {
       window._extraVisibles = 0;
       subAyudaActiva = tipo;
+      marcarVisto('Ayudas', tipo);
       document.querySelectorAll('.sub-pill').forEach(b => {
         b.style.background = '#fff';
         b.style.color = '#1e293b';
@@ -887,9 +888,10 @@
       }
       renderizar(ultimaListaFiltrada);
     }
-    let subMirandaActiva = 'todas';
+    let subMirandaActiva = 'info_local';
     function filtrarSubMiranda(tipo, btn) {
       window._extraVisibles = 0; subMirandaActiva = tipo;
+      marcarVisto('Miranda', tipo);
       document.querySelectorAll('.sub-pill-m').forEach(b => { b.style.background = '#fff'; b.style.color = '#1e293b'; b.style.borderColor = '#cbd5e1'; });
       if (btn) { btn.style.background = '#1d4ed8'; btn.style.color = '#fff'; btn.style.borderColor = '#1d4ed8'; }
       renderizar(ultimaListaFiltrada);
@@ -1204,6 +1206,10 @@
           sb.classList.toggle('visible', cnt > 0);
         });
       });
+      if ('Notification' in window && Notification.permission === 'default' && !window._permBadgePedido) {
+        window._permBadgePedido = true;
+        document.addEventListener('click', () => { Notification.requestPermission().then(() => actualizarBadges()).catch(() => {}); }, { once: true });
+      }
       if ('setAppBadge' in navigator) {
         if (totalAppNuevos > 0) navigator.setAppBadge(totalAppNuevos).catch(() => {});
         else if ('clearAppBadge' in navigator) navigator.clearAppBadge().catch(() => {});
@@ -1258,7 +1264,7 @@
       if (gr && gr.classList.contains('abierto')) { gr.classList.remove('abierto'); if (fl) fl.textContent = '▼'; }
       busquedaActual = '';
       document.getElementById('buscador').value = '';
-      marcarVisto(cat, cat === 'Ayudas' ? subAyudaActiva : (cat === 'Miranda' ? subMirandaActiva : null));
+      marcarVisto(cat, cat === 'Ayudas' ? (subAyudaActiva || 'todo_el_ano') : (cat === 'Miranda' ? (subMirandaActiva || 'info_local') : null));
       actualizarBotonesNav();
       renderizar(datos);
     }

@@ -282,9 +282,20 @@ def obtener_alertas_dgt():
     }
     try:
         headers = {'User-Agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:125.0) Gecko/20100101 Firefox/125.0', 'Accept-Encoding': 'gzip'}
-        req = urllib.request.Request(proto + dom_dgt, headers=headers)
-        with urllib.request.urlopen(req, timeout=25) as r:
-            raw = r.read(2 * 1024 * 1024)
+        raw = None
+        ult_e = None
+        for intento in range(2):
+            try:
+                req = urllib.request.Request(proto + dom_dgt, headers=headers)
+                with urllib.request.urlopen(req, timeout=25) as r:
+                    raw = r.read(2 * 1024 * 1024)
+                break
+            except Exception as err_i:
+                ult_e = err_i
+                if intento == 0:
+                    time.sleep(3)
+        if raw is None:
+            raise ult_e
             if r.info().get('Content-Encoding') == 'gzip':
                 raw = gzip.decompress(raw)
             root = ET.fromstring(raw)
@@ -360,7 +371,13 @@ def obtener_alertas_dgt():
                     "tiempo_real": True
                 })
     except Exception as e:
-        print(f"⚠️ Error obteniendo DGT: {e}")
+        print(f"⚠️ Error obteniendo DGT (se conservan últimas activas): {e}")
+        try:
+            prev = json.load(open("contenido.json", encoding="utf-8")).get("contenido", [])
+            hoy_s = datetime.now(ZoneInfo("Europe/Madrid")).strftime("%Y-%m-%d")
+            alertas = [x for x in prev if x.get("categoria") == "Alertas" and "DGT" in x.get("titulo", "") and str(x.get("fecha", "")).startswith(hoy_s)]
+        except Exception:
+            pass
     return alertas
 
 def es_ayuda_valida_burgos(titulo, desc=''):
