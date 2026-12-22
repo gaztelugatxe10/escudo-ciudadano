@@ -154,3 +154,12 @@ Ejecutar en Ubuntu para comprobar que todo está sincronizado:
 ## 📌 Orden de Arranque en la Próxima Sesión
 1. Leer este informe: `cat ~/Escritorio/INFORME_FORENSE_PENDIENTE_V83.md`
 2. Preguntar al creador cuál es el fallo concreto que vio en los filtros e inspeccionar las líneas exactas antes de parchear (`Regla de Fuego #4`).
+
+---
+
+## Regla de Fuego #23 — Diccionario Oficial de Equivalencias Internas (Cero Cruces de Nombres)
+Para que nunca se cruce ninguna categoría, botón ni preferencia entre lo que ve el vecino en pantalla y lo que usa el código interno (`contenido.json`, `index.html`, `actualizar_datos.py`), se respetarán siempre estas 4 equivalencias exactas:
+1. **`Miranda`** *(en pantalla)* = **`'Mi Ciudad'`** *(en `contenido.json` y en `index.html`)*.
+2. **`Trámites`** *(en pantalla)* = **`'Guías'`** *(en el código interno de `index.html` y en las preferencias de `Mi Perfil`)*.
+3. **`⚡ Energía`** *(5º botón de `Ayudas`)* = **`'energia'`** *(sin tilde en el código interno, y agrupa tanto energía como becas/estudios)*.
+4. **`⚽ Mirandés`** *(5º botón de `Miranda`)* = **`'mirandes'`** *(sin tilde en el código interno)*.

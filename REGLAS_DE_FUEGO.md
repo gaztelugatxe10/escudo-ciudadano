@@ -71,3 +71,12 @@
 20. **Conservación íntegra de historial:** Ningún archivo de reglas, estado o habilidad se sobrescribe jamás destruyendo contenido previo; toda actualización se anexa conservando lo anterior.
 21. **Inclusión total sin exclusión de colectivos:** En *Miranda al Día* no se excluye jamás a ningún vecino, familia, mayor, joven, autónomo, comercio local, pyme, empresa ni asociación; todos forman parte de Miranda y sus ayudas, convocatorias y noticias deben estar siempre visibles y bien clasificadas. Si un tema requiere más claridad, se añaden nuevas secciones o botones, nunca exclusiones.
 22. **Blindaje estricto del diseño visual aprobado:** La estructura visual actual (cabecera compacta con Puente de Carlos III centrado sobre *Miranda al Día*, botones `⚙️ Mi Perfil` y `📞 Ayuda rápida` ampliados, barra inferior de 5 pestañas, subfiltros de 3 columnas, paleta blanco + azul y vistas *Normal / Media / Grande*) queda congelada y protegida; prohibido alterar tamaños, márgenes o disposición en futuras actualizaciones sin orden expresa del creador.
+
+---
+
+## Regla de Fuego #23 — Diccionario Oficial de Equivalencias Internas (Cero Cruces de Nombres)
+Para que nunca se cruce ninguna categoría, botón ni preferencia entre lo que ve el vecino en pantalla y lo que usa el código interno (`contenido.json`, `index.html`, `actualizar_datos.py`), se respetarán siempre estas 4 equivalencias exactas:
+1. **`Miranda`** *(en pantalla)* = **`'Mi Ciudad'`** *(en `contenido.json` y en `index.html`)*.
+2. **`Trámites`** *(en pantalla)* = **`'Guías'`** *(en el código interno de `index.html` y en las preferencias de `Mi Perfil`)*.
+3. **`⚡ Energía`** *(5º botón de `Ayudas`)* = **`'energia'`** *(sin tilde en el código interno, y agrupa tanto energía como becas/estudios)*.
+4. **`⚽ Mirandés`** *(5º botón de `Miranda`)* = **`'mirandes'`** *(sin tilde en el código interno)*.
