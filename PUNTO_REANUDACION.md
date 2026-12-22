@@ -178,3 +178,6 @@ Para que nunca se cruce ninguna categoría, botón ni preferencia entre lo que v
 1. **Lectura interior obligatoria (`auditar_web_item`):** El robot entra en el cuerpo real de cada convocatoria para verificar la fecha límite de solicitud (`¿Qué plazo tengo para solicitarlo?`), descartar convocatorias con plazo cerrado o restringidas a personal interno de la Administración/SACyL, y mostrar `⏳ Plazo hasta DD/MM/AAAA` en la tarjeta.
 2. **Estrategia Red-Primero (`sw.js`):** El trabajador de servicio descarga siempre primero la página nueva desde internet y solo usa la caché local si no hay cobertura, evitando pantallas blancas atrapadas en Firefox o Android.
 3. **Gancho automático de integridad (`.git/hooks/pre-commit` y `pre-push`):** Bloquea automáticamente cualquier subida si `index.html` (<1.400 líneas), `sw.js` (<20 líneas), `actualizar_datos.py` (<350 líneas) o `contenido.json` estuvieran recortados o vacíos.
+
+### Cierre verificado v101 (22-12-2026 15:26)
+- Producción activa en `v101` con Auditoría Profunda del Cuerpo Web (`56` tarjetas vigentes, `0` caídos), `sw.js` Red-Primero y ganchos `.git/hooks` activos.
