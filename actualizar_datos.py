@@ -964,6 +964,7 @@ def auditar_web_item(it):
             if re.search(pub, b_ben) and not re.search(ciu, b_ben): return None
             if f_txt and "⏳ Plazo hasta" not in it.get("descripcion", ""):
                 it["descripcion"] = f"⏳ Plazo hasta {f_txt} · " + it.get("descripcion", "")
+            it["_es_permanente"] = not bool(f_txt)
             it["_txt_c"] = (it.get("titulo", "") + " " + obj_t + " " + b_ben[:400]).lower()
         it["auditado_web"] = True
         it["_cuerpo_ok"] = True
@@ -1006,9 +1007,13 @@ def clasificar_y_etiquetar_todo(items):
             it['subcategoria'], it['subcategorias'] = sub, [sub]
             res[f"Miranda -> {sub}"] = res.get(f"Miranda -> {sub}", 0) + 1
         elif cat == 'Ayudas':
-            es_campo = bool(re.search(r"agricult|agr[ií]col|agrari|ganad|avicult|ap[ií]col|viñed|vitivin|forestal|feader|pac\b|sigpac|silvopastor|razas aut[oó]ctonas|razas puras|frutas y hortalizas|lobo|oso pardo|caza|cineg[eé]tic", tit))
-            puntos = {k: len(rx.findall(tit))*3 + len(rx.findall(t_full)) for k, (u, rx) in bloques.items() if not (es_campo and k in ('empleo','familia','energia')) and (len(rx.findall(tit))*3 + len(rx.findall(t_full))) >= u}
-            subs = [k for k, _ in sorted(puntos.items(), key=lambda x: x[1], reverse=True)[:2]] or ['todo_el_ano']
+            es_perm = it.pop('_es_permanente', '⏳ Plazo hasta' not in it.get('descripcion', ''))
+            if es_perm:
+                subs = ['todo_el_ano']
+            else:
+                es_campo = bool(re.search(r"agricult|agr[ií]col|agrari|ganad|avicult|ap[ií]col|viñed|vitivin|forestal|feader|pac\b|sigpac|silvopastor|razas aut[oó]ctonas|razas puras|frutas y hortalizas|lobo|oso pardo|caza|cineg[eé]tic", tit))
+                puntos = {k: len(rx.findall(tit))*3 + len(rx.findall(t_full)) for k, (u, rx) in bloques.items() if not (es_campo and k in ('familia','energia')) and (len(rx.findall(tit))*3 + len(rx.findall(t_full))) >= u}
+                subs = [k for k, _ in sorted(puntos.items(), key=lambda x: x[1], reverse=True)[:2]] or (['empleo'] if es_campo else ['todo_el_ano'])
             it['subcategorias'], it['subcategoria'] = subs, subs[0]
             for s in subs: res[f"Ayudas -> {s}"] = res.get(f"Ayudas -> {s}", 0) + 1
         f = str(it.get('fecha') or it.get('fecha_scraping') or '')[:10]
