@@ -95,10 +95,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT CL-619: Vehículo detenido / averiado en Aranda de Duero, Burgos km 72.967",
-      "descripcion": "Incidencia activa en CL-619: Vehículo detenido / averiado en Aranda de Duero, Burgos km 72.967.",
+      "titulo": "🚨 DGT CL-619: 2 tramos afectados",
+      "descripcion": "Incidencias activas en CL-619: Vehículo detenido / averiado en Aranda de Duero, Burgos km 72.967 · Vehículo detenido / averiado en Aranda de Duero, Burgos km 75.483.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.678337,-3.722629&z=15",
+      "enlace": "https://www.google.com/maps?q=41.678337,-3.722629&z=13",
       "ambito": "Burgos",
       "fecha": "2026-12-22 13:01",
       "tiempo_real": true
@@ -117,10 +117,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-526: Vehículo detenido / averiado en Espinosa de los Monteros, Burgos km 9.507",
-      "descripcion": "Incidencia activa en BU-526: Vehículo detenido / averiado en Espinosa de los Monteros, Burgos km 9.507.",
+      "titulo": "🚨 DGT A-1: Vehículo detenido / averiado en Villariezo, Burgos km 231.233",
+      "descripcion": "Incidencia activa en A-1: Vehículo detenido / averiado en Villariezo, Burgos km 231.233.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=43.07547,-3.5434422&z=15",
+      "enlace": "https://www.google.com/maps?q=42.27682,-3.7037554&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-22 13:01",
       "tiempo_real": true

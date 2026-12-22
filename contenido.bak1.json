@@ -95,10 +95,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-601: Vehículo detenido / averiado en Villadiego, Burgos km 23.431",
-      "descripcion": "Incidencia activa en BU-601: Vehículo detenido / averiado en Villadiego, Burgos km 23.431.",
+      "titulo": "🚨 DGT N-122: Vehículo detenido / averiado en Fresnillo de las Dueñas, Burgos km 265.671",
+      "descripcion": "Incidencia activa en N-122: Vehículo detenido / averiado en Fresnillo de las Dueñas, Burgos km 265.671.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.518238,-4.0054836&z=15",
+      "enlace": "https://www.google.com/maps?q=41.646927,-3.6492324&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-22 13:16",
       "tiempo_real": true
