@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "22-12-26 10:32",
+  "ultima_actualizacion": "22-12-26 10:47",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -29,23 +29,23 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🌧️ AEMET: Nivel amarillo por Lluvias en Cordillera Cantábrica de Burgos, Miranda y Norte de Burgos",
-      "descripcion": "Precipitación acumulada en 12 horas: 40 litros por metro cuadrado. En el norte de la zona. Empieza hoy martes a las 00:00 de la madrugada y acaba a las 17:59. Zonas: Cordillera Cantábrica de Burgos, Miranda y Norte de Burgos.",
-      "accion": "Ver mapa AEMET (Lluvias) ↗",
-      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#lluvias",
+      "titulo": "🌨️ AEMET: Nivel amarillo por Nevadas en Cordillera Cantábrica de Burgos, Ibérica de Burgos",
+      "descripcion": "Acumulación de nieve en 24 horas: 10 cm. Cota de nieve entre 1100-1200 metros. Esta acumulación se espera por encima de 1200-1300 metros. Empieza hoy martes a las 10:00 y acaba a las 17:59. Zonas: Cordillera Cantábrica de Burgos, Ibérica de Burgos.",
+      "accion": "Ver mapa AEMET (Nevadas) ↗",
+      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#nevadas",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 10:31",
+      "fecha": "2026-12-22 10:45",
       "tiempo_real": true
     },
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🌨️ AEMET: Nivel amarillo por Nevadas en Cordillera Cantábrica de Burgos, Ibérica de Burgos",
-      "descripcion": "Acumulación de nieve en 24 horas: 10 cm. Cota de nieve entre 1000-1200 metros. Esta acumulación se espera por encima de 1200-1300 metros. En la Cantábrica de León, afectará principalmente a la zona centro y oriental. Empieza hoy martes a las 00:00 de la madrugada y acaba a las 17:59. Zonas: Cordillera Cantábrica de Burgos, Ibérica de Burgos.",
-      "accion": "Ver mapa AEMET (Nevadas) ↗",
-      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#nevadas",
+      "titulo": "🌧️ AEMET: Nivel amarillo por Lluvias en Cordillera Cantábrica de Burgos, Miranda y Norte de Burgos",
+      "descripcion": "Precipitación acumulada en 12 horas: 40 litros por metro cuadrado. En el norte de la zona. Empieza hoy martes a las 00:00 de la madrugada y acaba a las 17:59. Zonas: Cordillera Cantábrica de Burgos, Miranda y Norte de Burgos.",
+      "accion": "Ver mapa AEMET (Lluvias) ↗",
+      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#lluvias",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 10:31",
+      "fecha": "2026-12-22 10:45",
       "tiempo_real": true
     },
     {
@@ -56,7 +56,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 10:31",
+      "fecha": "2026-12-22 10:45",
       "tiempo_real": true
     },
     {
@@ -67,7 +67,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=13",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 10:31",
+      "fecha": "2026-12-22 10:45",
       "tiempo_real": true
     },
     {
@@ -78,7 +78,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=43.033558,-3.1903322&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 10:31",
+      "fecha": "2026-12-22 10:45",
       "tiempo_real": true
     },
     {
@@ -89,7 +89,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 10:31",
+      "fecha": "2026-12-22 10:45",
       "tiempo_real": true
     },
     {
@@ -100,18 +100,18 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.40525,-3.5484517&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 10:31",
+      "fecha": "2026-12-22 10:45",
       "tiempo_real": true
     },
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT N-120: Vehículo detenido / averiado en Burgos, Burgos km 108.385",
-      "descripcion": "Incidencia activa en N-120: Vehículo detenido / averiado en Burgos, Burgos km 108.385.",
+      "titulo": "🚧 DGT A-231: Obras / Mantenimiento en Padilla de Abajo, Burgos km 122.6",
+      "descripcion": "Incidencia activa en A-231: Obras / Mantenimiento en Padilla de Abajo, Burgos km 122.6.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.345016,-3.6494524&z=15",
+      "enlace": "https://www.google.com/maps?q=42.403797,-4.1858683&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 10:31",
+      "fecha": "2026-12-22 10:45",
       "tiempo_real": true
     },
     {
