@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "22-12-26 16:52",
+  "ultima_actualizacion": "22-12-26 17:09",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -271,6 +271,17 @@
       "enlace": "https://www.incibe.es/ciudadania/avisos/recomendaciones-de-ciberseguridad-ante-ciberincidentes",
       "ambito": "Nacional",
       "fecha": "2026-12-22"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "BECAS CONSERVATORIO 2026-2027 (Subvención Municipal · Miranda)",
+      "descripcion": "Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Subvención Municipal · Miranda).",
+      "fecha": "2026-12-22",
+      "accion": "Consultar bases en el Ayuntamiento de Miranda",
+      "enlace": "https://www.mirandadeebro.es/documentacion/becas-conservatorio-2026-2027/",
+      "ambito": "Miranda de Ebro",
+      "subcategoria": "ayudas"
     },
     {
       "tipo": "noticia",
