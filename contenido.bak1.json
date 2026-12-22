@@ -217,6 +217,16 @@
       "subcategoria": "empleo"
     },
     {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "Recomendaciones de ciberseguridad ante ciberincidentes",
+      "descripcion": "Cualquier persona que reciba una comunicación sobre un supuesto incidente, especialmente si utiliza los servicios de la entidad suplantada o si esta le ha informado de que sus datos han quedado expuestos.",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.incibe.es/ciudadania/avisos/recomendaciones-de-ciberseguridad-ante-ciberincidentes",
+      "ambito": "Nacional",
+      "fecha": "2026-12-22"
+    },
+    {
       "tipo": "ayuda",
       "categoria": "Ayudas",
       "titulo": "Subvenciones destinadas a financiar proyectos de expansión internacional de las PYMES de Castilla y León (2026)",
