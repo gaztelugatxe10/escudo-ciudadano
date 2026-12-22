@@ -909,7 +909,7 @@
     }
     function coincideSubAyuda(item) {
       if (subAyudaActiva === 'todas') return true;
-      if (Array.isArray(item.subcategorias) && item.subcategorias.length > 0) return item.subcategorias.includes(subAyudaActiva);
+      if (Array.isArray(item.subcategorias)) return item.subcategorias.includes(subAyudaActiva);
       const txt = ((item.titulo || '') + ' ' + (item.descripcion || '')).toLowerCase();
       if (subAyudaActiva === 'vivienda') {
         return /vivienda|alquiler|arrendamiento|inquilin|rehabilitaci|hipoteca|habitabilidad|edificaci|accesibilidad|reforma|urbanismo|eficiencia energ[eé]tica/.test(txt);

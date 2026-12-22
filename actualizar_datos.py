@@ -842,6 +842,8 @@ def obtener_documentacion_oculta_miranda(existentes):
                     continue
                 if any(y in tit for y in ('2024', '2025')) and anio_act not in tit and anio_sig not in tit:
                     continue
+                if re.search(r'ejecuci[oó]n de sentencia|oposici[oó]n|concurso-oposici[oó]n|plaza vacante|plazas vacantes|jefaturas de negociado', tit, re.I):
+                    continue
                 if ('...' in tit or '…' in tit) and '/documentacion/' in enlace:
                     slug_doc = enlace.rstrip('/').split('/')[-1].replace('-', ' ').strip()
                     if len(slug_doc) > len(tit):
@@ -916,9 +918,10 @@ def clasificar_y_etiquetar_todo(items):
         re.I
     )
     anio_actual = datetime.now().year
+    rx_op_cerrada = re.compile(r"ejecuci[oó]n de sentencia|oposici[oó]n|concurso-oposici[oó]n|plaza vacante|plazas vacantes|jefaturas de negociado", re.I)
     items[:] = [
         x for x in items
-        if not rx_no_ciudadano.search(x.get('titulo', ''))
+        if not rx_no_ciudadano.search(x.get('titulo', '')) and not rx_op_cerrada.search(x.get('titulo', ''))
         and not (any(str(y) in x.get('titulo', '') for y in range(2020, anio_actual)) and 'Miranda' in x.get('titulo', ''))
     ]
 
@@ -974,6 +977,13 @@ def clasificar_y_etiquetar_todo(items):
             for s in (subs or ['general']):
                 res[f"Ayudas -> {s}"] = res.get(f"Ayudas -> {s}", 0) + 1
 
+    hoy_iso = datetime.now().strftime('%Y-%m-%d')
+    for it in items:
+        f = str(it.get('fecha') or it.get('fecha_scraping') or '')[:10]
+        if not re.match(r'^20\d{2}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$', f):
+            f = hoy_iso
+        it['fecha'] = f
+    items.sort(key=lambda x: x.get('fecha', ''), reverse=True)
     return res
 
 if __name__ == '__main__':
@@ -996,7 +1006,7 @@ if __name__ == '__main__':
     st = json.load(open("estado_robot.json", encoding="utf-8")) if os.path.exists("estado_robot.json") else {}
     caidos_txt = "\n".join([f"- {c['titulo']} -> {c['error']}" for c in st.get("enlaces_caidos", [])]) or "Ninguno (0 caídos)"
     inf = (
-        f"INFORME MIRANDA AL DIA | SW v90 | Revision: {st.get('ultima_revision','?')} | Items: {total}\n"
+        f"INFORME MIRANDA AL DIA | SW v91 | Revision: {st.get('ultima_revision','?')} | Items: {total}\n"
         f"Repo: gaztelugatxe10/escudo-ciudadano | Despertador: cron-job.org -> workflow_dispatch (actualizar.yml)\n"
         f"Fallos seguidos: {st.get('fallos_seguidos',0)} | Enlaces caidos:\n{caidos_txt}\n"
     )
