@@ -50,3 +50,9 @@ description: Habilidad oficial, reglas de datos y mandatos de Miranda al Día (S
 - **Despertador externo activo (`cron-job.org`):** Disparo `POST` cada 15 min a `workflow_dispatch` de `actualizar.yml` con cabecera `Authorization: Bearer [TOKEN_PRIVADO]`, `Accept: application/vnd.github+json` y cuerpo `{"ref":"main"}` (`204 No Content`).
 - **Diagnóstico en 1 toque:** `INFORME_FALLO_IA.txt` contiene siempre el contexto completo del proyecto y el estado en vivo de `estado_robot.json` para recuperación inmediata sin reexplicar arquitectura.
 - **Pendientes opcionales para siguiente sesión:** Límite `2 MB` en `resp.read()` de `actualizar_datos.py`, `AbortController` de `3,5 s` en `sw.js v74`, sal aleatoria en contraseña Admin y paginación inicial de `35` tarjetas en `Ayudas`.
+
+---
+## Fotografía del Diseño Protegido y Criterio Inclusivo (`SW v80` · 22/12/2026)
+- **Criterio inclusivo absoluto:** Empresas locales, comercios, autónomos, pymes y asociaciones forman parte de los vecinos de Miranda; jamás se excluyen de las ayudas ni de las secciones.
+- **Cabecera congelada:** Puente de Carlos III blanco (`54x44`) centrado en columna sobre `Miranda al Día` (`1.55rem`), botón `⚙️ Mi Perfil` ampliado (`1.05rem`, `padding: 10px 18px`) a la derecha y franja inferior con `Miranda de Ebro · Burgos` + `📞 Ayuda rápida` (`1rem`).
+- **Mi Perfil congelado:** Etiqueta `👁️ Tamaño de letra y pantalla` ampliada (`1.12rem`, icono `1.45rem`) sobre las 3 píldoras `Normal / Media / Grande`.
