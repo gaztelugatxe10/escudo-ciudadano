@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "22-12-26 13:02",
+  "ultima_actualizacion": "22-12-26 13:17",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -34,7 +34,7 @@
       "accion": "Ver mapa AEMET (Nevadas) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#nevadas",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 13:01",
+      "fecha": "2026-12-22 13:16",
       "tiempo_real": true
     },
     {
@@ -45,7 +45,7 @@
       "accion": "Ver mapa AEMET (Lluvias) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#lluvias",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 13:01",
+      "fecha": "2026-12-22 13:16",
       "tiempo_real": true
     },
     {
@@ -56,18 +56,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 13:01",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT N-623: 2 tramos afectados",
-      "descripcion": "Incidencias activas en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3 · Vehículo detenido / averiado en Burgos, Burgos km 0.283.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=13",
-      "ambito": "Burgos",
-      "fecha": "2026-12-22 13:01",
+      "fecha": "2026-12-22 13:16",
       "tiempo_real": true
     },
     {
@@ -78,7 +67,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=43.033558,-3.1903322&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 13:01",
+      "fecha": "2026-12-22 13:16",
       "tiempo_real": true
     },
     {
@@ -89,18 +78,18 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 13:01",
+      "fecha": "2026-12-22 13:16",
       "tiempo_real": true
     },
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT CL-619: Vehículo detenido / averiado en Aranda de Duero, Burgos km 72.967",
-      "descripcion": "Incidencia activa en CL-619: Vehículo detenido / averiado en Aranda de Duero, Burgos km 72.967.",
+      "titulo": "🚨 DGT CL-619: 2 tramos afectados",
+      "descripcion": "Incidencias activas en CL-619: Vehículo detenido / averiado en Aranda de Duero, Burgos km 72.967 · Vehículo detenido / averiado en Aranda de Duero, Burgos km 75.483.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.678337,-3.722629&z=15",
+      "enlace": "https://www.google.com/maps?q=41.678337,-3.722629&z=13",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 13:01",
+      "fecha": "2026-12-22 13:16",
       "tiempo_real": true
     },
     {
@@ -111,29 +100,40 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.518238,-4.0054836&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 13:01",
+      "fecha": "2026-12-22 13:16",
       "tiempo_real": true
     },
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-526: Vehículo detenido / averiado en Espinosa de los Monteros, Burgos km 9.507",
-      "descripcion": "Incidencia activa en BU-526: Vehículo detenido / averiado en Espinosa de los Monteros, Burgos km 9.507.",
+      "titulo": "🚨 DGT A-1: Vehículo detenido / averiado en Villariezo, Burgos km 231.233",
+      "descripcion": "Incidencia activa en A-1: Vehículo detenido / averiado en Villariezo, Burgos km 231.233.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=43.07547,-3.5434422&z=15",
+      "enlace": "https://www.google.com/maps?q=42.27682,-3.7037554&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 13:01",
+      "fecha": "2026-12-22 13:16",
       "tiempo_real": true
     },
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT N-234: Vehículo detenido / averiado en Cuevas de San Clemente, Burgos km 464.121",
-      "descripcion": "Incidencia activa en N-234: Vehículo detenido / averiado en Cuevas de San Clemente, Burgos km 464.121.",
+      "titulo": "🚨 DGT N-122: Vehículo detenido / averiado en Aranda de Duero, Burgos km 272.827",
+      "descripcion": "Incidencia activa en N-122: Vehículo detenido / averiado en Aranda de Duero, Burgos km 272.827.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.128006,-3.5592868&z=15",
+      "enlace": "https://www.google.com/maps?q=41.664852,-3.7259984&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 13:01",
+      "fecha": "2026-12-22 13:16",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3",
+      "descripcion": "Incidencia activa en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-22 13:16",
       "tiempo_real": true
     },
     {
