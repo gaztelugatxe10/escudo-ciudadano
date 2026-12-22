@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "22-12-26 08:24",
+  "ultima_actualizacion": "22-12-26 08:34",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -37,7 +37,7 @@
       "accion": "Ver mapa AEMET (Lluvias) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#lluvias",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 08:24",
+      "fecha": "2026-12-22 08:33",
       "tiempo_real": true
     },
     {
@@ -48,7 +48,7 @@
       "accion": "Ver mapa AEMET (Nevadas) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#nevadas",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 08:24",
+      "fecha": "2026-12-22 08:33",
       "tiempo_real": true
     },
     {
@@ -59,7 +59,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 08:24",
+      "fecha": "2026-12-22 08:33",
       "tiempo_real": true
     },
     {
@@ -70,7 +70,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=43.033558,-3.1903322&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 08:24",
+      "fecha": "2026-12-22 08:33",
       "tiempo_real": true
     },
     {
@@ -81,7 +81,18 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 08:24",
+      "fecha": "2026-12-22 08:33",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT BU-627: Vehículo detenido / averiado en Sotresgudo, Burgos km 37.719",
+      "descripcion": "Incidencia activa en BU-627: Vehículo detenido / averiado en Sotresgudo, Burgos km 37.719.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.58676,-4.229169&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-22 08:33",
       "tiempo_real": true
     },
     {
@@ -92,7 +103,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 08:24",
+      "fecha": "2026-12-22 08:33",
       "tiempo_real": true
     },
     {
@@ -358,17 +369,6 @@
         "empleo"
       ],
       "subcategoria": "empleo"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Ayudas a municipios para reparar daños en edificios, sedes y maquinaria municipal ocasionados por inundaciones (2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285612477939/Propuesta",
-      "ambito": "Castilla y León",
-      "subcategorias": [],
-      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1025,46 +1025,6 @@
     {
       "tipo": "ayuda",
       "categoria": "Ayudas",
-      "titulo": "Fondo de Cohesión Territorial 2026",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285632728871/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "empleo"
-      ],
-      "subcategoria": "empleo"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Fondo de Cooperación Económica Local General (FCELG) 2026",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285611035100/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "empleo"
-      ],
-      "subcategoria": "empleo"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Fondo de Impuestos Propios (FIP) 2026",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285611020362/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [],
-      "subcategoria": "general"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
       "titulo": "Impulso a la concentración parcelaria en municipios afectados por incendios forestales verano 2026",
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
@@ -1438,20 +1398,6 @@
     {
       "tipo": "ayuda",
       "categoria": "Ayudas",
-      "titulo": "Subvenciones a ayuntamientos y diputaciones para la realización de obras y servicios de interés general y social por parte de desempleados (PLANIEL 2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285611449707/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "familia"
-      ],
-      "subcategoria": "familia"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
       "titulo": "Subvenciones a clubes deportivos y sociedades anónimas deportivas para el desarrollo de su actividad deportiva «Programa Cantera 2026»",
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
@@ -1460,50 +1406,6 @@
       "fecha": "2026-12-20",
       "subcategorias": [],
       "subcategoria": "general"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones a entidades locales, con población inferior a 20.000 habitantes, para financiar proyectos de interés turístico regional y de mejora de la señalización de los recursos turísticos (2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285659296098/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "empleo"
-      ],
-      "subcategoria": "empleo"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones a Entidades Locales con una población inferior a 20.000 habitantes para financiar actuaciones en bienes inmuebles integrantes del patrimonio cultural (2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285667175391/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "familia",
-        "empleo"
-      ],
-      "subcategoria": "familia"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones a entidades locales para la recuperación de bienes del patrimonio cultural de Castilla y León en zonas afectadas por incendios forestales (2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285669228074/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "familia",
-        "empleo"
-      ],
-      "subcategoria": "familia"
     },
     {
       "tipo": "ayuda",
@@ -1588,45 +1490,6 @@
         "empleo"
       ],
       "subcategoria": "empleo"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones a Mancomunidades y otras Entidades Asociativas 2026",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285627951570/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [],
-      "subcategoria": "general"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones a municipios con más de 5000 habitantes y Diputaciones Provinciales para la realización de obras y servicios de interés general y social por parte de jóvenes desempleados e inscritos como demandantes de empleo y en el SNGJ (JOVEL 2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285669343972/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "familia",
-        "empleo"
-      ],
-      "subcategoria": "familia"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones a municipios para el mantenimiento de centros de ocio y convivencia 2026",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285635474594/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [],
-      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1826,21 +1689,6 @@
         "empleo"
       ],
       "subcategoria": "empleo"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones destinadas a entidades locales, como apoyo a la contratación de personas con discapacidad, mediante la realización de obras y servicios de interés general y social (ELEX 2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638258196/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "familia",
-        "empleo"
-      ],
-      "subcategoria": "familia"
     },
     {
       "tipo": "ayuda",
