@@ -1,18 +1,4 @@
-INFORME MIRANDA AL DIA | SW v98 | Revision: 22-12-26 19:11 | Items: 76
+INFORME MIRANDA AL DIA | SW v98 | Revision: 22-12-26 19:19 | Items: 54
 Repo: gaztelugatxe10/escudo-ciudadano | Despertador: cron-job.org -> workflow_dispatch (actualizar.yml)
-Fallos seguidos: 1 | Enlaces caidos:
-- Ayudas a la suscripción de pólizas de seguros agrarios incluidos en lo -> HTTP 503
-- Ayudas a la vacunación frente a salmonela en avicultura de puesta (202 -> HTTP 503
-- Subvenciones para la financiación del programa específico de itinerari -> HTTP 503
-- Ayuda económica a las mujeres víctimas de violencia de género -> HTTP 503
-- Ayuda económica y acceso gratuito a estudios universitarios para huérf -> HTTP 503
-- Ayudas a los fondos y programas operativos de las organizaciones de pr -> HTTP 503
-- Ayudas por desplazamiento, manutención y alojamiento derivados de asis -> HTTP 503
-- Bono alquiler joven en la Comunidad de Castilla y León -> HTTP 503
-- Incentivos regionales -> HTTP 503
-- Pagos compensatorios derivados de los daños producidos por el lobo en  -> HTTP 503
-- Pagos derivados de los daños a la agricultura y ganadería ocasionados  -> HTTP 503
-- Subvenciones destinadas a favorecer la digitalización básica en las mi -> HTTP 503
-- Subvenciones destinadas a financiar proyectos de expansión internacion -> HTTP 503
-- Subvenciones destinadas a la financiación del programa específico de f -> HTTP 503
-- Subvenciones para facilitar la obtención del permiso de conducción de  -> HTTP 503
+Fallos seguidos: 0 | Enlaces caidos:
+Ninguno (0 caídos)
