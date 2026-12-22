@@ -1663,10 +1663,9 @@
       "ambito": "Castilla y León",
       "fecha": "2026-12-20",
       "subcategorias": [
-        "mayores",
         "empleo"
       ],
-      "subcategoria": "mayores"
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -2327,10 +2326,9 @@
       "ambito": "Castilla y León",
       "fecha": "2026-12-20",
       "subcategorias": [
-        "mayores",
         "empleo"
       ],
-      "subcategoria": "mayores"
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -2502,10 +2500,9 @@
       "ambito": "Castilla y León",
       "fecha": "2026-12-20",
       "subcategorias": [
-        "mayores",
         "empleo"
       ],
-      "subcategoria": "mayores"
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -3167,7 +3164,7 @@
       "categoria": "Mi Ciudad",
       "titulo": "Convocatoria y bases oposicion libre una plaza de profesor de musica especialidad oboe (Empleo Público · Miranda)",
       "descripcion": "Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
-      "fecha": "2026-12-22",
+      "fecha": "2026-09-22",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-una-plaza-de-profesor-de-musica-especialidad-oboe/",
       "ambito": "Miranda de Ebro",
@@ -3178,7 +3175,7 @@
       "categoria": "Mi Ciudad",
       "titulo": "CONVOCATORIA Y BASES OPOSICIÓN LIBRE DOS PLAZAS DE PROFESOR DE MÚSICA ESPECIALIDAD… (Empleo Público · Miranda)",
       "descripcion": "Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
-      "fecha": "2026-12-22",
+      "fecha": "2026-09-22",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/oposicion-libre-dos-plazas-de-profesor-de-musica-especialidad-piano/",
       "ambito": "Miranda de Ebro",
