@@ -908,30 +908,79 @@ def obtener_documentacion_oculta_miranda(existentes):
 
     return nuevos
 
-def plazo_caducado(texto):
+def extraer_fecha_limite(texto):
     t = str(texto or '').lower()
     if re.search(r"finalizado plazo|cerrado plazo|plazo cerrado|plazo finalizado|no abierto plazo", t):
-        return True
+        return "CADUCADA", ""
     hoy = datetime.now().date()
     meses = {
         'enero': 1, 'febrero': 2, 'marzo': 3, 'abril': 4, 'mayo': 5, 'junio': 6,
         'julio': 7, 'agosto': 8, 'septiembre': 9, 'setiembre': 9, 'octubre': 10, 'noviembre': 11, 'diciembre': 12
     }
-    for m in re.finditer(r"(?:hasta el|al|cierre|fin de plazo|plazo[^.\n]{0,35}?)\s+(\d{1,2})[/\-](\d{1,2})[/\-](20\d{2})", t):
+    fechas = []
+    for m in re.finditer(r"(?:hasta el|al|cierre|fin de plazo|plazo[^.\n]{0,45}?)\s+(\d{1,2})[/\-](\d{1,2})[/\-](20\d{2})", t):
         try:
             d, mo, y = int(m.group(1)), int(m.group(2)), int(m.group(3))
-            if datetime(y, mo, d).date() < hoy:
-                return True
+            fechas.append(datetime(y, mo, d).date())
         except Exception:
             pass
-    for m in re.finditer(r"(?:hasta el|al|cierre|fin de plazo|plazo[^.\n]{0,35}?)\s+(\d{1,2})\s+de\s+([a-zñ]+)\s+de\s+(20\d{2})", t):
+    for m in re.finditer(r"(?:hasta el|al|cierre|fin de plazo|plazo[^.\n]{0,45}?)\s+(\d{1,2})\s+de\s+([a-zñ]+)\s+de\s+(20\d{2})", t):
         try:
             d, mo, y = int(m.group(1)), meses.get(m.group(2), 0), int(m.group(3))
-            if mo and datetime(y, mo, d).date() < hoy:
-                return True
+            if mo:
+                fechas.append(datetime(y, mo, d).date())
         except Exception:
             pass
-    return False
+    if not fechas:
+        return "ABIERTA", ""
+    f_fin = max(fechas)
+    if f_fin < hoy:
+        return "CADUCADA", f_fin.strftime("%d/%m/%Y")
+    return "ABIERTA", f_fin.strftime("%d/%m/%Y")
+
+def plazo_caducado(texto):
+    est, _ = extraer_fecha_limite(texto)
+    return est == "CADUCADA"
+
+def auditar_web_item(it):
+    if it.get("categoria") not in ("Ayudas", "Mi Ciudad"):
+        return it
+    if it.get("categoria") == "Mi Ciudad" and it.get("subcategoria") != "ayudas":
+        return it
+    url = it.get("enlace", "")
+    if not url.startswith("http"):
+        return it
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        html = urllib.request.urlopen(req, timeout=7).read().decode("utf-8", "ignore")
+        cuerpo = re.sub(r"<[^>]+>", " ", html)
+        cuerpo = re.sub(r"\s+", " ", cuerpo)
+        c_low = cuerpo.lower()
+
+        est, f_txt = extraer_fecha_limite(cuerpo)
+        if est == "CADUCADA":
+            return None
+
+        provs_otras = ["ávila", "avila", "león", "leon", "palencia", "salamanca", "segovia", "soria", "valladolid", "zamora"]
+        es_global = any(k in c_low for k in ["burgos", "miranda de ebro", "castilla y león", "territorio nacional", "toda españa", "conjunto del estado"])
+        solo_otra = any(p in it.get("titulo", "").lower() for p in provs_otras) and "burgos" not in it.get("titulo", "").lower()
+        if solo_otra or (not es_global and any(p in c_low for p in provs_otras)):
+            return None
+
+        m_ben = re.search(r"(?:qui[eé]n lo puede solicitar|beneficiarios)[?:\s]+(.{15,420})", c_low)
+        if m_ben:
+            bloque_ben = m_ben.group(1)
+            pub_rx = r"ayuntamientos|entidades locales|diputaciones|mancomunidades|consejos comarcales|universidades p[uú]blicas|centros docentes p[uú]blicos"
+            ciu_rx = r"personas f[ií]sicas|ciudadan|familia|trabajador|desemplead|aut[oó]nom|empresa|pyme|asociaci|sin [aá]nimo de lucro|particular|agricultor|ganader|alumn|estudiant|consumidor|vecin"
+            if re.search(pub_rx, bloque_ben) and not re.search(ciu_rx, bloque_ben):
+                return None
+
+        if f_txt and "⏳ Plazo hasta" not in it.get("descripcion", ""):
+            it["descripcion"] = f"⏳ Plazo hasta {f_txt} · " + it.get("descripcion", "")
+        it["auditado_web"] = True
+        return it
+    except Exception:
+        return it
 
 def clasificar_y_etiquetar_todo(items):
     rx_no_ciudadano = re.compile(
@@ -943,6 +992,9 @@ def clasificar_y_etiquetar_todo(items):
         r"caminos rurales|reposici[oó]n de contenedores|maquinaria municipal|intensificar la actividad investigadora)",
         re.I
     )
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(max_workers=12) as ex:
+        items[:] = [x for x in ex.map(auditar_web_item, items) if x is not None]
     anio_actual = datetime.now().year
     items[:] = [
         x for x in items
@@ -1032,7 +1084,7 @@ if __name__ == '__main__':
     st = json.load(open("estado_robot.json", encoding="utf-8")) if os.path.exists("estado_robot.json") else {}
     caidos_txt = "\n".join([f"- {c['titulo']} -> {c['error']}" for c in st.get("enlaces_caidos", [])]) or "Ninguno (0 caídos)"
     inf = (
-        f"INFORME MIRANDA AL DIA | SW v93 | Revision: {st.get('ultima_revision','?')} | Items: {total}\n"
+        f"INFORME MIRANDA AL DIA | SW v96 | Revision: {st.get('ultima_revision','?')} | Items: {total}\n"
         f"Repo: gaztelugatxe10/escudo-ciudadano | Despertador: cron-job.org -> workflow_dispatch (actualizar.yml)\n"
         f"Fallos seguidos: {st.get('fallos_seguidos',0)} | Enlaces caidos:\n{caidos_txt}\n"
     )
