@@ -1126,7 +1126,17 @@
       return `
         <div class="tarjeta ${catClass}">
           <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:6px;">
-            <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;"><span class="etiqueta" style="margin-bottom:0;">${item.categoria}</span>${item.ambito ? `<span style="font-size:0.74rem; color:#475569; background:#f1f5f9; padding:2px 7px; border-radius:6px; font-weight:600;">${item.ambito}</span>` : ""}</div>
+            <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;"><span class="etiqueta" style="margin-bottom:0;">${item.categoria}</span>${(() => {
+              const u = (item.enlace || '').toLowerCase();
+              let org = item.ambito || '';
+              if (u.includes('mirandadeebro.es') || org === 'Miranda de Ebro') org = 'Ayto. Miranda';
+              else if (u.includes('jcyl.es') || org === 'Castilla y León') org = 'Junta CyL';
+              else if (u.includes('burgos.es')) org = 'Diputación Burgos';
+              else if (u.includes('aemet.es')) org = 'AEMET';
+              else if (u.includes('dgt.es')) org = 'DGT';
+              else if (u.includes('.gob.es') || org === 'Nacional') org = 'Estatal';
+              return org ? `<span style="font-size:0.74rem; color:#475569; background:#f1f5f9; padding:2px 7px; border-radius:6px; font-weight:600;">${escHtml(org)}</span>` : '';
+            })()}</div>
             <span style="font-size:0.75rem; color:#64748b; font-weight:600;">${fechaTexto}</span>
           </div>
           <h2>${escHtml(item.titulo)}</h2>

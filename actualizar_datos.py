@@ -907,16 +907,16 @@ def obtener_documentacion_oculta_miranda(existentes):
     return nuevos
 
 def clasificar_y_etiquetar_todo(items):
-    items[:] = [x for x in items if not re.match(r"^(Grants for|Language study grants|Supplementary grants)", x.get('titulo', '')) and not ('2025' in x.get('titulo', '') and 'Miranda' in x.get('titulo', ''))]
+    items[:] = [x for x in items if not re.match(r"^(Grants for|Language study grants|Supplementary grants)", x.get('titulo', '')) and not (any(str(y) in x.get('titulo', '') for y in range(2020, datetime.now().year)) and 'Miranda' in x.get('titulo', ''))]
     r_mir = re.compile(r"mirand[eé]s|anduva|centenario|f[uú]tbol|cantera|jabatos|segunda divisi[oó]n|laliga")
     r_may = re.compile(r"ayuda|subvenci|bono|empleo|autoempleo|aut[oó]nomo|empresa|pyme|comercio|emprend|industria|hosteler|turismo|formaci|beca|aporta|oferta de empleo|bolsa de trabajo|oposici[oó]n|proceso selectivo")
     r_mob = re.compile(r"obra|rotonda|calle|asfalt|tr[aá]fico|autobu|bus|basura|recogida|corte|agua|urban|luz|parque|rehabilitaci|acera|puente|alcantarill")
     r_mcu = re.compile(r"cine|cultura|navid|reyes|cabalgata|cuentacuento|teatro|m[uú]sica|coral|exposici|memoria|concentraci|fiesta|concurso|libro|biblioteca|fotograf|deporte|torneo|carrera|patrimonio|museo|agenda miranda|vestir paredes")
     r_viv = re.compile(r"vivienda|alquiler|arrendamiento|inquilin|rehabilitaci|hipoteca|habitabilidad|edificaci|accesibilidad|reforma|urbanismo|eficiencia energ[eé]tica|amianto|cubierta")
-    r_fam = re.compile(r"familia|natalidad|conciliaci|ingreso m[ií]nimo|menor|infancia|hijo|maternidad|paternidad|guarder|escolar|comedor|vulnerab|renta|social|familia numerosa")
+    r_fam = re.compile(r"familia|natalidad|conciliaci|ingreso m[ií]nimo|menor|infancia|hijo|maternidad|paternidad|guarder|escolar|comedor|vulnerab|renta|social|familia numerosa|juventud|juvenil|igualdad|voluntariado|cultura|cultural|educativ")
     r_ger = re.compile(r"dependencia|envejecimiento|residencia.*mayor|residencia.*ancian|residencia.*tercera|teleasistencia|tercera edad|cuidador|autonom[ií]a personal|sociosanitari|pensi[oó]n|personas mayores")
     r_esc = re.compile(r"bachillerato|escolar|alumnado|segundo ciclo|educaci[oó]n infantil|transporte escolar|dispositivos digitales")
-    r_emp = re.compile(r"empleo|autoempleo|aut[oó]nomo|empresa|pyme|contrataci|emprend|comercio|industria|agricult|agrari|ganad|agroaliment|forestal|viñed|ap[ií]col|avicult|lecher|trabajador|desempleo|\bformaci[oó]n\b|incentivo|cooperativa|turismo|hosteler|kit digital|modernizaci[oó]n|digital|innovaci|rural|transporte|medio ambiente")
+    r_emp = re.compile(r"empleo|autoempleo|aut[oó]nomo|empresa|pyme|contrataci|emprend|comercio|industria|agricult|agrari|ganad|agroaliment|forestal|viñed|ap[ií]col|avicult|lecher|trabajador|desempleo|\bformaci[oó]n\b|incentivo|cooperativa|turismo|hosteler|kit digital|modernizaci[oó]n|digital|innovaci|rural|transporte|medio ambiente|investigaci|tecnol[oó]gic|equipamiento|cohesi[oó]n|local")
     r_ene = re.compile(r"energ[ií]a|el[eé]ctric|t[eé]rmic|beca|estudio|educaci|fotovoltaic|calefacci|luz|gas|combustible|biomasa|autoconsumo|universidad|matr[ií]cula|caldera|aislamiento|movilidad el[eé]ctrica|releo|libros de texto|alumnado|enseñanzas|dispositivos digitales")
 
     res = {}
@@ -960,7 +960,7 @@ if __name__ == '__main__':
     st = json.load(open("estado_robot.json", encoding="utf-8")) if os.path.exists("estado_robot.json") else {}
     caidos_txt = "\n".join([f"- {c['titulo']} -> {c['error']}" for c in st.get("enlaces_caidos", [])]) or "Ninguno (0 caídos)"
     inf = (
-        f"INFORME MIRANDA AL DIA | SW v86 | Revision: {st.get('ultima_revision','?')} | Items: {total}\n"
+        f"INFORME MIRANDA AL DIA | SW v87 | Revision: {st.get('ultima_revision','?')} | Items: {total}\n"
         f"Repo: gaztelugatxe10/escudo-ciudadano | Despertador: cron-job.org -> workflow_dispatch (actualizar.yml)\n"
         f"Fallos seguidos: {st.get('fallos_seguidos',0)} | Enlaces caidos:\n{caidos_txt}\n"
     )
