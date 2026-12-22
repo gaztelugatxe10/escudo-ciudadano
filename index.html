@@ -1374,14 +1374,31 @@ async function abrirAdmin() {
     </details>
   `;
 }
+function _genSalt() {
+  const a = new Uint8Array(16); crypto.getRandomValues(a);
+  return Array.from(a).map(x => x.toString(16).padStart(2, '0')).join('');
+}
 async function crearPassAdmin() {
   const p1 = document.getElementById('adm-new1').value, p2 = document.getElementById('adm-new2').value;
   if (p1.length < 4 || p1 !== p2) { alert('⚠️ Mínimo 4 caracteres y deben coincidir.'); return; }
-  localStorage.setItem('mad_admin_hash', await _sha256(p1)); _adminOk = true; abrirAdmin();
+  const sal = _genSalt();
+  localStorage.setItem('mad_admin_salt', sal);
+  localStorage.setItem('mad_admin_hash', await _sha256(sal + ':' + p1));
+  _adminOk = true; abrirAdmin();
 }
 async function validarPassAdmin() {
-  const h = await _sha256(document.getElementById('adm-pass').value);
-  if (h === localStorage.getItem('mad_admin_hash')) { _adminOk = true; abrirAdmin(); } else { alert('❌ Contraseña incorrecta.'); }
+  const pass = document.getElementById('adm-pass').value;
+  const sal = localStorage.getItem('mad_admin_salt');
+  const guardado = localStorage.getItem('mad_admin_hash');
+  if (sal) {
+    if ((await _sha256(sal + ':' + pass)) === guardado) { _adminOk = true; abrirAdmin(); return; }
+  } else if ((await _sha256(pass)) === guardado) {
+    const nuevaSal = _genSalt();
+    localStorage.setItem('mad_admin_salt', nuevaSal);
+    localStorage.setItem('mad_admin_hash', await _sha256(nuevaSal + ':' + pass));
+    _adminOk = true; abrirAdmin(); return;
+  }
+  alert('❌ Contraseña incorrecta.');
 }
 async function forzarRobotRemoto() {
   const t = localStorage.getItem('mad_gh_token'); if (!t) return alert('⚠️ Guarda primero tu clave de GitHub.');

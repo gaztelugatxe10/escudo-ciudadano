@@ -1,4 +1,4 @@
-const CACHE_NAME = 'miranda-al-dia-v80';
+const CACHE_NAME = 'miranda-al-dia-v81';
 const ASSETS = ['./', './index.html', './manifest.json', './contenido.json', './estado_robot.json'];
 
 self.addEventListener('install', e => {
@@ -14,5 +14,22 @@ self.addEventListener('activate', e => {
 });
 
 self.addEventListener('fetch', e => {
-  e.respondWith(fetch(e.request).catch(() => caches.match(e.request, { ignoreSearch: true })));
+  if (e.request.method !== 'GET') return;
+  const ctrl = new AbortController();
+  const t = setTimeout(() => ctrl.abort(), 3500);
+  e.respondWith(
+    fetch(e.request, { signal: ctrl.signal })
+      .then(res => {
+        clearTimeout(t);
+        if (res && res.ok) {
+          const copia = res.clone();
+          caches.open(CACHE_NAME).then(c => c.put(e.request, copia)).catch(() => {});
+        }
+        return res;
+      })
+      .catch(() => {
+        clearTimeout(t);
+        return caches.match(e.request, { ignoreSearch: true });
+      })
+  );
 });

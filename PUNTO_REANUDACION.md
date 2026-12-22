@@ -114,3 +114,11 @@ Ejecutar en Ubuntu para comprobar que todo está sincronizado:
 2. **Tiempo de espera corto en red móvil lenta (`sw.js` -> `SW v74`):** Añadir `AbortController` con límite de `3,5 segundos` en `fetch` para que en zonas de cobertura 2G/3G mala salte al instante a la copia offline sin dejar pantalla cargando.
 3. **Sal criptográfica (`salt`) en contraseña local de Zona Admin (`index.html`):** Guardar una sal aleatoria (`mad_admin_salt`) junto al hash `SHA-256` local y añadir casilla opcional *"Recordar clave GitHub en este móvil"*.
 4. **Pintado ultrarrápido por lotes en hardware antiguo (`Redmi 7A`, `index.html`):** Limitar el renderizado inicial de la pestaña `Ayudas` a las **35 primeras tarjetas** con un botón **`Ver todas las ayudas restantes`** para fluidez instantánea (`<15 ms`).
+
+---
+
+## Hito Completado: Blindaje Total y Canales Ocultos del Ayuntamiento (`SW v81` · 22/12/2026)
+- **Canales ocultos del Ayuntamiento de Miranda conectados (`actualizar_datos.py`):** Incorporadas ayudas y subvenciones municipales (`/tipo-documentacion/ayudas-y-subvenciones/`), ofertas de empleo público (`/tipo-documentacion/ofertas-de-empleo/`) y agenda cultural/eventos (`/evento-sitemap.xml`), subiendo `Mi Ciudad` a `34` elementos reales (`243` totales, `0` enlaces caídos).
+- **Clasificación inclusiva al 300.000 % (`SW v80`):** Empresas locales, comercios, autónomos, pymes y asociaciones incluidos en `💰 Ayudas`; obras públicas separadas a `🚧 Obras`.
+- **Blindaje forense completado (`SW v81`):** Tope estricto de `2 MB` en descargas de `actualizar_datos.py`, tiempo de espera máximo de `3,5 s` (`AbortController`) en `sw.js`, sal criptográfica (`mad_admin_salt`) en contraseña Admin y paginación ligera de `10` tarjetas iniciales para móviles antiguos.
+- **Diseño visual congelado (`Regla #22`):** Cabecera compacta con Puente centrado sobre `Miranda al Día`, botones `⚙️ Mi Perfil` y `📞 Ayuda rápida` ampliados, y etiqueta `👁️ Tamaño de letra y pantalla` ampliada.
