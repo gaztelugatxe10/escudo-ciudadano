@@ -1,17 +1,6 @@
 {
-  "ultima_actualizacion": "22-12-26 23:47",
+  "ultima_actualizacion": "23-12-26 00:02",
   "contenido": [
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🌨️ AEMET: Nivel amarillo por Nevadas en Ibérica de Burgos",
-      "descripcion": "Acumulación de nieve en 24 horas: 10 cm. Cota de nieve entre 1100-1200 metros. Esta acumulación se espera por encima de 1200-1300 metros. Empieza hoy martes a las 10:00 y acaba a las 23:59. Zonas: Ibérica de Burgos.",
-      "accion": "Ver mapa AEMET (Nevadas) ↗",
-      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#nevadas",
-      "ambito": "Burgos",
-      "fecha": "2026-12-22",
-      "tiempo_real": true
-    },
     {
       "tipo": "ayuda",
       "categoria": "Miranda",
