@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "22-12-26 14:27",
+  "ultima_actualizacion": "22-12-26 14:37",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -108,10 +108,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-504: Vehículo detenido / averiado en Frías, Burgos km 4.017",
-      "descripcion": "Incidencia activa en BU-504: Vehículo detenido / averiado en Frías, Burgos km 4.017.",
+      "titulo": "🚧 DGT N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3",
+      "descripcion": "Incidencia activa en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.762226,-3.296388&z=15",
+      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-22",
       "tiempo_real": true
@@ -119,21 +119,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT A-1: Vehículo detenido / averiado en Quintanilla de la Mata, Burgos km 195.908",
-      "descripcion": "Incidencia activa en A-1: Vehículo detenido / averiado en Quintanilla de la Mata, Burgos km 195.908.",
+      "titulo": "🚧 DGT A-231: Obras / Mantenimiento en Padilla de Abajo, Burgos km 122.6",
+      "descripcion": "Incidencia activa en A-231: Obras / Mantenimiento en Padilla de Abajo, Burgos km 122.6.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.98008,-3.773172&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-22",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-504: Vehículo detenido / averiado en Frías, Burgos km 4.017",
-      "descripcion": "Incidencia activa en BU-504: Vehículo detenido / averiado en Frías, Burgos km 4.017.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.762226,-3.296388&z=15",
+      "enlace": "https://www.google.com/maps?q=42.403797,-4.1858683&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-22",
       "tiempo_real": true
@@ -272,6 +261,17 @@
       "fecha": "2026-12-22",
       "subcategoria": "ayudas",
       "auditado_web": true
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "BECAS CONSERVATORIO 2026-2027 (Subvención Municipal · Miranda)",
+      "descripcion": "Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Subvención Municipal · Miranda).",
+      "fecha": "2026-12-22",
+      "accion": "Consultar bases en el Ayuntamiento de Miranda",
+      "enlace": "https://www.mirandadeebro.es/documentacion/becas-conservatorio-2026-2027/",
+      "ambito": "Miranda de Ebro",
+      "subcategoria": "ayudas"
     },
     {
       "tipo": "noticia",
