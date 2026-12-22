@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "22-12-26 14:49",
+  "ultima_actualizacion": "22-12-26 15:06",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -64,6 +64,17 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
+      "titulo": "🚨 DGT N-623: 2 tramos afectados",
+      "descripcion": "Incidencias activas en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3 · Vehículo detenido / averiado en Quintanilla Vivar, Burgos km 7.6.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-22",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
       "titulo": "🚨 DGT BU-550: Obstáculo en calzada en Valle de Mena, Burgos km 34.0",
       "descripcion": "Incidencia activa en BU-550: Obstáculo en calzada en Valle de Mena, Burgos km 34.0.",
       "accion": "Ver tramo en mapa ↗",
@@ -86,17 +97,6 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT CL-632: Vehículo detenido / averiado en Los Barrios de Bureba, Burgos km 14.907",
-      "descripcion": "Incidencia activa en CL-632: Vehículo detenido / averiado en Los Barrios de Bureba, Burgos km 14.907.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.647335,-3.393031&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-22",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
       "titulo": "🚨 DGT N-1: Vehículo detenido / averiado en Rubena, Burgos km 251.491",
       "descripcion": "Incidencia activa en N-1: Vehículo detenido / averiado en Rubena, Burgos km 251.491.",
       "accion": "Ver tramo en mapa ↗",
@@ -108,10 +108,21 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚧 DGT N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3",
-      "descripcion": "Incidencia activa en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3.",
+      "titulo": "🚨 DGT BU-526: Vehículo detenido / averiado en Espinosa de los Monteros, Burgos km 9.304",
+      "descripcion": "Incidencia activa en BU-526: Vehículo detenido / averiado en Espinosa de los Monteros, Burgos km 9.304.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
+      "enlace": "https://www.google.com/maps?q=43.074768,-3.5411596&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-22",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT A-1: Vehículo detenido / averiado en Bahabón de Esgueva, Burgos km 180.042",
+      "descripcion": "Incidencia activa en A-1: Vehículo detenido / averiado en Bahabón de Esgueva, Burgos km 180.042.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=41.852722,-3.72541&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-22",
       "tiempo_real": true
@@ -250,17 +261,6 @@
         "empleo"
       ],
       "subcategoria": "empleo"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "BECAS CONSERVATORIO 2026-2027 (Subvención Municipal · Miranda)",
-      "descripcion": "Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Subvención Municipal · Miranda).",
-      "fecha": "2026-12-22",
-      "accion": "Consultar bases en el Ayuntamiento de Miranda",
-      "enlace": "https://www.mirandadeebro.es/documentacion/becas-conservatorio-2026-2027/",
-      "ambito": "Miranda de Ebro",
-      "subcategoria": "ayudas"
     },
     {
       "tipo": "noticia",
