@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "22-12-26 13:33",
+  "ultima_actualizacion": "22-12-26 13:47",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -34,7 +34,7 @@
       "accion": "Ver mapa AEMET (Nevadas) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#nevadas",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 13:31",
+      "fecha": "2026-12-22 13:45",
       "tiempo_real": true
     },
     {
@@ -45,7 +45,7 @@
       "accion": "Ver mapa AEMET (Lluvias) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#lluvias",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 13:31",
+      "fecha": "2026-12-22 13:45",
       "tiempo_real": true
     },
     {
@@ -56,7 +56,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 13:31",
+      "fecha": "2026-12-22 13:45",
       "tiempo_real": true
     },
     {
@@ -67,7 +67,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=43.033558,-3.1903322&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 13:31",
+      "fecha": "2026-12-22 13:45",
       "tiempo_real": true
     },
     {
@@ -78,7 +78,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 13:31",
+      "fecha": "2026-12-22 13:45",
       "tiempo_real": true
     },
     {
@@ -89,29 +89,18 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.647335,-3.393031&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 13:31",
+      "fecha": "2026-12-22 13:45",
       "tiempo_real": true
     },
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT N-122: Vehículo detenido / averiado en Fresnillo de las Dueñas, Burgos km 265.671",
-      "descripcion": "Incidencia activa en N-122: Vehículo detenido / averiado en Fresnillo de las Dueñas, Burgos km 265.671.",
+      "titulo": "🚨 DGT BU-542: Vehículo detenido / averiado en Espinosa de los Monteros, Burgos km 3.718",
+      "descripcion": "Incidencia activa en BU-542: Vehículo detenido / averiado en Espinosa de los Monteros, Burgos km 3.718.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.646927,-3.6492324&z=15",
+      "enlace": "https://www.google.com/maps?q=43.06982,-3.516&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 13:31",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-526: Vehículo detenido / averiado en Espinosa de los Monteros, Burgos km 10.047",
-      "descripcion": "Incidencia activa en BU-526: Vehículo detenido / averiado en Espinosa de los Monteros, Burgos km 10.047.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=43.075916,-3.54976&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-22 13:31",
+      "fecha": "2026-12-22 13:45",
       "tiempo_real": true
     },
     {
@@ -122,7 +111,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 13:31",
+      "fecha": "2026-12-22 13:45",
       "tiempo_real": true
     },
     {
@@ -133,7 +122,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.403797,-4.1858683&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 13:31",
+      "fecha": "2026-12-22 13:45",
       "tiempo_real": true
     },
     {

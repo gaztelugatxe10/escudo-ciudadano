@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "22-12-26 13:17",
+  "ultima_actualizacion": "22-12-26 13:33",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -34,7 +34,7 @@
       "accion": "Ver mapa AEMET (Nevadas) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#nevadas",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 13:16",
+      "fecha": "2026-12-22 13:31",
       "tiempo_real": true
     },
     {
@@ -45,7 +45,7 @@
       "accion": "Ver mapa AEMET (Lluvias) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#lluvias",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 13:16",
+      "fecha": "2026-12-22 13:31",
       "tiempo_real": true
     },
     {
@@ -56,7 +56,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 13:16",
+      "fecha": "2026-12-22 13:31",
       "tiempo_real": true
     },
     {
@@ -67,7 +67,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=43.033558,-3.1903322&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 13:16",
+      "fecha": "2026-12-22 13:31",
       "tiempo_real": true
     },
     {
@@ -78,51 +78,40 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 13:16",
+      "fecha": "2026-12-22 13:31",
       "tiempo_real": true
     },
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT CL-619: 2 tramos afectados",
-      "descripcion": "Incidencias activas en CL-619: Vehículo detenido / averiado en Aranda de Duero, Burgos km 72.967 · Vehículo detenido / averiado en Aranda de Duero, Burgos km 75.483.",
+      "titulo": "🚨 DGT CL-632: Vehículo detenido / averiado en Los Barrios de Bureba, Burgos km 14.907",
+      "descripcion": "Incidencia activa en CL-632: Vehículo detenido / averiado en Los Barrios de Bureba, Burgos km 14.907.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.678337,-3.722629&z=13",
+      "enlace": "https://www.google.com/maps?q=42.647335,-3.393031&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 13:16",
+      "fecha": "2026-12-22 13:31",
       "tiempo_real": true
     },
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-601: Vehículo detenido / averiado en Villadiego, Burgos km 23.431",
-      "descripcion": "Incidencia activa en BU-601: Vehículo detenido / averiado en Villadiego, Burgos km 23.431.",
+      "titulo": "🚨 DGT N-122: Vehículo detenido / averiado en Fresnillo de las Dueñas, Burgos km 265.671",
+      "descripcion": "Incidencia activa en N-122: Vehículo detenido / averiado en Fresnillo de las Dueñas, Burgos km 265.671.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.518238,-4.0054836&z=15",
+      "enlace": "https://www.google.com/maps?q=41.646927,-3.6492324&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 13:16",
+      "fecha": "2026-12-22 13:31",
       "tiempo_real": true
     },
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT A-1: Vehículo detenido / averiado en Villariezo, Burgos km 231.233",
-      "descripcion": "Incidencia activa en A-1: Vehículo detenido / averiado en Villariezo, Burgos km 231.233.",
+      "titulo": "🚨 DGT BU-526: Vehículo detenido / averiado en Espinosa de los Monteros, Burgos km 10.047",
+      "descripcion": "Incidencia activa en BU-526: Vehículo detenido / averiado en Espinosa de los Monteros, Burgos km 10.047.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.27682,-3.7037554&z=15",
+      "enlace": "https://www.google.com/maps?q=43.075916,-3.54976&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 13:16",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT N-122: Vehículo detenido / averiado en Aranda de Duero, Burgos km 272.827",
-      "descripcion": "Incidencia activa en N-122: Vehículo detenido / averiado en Aranda de Duero, Burgos km 272.827.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.664852,-3.7259984&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-22 13:16",
+      "fecha": "2026-12-22 13:31",
       "tiempo_real": true
     },
     {
@@ -133,7 +122,18 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 13:16",
+      "fecha": "2026-12-22 13:31",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT A-231: Obras / Mantenimiento en Padilla de Abajo, Burgos km 122.6",
+      "descripcion": "Incidencia activa en A-231: Obras / Mantenimiento en Padilla de Abajo, Burgos km 122.6.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.403797,-4.1858683&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-22 13:31",
       "tiempo_real": true
     },
     {
