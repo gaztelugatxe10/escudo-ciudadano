@@ -36,7 +36,7 @@ FEEDS = [
     {
         'url': 'https://www.mirandadeebro.es/feed/',
         'tipo': 'ayuda',
-        'categoria': 'Mi Ciudad',
+        'categoria': 'Miranda',
         'ambito': 'Miranda de Ebro',
         'tiene_fecha': True
     }
@@ -129,7 +129,7 @@ def cargar_contenido_existente():
             
             if fecha_item and fecha_item >= limite_fecha:
                 items_validos.append(item)
-            elif not fecha_item and cat in ['Alertas', 'Ayudas', 'Mi Ciudad']:
+            elif not fecha_item and cat in ['Alertas', 'Ayudas', 'Miranda']:
                 items_validos.append(item)
                 
     except FileNotFoundError:
@@ -432,7 +432,7 @@ def obtener_locales_extra_miranda(enlaces_vistos, titulos_vistos):
             titulos_vistos.add(tn)
             extras.append({
                 "tipo": "noticia",
-                "categoria": "Mi Ciudad",
+                "categoria": "Miranda",
                 "titulo": "⚽ CD Mirandés: " + txt,
                 "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
                 "accion": "Ver noticia oficial ↗",
@@ -450,7 +450,7 @@ def obtener_locales_extra_miranda(enlaces_vistos, titulos_vistos):
         enlaces_vistos.add(u_mem)
         extras.append({
             "tipo": "noticia",
-            "categoria": "Mi Ciudad",
+            "categoria": "Miranda",
             "titulo": "🏛️ Memoria Histórica: Centro de Interpretación Campo de Concentración",
             "descripcion": "C.C. Raimundo Porres (C/ República Argentina, 93). Visitas guiadas y exposición permanente. Tel: 647 791 400.",
             "accion": "Ver horarios y visitas ↗",
@@ -542,7 +542,7 @@ def obtener_datos():
             continue
         if it.get('categoria') == 'Ayudas' and not es_ayuda_valida_burgos(it.get('titulo', ''), it.get('descripcion', '')):
             continue
-        if it.get('categoria') == 'Mi Ciudad':
+        if it.get('categoria') == 'Miranda':
             if evento_ya_pasado(it.get('titulo', '') + ' ' + it.get('descripcion', '')):
                 continue
             if not it.get('fecha') or it.get('fecha') == datetime.now(ZoneInfo("Europe/Madrid")).strftime('%Y-%m-%d'):
@@ -605,19 +605,21 @@ def obtener_datos():
                             
                             # FILTRO 1: Feeds CON fecha -> si Miranda no trae fecha en RSS, asignar hoy; resto >30d descartar
                             if feed.get('tiene_fecha', True):
-                                if fecha_item == datetime.min and feed['categoria'] == 'Mi Ciudad':
+                                if fecha_item == datetime.min and feed['categoria'] == 'Miranda':
                                     fecha_item = ahora
                                 elif fecha_item == datetime.min or fecha_item < limite_fecha:
                                     continue
                             
-                            # FILTRO 2: Feeds SIN fecha (Ayudas CyL) -> fecha real de hoy + años 2026/2027
+                            # FILTRO 2: Feeds SIN fecha (Ayudas CyL) -> lectura íntegra sin recortes
                             else:
-                                if not es_anio_aceptado(title):
+                                if re.match(r"^(assistance for|financial assistance|grants for|language study|study grants|supplementary grants)", title.lower()):
+                                    continue
+                                if any(str(y) in title for y in range(2014, 2026)) and "2026" not in title and "2027" not in title:
                                     continue
                                 fecha_item = ahora
                             
                             # Evitar duplicar en Miranda avisos de AEMET o DGT (AP-1/N-1) ya activos en Alertas
-                            if feed['categoria'] == 'Mi Ciudad':
+                            if feed['categoria'] == 'Miranda':
                                 txt_m = (title + ' ' + pub).lower()
                                 hay_aemet = any('AEMET' in a.get('titulo', '') for a in datos if a.get('categoria') == 'Alertas')
                                 hay_dgt = any('DGT' in a.get('titulo', '') for a in datos if a.get('categoria') == 'Alertas')
@@ -628,7 +630,7 @@ def obtener_datos():
 
                             if feed['categoria'] == 'Ayudas' and not es_ayuda_valida_burgos(title):
                                 continue
-                            if feed['categoria'] == 'Mi Ciudad' and evento_ya_pasado(title):
+                            if feed['categoria'] == 'Miranda' and evento_ya_pasado(title):
                                 continue
                             resumen_real = extraer_resumen_web(link, headers)
                             desc_final = resumen_real if resumen_real else (f"Publicado el {pub[:16]}" if pub else "Aviso oficial publicado en fuente verificada.")
@@ -704,7 +706,7 @@ def verificar_enlace_ligero(url):
 def auditar_enlaces_y_guardar_salud(datos, ahora_es):
     enlaces_caidos = []
     # Comprobar guias, alertas activas y las 25 novedades mas recientes
-    candidatos = [i for i in datos if i.get('categoria') in ('Guías', 'Alertas', 'Mi Ciudad')][:35]
+    candidatos = [i for i in datos if i.get('categoria') in ('Guías', 'Alertas', 'Miranda')][:35]
     candidatos += [i for i in datos if i.get('categoria') == 'Ayudas'][:15]
     vistos_audit = set()
     for item in candidatos:
@@ -795,14 +797,14 @@ def guardar_datos(datos):
     if os.path.exists('contenido.bak1.json'):
         try:
             bak = json.load(open('contenido.bak1.json', encoding='utf-8')).get('contenido', [])
-            for cat_req in ('Alertas', 'Ayudas', 'Mi Ciudad', 'Guías'):
+            for cat_req in ('Alertas', 'Ayudas', 'Miranda', 'Guías'):
                 if not any(i.get('categoria') == cat_req for i in items):
                     items.extend([i for i in bak if i.get('categoria') == cat_req][:15])
         except Exception:
             pass
     items = items[:260]
     cats = {i.get('categoria') for i in items}
-    if len(items) < 15 or not {'Alertas', 'Ayudas', 'Mi Ciudad'}.issubset(cats):
+    if len(items) < 15 or not {'Alertas', 'Ayudas', 'Miranda'}.issubset(cats):
         print(f"🛡️ Guardarraíl activado: lote anómalo ({len(items)} items), se conserva {CONTENIDO_FILE} intacto.")
         return
     if os.path.exists('contenido.bak1.json'):
@@ -853,7 +855,7 @@ def obtener_documentacion_oculta_miranda(existentes):
                 vistos.add(enlace)
                 nuevos.append({
                     'tipo': 'ayuda',
-                    'categoria': 'Mi Ciudad',
+                    'categoria': 'Miranda',
                     'titulo': f"{tit} ({etiqueta})",
                     'descripcion': f"Convocatoria oficial publicada en la sección municipal de Miranda de Ebro ({etiqueta}).",
                     'fecha': hoy_str,
@@ -892,7 +894,7 @@ def obtener_documentacion_oculta_miranda(existentes):
             vistos.add(u)
             nuevos.append({
                 'tipo': 'noticia',
-                'categoria': 'Mi Ciudad',
+                'categoria': 'Miranda',
                 'titulo': f"Agenda Miranda: {slug}",
                 'descripcion': "Actividad o taller municipal publicado en la agenda oficial de eventos de Miranda de Ebro.",
                 'fecha': hoy_str,
@@ -910,161 +912,111 @@ def obtener_documentacion_oculta_miranda(existentes):
 
 def extraer_fecha_limite(texto):
     t = str(texto or '').lower()
-    if re.search(r"finalizado el plazo|finalizado plazo|cerrado plazo|plazo cerrado|plazo finalizado|no abierto plazo", t):
+    if re.search(r"finalizado el plazo|finalizado plazo|cerrado plazo|plazo cerrado|plazo finalizado|no abierto plazo|se relaciona el nombre de los beneficiarios|se conceden de oficio", t):
         return "CADUCADA", ""
-    m_sol = re.search(r"qu[eé] plazo tengo para solicitarlo[?:\s]+(.{15,260})", t)
-    zona = m_sol.group(1) if m_sol else re.sub(r"plazo de justificaci[oó]n.{0,160}", " ", t)
+    m_sol = re.search(r"qu[eé] plazo tengo para solicitarlo[?:\s]+(.*?)(?:lugar y forma|qu[eé] documentos|organismo:)", t, flags=re.S)
+    zona = m_sol.group(1) if m_sol else re.sub(r"plazo de justificaci[oó]n.{0,180}", " ", t)
     hoy = datetime.now().date()
-    meses = {
-        'enero': 1, 'febrero': 2, 'marzo': 3, 'abril': 4, 'mayo': 5, 'junio': 6,
-        'julio': 7, 'agosto': 8, 'septiembre': 9, 'setiembre': 9, 'octubre': 10, 'noviembre': 11, 'diciembre': 12
-    }
+    meses = {'enero':1,'febrero':2,'marzo':3,'abril':4,'mayo':5,'junio':6,'julio':7,'agosto':8,'septiembre':9,'setiembre':9,'octubre':10,'noviembre':11,'diciembre':12}
     fechas = []
-    for m in re.finditer(r"(?:hasta el|al|cierre|fin de plazo|plazo[^.\n]{0,45}?)\s+(\d{1,2})[/\-](\d{1,2})[/\-](20\d{2})", zona):
-        try:
-            d, mo, y = int(m.group(1)), int(m.group(2)), int(m.group(3))
-            fechas.append(datetime(y, mo, d).date())
-        except Exception:
-            pass
-    for m in re.finditer(r"(?:hasta el|al|cierre|fin de plazo|plazo[^.\n]{0,45}?)\s+(\d{1,2})\s+de\s+([a-zñ]+)\s+de\s+(20\d{2})", zona):
-        try:
-            d, mo, y = int(m.group(1)), meses.get(m.group(2), 0), int(m.group(3))
-            if mo:
-                fechas.append(datetime(y, mo, d).date())
-        except Exception:
-            pass
-    if not fechas:
-        return "ABIERTA", ""
+    for m in re.finditer(r"(\d{1,2})[/\-](\d{1,2})[/\-](20\d{2})", zona):
+        try: fechas.append(datetime(int(m.group(3)), int(m.group(2)), int(m.group(1))).date())
+        except Exception: pass
+    for m in re.finditer(r"(\d{1,2})\s+de\s+([a-zñ]+)\s+de\s+(20\d{2})", zona):
+        mo = meses.get(m.group(2), 0)
+        if mo:
+            try: fechas.append(datetime(int(m.group(3)), mo, int(m.group(1))).date())
+            except Exception: pass
+    if not fechas: return "ABIERTA", ""
     f_fin = max(fechas)
-    if f_fin < hoy:
-        return "CADUCADA", f_fin.strftime("%d/%m/%Y")
-    return "ABIERTA", f_fin.strftime("%d/%m/%Y")
+    return ("CADUCADA" if f_fin < hoy else "ABIERTA"), f_fin.strftime("%d/%m/%Y")
 
 def plazo_caducado(texto):
-    est, _ = extraer_fecha_limite(texto)
-    return est == "CADUCADA"
+    return extraer_fecha_limite(texto)[0] == "CADUCADA"
 
 def auditar_web_item(it):
-    if it.get("categoria") not in ("Ayudas", "Mi Ciudad"):
-        return it
-    if it.get("categoria") == "Mi Ciudad" and it.get("subcategoria") != "ayudas":
-        return it
+    if it.get("categoria") not in ("Ayudas", "Miranda"): return it
+    if it.get("categoria") == "Miranda" and evento_ya_pasado(it.get("titulo", "") + " " + it.get("descripcion", "")): return None
+    if it.get("auditado_web") and it.get("_cuerpo_ok"): return it
     url = it.get("enlace", "")
-    if not url.startswith("http"):
-        return it
+    if not url.startswith("http"): return it
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-        html = urllib.request.urlopen(req, timeout=7).read().decode("utf-8", "ignore")
-        cuerpo = re.sub(r"<[^>]+>", " ", html)
-        cuerpo = re.sub(r"\s+", " ", cuerpo)
+        html = urllib.request.urlopen(req, timeout=8).read().decode("utf-8", "ignore")
+        cuerpo = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", html, flags=re.S | re.I)
+        cuerpo = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", cuerpo))
         c_low = cuerpo.lower()
-
-        est, f_txt = extraer_fecha_limite(cuerpo)
-        if est == "CADUCADA":
-            return None
-
-        provs_otras = ["ávila", "avila", "león", "leon", "palencia", "salamanca", "segovia", "soria", "valladolid", "zamora"]
-        es_global = any(k in c_low for k in ["burgos", "miranda de ebro", "castilla y león", "territorio nacional", "toda españa", "conjunto del estado"])
-        solo_otra = any(p in it.get("titulo", "").lower() for p in provs_otras) and "burgos" not in it.get("titulo", "").lower()
-        if solo_otra or (not es_global and any(p in c_low for p in provs_otras)):
-            return None
-
-        m_ben = re.search(r"(?:qui[eé]n lo puede solicitar|beneficiarios)[?:\s]+(.{15,420})", c_low)
-        if m_ben:
-            bloque_ben = m_ben.group(1)
-            pub_rx = r"ayuntamientos|entidades locales|diputaciones|mancomunidades|consejos comarcales|universidades p[uú]blicas|centros docentes p[uú]blicos|gerencia regional de salud|gerencias de asistencia|personal vinculado laboralmente|empleados p[uú]blicos"
-            ciu_rx = r"personas f[ií]sicas|ciudadan|familia|trabajador|desemplead|aut[oó]nom|empresa|pyme|asociaci|sin [aá]nimo de lucro|particular|agricultor|ganader|alumn|estudiant|consumidor|vecin"
-            if re.search(pub_rx, bloque_ben) and not re.search(ciu_rx, bloque_ben):
-                return None
-
-        if f_txt and "⏳ Plazo hasta" not in it.get("descripcion", ""):
-            it["descripcion"] = f"⏳ Plazo hasta {f_txt} · " + it.get("descripcion", "")
+        if it.get("categoria") == "Ayudas":
+            est, f_txt = extraer_fecha_limite(cuerpo)
+            if est == "CADUCADA": return None
+            provs = ["ávila","avila","león","leon","palencia","salamanca","segovia","soria","valladolid","zamora","el bierzo","tierra de campos","la raya"]
+            t_s = it.get("titulo", "").lower().replace("castilla y león", "").replace("castilla y leon", "")
+            c_s = c_low.replace("castilla y león", "").replace("castilla y leon", "")
+            es_g = any(k in c_low for k in ["burgos", "miranda de ebro", "castilla y león", "territorio nacional", "toda españa"])
+            if (any(p in t_s for p in provs) and "burgos" not in t_s) or (not es_g and any(p in c_s for p in provs)): return None
+            m_obj = re.search(r"objeto[?:\s]+(.*?)(?:qu[eé] plazo|lugar y forma|qui[eé]n lo puede)", c_low)
+            obj_t = m_obj.group(1) if m_obj else ""
+            if any(p in obj_t.replace("castilla y león", "") for p in provs) and "burgos" not in obj_t: return None
+            m_ben = re.search(r"(?:qui[eé]n lo puede solicitar|beneficiarios)[?:\s]+(.*?)(?:qu[eé] requisitos|cuant[ií]a|qu[eé] documentos|organismo:)", c_low)
+            b_ben = m_ben.group(1) if m_ben else c_low[:800]
+            pub = r"ayuntamientos|entidades locales|diputaciones|mancomunidades|consejos comarcales|universidades p[uú]blicas|centros docentes p[uú]blicos|gerencia regional de salud|gerencias de asistencia|personal vinculado laboralmente|empleados p[uú]blicos|personal docente y laboral no docente|centros tecnol[oó]gicos inscritos|agrupaciones empresariales innovadoras"
+            ciu = r"personas f[ií]sicas|ciudadan|familia|trabajador|desemplead|aut[oó]nom|empresa|pyme|microempresa|industria|asociaci|sin [aá]nimo de lucro|particular|agricultor|ganader|apicultor|alumn|estudiant|consumidor|vecin|mujeres|j[oó]venes|titulares de explotaciones|centros especiales de empleo|federaciones|confederaciones"
+            if re.search(pub, b_ben) and not re.search(ciu, b_ben): return None
+            if f_txt and "⏳ Plazo hasta" not in it.get("descripcion", ""):
+                it["descripcion"] = f"⏳ Plazo hasta {f_txt} · " + it.get("descripcion", "")
+            it["_txt_c"] = (it.get("titulo", "") + " " + obj_t + " " + b_ben[:400]).lower()
         it["auditado_web"] = True
+        it["_cuerpo_ok"] = True
         return it
     except Exception:
         return it
 
 def clasificar_y_etiquetar_todo(items):
-    rx_no_ciudadano = re.compile(
-        r"^(Grants for|Language study grants|Supplementary grants|Convocatorias de Ayudas y Subvenciones Castilla)|"
-        r"\ba \d+\s+(agricultor|ganader|apicultor|titular|beneficiari)|"
-        r"ejecuci[oó]n de sentencia|oposici[oó]n|concurso-oposici[oó]n|plaza vacante|plazas vacantes|jefaturas de negociado|"
-        r"(ayuntamientos|entidades locales|municipios|mancomunidades|diputaciones provinciales|"
-        r"fondo de cohesi[oó]n|fondo de cooperaci[oó]n|fondo de impuestos propios|"
-        r"caminos rurales|reposici[oó]n de contenedores|maquinaria municipal|intensificar la actividad investigadora)",
-        re.I
-    )
+    rx_no = re.compile(r"^(assistance for|financial assistance|grants for|language study|study grants|supplementary grants|convocatorias de ayudas)|\ba \d+\s+(agricultor|ganader|apicultor|titular|beneficiari)|por orden agr/\d+/2026 a los|ejecuci[oó]n de sentencia|oposici[oó]n|concurso-oposici[oó]n|plaza vacante|plazas vacantes|jefaturas de negociado|^(ayudas a los municipios|ayudas a municipios|ayudas de la cooperaci[oó]n|ayudas directas de cooperaci[oó]n|fondo de cohesi[oó]n|fondo de impuestos propios|subvenciones a entidades locales|subvenciones destinadas a financiar proyectos de dinamizaci[oó]n|selecci[oó]n de proyectos de investigaci[oó]n biosanitaria|subvenciones directas / aportaci[oó]n|subvenciones directas de la direcci[oó]n|subvenciones nominativas|subvenciones a titulares de inmuebles)|centros tecnol[oó]gicos de castilla|agrupaciones empresariales innovadoras|coto de caza", re.I)
     from concurrent.futures import ThreadPoolExecutor
     with ThreadPoolExecutor(max_workers=12) as ex:
         items[:] = [x for x in ex.map(auditar_web_item, items) if x is not None]
-    anio_actual = datetime.now().year
-    items[:] = [
-        x for x in items
-        if not rx_no_ciudadano.search(x.get('titulo', ''))
-        and not plazo_caducado(x.get('titulo', '') + ' ' + x.get('descripcion', ''))
-        and not (any(str(y) in x.get('titulo', '') for y in range(2020, anio_actual)) and 'Miranda' in x.get('titulo', ''))
-    ]
-
+    anio_act = datetime.now().year
+    items[:] = [x for x in items if not rx_no.search(x.get('titulo', '')) and not plazo_caducado(x.get('titulo', '') + ' ' + x.get('descripcion', '')) and not (any(str(y) in x.get('titulo', '') for y in range(2020, anio_act)) and 'Miranda' in x.get('titulo', ''))]
     r_mir = re.compile(r"mirand[eé]s|anduva|centenario|f[uú]tbol|cantera|jabatos|segunda divisi[oó]n|primera federaci[oó]n|laliga")
     r_may = re.compile(r"ayuda|subvenci|bono|empleo|autoempleo|aut[oó]nomo|empresa|pyme|comercio|emprend|industria|hosteler|turismo|formaci|beca|aporta|bolsa de empleo|bolsa de trabajo")
-    r_mob = re.compile(r"obra|rotonda|calle|asfalt|tr[aá]fico|autobu|bus|basura|recogida|corte|agua|urban|luz|parque|rehabilitaci|acera|puente|alcantarill")
+    r_mob = re.compile(r"obra|calle|asfalt|tr[aá]fico|autobu|bus|corte|agua|urban|luz|parque|rehabilitaci|acera|puente|alcantarill")
     r_mcu = re.compile(r"cine|cultura|navid|reyes|cabalgata|cuentacuento|teatro|m[uú]sica|coral|exposici|memoria|concentraci|fiesta|concurso|libro|biblioteca|fotograf|deporte|torneo|carrera|patrimonio|museo|agenda miranda|vestir paredes")
-
+    r_mba = re.compile(r"aviso|bando|recogida de basuras|rotonda|pleno|ordenanza|calendario fiscal|padr[oó]n|cita previa")
     bloques = {
         'vivienda': (2, re.compile(r"vivienda|alquiler|arrendamiento|inquilin|rehabilitaci[oó]n de edifici|hipoteca|habitabilidad|accesibilidad|amianto|cubierta")),
-        'familia': (3, re.compile(r"familia|natalidad|conciliaci|ingreso m[ií]nimo|menor|infancia|hijo|maternidad|paternidad|guarder|comedor escolar|transporte escolar|vulnerab|renta garantizada|familia numerosa|juventud|juvenil|igualdad|voluntariado|pasaporte de vuelta|exterior|asistencia material")),
-        'mayores': (2, re.compile(r"^(?!.*expedientes de regulaci).*(dependencia|envejecimiento|residencia.*mayor|residencia.*ancian|residencia.*tercera|teleasistencia|tercera edad|cuidador|autonom[ií]a personal|sociosanitari|pensi[oó]n|personas mayores)")),
-        'energia': (2, re.compile(r"bono social|factura de la luz|energ[ií]a|el[eé]ctric|t[eé]rmic|fotovoltaic|calefacci|gas|combustible|biomasa|autoconsumo|caldera|aislamiento|movilidad el[eé]ctrica|beca|estudio|universidad|matr[ií]cula|releo|libros de texto|alumnado|enseñanzas|dispositivos digitales|bachillerato|formaci[oó]n profesional")),
-        'empleo': (3, re.compile(r"empleo|autoempleo|aut[oó]nomo|empresa|pyme|contrataci|contrato|emprend|comercio|comercial|mercado|industria|trabajador|desempleo|inserci[oó]n laboral|itinerarios personalizad|cooperativa|turismo|hosteler|kit digital|modernizaci[oó]n|ciberseguridad|maquinaria|artesana|formaci[oó]n profesional espec[ií]fica|formaci[oó]n de trabajadores|oferta formativa|expedientes de regulaci|bienestar laboral|lugares de trabajo|equipos de trabajo"))
+        'familia': (2, re.compile(r"familia|natalidad|conciliaci|ingreso m[ií]nimo|menor|infancia|hijo|maternidad|paternidad|guarder|comedor escolar|transporte escolar|vulnerab|renta garantizada|familia numerosa|juventud|juvenil|igualdad|violencia de g[eé]nero|hu[eé]rfan|permiso de conducci|ampas|madres y padres|pasaporte de vuelta")),
+        'mayores': (2, re.compile(r"^(?!.*expedientes de regulaci).*(dependencia|envejecimiento|residencia.*mayor|residencia.*ancian|residencia.*tercera|teleasistencia|tercera edad|cuidador|autonom[ií]a personal|sociosanitari|pensi[oó]n|personas mayores|productos farmac[eé]uticos|asistencia sanitaria)")),
+        'energia': (2, re.compile(r"bono social|factura de la luz|energ[ií]a|el[eé]ctric|t[eé]rmic|fotovoltaic|calefacci|gas|combustible|biomasa|autoconsumo|caldera|aislamiento|movilidad el[eé]ctrica")),
+        'empleo': (2, re.compile(r"empleo|autoempleo|aut[oó]nomo|empresa|pyme|contrataci|contrato|emprend|comercio|comercial|mercado|industria|trabajador|desempleo|inserci[oó]n laboral|itinerarios personalizad|cooperativa|turismo|hosteler|kit digital|modernizaci[oó]n|ciberseguridad|maquinaria|artesana|formaci[oó]n|incentivos regionales|predoctoral"))
     }
-
-    res = {}
-    hoy_iso = datetime.now().strftime('%Y-%m-%d')
+    res, hoy_iso = {}, datetime.now().strftime('%Y-%m-%d')
     for it in items:
-        tit = it.get('titulo', '').lower()
-        desc = it.get('descripcion', '').lower()
-        t_full = tit + ' ' + desc
+        tit, desc = it.get('titulo', '').lower(), it.get('descripcion', '').lower()
+        t_full = it.pop('_txt_c', tit + ' ' + desc)
         cat = it.get('categoria', '')
-
-        if cat == 'Mi Ciudad' or (it.get('ambito') == 'Miranda de Ebro' and cat != 'Alertas'):
-            it['categoria'] = 'Mi Ciudad'
+        if cat == 'Miranda' or (it.get('ambito') == 'Miranda de Ebro' and cat != 'Alertas'):
+            it['categoria'] = 'Miranda'
             if r_mir.search(t_full): sub = 'mirandes'
-            elif r_may.search(t_full) and not re.search(r"licita.*obra|obra.*licita", t_full): sub = 'ayudas'
-            elif r_mob.search(t_full) and 'vestir paredes' not in t_full: sub = 'obras'
+            elif r_mba.search(tit): sub = 'bandos'
+            elif r_may.search(tit) and not re.search(r"licita.*obra|obra.*licita", tit): sub = 'ayudas'
+            elif r_mob.search(tit) and 'vestir paredes' not in tit: sub = 'obras'
             elif r_mcu.search(t_full): sub = 'cultura'
-            else: sub = 'bandos'
-            it['subcategoria'] = sub
-            res[f"Mi Ciudad -> {sub}"] = res.get(f"Mi Ciudad -> {sub}", 0) + 1
-
+            else: sub = 'info_local'
+            it['subcategoria'], it['subcategorias'] = sub, [sub]
+            res[f"Miranda -> {sub}"] = res.get(f"Miranda -> {sub}", 0) + 1
         elif cat == 'Ayudas':
-            es_campo = bool(re.search(r"agricult|agr[ií]col|agrari|ganad|avicult|ap[ií]col|viñed|forestal|feader|pac\b|sigpac|silvopastor|razas aut[oó]ctonas|razas puras", tit))
-            es_empresa = bool(re.search(r"empresa|pyme|industrial|aut[oó]nomo|contrataci|contrato|desempleo|comercio", tit))
-            es_escolar = bool(re.search(r"bachillerato|alumnado|comedor escolar|transporte escolar|releo|libros de texto|universidad|matr[ií]cula|dispositivos digitales|educaci[oó]n infantil", tit))
-
-            puntos = {}
-            for clave, (umbral, rx) in bloques.items():
-                if clave == 'familia' and (es_campo or es_empresa):
-                    continue
-                if clave == 'empleo' and (es_campo or es_escolar):
-                    continue
-                p = len(rx.findall(tit)) * 3 + len(rx.findall(desc))
-                if p >= umbral:
-                    puntos[clave] = p
-
-            ordenados = sorted(puntos.items(), key=lambda x: x[1], reverse=True)
-            subs = [k for k, _ in ordenados[:2]]
-            it['subcategorias'] = subs
-            it['subcategoria'] = subs[0] if subs else 'general'
-            for s in (subs or ['general']):
-                res[f"Ayudas -> {s}"] = res.get(f"Ayudas -> {s}", 0) + 1
-
+            es_campo = bool(re.search(r"agricult|agr[ií]col|agrari|ganad|avicult|ap[ií]col|viñed|vitivin|forestal|feader|pac\b|sigpac|silvopastor|razas aut[oó]ctonas|razas puras|frutas y hortalizas|lobo|oso pardo|caza|cineg[eé]tic", tit))
+            puntos = {k: len(rx.findall(tit))*3 + len(rx.findall(t_full)) for k, (u, rx) in bloques.items() if not (es_campo and k in ('empleo','familia','energia')) and (len(rx.findall(tit))*3 + len(rx.findall(t_full))) >= u}
+            subs = [k for k, _ in sorted(puntos.items(), key=lambda x: x[1], reverse=True)[:2]] or ['todo_el_ano']
+            it['subcategorias'], it['subcategoria'] = subs, subs[0]
+            for s in subs: res[f"Ayudas -> {s}"] = res.get(f"Ayudas -> {s}", 0) + 1
         f = str(it.get('fecha') or it.get('fecha_scraping') or '')[:10]
-        if not re.match(r'^20\d{2}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$', f):
-            f = hoy_iso
+        if not re.match(r'^20\d{2}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$', f) or f > hoy_iso: f = hoy_iso
         it['fecha'] = f
-
-    items.sort(key=lambda x: x.get('fecha', ''), reverse=True)
-    return res
+        it.pop('_cuerpo_ok', None)
+    items.sort(key=lambda x: str(x.get('fecha', '0000-00-00')), reverse=True)
+    print(f"🧭 Desglose v102: {res}")
 
 if __name__ == '__main__':
     print(f"🔄 Actualizando datos... ({datetime.now().strftime('%Y-%m-%d %H:%M')})")

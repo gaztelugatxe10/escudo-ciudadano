@@ -544,7 +544,8 @@
     header { min-height: auto !important; padding: 1px 14px 12px 14px !important; display: flex; flex-direction: column; justify-content: space-between; }
     .header-top { padding-left: 0 !important; align-items: center !important; }
     .ubicacion-franja { background: transparent !important; border: none !important; padding: 4px 0 0 0 !important; margin-top: 24px !important; justify-content: space-between !important; }
-  </style>
+  .sub-badge{display:none;background:#dc2626;color:#fff;font-size:0.68rem;font-weight:800;padding:1px 5px;border-radius:999px;margin-left:3px;line-height:1.2;}.sub-badge.visible{display:inline-block;}
+</style>
 </head>
 <body>
   <!-- ===== CABECERA ===== -->
@@ -588,7 +589,7 @@
     </div>
     
         <button class="btn-guardar-perfil" onclick="guardarPerfil()">✅ Guardar y cerrar</button>
-    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:8px;padding:9px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-size:0.8rem;font-weight:700;cursor:pointer;">🔄 Buscar última versión (v101)</button>
+    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:8px;padding:9px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-size:0.8rem;font-weight:700;cursor:pointer;">🔄 Buscar última versión (v102)</button>
   </div>
 
   <section class="rapidos-wrap"><div class="rapidos-grid" id="grid-rapidos" style="margin-top:8px;">
@@ -618,20 +619,20 @@
     <div class="modal-r-box" style="padding-top:44px;"><button type="button" class="modal-r-x" onclick="cerrarRapido()" aria-label="Cerrar">✕</button><div id="modal-rapido-body"></div><button type="button" onclick="cerrarRapido()" style="width:100%; margin-top:10px; padding:11px; background:#2563eb; color:#ffffff; border:none; border-radius:10px; font-weight:700; font-size:0.9rem; cursor:pointer;">Cerrar ventana</button></div>
   </div>
   <div id="subfiltros-ayudas" style="display:none; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:7px; padding:10px 14px 4px;">
-    <button type="button" class="sub-pill" onclick="filtrarSubAyuda('todas', this)" style="border-color:#1d4ed8; background:#1d4ed8; color:#fff;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3.2" fill="currentColor" stroke="none"/></svg><span>Nuevos</span></button>
-    <button type="button" class="sub-pill" onclick="filtrarSubAyuda('vivienda', this)">🏠 Vivienda</button>
-    <button type="button" class="sub-pill" onclick="filtrarSubAyuda('familia', this)">👨‍👩‍👧 Familia</button>
-    <button type="button" class="sub-pill" onclick="filtrarSubAyuda('mayores', this)">👵 Mayores</button>
-    <button type="button" class="sub-pill" onclick="filtrarSubAyuda('empleo', this)">💼 Empleo</button>
-    <button type="button" class="sub-pill" onclick="filtrarSubAyuda('energia', this)">⚡ Energía</button>
+    <button type="button" class="sub-pill" onclick="filtrarSubAyuda('todo_el_ano', this)" style="border-color:#1d4ed8; background:#1d4ed8; color:#fff;">🔄 Todo el año<span class="sub-badge" id="sbadge-Ayudas-todo_el_ano"></span></button>
+    <button type="button" class="sub-pill" onclick="filtrarSubAyuda('vivienda', this)">🏠 Vivienda<span class="sub-badge" id="sbadge-Ayudas-vivienda"></span></button>
+    <button type="button" class="sub-pill" onclick="filtrarSubAyuda('familia', this)">👨‍👩‍👧 Familia<span class="sub-badge" id="sbadge-Ayudas-familia"></span></button>
+    <button type="button" class="sub-pill" onclick="filtrarSubAyuda('mayores', this)">👵 Mayores<span class="sub-badge" id="sbadge-Ayudas-mayores"></span></button>
+    <button type="button" class="sub-pill" onclick="filtrarSubAyuda('empleo', this)">💼 Empleo<span class="sub-badge" id="sbadge-Ayudas-empleo"></span></button>
+    <button type="button" class="sub-pill" onclick="filtrarSubAyuda('energia', this)">⚡ Energía<span class="sub-badge" id="sbadge-Ayudas-energia"></span></button>
   </div>
   <div id="subfiltros-miranda" style="display:none; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:7px; padding:10px 14px 4px;">
-    <button class="sub-pill-m" onclick="filtrarSubMiranda('todas', this)" style="min-height:42px; border-radius:10px; padding:6px 4px; font-size:0.8rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #1d4ed8; background:#1d4ed8; color:#fff;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3.2" fill="currentColor" stroke="none"/></svg><span>Nuevos</span></button>
-    <button class="sub-pill-m" onclick="filtrarSubMiranda('obras', this)" style="min-height:42px; border-radius:10px; padding:6px 4px; font-size:0.8rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">🚧 Obras</button>
-    <button class="sub-pill-m" onclick="filtrarSubMiranda('cultura', this)" style="min-height:42px; border-radius:10px; padding:6px 4px; font-size:0.8rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">🎭 Cultura</button>
-    <button class="sub-pill-m" onclick="filtrarSubMiranda('ayudas', this)" style="min-height:42px; border-radius:10px; padding:6px 4px; font-size:0.8rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">💰 Ayudas</button>
-    <button class="sub-pill-m" onclick="filtrarSubMiranda('bandos', this)" style="min-height:42px; border-radius:10px; padding:6px 4px; font-size:0.8rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">📢 Bandos</button>
-    <button class="sub-pill-m" onclick="filtrarSubMiranda('mirandes', this)" style="min-height:42px; border-radius:10px; padding:6px 4px; font-size:0.8rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;"><span style="font-size:0.75em; line-height:1;">⚽</span><span>Mirandés</span></button>
+    <button class="sub-pill-m" onclick="filtrarSubMiranda('info_local', this)" style="min-height:42px; border-radius:10px; padding:6px 4px; font-size:0.8rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #1d4ed8; background:#1d4ed8; color:#fff;">ℹ️ Info Local<span class="sub-badge" id="sbadge-Miranda-info_local"></span></button>
+    <button class="sub-pill-m" onclick="filtrarSubMiranda('obras', this)" style="min-height:42px; border-radius:10px; padding:6px 4px; font-size:0.8rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">🚧 Obras<span class="sub-badge" id="sbadge-Miranda-obras"></span></button>
+    <button class="sub-pill-m" onclick="filtrarSubMiranda('cultura', this)" style="min-height:42px; border-radius:10px; padding:6px 4px; font-size:0.8rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">🎭 Cultura<span class="sub-badge" id="sbadge-Miranda-cultura"></span></button>
+    <button class="sub-pill-m" onclick="filtrarSubMiranda('ayudas', this)" style="min-height:42px; border-radius:10px; padding:6px 4px; font-size:0.8rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">💰 Ayudas<span class="sub-badge" id="sbadge-Miranda-ayudas"></span></button>
+    <button class="sub-pill-m" onclick="filtrarSubMiranda('bandos', this)" style="min-height:42px; border-radius:10px; padding:6px 4px; font-size:0.8rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">📢 Bandos<span class="sub-badge" id="sbadge-Miranda-bandos"></span></button>
+    <button class="sub-pill-m" onclick="filtrarSubMiranda('mirandes', this)" style="min-height:42px; border-radius:10px; padding:6px 4px; font-size:0.8rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;"><span style="font-size:0.75em; line-height:1;">⚽</span><span>Mirandés</span><span class="sub-badge" id="sbadge-Miranda-mirandes"></span></button>
   </div>
   <main id="contenedor-tarjetas"></main>
   <footer id="pie-actualizacion" style="text-align:center; font-size:0.85rem; font-weight:700; color:#334155; position:relative; z-index:1; margin-top:-62px; padding:0 16px 85px;">Última revisión: cargando...</footer>
@@ -640,7 +641,7 @@
   <nav>
     <button onclick="filtrar('Alertas')" class="activo" data-cat="Alertas"><span class="badge-nav" id="badge-Alertas">0</span><span class="icono"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></span><span>Alertas</span></button>
     <button onclick="filtrar('Ayudas')" data-cat="Ayudas"><span class="badge-nav" id="badge-Ayudas">0</span><span class="icono"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M14.5 9.5a3.5 3.5 0 1 0 0 5M8.5 11h5M8.5 13h5"/></svg></span><span>Ayudas</span></button>
-    <button onclick="filtrar('Mi Ciudad')" data-cat="Mi Ciudad"><span class="badge-nav" id="badge-Mi Ciudad">0</span><span class="icono"><svg width="24" height="22" viewBox="0 0 44 36" fill="none" aria-hidden="true"><path d="M4 13 H40 V16.5 H4 Z" fill="#ffffff"/><path d="M6 16.5 H38 V25 H33.5 V21.5 C33.5 18.8 29.5 18.8 29.5 21.5 V25 H24 V21.2 C24 18.2 20 18.2 20 21.2 V25 H14.5 V21.5 C14.5 18.8 10.5 18.8 10.5 21.5 V25 H6 Z" fill="#ffffff"/><path d="M4 29 Q10 27.2 16 29 T28 29 T40 29" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/></svg></span><span>Miranda</span></button>
+    <button onclick="filtrar('Miranda')" data-cat="Miranda"><span class="badge-nav" id="badge-Miranda">0</span><span class="icono"><svg width="24" height="22" viewBox="0 0 44 36" fill="none" aria-hidden="true"><path d="M4 13 H40 V16.5 H4 Z" fill="#ffffff"/><path d="M6 16.5 H38 V25 H33.5 V21.5 C33.5 18.8 29.5 18.8 29.5 21.5 V25 H24 V21.2 C24 18.2 20 18.2 20 21.2 V25 H14.5 V21.5 C14.5 18.8 10.5 18.8 10.5 21.5 V25 H6 Z" fill="#ffffff"/><path d="M4 29 Q10 27.2 16 29 T28 29 T40 29" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/></svg></span><span>Miranda</span></button>
     <button onclick="filtrar('Buzón')" data-cat="Buzón"><span class="icono"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg></span><span>Buzón</span></button>
   </nav>
 
@@ -652,7 +653,7 @@
     let busquedaActual = '';
     let perfil = {
       localidad: 'miranda',
-      categorias: { Alertas: true, Ayudas: true, Guías: true, 'Mi Ciudad': true }
+      categorias: { Alertas: true, Ayudas: true, Guías: true, 'Miranda': true }
     };
     
     // Mapeo localidad -> datos ubicación + provincia farmacias
@@ -734,7 +735,7 @@
       const categorias = [
         { key: 'Alertas', nombre: 'Alertas', desc: 'Seguridad', color: '🚨' },
         { key: 'Ayudas', nombre: 'Ayudas', desc: 'Subvenciones', color: '💰' },
-        { key: 'Mi Ciudad', nombre: 'Miranda', desc: 'Local', color: '🏙️' }
+        { key: 'Miranda', nombre: 'Miranda', desc: 'Local', color: '🏙️' }
       ];
       contenedor.innerHTML = categorias.map(cat => `
         <div class="toggle-item">
@@ -905,10 +906,12 @@
     }
     function coincideSubMiranda(item) {
       if (subMirandaActiva === 'todas') return true;
+      if (item.subcategoria) return item.subcategoria === subMirandaActiva;
       return detectarSubMiranda(item) === subMirandaActiva;
     }
     function coincideSubAyuda(item) {
       if (subAyudaActiva === 'todas') return true;
+      if (subAyudaActiva === 'todo_el_ano') return Array.isArray(item.subcategorias) && item.subcategorias.includes('todo_el_ano');
       if (Array.isArray(item.subcategorias)) return item.subcategorias.includes(subAyudaActiva);
       const txt = ((item.titulo || '') + ' ' + (item.descripcion || '')).toLowerCase();
       if (subAyudaActiva === 'vivienda') {
@@ -1010,7 +1013,7 @@
       const contenedor = document.getElementById('contenedor-tarjetas');
       const barSub = document.getElementById('subfiltros-ayudas');
       const sinBusq = (!busquedaActual || busquedaActual.trim() === '');
-      if (barSub) barSub.style.display = (filtroActual === 'Ayudas' && sinBusq) ? 'grid' : 'none'; const bm = document.getElementById('subfiltros-miranda'); if (bm) bm.style.display = (filtroActual === 'Mi Ciudad' && sinBusq) ? 'grid' : 'none';
+      if (barSub) barSub.style.display = (filtroActual === 'Ayudas' && sinBusq) ? 'grid' : 'none'; const bm = document.getElementById('subfiltros-miranda'); if (bm) bm.style.display = (filtroActual === 'Miranda' && sinBusq) ? 'grid' : 'none';
       if (filtroActual === 'Buzón') { contenedor.innerHTML = vistaBuzon(); return; }
       if (window._busqAnterior !== (busquedaActual || '')) {
         window._busqAnterior = (busquedaActual || '');
@@ -1020,7 +1023,7 @@
       const infoSeccion = {
         'Alertas': { nombre: 'Alertas', sust: 'una alerta anterior', ej: 'corte de carretera' },
         'Ayudas': { nombre: 'Ayudas', sust: 'una ayuda anterior', ej: 'becas' },
-        'Mi Ciudad': { nombre: 'Miranda', sust: 'una noticia anterior', ej: 'cierre por obras' }
+        'Miranda': { nombre: 'Miranda', sust: 'una noticia anterior', ej: 'cierre por obras' }
       }[filtroActual];
 
       let html = '';
@@ -1030,17 +1033,17 @@
         return;
       }
 
-      if (filtroActual === 'Mi Ciudad' && sinBusq) {
+      if (filtroActual === 'Miranda' && sinBusq) {
         html += '<div class="seccion-titulo ciudad">Noticias locales</div>';
       }
 
       const items = lista.filter(item => {
-        if (filtroActual === 'Mi Ciudad') return item.categoria === 'Mi Ciudad' && coincideSubMiranda(item);
+        if (filtroActual === 'Miranda') return item.categoria === 'Miranda' && coincideSubMiranda(item);
         if (filtroActual === 'Ayudas') return item.categoria === 'Ayudas' && coincideSubAyuda(item);
         return item.categoria === filtroActual;
       });
 
-      if (items.length === 0 && filtroActual !== 'Mi Ciudad') {
+      if (items.length === 0 && filtroActual !== 'Miranda') {
         html += '<div class="vacio">No hay elementos en esta categoría</div>';
       }
 
@@ -1094,7 +1097,7 @@
       let svg = `<svg ${s}><polygon points="18,5 32,29 4,29" fill="#1d4ed8" stroke="#1e40af" stroke-width="1.8" stroke-linejoin="round"/><rect x="16.6" y="13" width="2.8" height="8" rx="1.2" fill="#ffffff"/><circle cx="18" cy="24.5" r="1.7" fill="#ffffff"/></svg>`;
       if (item.categoria === 'Ayudas') {
         svg = `<svg ${s}><circle cx="18" cy="18" r="14" fill="#1d4ed8"/><circle cx="18" cy="18" r="11" fill="none" stroke="#dbeafe" stroke-width="1.5"/><text x="18" y="23.5" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="800" font-family="sans-serif">€</text></svg>`;
-      } else if (item.categoria === 'Mi Ciudad') {
+      } else if (item.categoria === 'Miranda') {
         svg = `<svg ${s}><polygon points="18,5 31,13 5,13" fill="#1d4ed8"/><rect x="8" y="15" width="3.5" height="11" fill="#2563eb"/><rect x="16.2" y="15" width="3.5" height="11" fill="#2563eb"/><rect x="24.5" y="15" width="3.5" height="11" fill="#2563eb"/><rect x="5" y="27" width="26" height="3.2" rx="1" fill="#1d4ed8"/></svg>`;
       } else if (t.includes('NIEVE') || t.includes('NEVADA') || t.includes('HIELO')) {
         svg = `<svg ${s}><path d="M18 5 V31 M7 11.5 L29 24.5 M29 11.5 L7 24.5" stroke="#1d4ed8" stroke-width="2.6" stroke-linecap="round"/><circle cx="18" cy="18" r="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/></svg>`;
@@ -1124,7 +1127,7 @@
       let org = item.ambito || '';
       if (u.includes('cdmirandes.com')) org = 'CD Mirandés';
       else if (u.includes('mirandamemoria.es')) org = 'Memoria Histórica';
-      else if (u.includes('mirandadeebro.es') || item.categoria === 'Mi Ciudad') org = 'Ayto. Miranda';
+      else if (u.includes('mirandadeebro.es') || item.categoria === 'Miranda') org = 'Ayto. Miranda';
       else if (u.includes('jcyl.es') || org === 'Castilla y León') org = 'Junta CyL';
       else if (u.includes('burgos.es')) org = 'Diputación Burgos';
       else if (u.includes('aemet.es')) org = 'AEMET';
@@ -1181,18 +1184,33 @@
     }
     function actualizarBadges() {
       const vistos = JSON.parse(localStorage.getItem('escudo_vistos') || '{}');
-      ['Alertas', 'Ayudas', 'Mi Ciudad'].forEach(cat => {
+      let totalAppNuevos = 0;
+      ['Alertas', 'Ayudas', 'Miranda'].forEach(cat => {
         const b = document.getElementById('badge-' + cat);
-        if (!b) return;
         const items = datos.filter(i => i.categoria === cat);
-        if (!vistos[cat]) { vistos[cat] = items.map(i => i.titulo); localStorage.setItem('escudo_vistos', JSON.stringify(vistos)); return; }
-        const n = items.filter(i => !vistos[cat].includes(i.titulo)).length;
-        b.textContent = n > 9 ? '9+' : n;
-        b.classList.toggle('visible', n > 0);
+        if (!vistos[cat]) { vistos[cat] = items.map(i => i.titulo); localStorage.setItem('escudo_vistos', JSON.stringify(vistos)); }
+        const nuevos = items.filter(i => !vistos[cat].includes(i.titulo));
+        if (b) {
+          b.textContent = nuevos.length > 9 ? '9+' : nuevos.length;
+          b.classList.toggle('visible', nuevos.length > 0);
+        }
+        totalAppNuevos += nuevos.length;
+        const subs = cat === 'Ayudas' ? ['todo_el_ano','vivienda','familia','mayores','empleo','energia'] : (cat === 'Miranda' ? ['info_local','obras','cultura','ayudas','bandos','mirandes'] : []);
+        subs.forEach(s => {
+          const sb = document.getElementById('sbadge-' + cat + '-' + s);
+          if (!sb) return;
+          const cnt = nuevos.filter(i => cat === 'Ayudas' ? (Array.isArray(i.subcategorias) ? i.subcategorias.includes(s) : i.subcategoria === s) : ((i.subcategoria || detectarSubMiranda(i)) === s)).length;
+          sb.textContent = cnt > 9 ? '9+' : cnt;
+          sb.classList.toggle('visible', cnt > 0);
+        });
       });
+      if ('setAppBadge' in navigator) {
+        if (totalAppNuevos > 0) navigator.setAppBadge(totalAppNuevos).catch(() => {});
+        else if ('clearAppBadge' in navigator) navigator.clearAppBadge().catch(() => {});
+      }
     }
     function marcarVisto(cat) {
-      if (!['Alertas', 'Ayudas', 'Mi Ciudad'].includes(cat)) return;
+      if (!['Alertas', 'Ayudas', 'Miranda'].includes(cat)) return;
       const vistos = JSON.parse(localStorage.getItem('escudo_vistos') || '{}');
       vistos[cat] = datos.filter(i => i.categoria === cat).map(i => i.titulo);
       localStorage.setItem('escudo_vistos', JSON.stringify(vistos));
@@ -1310,7 +1328,7 @@
         porCat[item.categoria].push(item);
       });
       
-      const ordenCats = ['Alertas', 'Ayudas', 'Mi Ciudad'];
+      const ordenCats = ['Alertas', 'Ayudas', 'Miranda'];
       ordenCats.forEach(cat => {
         if (porCat[cat]) {
           html += '<div class="seccion-titulo">' + cat + ' (' + porCat[cat].length + ')</div>';

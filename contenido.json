@@ -1,142 +1,19 @@
 {
-  "ultima_actualizacion": "22-12-26 15:21",
+  "ultima_actualizacion": "22-12-26 18:26",
   "contenido": [
     {
       "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
+      "categoria": "Miranda",
       "titulo": "Vestir paredes para el Casco Histórico",
       "descripcion": "Publicado el Wed, 16 Dec 2026",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.mirandadeebro.es/vestir-paredes-para-el-casco-historico/",
       "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-26",
-      "subcategoria": "cultura"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Bono Social Eléctrico - Descuento en factura de la luz para consumidores vulnerables",
-      "descripcion": "Ayuda fija: Descuento del 25%-100% en factura eléctrica para consumidores vulnerables, severamente vulnerables y en riesgo de exclusión. Renovado automáticamente cada 2 años.",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.bonosocial.gob.es",
-      "ambito": "Nacional",
-      "auditado_web": true,
+      "fecha": "2026-12-22",
+      "subcategoria": "cultura",
       "subcategorias": [
-        "energia",
-        "familia"
-      ],
-      "subcategoria": "energia",
-      "fecha": "2026-12-22"
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🌨️ AEMET: Nivel amarillo por Nevadas en Cordillera Cantábrica de Burgos, Ibérica de Burgos",
-      "descripcion": "Acumulación de nieve en 24 horas: 10 cm. Cota de nieve entre 1100-1200 metros. Esta acumulación se espera por encima de 1200-1300 metros. Empieza hoy martes a las 10:00 y acaba a las 17:59. Zonas: Cordillera Cantábrica de Burgos, Ibérica de Burgos.",
-      "accion": "Ver mapa AEMET (Nevadas) ↗",
-      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#nevadas",
-      "ambito": "Burgos",
-      "fecha": "2026-12-22",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🌧️ AEMET: Nivel amarillo por Lluvias en Cordillera Cantábrica de Burgos, Miranda y Norte de Burgos",
-      "descripcion": "Precipitación acumulada en 12 horas: 40 litros por metro cuadrado. En el norte de la zona. Empieza hoy martes a las 00:00 de la madrugada y acaba a las 17:59. Zonas: Cordillera Cantábrica de Burgos, Miranda y Norte de Burgos.",
-      "accion": "Ver mapa AEMET (Lluvias) ↗",
-      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#lluvias",
-      "ambito": "Burgos",
-      "fecha": "2026-12-22",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT AP-1: 4 tramos afectados",
-      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0 · Vehículo detenido / averiado en Zuñeda, Burgos km 47.335 · Vehículo detenido / averiado en Grisaleña, Burgos km 45.057.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
-      "ambito": "Burgos",
-      "fecha": "2026-12-22",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-550: Obstáculo en calzada en Valle de Mena, Burgos km 34.0",
-      "descripcion": "Incidencia activa en BU-550: Obstáculo en calzada en Valle de Mena, Burgos km 34.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=43.033558,-3.1903322&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-22",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2",
-      "descripcion": "Incidencia activa en N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-22",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-526: Vehículo detenido / averiado en Espinosa de los Monteros, Burgos km 9.304",
-      "descripcion": "Incidencia activa en BU-526: Vehículo detenido / averiado en Espinosa de los Monteros, Burgos km 9.304.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=43.074768,-3.5411596&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-22",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT A-1: Vehículo detenido / averiado en Bahabón de Esgueva, Burgos km 180.042",
-      "descripcion": "Incidencia activa en A-1: Vehículo detenido / averiado en Bahabón de Esgueva, Burgos km 180.042.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.852722,-3.72541&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-22",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT N-1: Vehículo detenido / averiado en Rubena, Burgos km 251.359",
-      "descripcion": "Incidencia activa en N-1: Vehículo detenido / averiado en Rubena, Burgos km 251.359.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.392303,-3.5643167&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-22",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT N-234: Vehículo detenido / averiado en Sarracín, Burgos km 483.289",
-      "descripcion": "Incidencia activa en N-234: Vehículo detenido / averiado en Sarracín, Burgos km 483.289.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.26082,-3.695835&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-22",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3",
-      "descripcion": "Incidencia activa en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-22",
-      "tiempo_real": true
+        "cultura"
+      ]
     },
     {
       "tipo": "alerta",
@@ -156,8 +33,10 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285644012206/Propuesta",
       "ambito": "Castilla y León",
-      "subcategorias": [],
-      "subcategoria": "general",
+      "subcategorias": [
+        "todo_el_ano"
+      ],
+      "subcategoria": "todo_el_ano",
       "fecha": "2026-12-22",
       "auditado_web": true
     },
@@ -169,82 +48,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705453642/Propuesta",
       "ambito": "Castilla y León",
-      "subcategorias": [],
-      "subcategoria": "general",
-      "fecha": "2026-12-22",
-      "auditado_web": true
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Ayudas de la Cooperación Económica Local General 2026",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285611017649/Propuesta",
-      "ambito": "Castilla y León",
-      "subcategorias": [],
-      "subcategoria": "general",
-      "fecha": "2026-12-22",
-      "auditado_web": true
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Ayudas directas a explotaciones agrícolas de cereal para compensar el incremento del coste del gasóleo agrícola en 2026",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705381397/Propuesta",
-      "ambito": "Castilla y León",
       "subcategorias": [
-        "energia"
+        "todo_el_ano"
       ],
-      "subcategoria": "energia",
+      "subcategoria": "todo_el_ano",
       "fecha": "2026-12-22",
-      "auditado_web": true
-    },
-    {
-      "tipo": "noticia",
-      "categoria": "Mi Ciudad",
-      "titulo": "⚽ CD Mirandés: JUNTA GENERAL ORDINARIA",
-      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
-      "accion": "Ver noticia oficial ↗",
-      "enlace": "https://cdmirandes.com/noticias/junta-general-ordinaria_2026",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-22",
-      "subcategoria": "mirandes"
-    },
-    {
-      "tipo": "noticia",
-      "categoria": "Mi Ciudad",
-      "titulo": "⚽ CD Mirandés: Cinco victorias en este fin de semana de cantera Nuestra cantera sumó cinco victorias en los ocho partidos disputados este fin de semana, en una jornada marcada por las suspensiones por la climatología. Destacaron la primera victoria de la temporada de nuestro filial, la quinta consecutiva del Juvenil 1ª Regional y la goleada del Benjamín 1ª Provincial a domicilio.",
-      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
-      "accion": "Ver noticia oficial ↗",
-      "enlace": "https://cdmirandes.com/noticias/cinco-victorias-en-este-fin-de-semana-de-cantera",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-22",
-      "subcategoria": "mirandes"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Miranda de Ebro arranca 2027 con una completa programación cultural para todos los públicos",
-      "descripcion": "Buscar Trámites Inicio Noticias Miranda de Ebro arranca 2027 con una completa programación cultural para todos los públicos Miranda de Ebro arranca 2027 con una completa programación cultural para todos los públicos 2...",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.mirandadeebro.es/miranda-de-ebro-arranca-2027-con-una-completa-programacion-cultural-para-todos-los-publicos/",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-22",
-      "subcategoria": "obras"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Miranda de Ebro, protagonista en los premios a la transformación empresarial del año 2026, al recibir dos premios a nivel estatal",
-      "descripcion": "⏳ Plazo hasta 22/12/2026 · Buscar Trámites Inicio Noticias Miranda de Ebro, protagonista en los premios a la transformación empresarial del año 2026, al recibir dos premios a nivel estatal Miranda de Ebro, protagonista en los premios a la trans...",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.mirandadeebro.es/miranda-de-ebro-protagonista-en-los-premios-a-la-transformacion-empresarial-del-ano-2026-al-recibir-dos-premios-a-nivel-estatal/",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-22",
-      "subcategoria": "ayudas",
       "auditado_web": true
     },
     {
@@ -263,140 +71,269 @@
       "subcategoria": "empleo"
     },
     {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "Recomendaciones de ciberseguridad ante ciberincidentes",
+      "descripcion": "Cualquier persona que reciba una comunicación sobre un supuesto incidente, especialmente si utiliza los servicios de la entidad suplantada o si esta le ha informado de que sus datos han quedado expuestos.",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.incibe.es/ciudadania/avisos/recomendaciones-de-ciberseguridad-ante-ciberincidentes",
+      "ambito": "Nacional",
+      "fecha": "2026-12-22"
+    },
+    {
       "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
+      "categoria": "Ayudas",
+      "titulo": "Ayuda económica a las mujeres víctimas de violencia de género",
+      "descripcion": "Ayuda económica de pago único dirigida a mujeres víctimas de violencia de género que residan en la Comunidad de Castilla y León, carezcan de recursos económicos suficientes y tengan especiales dificultades para obtene...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1217924366309/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "familia"
+      ],
+      "subcategoria": "familia"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayuda económica y acceso gratuito a estudios universitarios para huérfanos y huérfanas de víctimas de violencia de género",
+      "descripcion": "Regular los requisitos, condiciones y el procedimiento aplicable para la concesión de una ayuda económica a los hijos e hijas menores de edad de las mujeres víctimas mortales por violencia de género.",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284814848738/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "familia"
+      ],
+      "subcategoria": "familia"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas a los fondos y programas operativos de las organizaciones de productores de frutas y hortalizas",
+      "descripcion": "Tramitación de las solicitudes de las organizaciones de productores de frutas y hortalizas y de sus asociaciones para la aprobación de los programas operativos y sus modificaciones, del importe de los fondos operativo...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284880072494/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "todo_el_ano"
+      ],
+      "subcategoria": "todo_el_ano"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas por desplazamiento, manutención y alojamiento derivados de asistencia sanitaria",
+      "descripcion": "Regulación de las ayudas para el desplazamiento con fines asistenciales, así como el alojamiento y la manutención a los pacientes y, en su caso, a sus acompañantes, cuando se trasladen para recibir asistencia sanitari...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1270037568449/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "mayores"
+      ],
+      "subcategoria": "mayores"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Bono alquiler joven en la Comunidad de Castilla y León",
+      "descripcion": "⏳ Plazo hasta 20/01/2027 · Convocar el Bono Alquiler Joven para facilitar el acceso y disfrute de una vivienda o habitación en régimen de alquiler o cesión de uso a personas jóvenes con escasos recursos económicos residentes en Castilla y León,...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285193085226/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "vivienda"
+      ],
+      "subcategoria": "vivienda"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Incentivos regionales",
+      "descripcion": "Fomentar la actividad empresarial y orientar su localización hacia zonas previamente determinadas, al objeto de reducir las diferencias de situación económica en el territorio nacional, repartir más equilibradamente l...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1237191611421/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Pagos compensatorios derivados de los daños producidos por el lobo en las explotaciones ganaderas en Castilla y León",
+      "descripcion": "Regular el régimen de los pagos compensatorios derivados de los daños ocasionados por el lobo en el territorio de la comunidad de Castilla y León, tanto a las explotaciones ganaderas de la Comunidad de Castilla y León...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285268706462/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "todo_el_ano"
+      ],
+      "subcategoria": "todo_el_ano"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Pagos derivados de los daños a la agricultura y ganadería ocasionados por las especies cazables dentro de los terrenos cinegéticos",
+      "descripcion": "Regular el régimen de los pagos derivados de los daños y perjuicios ocasionados por las especies cazables dentro de los terrenos cinegéticos cuya titularidad corresponde a la Comunidad de Castilla y León, así como el ...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284723802487/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "todo_el_ano"
+      ],
+      "subcategoria": "todo_el_ano"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a favorecer la digitalización básica en las microempresas de Castilla y León",
+      "descripcion": "⏳ Plazo hasta 15/02/2027 · Concesión de subvenciones, en régimen de concurrencia no competitiva atendiendo a su orden de presentación, destinadas a financiar los proyectos de digitalización básica en las microempresas de Castilla y León.",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285693554264/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a financiar proyectos de expansión internacional de las PYMES de Castilla y León (2026)",
+      "descripcion": "⏳ Plazo hasta 28/02/2027 · Convocatoria, en régimen de concurrencia no competitiva, para la concesión de subvenciones destinadas a financiar los proyectos de expansión internacional de las pymes de Castilla y León con el fin de mejorar su compe...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285663561098/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a la financiación del programa específico de formación y acciones de apoyo al empleo de personas con discapacidad",
+      "descripcion": "Convocatoria de subvenciones, en régimen de concesión directa, y cofinanciadas por el Fondo Social Europeo (Programa Operativo 2014/2020), para la financiación de los gastos generados a las entidades sin ánimo de lucr...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285062935344/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para facilitar la obtención del permiso de conducción de la clase B a las personas jóvenes de Castilla y León",
+      "descripcion": "⏳ Plazo hasta 15/01/2027 · Convocar, en régimen de concurrencia competitiva, la concesión de subvenciones para facilitar la obtención del permiso de conducción de la clase B a las personas jóvenes de Castilla y León, con la finalidad de fomenta...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285684640457/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "familia"
+      ],
+      "subcategoria": "familia"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para la financiación de actividades de participación educativa llevadas a cabo por las asociaciones de madres y padres de alumnos de enseñanza no universitaria de la Comunidad de Castilla y León (Curso 2026-2027)",
+      "descripcion": "⏳ Plazo hasta 05/02/2027 · Convocar subvenciones, en régimen de concurrencia competitiva, destinadas a la financiación de las actividades de participación educativa llevadas a cabo por asociaciones de madres y padres de alumnos de enseñanza no ...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705338589/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "familia"
+      ],
+      "subcategoria": "familia"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Miranda",
       "titulo": "BECAS CONSERVATORIO 2026-2027 (Subvención Municipal · Miranda)",
       "descripcion": "Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Subvención Municipal · Miranda).",
       "fecha": "2026-12-22",
       "accion": "Consultar bases en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/becas-conservatorio-2026-2027/",
       "ambito": "Miranda de Ebro",
-      "subcategoria": "ayudas"
-    },
-    {
-      "tipo": "noticia",
-      "categoria": "Mi Ciudad",
-      "titulo": "⚽ CD Mirandés: Los empresarios de Miranda de Ebro brindan por el centenario del Club Deportivo Mirandés",
-      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
-      "accion": "Ver noticia oficial ↗",
-      "enlace": "https://cdmirandes.com/noticias/los-empresarios-de-miranda-brindan-por-el-centenario-del-club-deportivo-mirandes",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-21",
-      "subcategoria": "mirandes"
-    },
-    {
-      "tipo": "noticia",
-      "categoria": "Mi Ciudad",
-      "titulo": "⚽ CD Mirandés: COMUNICADO OFICIAL, CLUB DEPORTIVO MIRANDÉS S.A.D.",
-      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
-      "accion": "Ver noticia oficial ↗",
-      "enlace": "https://cdmirandes.com/noticias/comunicado-oficial-club-deportivo-mirandes-sad-1612",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-21",
-      "subcategoria": "mirandes"
-    },
-    {
-      "tipo": "noticia",
-      "categoria": "Mi Ciudad",
-      "titulo": "⚽ CD Mirandés: A la venta las entradas para dieciseisavos de final de Copa",
-      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
-      "accion": "Ver noticia oficial ↗",
-      "enlace": "https://cdmirandes.com/noticias/a-la-venta-las-entradas-para-dieciseisavos-de-final-de-copa",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-21",
-      "subcategoria": "mirandes"
-    },
-    {
-      "tipo": "noticia",
-      "categoria": "Mi Ciudad",
-      "titulo": "⚽ CD Mirandés: El CD Mirandés presenta la camiseta del Centenario: 100 años de historia, un sentimiento eterno",
-      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
-      "accion": "Ver noticia oficial ↗",
-      "enlace": "https://cdmirandes.com/noticias/el-cd-mirandes-presenta-la-camiseta-del-centenario-100-anos-de-historia-un-sentimiento-eterno",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-21",
-      "subcategoria": "mirandes"
-    },
-    {
-      "tipo": "noticia",
-      "categoria": "Mi Ciudad",
-      "titulo": "⚽ CD Mirandés: Fin de semana completo para nuestra cantera",
-      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
-      "accion": "Ver noticia oficial ↗",
-      "enlace": "https://cdmirandes.com/noticias/fin-de-semana-completo-para-nuestra-cantera",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-21",
-      "subcategoria": "mirandes"
-    },
-    {
-      "tipo": "noticia",
-      "categoria": "Mi Ciudad",
-      "titulo": "⚽ CD Mirandés: Entradas a la venta para el Pontevedra CF - CD Mirandés",
-      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
-      "accion": "Ver noticia oficial ↗",
-      "enlace": "https://cdmirandes.com/noticias/entradas-a-la-venta-para-el-pontevedra-cf-cd-mirandes",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-21",
-      "subcategoria": "mirandes"
-    },
-    {
-      "tipo": "noticia",
-      "categoria": "Mi Ciudad",
-      "titulo": "🏛️ Memoria Histórica: Centro de Interpretación Campo de Concentración",
-      "descripcion": "C.C. Raimundo Porres (C/ República Argentina, 93). Visitas guiadas y exposición permanente. Tel: 647 791 400.",
-      "accion": "Ver horarios y visitas ↗",
-      "enlace": "https://mirandamemoria.es/centro-de-interpretacion/",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-21",
-      "subcategoria": "cultura"
-    },
-    {
-      "tipo": "noticia",
-      "categoria": "Mi Ciudad",
-      "titulo": "⚽ CD Mirandés: Gran fin de semana de cantera con seis victorias para nuestros equipos",
-      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
-      "accion": "Ver noticia oficial ↗",
-      "enlace": "https://cdmirandes.com/noticias/gran-fin-de-semana-de-cantera-con-seis-victorias-para-nuestros-equipos",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-21",
-      "subcategoria": "mirandes"
-    },
-    {
-      "tipo": "noticia",
-      "categoria": "Mi Ciudad",
-      "titulo": "⚽ CD Mirandés: PLAN SEMANAL | Última semana de competición del año",
-      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
-      "accion": "Ver noticia oficial ↗",
-      "enlace": "https://cdmirandes.com/noticias/plan-semanal-or-ultima-semana-de-competicion-del-ano",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-21",
-      "subcategoria": "mirandes"
-    },
-    {
-      "tipo": "noticia",
-      "categoria": "Mi Ciudad",
-      "titulo": "⚽ CD Mirandés: El primer equipo regresa a los entrenamientos el 28 de diciembre",
-      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
-      "accion": "Ver noticia oficial ↗",
-      "enlace": "https://cdmirandes.com/noticias/el-primer-equipo-regresa-a-los-entrenamientos-el-28-de-diciembre",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-21",
-      "subcategoria": "mirandes"
+      "auditado_web": true,
+      "subcategoria": "ayudas",
+      "subcategorias": [
+        "ayudas"
+      ]
     },
     {
       "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Ayudas para el apoyo a los emprendedores en Tierra de Campos (2026)",
-      "descripcion": "⏳ Plazo hasta 15/01/2027 · Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285649584366/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
+      "categoria": "Miranda",
+      "titulo": "Bases que han de regir la constitucion de una bolsa de empleo de tecnico a en cultura del ayuntamiento de miranda de ebro (Empleo Público · Miranda)",
+      "descripcion": "Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
+      "fecha": "2026-12-22",
+      "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
+      "enlace": "https://www.mirandadeebro.es/documentacion/bases-que-han-de-regir-la-constitucion-de-una-bolsa-de-empleo-de-tecnico-a-en-cultura-del-ayuntamiento-de-miranda-de-ebro/",
+      "ambito": "Miranda de Ebro",
+      "auditado_web": true,
+      "subcategoria": "ayudas",
       "subcategorias": [
-        "empleo"
-      ],
-      "subcategoria": "empleo",
-      "auditado_web": true
+        "ayudas"
+      ]
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Miranda",
+      "titulo": "Agenda Miranda: Taller fotografia digital enero marzo 2027",
+      "descripcion": "Actividad o taller municipal publicado en la agenda oficial de eventos de Miranda de Ebro.",
+      "fecha": "2026-12-22",
+      "accion": "Consultar horarios e inscripción",
+      "enlace": "https://www.mirandadeebro.es/evento/taller-fotografia-digital-enero-marzo-2027/",
+      "ambito": "Miranda de Ebro",
+      "auditado_web": true,
+      "subcategoria": "cultura",
+      "subcategorias": [
+        "cultura"
+      ]
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Miranda",
+      "titulo": "Agenda Miranda: Talleres municipales 2026 2027",
+      "descripcion": "Actividad o taller municipal publicado en la agenda oficial de eventos de Miranda de Ebro.",
+      "fecha": "2026-12-22",
+      "accion": "Consultar horarios e inscripción",
+      "enlace": "https://www.mirandadeebro.es/evento/talleres-municipales-2026-2027/",
+      "ambito": "Miranda de Ebro",
+      "auditado_web": true,
+      "subcategoria": "cultura",
+      "subcategorias": [
+        "cultura"
+      ]
     },
     {
       "tipo": "ayuda",
@@ -416,21 +353,6 @@
     {
       "tipo": "ayuda",
       "categoria": "Ayudas",
-      "titulo": "Becas de colaboradores en Residencias Deportivas (2ª Convocatoria curso 2026-2027)",
-      "descripcion": "⏳ Plazo hasta 30/12/2026 · Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285704862892/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "energia"
-      ],
-      "subcategoria": "energia",
-      "auditado_web": true
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
       "titulo": "Becas y Ayudas para trabajadores desempleados que participen en formación de oferta (oferta formativa prevista en la Orden EFP/942/2022) (2026)",
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
@@ -439,7 +361,7 @@
       "fecha": "2026-12-20",
       "subcategorias": [
         "empleo",
-        "energia"
+        "familia"
       ],
       "subcategoria": "empleo",
       "auditado_web": true
@@ -453,21 +375,10 @@
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285680309258/Propuesta",
       "ambito": "Castilla y León",
       "fecha": "2026-12-20",
-      "subcategorias": [],
-      "subcategoria": "general",
-      "auditado_web": true
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones a titulares de inmuebles en los que se realojaron a residentes de centros de servicios sociales como consecuencia de los incendios forestales (2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285697977272/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [],
-      "subcategoria": "general",
+      "subcategorias": [
+        "todo_el_ano"
+      ],
+      "subcategoria": "todo_el_ano",
       "auditado_web": true
     },
     {
@@ -477,21 +388,6 @@
       "descripcion": "⏳ Plazo hasta 31/12/2026 · Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638707227/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "empleo"
-      ],
-      "subcategoria": "empleo",
-      "auditado_web": true
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones destinadas a la financiación del programa de itinerarios personalizados de inserción sociolaboral para jóvenes con discapacidad (Años 2025 y 2026)",
-      "descripcion": "⏳ Plazo hasta 28/02/2027 · Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285545902369/Propuesta",
       "ambito": "Castilla y León",
       "fecha": "2026-12-20",
       "subcategorias": [
@@ -524,15 +420,17 @@
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705434434/Propuesta",
       "ambito": "Castilla y León",
       "fecha": "2026-12-20",
-      "subcategorias": [],
-      "subcategoria": "general",
+      "subcategorias": [
+        "familia"
+      ],
+      "subcategoria": "familia",
       "auditado_web": true
     },
     {
       "tipo": "ayuda",
       "categoria": "Ayudas",
       "titulo": "Subvenciones para financiar proyectos empresariales de inversión (2026)",
-      "descripcion": "Actualidad oficial",
+      "descripcion": "⏳ Plazo hasta 30/12/2026 · Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285619475146/Propuesta",
       "ambito": "Castilla y León",
@@ -545,7 +443,7 @@
     },
     {
       "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
+      "categoria": "Miranda",
       "titulo": "El Ayuntamiento aporta 5.500 euros a Miranda Protección Animal para el programada de adopciones y atención sanitaria",
       "descripcion": "Publicado el Fri, 18 Dec 2026",
       "accion": "Ver en fuente oficial ↗",
@@ -553,140 +451,122 @@
       "ambito": "Miranda de Ebro",
       "fecha": "2026-12-18",
       "subcategoria": "ayudas",
-      "auditado_web": true
+      "auditado_web": true,
+      "subcategorias": [
+        "ayudas"
+      ]
     },
     {
       "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
+      "categoria": "Miranda",
       "titulo": "Bases Concurso de Fachadas de Navidad",
       "descripcion": "Publicado el Thu, 03 Dec 2026",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.mirandadeebro.es/bases-concurso-de-fachadas-de-navidad/",
       "ambito": "Miranda de Ebro",
       "fecha": "2026-12-18",
-      "subcategoria": "cultura"
+      "subcategoria": "cultura",
+      "subcategorias": [
+        "cultura"
+      ]
     },
     {
       "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
+      "categoria": "Miranda",
       "titulo": "AVISO – RECOGIDA DE BASURAS FIESTAS  NAVIDEÑAS",
       "descripcion": "Publicado el Fri, 18 Dec 2026",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.mirandadeebro.es/aviso-recogida-de-basuras-fiestas-navidenas/",
       "ambito": "Miranda de Ebro",
       "fecha": "2026-12-18",
-      "subcategoria": "obras"
+      "subcategoria": "bandos",
+      "subcategorias": [
+        "bandos"
+      ]
     },
     {
       "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
+      "categoria": "Miranda",
       "titulo": "El Ayuntamiento de Miranda licita obras por valor de casi un millón de euros",
       "descripcion": "Publicado el Fri, 18 Dec 2026",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.mirandadeebro.es/el-ayuntamiento-de-miranda-licita-obras-por-valor-de-casi-un-millon-de-euros/",
       "ambito": "Miranda de Ebro",
       "fecha": "2026-12-18",
-      "subcategoria": "obras"
+      "subcategoria": "obras",
+      "subcategorias": [
+        "obras"
+      ]
     },
     {
       "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
+      "categoria": "Miranda",
       "titulo": "`Una Navidad de cine´ofrece tres películas a 1 euros en el Cine Novedades",
       "descripcion": "Publicado el Fri, 11 Dec 2026",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.mirandadeebro.es/una-navidad-de-cineofrece-tres-peliculas-a-1-euros-en-el-cine-novedades/",
       "ambito": "Miranda de Ebro",
       "fecha": "2026-12-11",
-      "subcategoria": "cultura"
+      "subcategoria": "cultura",
+      "subcategorias": [
+        "cultura"
+      ]
     },
     {
       "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "BASES QUE HAN DE REGIR LA CONSTITUCIÓN DE UNA BOLSA DE EMPLEO… (Empleo Público · Miranda)",
-      "descripcion": "⏳ Plazo hasta 28/12/2026 · Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
-      "fecha": "2026-12-10",
-      "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
-      "enlace": "https://www.mirandadeebro.es/documentacion/bases-que-han-de-regir-la-constitucion-de-una-bolsa-de-empleo-de-tecnico-a-en-cultura-del-ayuntamiento-de-miranda-de-ebro/",
-      "ambito": "Miranda de Ebro",
-      "subcategoria": "ayudas",
-      "auditado_web": true
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
+      "categoria": "Miranda",
       "titulo": "Segundo trimestre curso de fotografía digital",
       "descripcion": "Publicado el Wed, 09 Dec 2026",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.mirandadeebro.es/segundo-trimestre-curso-de-fotografia-digital/",
       "ambito": "Miranda de Ebro",
       "fecha": "2026-12-09",
-      "subcategoria": "cultura"
-    },
-    {
-      "tipo": "noticia",
-      "categoria": "Mi Ciudad",
-      "titulo": "Agenda Miranda: Taller fotografia digital enero marzo 2027",
-      "descripcion": "Actividad o taller municipal publicado en la agenda oficial de eventos de Miranda de Ebro.",
-      "fecha": "2026-12-09",
-      "accion": "Consultar horarios e inscripción",
-      "enlace": "https://www.mirandadeebro.es/evento/taller-fotografia-digital-enero-marzo-2027/",
-      "ambito": "Miranda de Ebro",
-      "subcategoria": "cultura"
+      "subcategoria": "cultura",
+      "subcategorias": [
+        "cultura"
+      ]
     },
     {
       "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "AVISO – COTO DE CAZA BU-10.887 SAN JUAN DEL MONTE",
-      "descripcion": "Publicado el Fri, 04 Dec 2026",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.mirandadeebro.es/aviso-coto-de-caza-bu-10-887-san-juan-del-monte-3/",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-04",
-      "subcategoria": "bandos"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
+      "categoria": "Miranda",
       "titulo": "Sesiones de cuentacuentos para crecer en igualdad, respeto y buen trato en los barrios",
       "descripcion": "Publicado el Wed, 02 Dec 2026",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.mirandadeebro.es/sesiones-de-cuentacuentos-para-crecer-en-igualdad-respeto-y-buen-trato-en-los-barrios/",
       "ambito": "Miranda de Ebro",
       "fecha": "2026-12-02",
-      "subcategoria": "cultura"
+      "subcategoria": "cultura",
+      "subcategorias": [
+        "cultura"
+      ]
     },
     {
       "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
+      "categoria": "Miranda",
       "titulo": "Miranda ilumina de nuevo la Navidad",
       "descripcion": "Publicado el Wed, 02 Dec 2026",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.mirandadeebro.es/miranda-ilumina-de-nuevo-la-navidad/",
       "ambito": "Miranda de Ebro",
       "fecha": "2026-12-02",
-      "subcategoria": "cultura"
+      "subcategoria": "cultura",
+      "subcategorias": [
+        "cultura"
+      ]
     },
     {
       "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
+      "categoria": "Miranda",
       "titulo": "Rotonda José Luis Solana Sojo",
       "descripcion": "Publicado el Thu, 17 Dec 2026",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.mirandadeebro.es/rotonda-jose-luis-solana-sojo/",
       "ambito": "Miranda de Ebro",
       "fecha": "2026-11-18",
-      "subcategoria": "obras"
-    },
-    {
-      "tipo": "noticia",
-      "categoria": "Mi Ciudad",
-      "titulo": "Agenda Miranda: Talleres municipales 2026 2027",
-      "descripcion": "Actividad o taller municipal publicado en la agenda oficial de eventos de Miranda de Ebro.",
-      "fecha": "2026-08-26",
-      "accion": "Consultar horarios e inscripción",
-      "enlace": "https://www.mirandadeebro.es/evento/talleres-municipales-2026-2027/",
-      "ambito": "Miranda de Ebro",
-      "subcategoria": "cultura"
+      "subcategoria": "bandos",
+      "subcategorias": [
+        "bandos"
+      ]
     }
   ],
   "farmacia_guardia": {
