@@ -589,7 +589,7 @@
     </div>
     
         <button class="btn-guardar-perfil" onclick="guardarPerfil()">✅ Guardar y cerrar</button>
-    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:8px;padding:9px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-size:0.8rem;font-weight:700;cursor:pointer;">🔄 Buscar última versión (v104)</button>
+    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:8px;padding:9px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-size:0.8rem;font-weight:700;cursor:pointer;">🔄 Buscar última versión (v105)</button>
   </div>
 
   <section class="rapidos-wrap"><div class="rapidos-grid" id="grid-rapidos" style="margin-top:8px;">
@@ -1213,6 +1213,12 @@
       if ('setAppBadge' in navigator) {
         if (totalAppNuevos > 0) navigator.setAppBadge(totalAppNuevos).catch(() => {});
         else if ('clearAppBadge' in navigator) navigator.clearAppBadge().catch(() => {});
+      }
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.ready.then(reg => {
+          if (reg.active) reg.active.postMessage({ type: 'SYNC_BADGE', total: totalAppNuevos, vistos });
+          if ('periodicSync' in reg) reg.periodicSync.register('check-novedades', { minInterval: 15 * 60 * 1000 }).catch(() => {});
+        }).catch(() => {});
       }
     }
     function marcarVisto(cat, sub) {
