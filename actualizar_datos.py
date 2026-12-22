@@ -188,7 +188,7 @@ def obtener_alertas_aemet():
         headers = {'User-Agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:125.0) Gecko/20100101 Firefox/125.0', 'Accept-Encoding': 'gzip'}
         req = urllib.request.Request(proto + dom_aemet, headers=headers)
         with urllib.request.urlopen(req, timeout=15) as r:
-            raw = r.read()
+            raw = r.read(2 * 1024 * 1024)
             if r.info().get('Content-Encoding') == 'gzip':
                 raw = gzip.decompress(raw)
             root = ET.fromstring(raw.decode('utf-8', errors='ignore'))
@@ -219,7 +219,7 @@ def obtener_alertas_aemet():
                     try:
                         req_c = urllib.request.Request(g['link_cap'], headers=headers)
                         with urllib.request.urlopen(req_c, timeout=8) as rc:
-                            cap_txt = rc.read().decode('utf-8', errors='ignore')
+                            cap_txt = rc.read(2 * 1024 * 1024).decode('utf-8', errors='ignore')
                             m_desc = re.search(r'<description>([^<]+)</description>', cap_txt)
                             if m_desc:
                                 g['dato_extra'] = html.unescape(m_desc.group(1)).strip().replace(' mm', ' litros por metro cuadrado')
@@ -284,7 +284,7 @@ def obtener_alertas_dgt():
         headers = {'User-Agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:125.0) Gecko/20100101 Firefox/125.0', 'Accept-Encoding': 'gzip'}
         req = urllib.request.Request(proto + dom_dgt, headers=headers)
         with urllib.request.urlopen(req, timeout=25) as r:
-            raw = r.read()
+            raw = r.read(2 * 1024 * 1024)
             if r.info().get('Content-Encoding') == 'gzip':
                 raw = gzip.decompress(raw)
             root = ET.fromstring(raw)
@@ -396,7 +396,7 @@ def extraer_resumen_web(url, headers):
     try:
         req = urllib.request.Request(url, headers=headers)
         with urllib.request.urlopen(req, timeout=7) as r:
-            raw = r.read().decode('utf-8', errors='ignore')
+            raw = r.read(2 * 1024 * 1024).decode('utf-8', errors='ignore')
         parrafos = re.findall(r'<p[^>]*>(.*?)</p>', raw, flags=re.S | re.I)
         for p in parrafos:
             txt = re.sub(r'\s+', ' ', html.unescape(re.sub('<[^<]+?>', ' ', p))).strip()
@@ -419,7 +419,7 @@ def obtener_locales_extra_miranda(enlaces_vistos, titulos_vistos):
     try:
         u_cdm = "https://cdmirandes" + ".com"
         req = urllib.request.Request(u_cdm, headers=headers)
-        raw = urllib.request.urlopen(req, context=ctx, timeout=10).read().decode('utf-8', errors='ignore')
+        raw = urllib.request.urlopen(req, context=ctx, timeout=10).read(2 * 1024 * 1024).decode('utf-8', errors='ignore')
         for href, body in re.findall(r'<a[^>]+href=["\'](/noticias/[^"\']+)["\'][^>]*>(.*?)</a>', raw, flags=re.S | re.I):
             txt = re.sub(r'\s+', ' ', html.unescape(re.sub('<[^<]+?>', ' ', body))).strip()
             txt = re.sub(r'^(CLUB|ACTUALIDAD|PRIMER EQUIPO|CDM PROMESAS)\s*', '', txt)
@@ -466,7 +466,7 @@ def extraer_fecha_web(url):
     try:
         ctx = ssl._create_unverified_context()
         req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
-        raw = urllib.request.urlopen(req, context=ctx, timeout=7).read().decode('utf-8', errors='ignore')
+        raw = urllib.request.urlopen(req, context=ctx, timeout=7).read(2 * 1024 * 1024).decode('utf-8', errors='ignore')
         m_iso = re.search(r'datetime=["\'](202\d-\d{2}-\d{2})', raw)
         if m_iso:
             return m_iso.group(1)
@@ -485,7 +485,7 @@ def obtener_farmacia_miranda():
     try:
         ctx = ssl._create_unverified_context()
         u = "https://www.farmaciaraullosa" + ".com/farmacias-de-guardia-miranda-de-ebro/"
-        raw = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), context=ctx, timeout=10).read().decode('utf-8', errors='ignore')
+        raw = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), context=ctx, timeout=10).read(2 * 1024 * 1024).decode('utf-8', errors='ignore')
         m = re.search(r'api\.whatsapp\.com/send\?text=([^"\'<>]+)', raw)
         if m:
             txt = urllib.parse.unquote(m.group(1))
@@ -574,7 +574,7 @@ def obtener_datos():
             }
             req = urllib.request.Request(feed['url'], headers=headers)
             with urllib.request.urlopen(req, timeout=15) as response:
-                xml_data = response.read()
+                xml_data = response.read(2 * 1024 * 1024)
                 xml_str = xml_data.decode('utf-8', errors='ignore')
                 xml_str = xml_str.lstrip('\ufeff\x00\x01\x02\x03\x04\x05\x06\x07\x08\x0b\x0c\x0e\x0f\x10\x11\x12\x13\x14\x15\x16\x17\x18\x19\x1a\x1b\x1c\x1d\x1e\x1f')
                 xml_str = re.sub(r'[^\x09\x0A\x0D\x20-\x7E\x80-\xFF]', '', xml_str)
@@ -800,7 +800,7 @@ def guardar_datos(datos):
                     items.extend([i for i in bak if i.get('categoria') == cat_req][:15])
         except Exception:
             pass
-    items = items[:180]
+    items = items[:260]
     cats = {i.get('categoria') for i in items}
     if len(items) < 15 or not {'Alertas', 'Ayudas', 'Mi Ciudad'}.issubset(cats):
         print(f"🛡️ Guardarraíl activado: lote anómalo ({len(items)} items), se conserva {CONTENIDO_FILE} intacto.")
@@ -814,10 +814,88 @@ def guardar_datos(datos):
         json.dump(datos, f, ensure_ascii=False, indent=2)
     os.replace(tmp_file, CONTENIDO_FILE)
 
+def obtener_documentacion_oculta_miranda(existentes):
+    nuevos = []
+    vistos = {x.get('enlace', '') for x in existentes}
+    base = "/".join(["https:/", "www.mirandadeebro" + ".es"])
+    hoy_str = datetime.now().strftime('%Y-%m-%d')
+    anio_act = str(datetime.now().year)
+    anio_sig = str(datetime.now().year + 1)
+
+    secciones = [
+        ("/tipo-documentacion/ayudas-y-subvenciones/", "Subvención Municipal · Miranda", "Consultar bases en el Ayuntamiento de Miranda", 6),
+        ("/tipo-documentacion/ofertas-de-empleo/", "Empleo Público · Miranda", "Ver bases y plazo en el Ayuntamiento de Miranda", 8)
+    ]
+    for ruta, etiqueta, accion, limite in secciones:
+        try:
+            req = urllib.request.Request(base + ruta, headers={'User-Agent': 'Mozilla/5.0'})
+            h = urllib.request.urlopen(req, timeout=10).read(2 * 1024 * 1024).decode('utf-8', errors='ignore')
+            bloques = re.findall(r'<h[23][^>]*>(.*?)</h[23]>', h, re.I | re.S)
+            cont = 0
+            for b in bloques:
+                m_href = re.search(r'href=[' + chr(34) + chr(39) + r']([^' + chr(34) + chr(39) + r']+)[' + chr(34) + chr(39) + r']', b, re.I)
+                enlace = m_href.group(1) if m_href else (base + ruta)
+                if enlace.startswith('/'):
+                    enlace = base + enlace
+                tit = html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', b))).strip()
+                if len(tit) < 12 or 'categorías' in tit.lower() or 'filtra para' in tit.lower():
+                    continue
+                if enlace in vistos and enlace != base + ruta:
+                    continue
+                vistos.add(enlace)
+                nuevos.append({
+                    'tipo': 'ayuda',
+                    'categoria': 'Mi Ciudad',
+                    'titulo': f"{tit} ({etiqueta})",
+                    'descripcion': f"Convocatoria oficial publicada en la sección municipal de Miranda de Ebro ({etiqueta}).",
+                    'fecha': hoy_str,
+                    'accion': accion,
+                    'enlace': enlace,
+                    'ambito': 'Miranda de Ebro'
+                })
+                cont += 1
+                if cont >= limite:
+                    break
+        except Exception as e:
+            print(f"⚠️ Aviso caja estanca {ruta}: {e}")
+
+    try:
+        req_ev = urllib.request.Request(base + "/evento-sitemap.xml", headers={'User-Agent': 'Mozilla/5.0'})
+        xml_ev = urllib.request.urlopen(req_ev, timeout=10).read(2 * 1024 * 1024).decode('utf-8', errors='ignore')
+        locs = re.findall(r'<loc>(.*?)</loc>', xml_ev)
+        ev_cont = 0
+        for u in locs:
+            if '/evento/' not in u or u in vistos:
+                continue
+            if anio_act not in u and anio_sig not in u:
+                continue
+            slug = u.rstrip('/').split('/')[-1].replace('-', ' ').strip().capitalize()
+            if len(slug) < 8 or slug.isdigit():
+                continue
+            vistos.add(u)
+            nuevos.append({
+                'tipo': 'noticia',
+                'categoria': 'Mi Ciudad',
+                'titulo': f"Agenda Miranda: {slug}",
+                'descripcion': "Actividad o taller municipal publicado en la agenda oficial de eventos de Miranda de Ebro.",
+                'fecha': hoy_str,
+                'accion': "Consultar horarios e inscripción",
+                'enlace': u,
+                'ambito': 'Miranda de Ebro'
+            })
+            ev_cont += 1
+            if ev_cont >= 6:
+                break
+    except Exception as e:
+        print(f"⚠️ Aviso caja estanca eventos Miranda: {e}")
+
+    return nuevos
+
 if __name__ == '__main__':
     print(f"🔄 Actualizando datos... ({datetime.now().strftime('%Y-%m-%d %H:%M')})")
     auto_sanar_contenido()
     data = obtener_datos()
+    data['contenido'].extend(obtener_documentacion_oculta_miranda(data['contenido']))
     data['farmacia_guardia'] = obtener_farmacia_miranda()
     auditar_enlaces_y_guardar_salud(data['contenido'], data['ultima_actualizacion'])
     guardar_datos(data)
@@ -832,7 +910,7 @@ if __name__ == '__main__':
     st = json.load(open("estado_robot.json", encoding="utf-8")) if os.path.exists("estado_robot.json") else {}
     caidos_txt = "\n".join([f"- {c['titulo']} -> {c['error']}" for c in st.get("enlaces_caidos", [])]) or "Ninguno (0 caídos)"
     inf = (
-        f"INFORME MIRANDA AL DIA | SW v68 | Revision: {st.get('ultima_revision','?')} | Items: {total}\n"
+        f"INFORME MIRANDA AL DIA | SW v81 | Revision: {st.get('ultima_revision','?')} | Items: {total}\n"
         f"Repo: gaztelugatxe10/escudo-ciudadano | Despertador: cron-job.org -> workflow_dispatch (actualizar.yml)\n"
         f"Fallos seguidos: {st.get('fallos_seguidos',0)} | Enlaces caidos:\n{caidos_txt}\n"
     )
