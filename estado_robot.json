@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "22-12-26 14:27",
-  "total_items": 66,
+  "ultima_revision": "22-12-26 14:49",
+  "total_items": 56,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -8,7 +8,7 @@
     },
     "DGT": {
       "ok": true,
-      "items": 8
+      "items": 7
     },
     "Enlaces_Web": {
       "ok": true,
