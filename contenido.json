@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "22-12-26 05:55",
+  "ultima_actualizacion": "22-12-26 06:01",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -27,7 +27,7 @@
       "accion": "Ver mapa AEMET (Lluvias) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 05:55",
+      "fecha": "2026-12-22 06:01",
       "tiempo_real": true
     },
     {
@@ -38,7 +38,7 @@
       "accion": "Ver mapa AEMET (Nevadas) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 05:55",
+      "fecha": "2026-12-22 06:01",
       "tiempo_real": true
     },
     {
@@ -49,7 +49,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 05:55",
+      "fecha": "2026-12-22 06:01",
       "tiempo_real": true
     },
     {
@@ -60,7 +60,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=43.033558,-3.1903322&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 05:55",
+      "fecha": "2026-12-22 06:01",
       "tiempo_real": true
     },
     {
@@ -71,7 +71,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 05:55",
+      "fecha": "2026-12-22 06:01",
       "tiempo_real": true
     },
     {
@@ -82,7 +82,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 05:55",
+      "fecha": "2026-12-22 06:01",
       "tiempo_real": true
     },
     {
@@ -2292,7 +2292,7 @@
       "categoria": "Mi Ciudad",
       "titulo": "BECAS CONSERVATORIO 2026-2027 (Subvención Municipal · Miranda)",
       "descripcion": "Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Subvención Municipal · Miranda).",
-      "fecha": "2026-12-22",
+      "fecha": "2026-11-13",
       "accion": "Consultar bases en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/becas-conservatorio-2026-2027/",
       "ambito": "Miranda de Ebro"
@@ -2312,7 +2312,7 @@
       "categoria": "Mi Ciudad",
       "titulo": "BASES QUE HAN DE REGIR LA CONSTITUCIÓN DE UNA BOLSA DE EMPLEO… (Empleo Público · Miranda)",
       "descripcion": "Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-10",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/bases-que-han-de-regir-la-constitucion-de-una-bolsa-de-empleo-de-tecnico-a-en-cultura-del-ayuntamiento-de-miranda-de-ebro/",
       "ambito": "Miranda de Ebro"
@@ -2322,7 +2322,7 @@
       "categoria": "Mi Ciudad",
       "titulo": "CONVOCATORIA Y BASES DE CUATRO PLAZAS DE ALBAÑIL: DOS POR OPOSICIÓN LIBRE… (Empleo Público · Miranda)",
       "descripcion": "Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
-      "fecha": "2026-12-22",
+      "fecha": "2026-11-17",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-de-cuatro-plazas-de-albanil-dos-por-oposicion-libre-y-dos-por-concurso-oposicion-por-promocion-interna-del-ayuntamiento-de-miranda-de-ebro/",
       "ambito": "Miranda de Ebro"
@@ -2332,7 +2332,7 @@
       "categoria": "Mi Ciudad",
       "titulo": "CONVOCATORIA Y BASES OPOSICIÓN LIBRE DE UNA PLAZA DE PROGRAMADOR INFORMÁTICO DEL AYUNTAMIENTO… (Empleo Público · Miranda)",
       "descripcion": "Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
-      "fecha": "2026-12-22",
+      "fecha": "2026-11-16",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-programador-informatico-del-ayuntamiento-de-miranda-de-ebro/",
       "ambito": "Miranda de Ebro"
@@ -2342,7 +2342,7 @@
       "categoria": "Mi Ciudad",
       "titulo": "CONVOCATORIA Y BASES OPOSICIÓN LIBRE DE UNA PLAZA DE ENTERRADOR/A DEL AYUNTAMIENTO DE… (Empleo Público · Miranda)",
       "descripcion": "Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
-      "fecha": "2026-12-22",
+      "fecha": "2026-11-16",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-enterrador-a-del-ayuntamiento-de-miranda-de-ebro/",
       "ambito": "Miranda de Ebro"
@@ -2352,7 +2352,7 @@
       "categoria": "Mi Ciudad",
       "titulo": "CONVOCATORIA Y PROCESO DE SELECCIÓN PARA CUBRIR EN PROPIEDAD, MEDIANTE OPOSICIÓN LIBRE,… (Empleo Público · Miranda)",
       "descripcion": "Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
-      "fecha": "2026-12-22",
+      "fecha": "2026-10-26",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/oposicion-libre-2-plazas-vacantes-de-psicologo-del-ayuntamiento-de-miranda-de-ebro/",
       "ambito": "Miranda de Ebro"
@@ -2362,7 +2362,7 @@
       "categoria": "Mi Ciudad",
       "titulo": "CONVOCATORIA Y PROCESO DE SELECCIÓN PARA CUBRIR EN PROPIEDAD,POR CONCURSO-OPOSICIÓN POR PROMOCIÓN… (Empleo Público · Miranda)",
       "descripcion": "Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
-      "fecha": "2026-12-22",
+      "fecha": "2026-10-26",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/concurso-oposicion-por-promocion-interna-5-plazas-vacantes-de-oficial-de-policia-local-del-ayuntamiento-de-miranda-de-ebro/",
       "ambito": "Miranda de Ebro"
@@ -2372,7 +2372,7 @@
       "categoria": "Mi Ciudad",
       "titulo": "CONVOCATORIA Y BASES OPOSICIÓN LIBRE, 1 PLAZA VACANTE DE PROFESOR/A DE MÚSICA… (Empleo Público · Miranda)",
       "descripcion": "Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
-      "fecha": "2026-12-22",
+      "fecha": "2026-10-02",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-1-plaza-vacante-de-profesor-a-de-musica-especialidad-violonchelo-del-ayuntamiento-de-miranda-de-ebro/",
       "ambito": "Miranda de Ebro"
@@ -2382,7 +2382,7 @@
       "categoria": "Mi Ciudad",
       "titulo": "Agenda Miranda: Taller fotografia digital enero marzo 2027",
       "descripcion": "Actividad o taller municipal publicado en la agenda oficial de eventos de Miranda de Ebro.",
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-09",
       "accion": "Consultar horarios e inscripción",
       "enlace": "https://www.mirandadeebro.es/evento/taller-fotografia-digital-enero-marzo-2027/",
       "ambito": "Miranda de Ebro"
@@ -2392,9 +2392,89 @@
       "categoria": "Mi Ciudad",
       "titulo": "Agenda Miranda: Talleres municipales 2026 2027",
       "descripcion": "Actividad o taller municipal publicado en la agenda oficial de eventos de Miranda de Ebro.",
-      "fecha": "2026-12-22",
+      "fecha": "2026-08-26",
       "accion": "Consultar horarios e inscripción",
       "enlace": "https://www.mirandadeebro.es/evento/talleres-municipales-2026-2027/",
+      "ambito": "Miranda de Ebro"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "CONVOCATORIA Y BASES OPOSICIÓN LIBRE 2 PLAZAS VACANTES DE ELECTRICISTA OFICIAL DE… (Empleo Público · Miranda)",
+      "descripcion": "Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
+      "fecha": "2026-12-22",
+      "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-2-plazas-vacantes-de-electricista-oficial-de-primera-1-plaza-mediante-el-sistema-de-oposicion-libre-y-1-plaza-mediante-el-sistema-de-concurso-oposicion-por-promoc/",
+      "ambito": "Miranda de Ebro"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "CONVOCATORIA Y BASES, 3 PLAZAS VACANTES DE FONTANERO OFICIAL DE PRIMERA; 2… (Empleo Público · Miranda)",
+      "descripcion": "Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
+      "fecha": "2026-12-22",
+      "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-3-plazas-vacantes-de-fontanero-oficial-de-primera-2-plazas-mediante-el-sistema-de-oposicion-libre-y-1-plaza-mediante-el-sistema-de-concurso-oposicion-por-promocion-interna-del-a/",
+      "ambito": "Miranda de Ebro"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "CONVOCATORIA Y BASES OPOSICIÓN LIBRE DE CUATRO PLAZAS DE LIMPIADOR/A DEL AYUNTAMIENTO DE… (Empleo Público · Miranda)",
+      "descripcion": "Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
+      "fecha": "2026-12-22",
+      "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-cuatro-plazas-de-limpiador-a-del-ayuntamiento-de-miranda-de-ebro/",
+      "ambito": "Miranda de Ebro"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "CONVOCATORIA Y BASES OPOSICIÓN LIBRE DE UNA PLAZA DE NOTIFICADOR/A DEL AYUNTAMIENTO DE… (Empleo Público · Miranda)",
+      "descripcion": "Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
+      "fecha": "2026-12-22",
+      "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-notificador-a-del-ayuntamiento-de-miranda-de-ebro/",
+      "ambito": "Miranda de Ebro"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "CONVOCATORIA Y BASES CONCURSO CINCO PUESTOS DE JEFATURAS DE NEGOCIADO DEL AYUNTAMIENTO… (Empleo Público · Miranda)",
+      "descripcion": "Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
+      "fecha": "2026-12-22",
+      "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-concurso-cinco-puestos-de-jefaturas-de-negociado-del-ayuntamiento-de-miranda-de-ebro/",
+      "ambito": "Miranda de Ebro"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "CONVOCATORIA Y BASES OPOSICIÓN LIBRE 1 PLAZA VACANTE DE INGENIERO TÉCNICO DE… (Empleo Público · Miranda)",
+      "descripcion": "Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
+      "fecha": "2026-12-22",
+      "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-1-plaza-vacante-de-ingeniero-tecnico-de-parques-y-jardines-del-ayuntamiento-de-miranda-de-ebro/",
+      "ambito": "Miranda de Ebro"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "CONVOCATORIA Y BASES OPOSICIÓN LIBRE UNA PLAZA DE PROFESOR DE MÚSICA ESPECIALIDAD… (Empleo Público · Miranda)",
+      "descripcion": "Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
+      "fecha": "2026-12-22",
+      "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-una-plaza-de-profesor-de-musica-especialidad-oboe/",
+      "ambito": "Miranda de Ebro"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "CONVOCATORIA Y BASES OPOSICIÓN LIBRE DOS PLAZAS DE PROFESOR DE MÚSICA ESPECIALIDAD… (Empleo Público · Miranda)",
+      "descripcion": "Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
+      "fecha": "2026-12-22",
+      "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
+      "enlace": "https://www.mirandadeebro.es/documentacion/oposicion-libre-dos-plazas-de-profesor-de-musica-especialidad-piano/",
       "ambito": "Miranda de Ebro"
     }
   ],
