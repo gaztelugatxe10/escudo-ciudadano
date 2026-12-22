@@ -589,7 +589,7 @@
     </div>
     
         <button class="btn-guardar-perfil" onclick="guardarPerfil()">✅ Guardar y cerrar</button>
-    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:8px;padding:9px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-size:0.8rem;font-weight:700;cursor:pointer;">🔄 Buscar última versión (v102)</button>
+    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:8px;padding:9px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-size:0.8rem;font-weight:700;cursor:pointer;">🔄 Buscar última versión (v103)</button>
   </div>
 
   <section class="rapidos-wrap"><div class="rapidos-grid" id="grid-rapidos" style="margin-top:8px;">
@@ -1209,10 +1209,17 @@
         else if ('clearAppBadge' in navigator) navigator.clearAppBadge().catch(() => {});
       }
     }
-    function marcarVisto(cat) {
+    function marcarVisto(cat, sub) {
       if (!['Alertas', 'Ayudas', 'Miranda'].includes(cat)) return;
       const vistos = JSON.parse(localStorage.getItem('escudo_vistos') || '{}');
-      vistos[cat] = datos.filter(i => i.categoria === cat).map(i => i.titulo);
+      if (!Array.isArray(vistos[cat])) vistos[cat] = [];
+      const items = datos.filter(i => {
+        if (i.categoria !== cat) return false;
+        if (!sub || cat === 'Alertas') return true;
+        if (cat === 'Ayudas') return Array.isArray(i.subcategorias) ? i.subcategorias.includes(sub) : i.subcategoria === sub;
+        return (i.subcategoria || detectarSubMiranda(i)) === sub;
+      });
+      items.forEach(i => { if (!vistos[cat].includes(i.titulo)) vistos[cat].push(i.titulo); });
       localStorage.setItem('escudo_vistos', JSON.stringify(vistos));
       actualizarBadges();
     }
@@ -1251,7 +1258,7 @@
       if (gr && gr.classList.contains('abierto')) { gr.classList.remove('abierto'); if (fl) fl.textContent = '▼'; }
       busquedaActual = '';
       document.getElementById('buscador').value = '';
-      marcarVisto(cat);
+      marcarVisto(cat, cat === 'Ayudas' ? subAyudaActiva : (cat === 'Miranda' ? subMirandaActiva : null));
       actualizarBotonesNav();
       renderizar(datos);
     }
