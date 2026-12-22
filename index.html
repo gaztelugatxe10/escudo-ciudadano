@@ -892,6 +892,7 @@
       renderizar(ultimaListaFiltrada);
     }
     function detectarSubMiranda(item) {
+      if (item.subcategoria && ['obras','cultura','ayudas','bandos','mirandes'].includes(item.subcategoria)) return item.subcategoria;
       const txt = ((item.titulo || '') + ' ' + (item.descripcion || '')).toLowerCase();
       if (/mirand[eé]s|anduva|centenario|f[uú]tbol|cantera|jabatos|segunda divisi[oó]n|laliga/.test(txt)) return 'mirandes';
       if (/ayuda|subvenci|bono|empleo|autoempleo|aut[oó]nomo|empresa|pyme|comercio|emprend|industria|hosteler|turismo|formaci|beca|aporta|oferta de empleo|bolsa de trabajo|oposici[oó]n|proceso selectivo/.test(txt) && !/licita.*obra|obra.*licita/.test(txt)) return 'ayudas';
@@ -906,6 +907,7 @@
     }
     function coincideSubAyuda(item) {
       if (subAyudaActiva === 'todas') return true;
+      if (Array.isArray(item.subcategorias) && item.subcategorias.length > 0) return item.subcategorias.includes(subAyudaActiva);
       const txt = ((item.titulo || '') + ' ' + (item.descripcion || '')).toLowerCase();
       if (subAyudaActiva === 'vivienda') {
         return /vivienda|alquiler|arrendamiento|inquilin|rehabilitaci|hipoteca|habitabilidad|edificaci|accesibilidad|reforma|urbanismo|eficiencia energ[eé]tica/.test(txt);

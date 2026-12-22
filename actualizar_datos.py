@@ -194,7 +194,7 @@ def obtener_alertas_aemet():
             root = ET.fromstring(raw.decode('utf-8', errors='ignore'))
             hoy_str = datetime.now(ZoneInfo("Europe/Madrid")).strftime('%Y-%m-%d')
             for it in root.findall('.//item'):
-                titulo = html.unescape(html.unescape(it.findtext('title', '').strip())
+                titulo = html.unescape(it.findtext('title', '').strip())
                 if not any(z in titulo.upper() for z in zonas_clave):
                     continue
                 partes = [p.strip().rstrip('.') for p in titulo.split('.') if p.strip()]
@@ -202,7 +202,7 @@ def obtener_alertas_aemet():
                 fenomeno = partes[2] if len(partes) > 2 else 'Meteorología'
                 zona = partes[3] if len(partes) > 3 else 'Burgos'
                 desc_raw = it.findtext('description', '')
-                desc_limpia = re.sub('<[^<]+?>', ' ', html.unescape(html.unescape(desc_raw))
+                desc_limpia = re.sub('<[^<]+?>', ' ', html.unescape(desc_raw))
                 desc_limpia = re.sub(r'\s+', ' ', desc_limpia).strip()
                 link_cap = it.findtext('link', '').strip()
                 clave = (nivel.lower(), fenomeno.lower())
@@ -222,7 +222,7 @@ def obtener_alertas_aemet():
                             cap_txt = rc.read(2 * 1024 * 1024).decode('utf-8', errors='ignore')
                             m_desc = re.search(r'<description>([^<]+)</description>', cap_txt)
                             if m_desc:
-                                g['dato_extra'] = html.unescape(html.unescape(m_desc.group(1))).replace('\xa0', ' ').strip().replace(' mm', ' litros por metro cuadrado')
+                                g['dato_extra'] = html.unescape(m_desc.group(1)).strip().replace(' mm', ' litros por metro cuadrado')
                             g['horario'], g['param_w'] = frase_horario_aemet(cap_txt)
                     except Exception:
                         pass
@@ -399,7 +399,7 @@ def extraer_resumen_web(url, headers):
             raw = r.read(2 * 1024 * 1024).decode('utf-8', errors='ignore')
         parrafos = re.findall(r'<p[^>]*>(.*?)</p>', raw, flags=re.S | re.I)
         for p in parrafos:
-            txt = re.sub(r'\s+', ' ', html.unescape(html.unescape(re.sub('<[^<]+?>', ' ', p)))).replace('\xa0', ' ').strip()
+            txt = re.sub(r'\s+', ' ', html.unescape(re.sub('<[^<]+?>', ' ', p))).strip()
             if len(txt) < 55:
                 continue
             if any(k in txt.lower() for k in ('cookie', 'javascrip', 'política de privacidad', 'navegador', 'iniciar sesión', 'sede electrónica', 'todos los derechos')):
@@ -421,7 +421,7 @@ def obtener_locales_extra_miranda(enlaces_vistos, titulos_vistos):
         req = urllib.request.Request(u_cdm, headers=headers)
         raw = urllib.request.urlopen(req, context=ctx, timeout=10).read(2 * 1024 * 1024).decode('utf-8', errors='ignore')
         for href, body in re.findall(r'<a[^>]+href=["\'](/noticias/[^"\']+)["\'][^>]*>(.*?)</a>', raw, flags=re.S | re.I):
-            txt = re.sub(r'\s+', ' ', html.unescape(html.unescape(re.sub('<[^<]+?>', ' ', body)))).replace('\xa0', ' ').strip()
+            txt = re.sub(r'\s+', ' ', html.unescape(re.sub('<[^<]+?>', ' ', body))).strip()
             txt = re.sub(r'^(CLUB|ACTUALIDAD|PRIMER EQUIPO|CDM PROMESAS)\s*', '', txt)
             txt = re.sub(r'\s*(CLUB|ACTUALIDAD|PRIMER EQUIPO|CDM PROMESAS)$', '', txt).strip()
             full_url = u_cdm + href
@@ -587,7 +587,7 @@ def obtener_datos():
                     pub_elem = item.find('pubDate')
                     
                     if title_elem is not None and link_elem is not None:
-                        title = html.unescape(html.unescape(title_elem.text.strip()) if title_elem.text else ""
+                        title = html.unescape(title_elem.text.strip()) if title_elem.text else ""
                         link = link_elem.text.strip() if link_elem.text else ""
                         pub = pub_elem.text.strip() if pub_elem is not None and pub_elem.text else ""
                         
@@ -837,8 +837,10 @@ def obtener_documentacion_oculta_miranda(existentes):
                 enlace = m_href.group(1) if m_href else (base + ruta)
                 if enlace.startswith('/'):
                     enlace = base + enlace
-                tit = html.unescape(html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', b)))).replace('\xa0', ' ').strip()
+                tit = html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', b))).strip()
                 if len(tit) < 12 or 'categorías' in tit.lower() or 'filtra para' in tit.lower():
+                    continue
+                if any(y in tit for y in ('2024', '2025')) and anio_act not in tit and anio_sig not in tit:
                     continue
                 if ('...' in tit or '…' in tit) and '/documentacion/' in enlace:
                     slug_doc = enlace.rstrip('/').split('/')[-1].replace('-', ' ').strip()
@@ -880,7 +882,7 @@ def obtener_documentacion_oculta_miranda(existentes):
                 he = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), timeout=6).read(200000).decode('utf-8', errors='ignore')
                 mh = re.search(r'<h1[^>]*>(.*?)</h1>', he, re.I | re.S)
                 if mh:
-                    t_real = html.unescape(html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', mh.group(1))))).replace('\xa0', ' ').strip()
+                    t_real = html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', mh.group(1)))).strip()
                     if len(t_real) > 6:
                         slug = t_real
             except Exception:
@@ -904,11 +906,45 @@ def obtener_documentacion_oculta_miranda(existentes):
 
     return nuevos
 
+def clasificar_y_etiquetar_todo(items):
+    r_mir = re.compile(r"mirand[eé]s|anduva|centenario|f[uú]tbol|cantera|jabatos|segunda divisi[oó]n|laliga")
+    r_may = re.compile(r"ayuda|subvenci|bono|empleo|autoempleo|aut[oó]nomo|empresa|pyme|comercio|emprend|industria|hosteler|turismo|formaci|beca|aporta|oferta de empleo|bolsa de trabajo|oposici[oó]n|proceso selectivo")
+    r_mob = re.compile(r"obra|rotonda|calle|asfalt|tr[aá]fico|autobu|bus|basura|recogida|corte|agua|urban|luz|parque|rehabilitaci|acera|puente|alcantarill")
+    r_mcu = re.compile(r"cine|cultura|navid|reyes|cabalgata|cuentacuento|teatro|m[uú]sica|coral|exposici|memoria|concentraci|fiesta|concurso|libro|biblioteca|fotograf|deporte|torneo|carrera|patrimonio|museo|agenda miranda|vestir paredes")
+    r_viv = re.compile(r"vivienda|alquiler|arrendamiento|inquilin|rehabilitaci|hipoteca|habitabilidad|edificaci|accesibilidad|reforma|urbanismo|eficiencia energ[eé]tica")
+    r_fam = re.compile(r"familia|natalidad|conciliaci|ingreso m[ií]nimo|menor|infancia|hijo|maternidad|paternidad|guarder|escolar|comedor|vulnerab|renta|social|familia numerosa")
+    r_ger = re.compile(r"mayor|dependencia|discapacidad|envejecimiento|residencia.*mayor|residencia.*ancian|residencia.*tercera|teleasistencia|tercera edad|cuidador|autonom[ií]a personal|sociosanitari|pensi[oó]n")
+    r_esc = re.compile(r"bachillerato|escolar|alumnado|segundo ciclo|educaci[oó]n infantil|transporte escolar|dispositivos digitales")
+    r_emp = re.compile(r"empleo|autoempleo|aut[oó]nomo|empresa|pyme|contrataci|emprend|comercio|industria|agricult|agrari|ganad|agroaliment|forestal|viñed|ap[ií]col|avicult|lecher|trabajador|desempleo|\bformaci[oó]n\b|incentivo|cooperativa|turismo|hosteler|kit digital|modernizaci[oó]n|digital|innovaci|rural|transporte|medio ambiente")
+    r_ene = re.compile(r"energ[ií]a|el[eé]ctric|t[eé]rmic|beca|estudio|educaci|fotovoltaic|calefacci|luz|gas|combustible|biomasa|autoconsumo|universidad|matr[ií]cula|caldera|aislamiento|movilidad el[eé]ctrica")
+
+    res = {}
+    for it in items:
+        t = (it.get('titulo', '') + ' ' + it.get('descripcion', '')).lower()
+        cat = it.get('categoria', '')
+        if cat == 'Mi Ciudad' or (it.get('ambito') == 'Miranda de Ebro' and cat != 'Alertas'):
+            it['categoria'] = 'Mi Ciudad'
+            if r_mir.search(t): sub = 'mirandes'
+            elif r_may.search(t) and not re.search(r"licita.*obra|obra.*licita", t): sub = 'ayudas'
+            elif r_mob.search(t) and 'vestir paredes' not in t: sub = 'obras'
+            elif r_mcu.search(t): sub = 'cultura'
+            else: sub = 'bandos'
+            it['subcategoria'] = sub
+            res[f"Mi Ciudad -> {sub}"] = res.get(f"Mi Ciudad -> {sub}", 0) + 1
+        elif cat == 'Ayudas':
+            subs = [k for k, rx in [('vivienda', r_viv), ('familia', r_fam), ('mayores', r_ger), ('energia', r_ene)] if rx.search(t)]
+            if not r_esc.search(t) and r_emp.search(t): subs.append('empleo')
+            it['subcategorias'] = subs
+            it['subcategoria'] = subs[0] if subs else 'general'
+            for s in (subs or ['general']): res[f"Ayudas -> {s}"] = res.get(f"Ayudas -> {s}", 0) + 1
+    return res
+
 if __name__ == '__main__':
     print(f"🔄 Actualizando datos... ({datetime.now().strftime('%Y-%m-%d %H:%M')})")
     auto_sanar_contenido()
     data = obtener_datos()
     data['contenido'].extend(obtener_documentacion_oculta_miranda(data['contenido']))
+    print('🧭 Desglose:', clasificar_y_etiquetar_todo(data['contenido']))
     data['farmacia_guardia'] = obtener_farmacia_miranda()
     auditar_enlaces_y_guardar_salud(data['contenido'], data['ultima_actualizacion'])
     guardar_datos(data)
@@ -923,7 +959,7 @@ if __name__ == '__main__':
     st = json.load(open("estado_robot.json", encoding="utf-8")) if os.path.exists("estado_robot.json") else {}
     caidos_txt = "\n".join([f"- {c['titulo']} -> {c['error']}" for c in st.get("enlaces_caidos", [])]) or "Ninguno (0 caídos)"
     inf = (
-        f"INFORME MIRANDA AL DIA | SW v83 | Revision: {st.get('ultima_revision','?')} | Items: {total}\n"
+        f"INFORME MIRANDA AL DIA | SW v84 | Revision: {st.get('ultima_revision','?')} | Items: {total}\n"
         f"Repo: gaztelugatxe10/escudo-ciudadano | Despertador: cron-job.org -> workflow_dispatch (actualizar.yml)\n"
         f"Fallos seguidos: {st.get('fallos_seguidos',0)} | Enlaces caidos:\n{caidos_txt}\n"
     )
