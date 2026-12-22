@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "22-12-26 11:35",
+  "ultima_actualizacion": "22-12-26 11:46",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -34,7 +34,7 @@
       "accion": "Ver mapa AEMET (Nevadas) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#nevadas",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 11:34",
+      "fecha": "2026-12-22 11:45",
       "tiempo_real": true
     },
     {
@@ -45,7 +45,7 @@
       "accion": "Ver mapa AEMET (Lluvias) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#lluvias",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 11:34",
+      "fecha": "2026-12-22 11:45",
       "tiempo_real": true
     },
     {
@@ -56,7 +56,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 11:34",
+      "fecha": "2026-12-22 11:45",
       "tiempo_real": true
     },
     {
@@ -67,7 +67,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=13",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 11:34",
+      "fecha": "2026-12-22 11:45",
       "tiempo_real": true
     },
     {
@@ -78,7 +78,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=43.033558,-3.1903322&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 11:34",
+      "fecha": "2026-12-22 11:45",
       "tiempo_real": true
     },
     {
@@ -89,7 +89,29 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 11:34",
+      "fecha": "2026-12-22 11:45",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT CL-619: Vehículo detenido / averiado en Aranda de Duero, Burgos km 72.967",
+      "descripcion": "Incidencia activa en CL-619: Vehículo detenido / averiado en Aranda de Duero, Burgos km 72.967.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=41.678337,-3.722629&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-22 11:45",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT N-1: Vehículo detenido / averiado en Lerma, Burgos km 201.634",
+      "descripcion": "Incidencia activa en N-1: Vehículo detenido / averiado en Lerma, Burgos km 201.634.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.026516,-3.7610257&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-22 11:45",
       "tiempo_real": true
     },
     {
@@ -100,7 +122,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.403797,-4.1858683&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 11:34",
+      "fecha": "2026-12-22 11:45",
       "tiempo_real": true
     },
     {
