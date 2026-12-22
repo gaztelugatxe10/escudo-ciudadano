@@ -1,4 +1,12 @@
-<svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-  <path d="M50 5 L85 20 L85 50 C85 70 65 90 50 95 C35 90 15 70 15 50 L15 20 L50 5 Z" fill="#2b6cb0"/>
-  <text x="50" y="60" font-family="Arial" font-size="20" fill="white" text-anchor="middle" font-weight="bold">🛡️</text>
+<svg xmlns="http://w3.org" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#2563eb"/>
+  <g transform="translate(56, 92) scale(9.1)">
+    <path d="M4 13 H40 V16.5 H4 Z" fill="#ffffff"/>
+    <path d="M5 11.2 H39" stroke="#bae6fd" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M6 16.5 H38 V25 H33.5 V21.5 C33.5 18.8 29.5 18.8 29.5 21.5 V25 H24 V21.2 C24 18.2 20 18.2 20 21.2 V25 H14.5 V21.5 C14.5 18.8 10.5 18.8 10.5 21.5 V25 H6 Z" fill="#ffffff"/>
+    <polygon points="14.5,17 16.2,25 12.8,25" fill="#bae6fd"/>
+    <polygon points="29.5,17 31.2,25 27.8,25" fill="#bae6fd"/>
+    <path d="M4 28.2 Q10 26.4 16 28.2 T28 28.2 T40 28.2" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" fill="none"/>
+    <path d="M8 32.2 Q13.5 30.8 19 32.2 T30 32.2 T38 32.2" stroke="#bae6fd" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+  </g>
 </svg>
