@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "22-12-26 11:46",
+  "ultima_actualizacion": "22-12-26 12:02",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -34,7 +34,7 @@
       "accion": "Ver mapa AEMET (Nevadas) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#nevadas",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 11:45",
+      "fecha": "2026-12-22 12:01",
       "tiempo_real": true
     },
     {
@@ -45,7 +45,7 @@
       "accion": "Ver mapa AEMET (Lluvias) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#lluvias",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 11:45",
+      "fecha": "2026-12-22 12:01",
       "tiempo_real": true
     },
     {
@@ -56,18 +56,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 11:45",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT N-623: 2 tramos afectados",
-      "descripcion": "Incidencias activas en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3 · Vehículo detenido / averiado en Merindad de Río Ubierna, Burgos km 19.023.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=13",
-      "ambito": "Burgos",
-      "fecha": "2026-12-22 11:45",
+      "fecha": "2026-12-22 12:01",
       "tiempo_real": true
     },
     {
@@ -78,7 +67,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=43.033558,-3.1903322&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 11:45",
+      "fecha": "2026-12-22 12:01",
       "tiempo_real": true
     },
     {
@@ -89,7 +78,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 11:45",
+      "fecha": "2026-12-22 12:01",
       "tiempo_real": true
     },
     {
@@ -100,18 +89,40 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=41.678337,-3.722629&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 11:45",
+      "fecha": "2026-12-22 12:01",
       "tiempo_real": true
     },
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT N-1: Vehículo detenido / averiado en Lerma, Burgos km 201.634",
-      "descripcion": "Incidencia activa en N-1: Vehículo detenido / averiado en Lerma, Burgos km 201.634.",
+      "titulo": "🚨 DGT N-1: 2 tramos afectados",
+      "descripcion": "Incidencias activas en N-1: Vehículo detenido / averiado en Lerma, Burgos km 200.469 · Vehículo detenido / averiado en Rubena, Burgos km 248.57.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.026516,-3.7610257&z=15",
+      "enlace": "https://www.google.com/maps?q=42.018047,-3.7533522&z=13",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 11:45",
+      "fecha": "2026-12-22 12:01",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT BU-601: Vehículo detenido / averiado en Villadiego, Burgos km 23.431",
+      "descripcion": "Incidencia activa en BU-601: Vehículo detenido / averiado en Villadiego, Burgos km 23.431.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.518238,-4.0054836&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-22 12:01",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3",
+      "descripcion": "Incidencia activa en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-22 12:01",
       "tiempo_real": true
     },
     {
@@ -122,7 +133,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.403797,-4.1858683&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 11:45",
+      "fecha": "2026-12-22 12:01",
       "tiempo_real": true
     },
     {
@@ -2958,6 +2969,17 @@
       "enlace": "https://www.mirandadeebro.es/documentacion/oposicion-libre-dos-plazas-de-profesor-de-musica-especialidad-piano/",
       "ambito": "Miranda de Ebro",
       "subcategoria": "ayudas"
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Mi Ciudad",
+      "titulo": "⚽ CD Mirandés: Cinco victorias en este fin de semana de cantera Nuestra cantera sumó cinco victorias en los ocho partidos disputados este fin de semana, en una jornada marcada por las suspensiones por la climatología. Destacaron la primera victoria de la temporada de nuestro filial, la quinta consecutiva del Juvenil 1ª Regional y la goleada del Benjamín 1ª Provincial a domicilio.",
+      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
+      "accion": "Ver noticia oficial ↗",
+      "enlace": "https://cdmirandes.com/noticias/cinco-victorias-en-este-fin-de-semana-de-cantera",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-22",
+      "subcategoria": "mirandes"
     }
   ],
   "farmacia_guardia": {
