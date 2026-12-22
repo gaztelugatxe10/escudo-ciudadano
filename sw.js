@@ -1,4 +1,4 @@
-const CACHE_NAME = 'miranda-al-dia-v107';
+const CACHE_NAME = 'miranda-al-dia-v108';
 const ASSETS = ['./', './index.html', './manifest.json', './icono.svg'];
 
 async function aplicarGloboIcono(total) {
@@ -8,19 +8,19 @@ async function aplicarGloboIcono(total) {
       else if ('clearAppBadge' in self.registration) await self.registration.clearAppBadge();
     }
     if (self.registration && typeof Notification !== 'undefined' && Notification.permission === 'granted') {
+      const prev = await self.registration.getNotifications();
+      prev.forEach(n => {
+        if ((n.tag || '').startsWith('miranda-')) n.close();
+      });
       if (total > 0) {
         await self.registration.showNotification('Miranda al Día', {
           body: total === 1 ? 'Tienes 1 novedad sin leer' : `Tienes ${total} novedades sin leer`,
           icon: './icono.svg',
           badge: './icono.svg',
-          tag: 'miranda-novedades',
+          tag: 'miranda-pendientes-' + total + '-' + Date.now(),
           silent: true,
-          renotify: false,
           data: { url: './' }
         });
-      } else {
-        const prev = await self.registration.getNotifications({ tag: 'miranda-novedades' });
-        prev.forEach(n => n.close());
       }
     }
   } catch (_) {}
