@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "22-12-26 16:08",
+  "ultima_actualizacion": "22-12-26 16:23",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -54,20 +54,9 @@
       "tipo": "alerta",
       "categoria": "Alertas",
       "titulo": "🚨 DGT AP-1: 3 tramos afectados",
-      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0 · Vehículo detenido / averiado en Santa Gadea del Cid, Burgos km 68.1.",
+      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0 · Vehículo detenido / averiado en Zuñeda, Burgos km 47.335.",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
-      "ambito": "Burgos",
-      "fecha": "2026-12-22",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT N-623: 2 tramos afectados",
-      "descripcion": "Incidencias activas en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3 · Vehículo detenido / averiado en Burgos, Burgos km 0.283.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=13",
       "ambito": "Burgos",
       "fecha": "2026-12-22",
       "tiempo_real": true
@@ -97,10 +86,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT CL-619: Vehículo detenido / averiado en Aranda de Duero, Burgos km 72.967",
-      "descripcion": "Incidencia activa en CL-619: Vehículo detenido / averiado en Aranda de Duero, Burgos km 72.967.",
+      "titulo": "🚨 DGT BU-526: Vehículo detenido / averiado en Espinosa de los Monteros, Burgos km 9.304",
+      "descripcion": "Incidencia activa en BU-526: Vehículo detenido / averiado en Espinosa de los Monteros, Burgos km 9.304.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.678337,-3.722629&z=15",
+      "enlace": "https://www.google.com/maps?q=43.074768,-3.5411596&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-22",
       "tiempo_real": true
@@ -108,10 +97,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-601: Vehículo detenido / averiado en Villadiego, Burgos km 23.431",
-      "descripcion": "Incidencia activa en BU-601: Vehículo detenido / averiado en Villadiego, Burgos km 23.431.",
+      "titulo": "🚨 DGT A-1: Vehículo detenido / averiado en Bahabón de Esgueva, Burgos km 180.042",
+      "descripcion": "Incidencia activa en A-1: Vehículo detenido / averiado en Bahabón de Esgueva, Burgos km 180.042.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.518238,-4.0054836&z=15",
+      "enlace": "https://www.google.com/maps?q=41.852722,-3.72541&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-22",
       "tiempo_real": true
@@ -119,10 +108,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-526: Vehículo detenido / averiado en Espinosa de los Monteros, Burgos km 9.507",
-      "descripcion": "Incidencia activa en BU-526: Vehículo detenido / averiado en Espinosa de los Monteros, Burgos km 9.507.",
+      "titulo": "🚨 DGT N-1: Vehículo detenido / averiado en Rubena, Burgos km 251.359",
+      "descripcion": "Incidencia activa en N-1: Vehículo detenido / averiado en Rubena, Burgos km 251.359.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=43.07547,-3.5434422&z=15",
+      "enlace": "https://www.google.com/maps?q=42.392303,-3.5643167&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-22",
       "tiempo_real": true
@@ -130,10 +119,21 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚧 DGT A-231: Obras / Mantenimiento en Padilla de Abajo, Burgos km 122.6",
-      "descripcion": "Incidencia activa en A-231: Obras / Mantenimiento en Padilla de Abajo, Burgos km 122.6.",
+      "titulo": "🚨 DGT N-234: Vehículo detenido / averiado en Sarracín, Burgos km 483.289",
+      "descripcion": "Incidencia activa en N-234: Vehículo detenido / averiado en Sarracín, Burgos km 483.289.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.403797,-4.1858683&z=15",
+      "enlace": "https://www.google.com/maps?q=42.26082,-3.695835&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-22",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3",
+      "descripcion": "Incidencia activa en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-22",
       "tiempo_real": true
@@ -263,15 +263,14 @@
       "subcategoria": "empleo"
     },
     {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "BECAS CONSERVATORIO 2026-2027 (Subvención Municipal · Miranda)",
-      "descripcion": "Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Subvención Municipal · Miranda).",
-      "fecha": "2026-12-22",
-      "accion": "Consultar bases en el Ayuntamiento de Miranda",
-      "enlace": "https://www.mirandadeebro.es/documentacion/becas-conservatorio-2026-2027/",
-      "ambito": "Miranda de Ebro",
-      "subcategoria": "ayudas"
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "Recomendaciones de ciberseguridad ante ciberincidentes",
+      "descripcion": "Aviso oficial publicado en fuente verificada.",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.incibe.es/ciudadania/avisos/recomendaciones-de-ciberseguridad-ante-ciberincidentes",
+      "ambito": "Nacional",
+      "fecha": "2026-12-22"
     },
     {
       "tipo": "noticia",
