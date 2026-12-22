@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "22-12-26 06:46",
+  "ultima_actualizacion": "22-12-26 07:41",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -8,7 +8,12 @@
       "descripcion": "Ayuda fija: Descuento del 25%-100% en factura eléctrica para consumidores vulnerables, severamente vulnerables y en riesgo de exclusión. Renovado automáticamente cada 2 años.",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.bonosocial.gob.es",
-      "ambito": "Nacional"
+      "ambito": "Nacional",
+      "subcategorias": [
+        "familia",
+        "energia"
+      ],
+      "subcategoria": "familia"
     },
     {
       "tipo": "ayuda",
@@ -17,7 +22,12 @@
       "descripcion": "Portal oficial de convocatorias vigentes de la Junta de Castilla y León para los ejercicios 2026 y 2027. Incluye ayudas agrarias, medioambientales, empleo, industria, cultura y servicios sociales.",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100/1284165764227/_/",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [
+        "familia",
+        "empleo"
+      ],
+      "subcategoria": "familia"
     },
     {
       "tipo": "alerta",
@@ -25,9 +35,9 @@
       "titulo": "🌧️ AEMET: Nivel amarillo por Lluvias en Cordillera Cantábrica de Burgos, Miranda y Norte de Burgos",
       "descripcion": "Precipitación acumulada en 12 horas: 40 litros por metro cuadrado. En el norte de la zona. Empieza hoy martes a las 00:00 de la madrugada y acaba a las 17:59. Zonas: Cordillera Cantábrica de Burgos, Miranda y Norte de Burgos.",
       "accion": "Ver mapa AEMET (Lluvias) ↗",
-      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709",
+      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#lluvias",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 06:45",
+      "fecha": "2026-12-22 07:40",
       "tiempo_real": true
     },
     {
@@ -36,9 +46,9 @@
       "titulo": "🌨️ AEMET: Nivel amarillo por Nevadas en Cordillera Cantábrica de Burgos, Ibérica de Burgos",
       "descripcion": "Acumulación de nieve en 24 horas: 10 cm. Cota de nieve entre 1000-1200 metros. Esta acumulación se espera por encima de 1200-1300 metros. En la Cantábrica de León, afectará principalmente a la zona centro y oriental. Empieza hoy martes a las 00:00 de la madrugada y acaba a las 17:59. Zonas: Cordillera Cantábrica de Burgos, Ibérica de Burgos.",
       "accion": "Ver mapa AEMET (Nevadas) ↗",
-      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709",
+      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#nevadas",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 06:45",
+      "fecha": "2026-12-22 07:40",
       "tiempo_real": true
     },
     {
@@ -49,7 +59,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 06:45",
+      "fecha": "2026-12-22 07:40",
       "tiempo_real": true
     },
     {
@@ -60,7 +70,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=43.033558,-3.1903322&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 06:45",
+      "fecha": "2026-12-22 07:40",
       "tiempo_real": true
     },
     {
@@ -71,7 +81,18 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 06:45",
+      "fecha": "2026-12-22 07:40",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT A-1: Vehículo detenido / averiado en Burgos, Burgos km 239.075",
+      "descripcion": "Incidencia activa en A-1: Vehículo detenido / averiado en Burgos, Burgos km 239.075.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.325195,-3.664547&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-22 07:40",
       "tiempo_real": true
     },
     {
@@ -82,7 +103,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 06:45",
+      "fecha": "2026-12-22 07:40",
       "tiempo_real": true
     },
     {
@@ -101,7 +122,11 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285680358186/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -110,7 +135,9 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285667818179/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -119,7 +146,9 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285634209541/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -128,7 +157,11 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285512964803/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -137,7 +170,11 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285504921379/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -146,7 +183,11 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285627503593/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -155,7 +196,11 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285644012206/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -164,7 +209,11 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285613951798/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -173,7 +222,11 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705453642/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -182,7 +235,11 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285613374476/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -192,7 +249,8 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.mirandadeebro.es/el-ayuntamiento-aporta-5-500-euros-a-miranda-proteccion-animal-para-el-programada-de-adopciones-y-atencion-sanitaria/",
       "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-18"
+      "fecha": "2026-12-18",
+      "subcategoria": "ayudas"
     },
     {
       "tipo": "ayuda",
@@ -202,7 +260,8 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.mirandadeebro.es/rotonda-jose-luis-solana-sojo/",
       "ambito": "Miranda de Ebro",
-      "fecha": "2026-11-18"
+      "fecha": "2026-11-18",
+      "subcategoria": "obras"
     },
     {
       "tipo": "ayuda",
@@ -212,7 +271,8 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.mirandadeebro.es/vestir-paredes-para-el-casco-historico/",
       "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-26"
+      "fecha": "2026-12-26",
+      "subcategoria": "cultura"
     },
     {
       "tipo": "ayuda",
@@ -222,7 +282,8 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.mirandadeebro.es/una-navidad-de-cineofrece-tres-peliculas-a-1-euros-en-el-cine-novedades/",
       "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-11"
+      "fecha": "2026-12-11",
+      "subcategoria": "cultura"
     },
     {
       "tipo": "ayuda",
@@ -232,7 +293,8 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.mirandadeebro.es/segundo-trimestre-curso-de-fotografia-digital/",
       "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-09"
+      "fecha": "2026-12-09",
+      "subcategoria": "cultura"
     },
     {
       "tipo": "ayuda",
@@ -242,7 +304,8 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.mirandadeebro.es/aviso-coto-de-caza-bu-10-887-san-juan-del-monte-3/",
       "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-04"
+      "fecha": "2026-12-04",
+      "subcategoria": "bandos"
     },
     {
       "tipo": "ayuda",
@@ -252,7 +315,8 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.mirandadeebro.es/bases-concurso-de-fachadas-de-navidad/",
       "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-18"
+      "fecha": "2026-12-18",
+      "subcategoria": "cultura"
     },
     {
       "tipo": "ayuda",
@@ -262,7 +326,8 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.mirandadeebro.es/sesiones-de-cuentacuentos-para-crecer-en-igualdad-respeto-y-buen-trato-en-los-barrios/",
       "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-02"
+      "fecha": "2026-12-02",
+      "subcategoria": "cultura"
     },
     {
       "tipo": "ayuda",
@@ -272,7 +337,8 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.mirandadeebro.es/miranda-ilumina-de-nuevo-la-navidad/",
       "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-02"
+      "fecha": "2026-12-02",
+      "subcategoria": "cultura"
     },
     {
       "tipo": "ayuda",
@@ -281,7 +347,12 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285668930253/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [
+        "vivienda",
+        "familia"
+      ],
+      "subcategoria": "vivienda"
     },
     {
       "tipo": "ayuda",
@@ -290,7 +361,9 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285667947326/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -299,7 +372,9 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285612477939/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -308,7 +383,11 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285680897587/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [
+        "energia"
+      ],
+      "subcategoria": "energia"
     },
     {
       "tipo": "ayuda",
@@ -317,7 +396,11 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285695495752/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [
+        "energia"
+      ],
+      "subcategoria": "energia"
     },
     {
       "tipo": "ayuda",
@@ -326,7 +409,11 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285683715168/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [
+        "energia"
+      ],
+      "subcategoria": "energia"
     },
     {
       "tipo": "ayuda",
@@ -335,7 +422,9 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285672653272/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -344,7 +433,11 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285665573063/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -353,7 +446,11 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285602320430/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -362,7 +459,11 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284255941268/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -371,7 +472,9 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285602154458/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -381,7 +484,8 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.mirandadeebro.es/aviso-recogida-de-basuras-fiestas-navidenas/",
       "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-18"
+      "fecha": "2026-12-18",
+      "subcategoria": "obras"
     },
     {
       "tipo": "ayuda",
@@ -390,7 +494,12 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285680898764/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [
+        "familia",
+        "energia"
+      ],
+      "subcategoria": "familia"
     },
     {
       "tipo": "ayuda",
@@ -399,7 +508,11 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285579048902/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [
+        "energia"
+      ],
+      "subcategoria": "energia"
     },
     {
       "tipo": "ayuda",
@@ -408,7 +521,11 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1209383392824/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [
+        "familia"
+      ],
+      "subcategoria": "familia"
     },
     {
       "tipo": "ayuda",
@@ -417,7 +534,9 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285611017649/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -426,7 +545,11 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285453181763/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -435,7 +558,11 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285637840206/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -444,7 +571,11 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285631574742/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -453,7 +584,9 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285662938941/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -462,7 +595,11 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705381397/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [
+        "energia"
+      ],
+      "subcategoria": "energia"
     },
     {
       "tipo": "ayuda",
@@ -471,7 +608,11 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285681928671/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -480,7 +621,11 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285670341375/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [
+        "energia"
+      ],
+      "subcategoria": "energia"
     },
     {
       "tipo": "ayuda",
@@ -489,7 +634,9 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285697216741/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -499,7 +646,8 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.mirandadeebro.es/el-ayuntamiento-de-miranda-licita-obras-por-valor-de-casi-un-millon-de-euros/",
       "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-18"
+      "fecha": "2026-12-18",
+      "subcategoria": "obras"
     },
     {
       "tipo": "ayuda",
@@ -508,7 +656,9 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285582610583/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -517,7 +667,9 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285609532128/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -526,7 +678,9 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285617811647/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -535,7 +689,12 @@
       "descripcion": "Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285627957127/Propuesta",
-      "ambito": "Castilla y León"
+      "ambito": "Castilla y León",
+      "subcategorias": [
+        "mayores",
+        "energia"
+      ],
+      "subcategoria": "mayores"
     },
     {
       "tipo": "ayuda",
@@ -545,7 +704,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285640384884/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "energia"
+      ],
+      "subcategoria": "energia"
     },
     {
       "tipo": "ayuda",
@@ -555,7 +718,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285691286669/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -565,7 +730,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285694307874/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -575,7 +742,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285649584366/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -585,7 +756,12 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285582647424/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "familia",
+        "energia"
+      ],
+      "subcategoria": "familia"
     },
     {
       "tipo": "ayuda",
@@ -595,7 +771,12 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "familia",
+        "empleo"
+      ],
+      "subcategoria": "familia"
     },
     {
       "tipo": "ayuda",
@@ -605,7 +786,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285662962916/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -615,7 +800,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285644439785/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -625,7 +814,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285453174109/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -635,7 +828,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593477308/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -645,7 +842,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285623802150/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -655,7 +856,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285545561535/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -665,7 +868,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285671025674/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -675,7 +882,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285633285483/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -685,7 +894,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285704862892/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "energia"
+      ],
+      "subcategoria": "energia"
     },
     {
       "tipo": "ayuda",
@@ -695,7 +908,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285642225618/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "energia"
+      ],
+      "subcategoria": "energia"
     },
     {
       "tipo": "ayuda",
@@ -705,7 +922,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285558412762/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "energia"
+      ],
+      "subcategoria": "energia"
     },
     {
       "tipo": "ayuda",
@@ -715,7 +936,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285677302103/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "energia"
+      ],
+      "subcategoria": "energia"
     },
     {
       "tipo": "ayuda",
@@ -725,7 +950,12 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285625761087/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "energia",
+        "empleo"
+      ],
+      "subcategoria": "energia"
     },
     {
       "tipo": "ayuda",
@@ -735,7 +965,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285642201344/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "energia"
+      ],
+      "subcategoria": "energia"
     },
     {
       "tipo": "ayuda",
@@ -745,7 +979,12 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593702730/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "energia",
+        "empleo"
+      ],
+      "subcategoria": "energia"
     },
     {
       "tipo": "ayuda",
@@ -755,7 +994,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638691118/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -765,7 +1008,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285680309258/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -775,7 +1022,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285632728871/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -785,7 +1034,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285611035100/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -795,7 +1046,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285611020362/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -805,7 +1058,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285691710151/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -815,7 +1070,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285680486873/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -825,7 +1084,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285611475254/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -835,7 +1098,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285691018453/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -845,7 +1110,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284255951950/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -855,7 +1124,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285608637284/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -865,7 +1136,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285482461711/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -875,7 +1148,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285583501813/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -885,7 +1160,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285634218404/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "energia"
+      ],
+      "subcategoria": "energia"
     },
     {
       "tipo": "ayuda",
@@ -895,7 +1174,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285549397562/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -905,7 +1188,12 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284872233274/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "mayores",
+        "empleo"
+      ],
+      "subcategoria": "mayores"
     },
     {
       "tipo": "ayuda",
@@ -915,7 +1203,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285668277503/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -925,7 +1217,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285632102223/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -935,7 +1231,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285549470223/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -945,7 +1245,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284872232578/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -955,7 +1259,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285668322941/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -965,7 +1273,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285632185393/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -975,7 +1287,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285634219189/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -985,7 +1299,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284872230982/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -995,7 +1311,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285549492460/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1005,7 +1323,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285549454895/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1015,7 +1335,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285680466059/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1025,7 +1349,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285616562820/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "familia"
+      ],
+      "subcategoria": "familia"
     },
     {
       "tipo": "ayuda",
@@ -1035,7 +1363,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285667875730/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1045,7 +1375,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285534789726/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "mayores"
+      ],
+      "subcategoria": "mayores"
     },
     {
       "tipo": "ayuda",
@@ -1055,7 +1389,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284255982195/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1065,7 +1401,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284256002934/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1075,7 +1413,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284255957312/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1085,7 +1425,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285602207688/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1095,7 +1437,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285637826641/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "familia"
+      ],
+      "subcategoria": "familia"
     },
     {
       "tipo": "ayuda",
@@ -1105,7 +1451,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285611449707/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "familia"
+      ],
+      "subcategoria": "familia"
     },
     {
       "tipo": "ayuda",
@@ -1115,7 +1465,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285636371210/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1125,7 +1477,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285659296098/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1135,7 +1489,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285667175391/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1145,7 +1501,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285669228074/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1155,7 +1515,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285701584131/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1165,7 +1527,12 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285647165144/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "familia",
+        "empleo"
+      ],
+      "subcategoria": "familia"
     },
     {
       "tipo": "ayuda",
@@ -1175,7 +1542,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285346880661/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1185,7 +1556,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285695241515/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1195,7 +1570,12 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285623718920/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "familia",
+        "empleo"
+      ],
+      "subcategoria": "familia"
     },
     {
       "tipo": "ayuda",
@@ -1205,7 +1585,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285698692298/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1215,7 +1599,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285627951570/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1225,7 +1611,12 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285669343972/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "familia",
+        "empleo"
+      ],
+      "subcategoria": "familia"
     },
     {
       "tipo": "ayuda",
@@ -1235,7 +1626,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285635474594/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1245,7 +1638,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285667151698/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1255,7 +1650,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285540150719/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1265,7 +1664,12 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285697977272/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "familia",
+        "empleo"
+      ],
+      "subcategoria": "familia"
     },
     {
       "tipo": "ayuda",
@@ -1275,7 +1679,12 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285635296029/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "mayores",
+        "empleo"
+      ],
+      "subcategoria": "mayores"
     },
     {
       "tipo": "ayuda",
@@ -1285,7 +1694,12 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285662790130/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "familia",
+        "empleo"
+      ],
+      "subcategoria": "familia"
     },
     {
       "tipo": "ayuda",
@@ -1295,7 +1709,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285611870557/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "familia"
+      ],
+      "subcategoria": "familia"
     },
     {
       "tipo": "ayuda",
@@ -1305,7 +1723,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285619064629/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "familia"
+      ],
+      "subcategoria": "familia"
     },
     {
       "tipo": "ayuda",
@@ -1315,7 +1737,12 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285514784131/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "familia",
+        "empleo"
+      ],
+      "subcategoria": "familia"
     },
     {
       "tipo": "ayuda",
@@ -1325,7 +1752,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638693406/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1335,7 +1764,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285700820585/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1345,7 +1776,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285536818648/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1355,7 +1790,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285539626814/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1365,7 +1804,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285608241162/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1375,7 +1816,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285612378800/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1385,7 +1830,13 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638258196/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "familia",
+        "mayores",
+        "empleo"
+      ],
+      "subcategoria": "familia"
     },
     {
       "tipo": "ayuda",
@@ -1395,7 +1846,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638927094/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1405,7 +1858,12 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638275408/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "mayores",
+        "empleo"
+      ],
+      "subcategoria": "mayores"
     },
     {
       "tipo": "ayuda",
@@ -1415,7 +1873,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285481889735/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1425,7 +1885,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285569488946/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1435,7 +1899,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285662388013/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1445,7 +1911,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285636341282/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1455,7 +1925,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285688506887/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1465,7 +1937,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285688534778/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1475,7 +1949,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285636081338/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1485,7 +1961,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285643049357/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1495,7 +1973,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285640438356/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1505,7 +1985,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638707227/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1515,7 +1999,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285663561098/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1525,7 +2013,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285660417593/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1535,7 +2027,12 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638917441/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "familia",
+        "empleo"
+      ],
+      "subcategoria": "familia"
     },
     {
       "tipo": "ayuda",
@@ -1545,7 +2042,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285607805794/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1555,7 +2054,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285616195455/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "familia"
+      ],
+      "subcategoria": "familia"
     },
     {
       "tipo": "ayuda",
@@ -1565,7 +2068,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285634673143/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "energia"
+      ],
+      "subcategoria": "energia"
     },
     {
       "tipo": "ayuda",
@@ -1575,7 +2082,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285611892606/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1585,7 +2096,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285540069548/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1595,7 +2110,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285545902369/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "mayores"
+      ],
+      "subcategoria": "mayores"
     },
     {
       "tipo": "ayuda",
@@ -1605,7 +2124,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285632086690/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "mayores"
+      ],
+      "subcategoria": "mayores"
     },
     {
       "tipo": "ayuda",
@@ -1615,7 +2138,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285656795874/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1625,7 +2152,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285539267594/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1635,7 +2166,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285523131636/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "familia"
+      ],
+      "subcategoria": "familia"
     },
     {
       "tipo": "ayuda",
@@ -1645,7 +2180,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285617527956/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "familia"
+      ],
+      "subcategoria": "familia"
     },
     {
       "tipo": "ayuda",
@@ -1655,7 +2194,13 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285642601650/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "familia",
+        "mayores",
+        "empleo"
+      ],
+      "subcategoria": "familia"
     },
     {
       "tipo": "ayuda",
@@ -1665,7 +2210,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285594047641/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1675,7 +2224,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285594048308/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1685,7 +2238,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285671970062/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1695,7 +2252,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285675595493/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1705,7 +2266,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285685651267/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1715,7 +2280,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285696962884/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1725,7 +2294,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285609073467/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1735,7 +2308,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285613418316/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1745,7 +2322,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285613390977/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1755,7 +2336,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285617842344/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1765,7 +2350,12 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285678913989/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "mayores",
+        "empleo"
+      ],
+      "subcategoria": "mayores"
     },
     {
       "tipo": "ayuda",
@@ -1775,7 +2365,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285617551593/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1785,7 +2379,12 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285650075722/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "familia",
+        "empleo"
+      ],
+      "subcategoria": "familia"
     },
     {
       "tipo": "ayuda",
@@ -1795,7 +2394,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285592445096/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1805,7 +2408,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285617542159/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1815,7 +2422,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285622258244/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1825,7 +2436,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285641257747/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1835,7 +2448,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285643030901/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1845,7 +2460,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285658269906/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1855,7 +2474,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593367006/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1865,7 +2486,12 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285647518769/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "familia",
+        "empleo"
+      ],
+      "subcategoria": "familia"
     },
     {
       "tipo": "ayuda",
@@ -1875,7 +2501,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593420025/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1885,7 +2513,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285703710143/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1895,7 +2525,12 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285677320920/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "mayores",
+        "empleo"
+      ],
+      "subcategoria": "mayores"
     },
     {
       "tipo": "ayuda",
@@ -1905,7 +2540,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285632775757/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1915,7 +2554,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285650054621/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -1925,7 +2568,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285648540564/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1935,7 +2580,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593331372/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1945,7 +2592,12 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285702479010/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "mayores",
+        "empleo"
+      ],
+      "subcategoria": "mayores"
     },
     {
       "tipo": "ayuda",
@@ -1955,7 +2607,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285673328733/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1965,7 +2619,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593407903/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1975,7 +2631,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285613920541/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -1985,7 +2643,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705434434/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "familia"
+      ],
+      "subcategoria": "familia"
     },
     {
       "tipo": "ayuda",
@@ -1995,7 +2657,12 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285619935897/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "energia",
+        "empleo"
+      ],
+      "subcategoria": "energia"
     },
     {
       "tipo": "ayuda",
@@ -2005,7 +2672,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285619475146/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -2015,7 +2686,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285692105075/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -2025,7 +2700,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593384673/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -2035,7 +2712,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593352047/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -2045,7 +2726,12 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285613925450/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "familia",
+        "empleo"
+      ],
+      "subcategoria": "familia"
     },
     {
       "tipo": "ayuda",
@@ -2055,7 +2741,12 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285665538704/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "familia",
+        "empleo"
+      ],
+      "subcategoria": "familia"
     },
     {
       "tipo": "ayuda",
@@ -2065,7 +2756,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705338589/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -2075,7 +2768,12 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285610474958/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "mayores",
+        "empleo"
+      ],
+      "subcategoria": "mayores"
     },
     {
       "tipo": "ayuda",
@@ -2085,7 +2783,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285540037988/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -2095,7 +2797,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285530038525/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "mayores"
+      ],
+      "subcategoria": "mayores"
     },
     {
       "tipo": "ayuda",
@@ -2105,7 +2811,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285636437111/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -2115,7 +2823,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285553033997/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -2125,7 +2837,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285647932900/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -2135,7 +2851,11 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285539278437/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -2145,7 +2865,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593352296/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -2155,7 +2877,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285675876357/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "ayuda",
@@ -2165,7 +2889,9 @@
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285580871513/Propuesta",
       "ambito": "Castilla y León",
-      "fecha": "2026-12-20"
+      "fecha": "2026-12-20",
+      "subcategorias": [],
+      "subcategoria": "general"
     },
     {
       "tipo": "noticia",
@@ -2175,7 +2901,8 @@
       "accion": "Ver noticia oficial ↗",
       "enlace": "https://cdmirandes.com/noticias/los-empresarios-de-miranda-brindan-por-el-centenario-del-club-deportivo-mirandes",
       "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-21"
+      "fecha": "2026-12-21",
+      "subcategoria": "mirandes"
     },
     {
       "tipo": "noticia",
@@ -2185,7 +2912,8 @@
       "accion": "Ver noticia oficial ↗",
       "enlace": "https://cdmirandes.com/noticias/comunicado-oficial-club-deportivo-mirandes-sad-1612",
       "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-21"
+      "fecha": "2026-12-21",
+      "subcategoria": "mirandes"
     },
     {
       "tipo": "noticia",
@@ -2195,7 +2923,8 @@
       "accion": "Ver noticia oficial ↗",
       "enlace": "https://cdmirandes.com/noticias/a-la-venta-las-entradas-para-dieciseisavos-de-final-de-copa",
       "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-21"
+      "fecha": "2026-12-21",
+      "subcategoria": "mirandes"
     },
     {
       "tipo": "noticia",
@@ -2205,7 +2934,8 @@
       "accion": "Ver noticia oficial ↗",
       "enlace": "https://cdmirandes.com/noticias/el-cd-mirandes-presenta-la-camiseta-del-centenario-100-anos-de-historia-un-sentimiento-eterno",
       "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-21"
+      "fecha": "2026-12-21",
+      "subcategoria": "mirandes"
     },
     {
       "tipo": "noticia",
@@ -2215,7 +2945,8 @@
       "accion": "Ver noticia oficial ↗",
       "enlace": "https://cdmirandes.com/noticias/fin-de-semana-completo-para-nuestra-cantera",
       "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-21"
+      "fecha": "2026-12-21",
+      "subcategoria": "mirandes"
     },
     {
       "tipo": "noticia",
@@ -2225,7 +2956,8 @@
       "accion": "Ver noticia oficial ↗",
       "enlace": "https://cdmirandes.com/noticias/entradas-a-la-venta-para-el-pontevedra-cf-cd-mirandes",
       "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-21"
+      "fecha": "2026-12-21",
+      "subcategoria": "mirandes"
     },
     {
       "tipo": "noticia",
@@ -2235,7 +2967,8 @@
       "accion": "Ver horarios y visitas ↗",
       "enlace": "https://mirandamemoria.es/centro-de-interpretacion/",
       "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-21"
+      "fecha": "2026-12-21",
+      "subcategoria": "cultura"
     },
     {
       "tipo": "noticia",
@@ -2245,7 +2978,8 @@
       "accion": "Ver noticia oficial ↗",
       "enlace": "https://cdmirandes.com/noticias/gran-fin-de-semana-de-cantera-con-seis-victorias-para-nuestros-equipos",
       "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-21"
+      "fecha": "2026-12-21",
+      "subcategoria": "mirandes"
     },
     {
       "tipo": "noticia",
@@ -2255,7 +2989,8 @@
       "accion": "Ver noticia oficial ↗",
       "enlace": "https://cdmirandes.com/noticias/plan-semanal-or-ultima-semana-de-competicion-del-ano",
       "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-21"
+      "fecha": "2026-12-21",
+      "subcategoria": "mirandes"
     },
     {
       "tipo": "noticia",
@@ -2265,7 +3000,8 @@
       "accion": "Ver noticia oficial ↗",
       "enlace": "https://cdmirandes.com/noticias/el-primer-equipo-regresa-a-los-entrenamientos-el-28-de-diciembre",
       "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-21"
+      "fecha": "2026-12-21",
+      "subcategoria": "mirandes"
     },
     {
       "tipo": "noticia",
@@ -2275,7 +3011,8 @@
       "accion": "Ver noticia oficial ↗",
       "enlace": "https://cdmirandes.com/noticias/junta-general-ordinaria_2026",
       "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-22",
+      "subcategoria": "mirandes"
     },
     {
       "tipo": "ayuda",
@@ -2285,7 +3022,8 @@
       "fecha": "2026-12-22",
       "accion": "Consultar bases en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/ayudas-y-subvenciones/",
-      "ambito": "Miranda de Ebro"
+      "ambito": "Miranda de Ebro",
+      "subcategoria": "ayudas"
     },
     {
       "tipo": "ayuda",
@@ -2295,7 +3033,8 @@
       "fecha": "2026-11-13",
       "accion": "Consultar bases en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/becas-conservatorio-2026-2027/",
-      "ambito": "Miranda de Ebro"
+      "ambito": "Miranda de Ebro",
+      "subcategoria": "ayudas"
     },
     {
       "tipo": "ayuda",
@@ -2305,7 +3044,8 @@
       "fecha": "2026-12-22",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/proceso-selectivo-unificado-de-agentes-de-policia-local-ejecucion-de-sentencia-tsj-cyl/",
-      "ambito": "Miranda de Ebro"
+      "ambito": "Miranda de Ebro",
+      "subcategoria": "ayudas"
     },
     {
       "tipo": "ayuda",
@@ -2315,7 +3055,8 @@
       "fecha": "2026-12-10",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/bases-que-han-de-regir-la-constitucion-de-una-bolsa-de-empleo-de-tecnico-a-en-cultura-del-ayuntamiento-de-miranda-de-ebro/",
-      "ambito": "Miranda de Ebro"
+      "ambito": "Miranda de Ebro",
+      "subcategoria": "ayudas"
     },
     {
       "tipo": "ayuda",
@@ -2325,7 +3066,8 @@
       "fecha": "2026-11-17",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-de-cuatro-plazas-de-albanil-dos-por-oposicion-libre-y-dos-por-concurso-oposicion-por-promocion-interna-del-ayuntamiento-de-miranda-de-ebro/",
-      "ambito": "Miranda de Ebro"
+      "ambito": "Miranda de Ebro",
+      "subcategoria": "ayudas"
     },
     {
       "tipo": "ayuda",
@@ -2335,7 +3077,8 @@
       "fecha": "2026-11-16",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-programador-informatico-del-ayuntamiento-de-miranda-de-ebro/",
-      "ambito": "Miranda de Ebro"
+      "ambito": "Miranda de Ebro",
+      "subcategoria": "ayudas"
     },
     {
       "tipo": "ayuda",
@@ -2345,7 +3088,8 @@
       "fecha": "2026-11-16",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-enterrador-a-del-ayuntamiento-de-miranda-de-ebro/",
-      "ambito": "Miranda de Ebro"
+      "ambito": "Miranda de Ebro",
+      "subcategoria": "ayudas"
     },
     {
       "tipo": "ayuda",
@@ -2355,7 +3099,8 @@
       "fecha": "2026-10-26",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/oposicion-libre-2-plazas-vacantes-de-psicologo-del-ayuntamiento-de-miranda-de-ebro/",
-      "ambito": "Miranda de Ebro"
+      "ambito": "Miranda de Ebro",
+      "subcategoria": "ayudas"
     },
     {
       "tipo": "ayuda",
@@ -2365,7 +3110,8 @@
       "fecha": "2026-10-26",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/concurso-oposicion-por-promocion-interna-5-plazas-vacantes-de-oficial-de-policia-local-del-ayuntamiento-de-miranda-de-ebro/",
-      "ambito": "Miranda de Ebro"
+      "ambito": "Miranda de Ebro",
+      "subcategoria": "ayudas"
     },
     {
       "tipo": "ayuda",
@@ -2375,7 +3121,8 @@
       "fecha": "2026-10-02",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-1-plaza-vacante-de-profesor-a-de-musica-especialidad-violonchelo-del-ayuntamiento-de-miranda-de-ebro/",
-      "ambito": "Miranda de Ebro"
+      "ambito": "Miranda de Ebro",
+      "subcategoria": "ayudas"
     },
     {
       "tipo": "noticia",
@@ -2385,7 +3132,8 @@
       "fecha": "2026-12-09",
       "accion": "Consultar horarios e inscripción",
       "enlace": "https://www.mirandadeebro.es/evento/taller-fotografia-digital-enero-marzo-2027/",
-      "ambito": "Miranda de Ebro"
+      "ambito": "Miranda de Ebro",
+      "subcategoria": "cultura"
     },
     {
       "tipo": "noticia",
@@ -2395,7 +3143,8 @@
       "fecha": "2026-08-26",
       "accion": "Consultar horarios e inscripción",
       "enlace": "https://www.mirandadeebro.es/evento/talleres-municipales-2026-2027/",
-      "ambito": "Miranda de Ebro"
+      "ambito": "Miranda de Ebro",
+      "subcategoria": "cultura"
     },
     {
       "tipo": "ayuda",
@@ -2405,7 +3154,8 @@
       "fecha": "2026-10-02",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-2-plazas-vacantes-de-electricista-oficial-de-primera-1-plaza-mediante-el-sistema-de-oposicion-libre-y-1-plaza-mediante-el-sistema-de-concurso-oposicion-por-promoc/",
-      "ambito": "Miranda de Ebro"
+      "ambito": "Miranda de Ebro",
+      "subcategoria": "ayudas"
     },
     {
       "tipo": "ayuda",
@@ -2415,7 +3165,8 @@
       "fecha": "2026-10-02",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-3-plazas-vacantes-de-fontanero-oficial-de-primera-2-plazas-mediante-el-sistema-de-oposicion-libre-y-1-plaza-mediante-el-sistema-de-concurso-oposicion-por-promocion-interna-del-a/",
-      "ambito": "Miranda de Ebro"
+      "ambito": "Miranda de Ebro",
+      "subcategoria": "ayudas"
     },
     {
       "tipo": "ayuda",
@@ -2425,7 +3176,8 @@
       "fecha": "2026-10-02",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-cuatro-plazas-de-limpiador-a-del-ayuntamiento-de-miranda-de-ebro/",
-      "ambito": "Miranda de Ebro"
+      "ambito": "Miranda de Ebro",
+      "subcategoria": "ayudas"
     },
     {
       "tipo": "ayuda",
@@ -2435,7 +3187,8 @@
       "fecha": "2026-10-01",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-notificador-a-del-ayuntamiento-de-miranda-de-ebro/",
-      "ambito": "Miranda de Ebro"
+      "ambito": "Miranda de Ebro",
+      "subcategoria": "ayudas"
     },
     {
       "tipo": "ayuda",
@@ -2445,7 +3198,8 @@
       "fecha": "2026-09-81",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-concurso-cinco-puestos-de-jefaturas-de-negociado-del-ayuntamiento-de-miranda-de-ebro/",
-      "ambito": "Miranda de Ebro"
+      "ambito": "Miranda de Ebro",
+      "subcategoria": "ayudas"
     },
     {
       "tipo": "ayuda",
@@ -2455,17 +3209,19 @@
       "fecha": "2026-09-22",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-1-plaza-vacante-de-ingeniero-tecnico-de-parques-y-jardines-del-ayuntamiento-de-miranda-de-ebro/",
-      "ambito": "Miranda de Ebro"
+      "ambito": "Miranda de Ebro",
+      "subcategoria": "ayudas"
     },
     {
       "tipo": "ayuda",
       "categoria": "Mi Ciudad",
       "titulo": "Convocatoria y bases oposicion libre una plaza de profesor de musica especialidad oboe (Empleo Público · Miranda)",
       "descripcion": "Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
-      "fecha": "2026-09-22",
+      "fecha": "2026-12-22",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-una-plaza-de-profesor-de-musica-especialidad-oboe/",
-      "ambito": "Miranda de Ebro"
+      "ambito": "Miranda de Ebro",
+      "subcategoria": "ayudas"
     },
     {
       "tipo": "ayuda",
@@ -2475,7 +3231,8 @@
       "fecha": "2026-12-22",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/oposicion-libre-dos-plazas-de-profesor-de-musica-especialidad-piano/",
-      "ambito": "Miranda de Ebro"
+      "ambito": "Miranda de Ebro",
+      "subcategoria": "ayudas"
     }
   ],
   "farmacia_guardia": {
