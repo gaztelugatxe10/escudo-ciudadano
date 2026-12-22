@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "22-12-26 20:17",
-  "total_items": 54,
+  "ultima_revision": "22-12-26 20:32",
+  "total_items": 55,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -238,6 +238,7 @@
     "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285648993722/Propuesta": "2026-12-22",
     "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285675176142/Propuesta": "2026-12-22",
     "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285687929135/Propuesta": "2026-12-22",
-    "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285324637348/Propuesta": "2026-12-22"
+    "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285324637348/Propuesta": "2026-12-22",
+    "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285662790130/Propuesta": "2026-12-22"
   }
 }
