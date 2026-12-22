@@ -1,4 +1,4 @@
-INFORME MIRANDA AL DIA | SW v82 | Revision: 22-12-26 06:32 | Items: 252
+INFORME MIRANDA AL DIA | SW v82 | Revision: 22-12-26 06:46 | Items: 251
 Repo: gaztelugatxe10/escudo-ciudadano | Despertador: cron-job.org -> workflow_dispatch (actualizar.yml)
 Fallos seguidos: 0 | Enlaces caidos:
 Ninguno (0 caídos)
