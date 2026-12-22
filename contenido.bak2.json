@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "22-12-26 09:23",
+  "ultima_actualizacion": "22-12-26 09:32",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -34,7 +34,7 @@
       "accion": "Ver mapa AEMET (Lluvias) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#lluvias",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 09:23",
+      "fecha": "2026-12-22 09:30",
       "tiempo_real": true
     },
     {
@@ -45,7 +45,7 @@
       "accion": "Ver mapa AEMET (Nevadas) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#nevadas",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 09:23",
+      "fecha": "2026-12-22 09:30",
       "tiempo_real": true
     },
     {
@@ -56,18 +56,18 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 09:23",
+      "fecha": "2026-12-22 09:31",
       "tiempo_real": true
     },
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT N-623: 3 tramos afectados",
-      "descripcion": "Incidencias activas en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3 · Vehículo detenido / averiado en Merindad de Río Ubierna, Burgos km 18.559 · Vehículo detenido / averiado en Merindad de Río Ubierna, Burgos km 10.37.",
+      "titulo": "🚨 DGT N-623: 2 tramos afectados",
+      "descripcion": "Incidencias activas en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3 · Vehículo detenido / averiado en Merindad de Río Ubierna, Burgos km 18.559.",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=13",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 09:23",
+      "fecha": "2026-12-22 09:31",
       "tiempo_real": true
     },
     {
@@ -78,7 +78,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=43.033558,-3.1903322&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 09:23",
+      "fecha": "2026-12-22 09:31",
       "tiempo_real": true
     },
     {
@@ -89,7 +89,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 09:23",
+      "fecha": "2026-12-22 09:31",
       "tiempo_real": true
     },
     {
@@ -100,7 +100,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.58676,-4.229169&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 09:23",
+      "fecha": "2026-12-22 09:31",
       "tiempo_real": true
     },
     {
@@ -111,18 +111,18 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.29998,-3.83546&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 09:23",
+      "fecha": "2026-12-22 09:31",
       "tiempo_real": true
     },
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT N-232: Vehículo detenido / averiado en Valle de Valdebezana, Burgos km 567.745",
-      "descripcion": "Incidencia activa en N-232: Vehículo detenido / averiado en Valle de Valdebezana, Burgos km 567.745.",
+      "titulo": "🚨 DGT N-122: Vehículo detenido / averiado en Fuentecén, Burgos km 285.097",
+      "descripcion": "Incidencia activa en N-122: Vehículo detenido / averiado en Fuentecén, Burgos km 285.097.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=43.007137,-3.84309&z=15",
+      "enlace": "https://www.google.com/maps?q=41.631607,-3.8624532&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-22 09:23",
+      "fecha": "2026-12-22 09:31",
       "tiempo_real": true
     },
     {
