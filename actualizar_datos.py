@@ -840,7 +840,11 @@ def obtener_documentacion_oculta_miranda(existentes):
                 tit = html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', b))).strip()
                 if len(tit) < 12 or 'categorías' in tit.lower() or 'filtra para' in tit.lower():
                     continue
-                if enlace in vistos and enlace != base + ruta:
+                if ('...' in tit or '…' in tit) and '/documentacion/' in enlace:
+                    slug_doc = enlace.rstrip('/').split('/')[-1].replace('-', ' ').strip()
+                    if len(slug_doc) > len(tit):
+                        tit = slug_doc.capitalize()
+                if enlace in vistos:
                     continue
                 vistos.add(enlace)
                 nuevos.append({
@@ -872,6 +876,15 @@ def obtener_documentacion_oculta_miranda(existentes):
             slug = u.rstrip('/').split('/')[-1].replace('-', ' ').strip().capitalize()
             if len(slug) < 8 or slug.isdigit():
                 continue
+            try:
+                he = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), timeout=6).read(200000).decode('utf-8', errors='ignore')
+                mh = re.search(r'<h1[^>]*>(.*?)</h1>', he, re.I | re.S)
+                if mh:
+                    t_real = html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', mh.group(1)))).strip()
+                    if len(t_real) > 6:
+                        slug = t_real
+            except Exception:
+                pass
             vistos.add(u)
             nuevos.append({
                 'tipo': 'noticia',
@@ -910,7 +923,7 @@ if __name__ == '__main__':
     st = json.load(open("estado_robot.json", encoding="utf-8")) if os.path.exists("estado_robot.json") else {}
     caidos_txt = "\n".join([f"- {c['titulo']} -> {c['error']}" for c in st.get("enlaces_caidos", [])]) or "Ninguno (0 caídos)"
     inf = (
-        f"INFORME MIRANDA AL DIA | SW v81 | Revision: {st.get('ultima_revision','?')} | Items: {total}\n"
+        f"INFORME MIRANDA AL DIA | SW v82 | Revision: {st.get('ultima_revision','?')} | Items: {total}\n"
         f"Repo: gaztelugatxe10/escudo-ciudadano | Despertador: cron-job.org -> workflow_dispatch (actualizar.yml)\n"
         f"Fallos seguidos: {st.get('fallos_seguidos',0)} | Enlaces caidos:\n{caidos_txt}\n"
     )

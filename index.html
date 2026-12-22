@@ -894,9 +894,9 @@
     function detectarSubMiranda(item) {
       const txt = ((item.titulo || '') + ' ' + (item.descripcion || '')).toLowerCase();
       if (/mirand[eé]s|anduva|centenario|f[uú]tbol|cantera|jabatos|segunda divisi[oó]n|laliga/.test(txt)) return 'mirandes';
+      if (/ayuda|subvenci|bono|empleo|autoempleo|aut[oó]nomo|empresa|pyme|comercio|emprend|industria|hosteler|turismo|curso|formaci|beca|aporta|oferta de empleo|bolsa de trabajo|oposici[oó]n|proceso selectivo/.test(txt) && !/licita.*obra|obra.*licita/.test(txt)) return 'ayudas';
       if (/obra|rotonda|calle|asfalt|tr[aá]fico|autobu|bus|basura|recogida|corte|agua|urban|luz|parque|paredes|rehabilitaci|acera|puente|alcantarill/.test(txt)) return 'obras';
-      if (/cine|cultura|navid|reyes|cabalgata|cuentacuento|teatro|m[uú]sica|coral|exposici|memoria|concentraci|fiesta|concurso|libro|biblioteca|fotograf|deporte|torneo|carrera|patrimonio|museo/.test(txt)) return 'cultura';
-      if (/ayuda|subvenci|bono|empleo|autoempleo|aut[oó]nomo|empresa|pyme|comercio|emprend|industria|hosteler|turismo|curso|formaci|beca|aporta|oferta de empleo|bolsa de trabajo|convocatoria/.test(txt) && !/licita.*obra|obra.*licita/.test(txt)) return 'ayudas';
+      if (/cine|cultura|navid|reyes|cabalgata|cuentacuento|teatro|m[uú]sica|coral|exposici|memoria|concentraci|fiesta|concurso|libro|biblioteca|fotograf|deporte|torneo|carrera|patrimonio|museo|agenda miranda/.test(txt)) return 'cultura';
       if (/aviso|bando|coto|ordenanza|edicto|tabl[oó]n|sede|tr[aá]mite|plazo|pleno|presupuesto|recaudaci[oó]n|impuesto|tasa|convenio|licita/.test(txt)) return 'bandos';
       return 'bandos';
     }
@@ -914,10 +914,10 @@
         return /familia|natalidad|conciliaci|ingreso m[ií]nimo|menor|infancia|hijo|maternidad|paternidad|guarder|escolar|comedor|vulnerab|renta|social|familia numerosa/.test(txt);
       }
       if (subAyudaActiva === 'mayores') {
-        return /mayor|dependencia|discapacidad|envejecimiento|residencia|teleasistencia|tercera edad|cuidador|autonom[ií]a personal|sociosanitari|pension/.test(txt);
+        return /mayor|dependencia|discapacidad|envejecimiento|residencia|teleasistencia|tercera edad|cuidador|autonom[ií]a personal|sociosanitari|pension|asociaci|entidad|cultura|deporte/.test(txt);
       }
       if (subAyudaActiva === 'empleo') {
-        return /empleo|autoempleo|aut[oó]nomo|empresa|pyme|contrataci|emprend|comercio|industria|agricult|ganader|trabajador|desempleo|formaci[oó]n|incentivo|cooperativa|turismo|hosteler|kit digital|modernizaci[oó]n/.test(txt);
+        return /empleo|autoempleo|aut[oó]nomo|empresa|pyme|contrataci|emprend|comercio|industria|agricult|ganader|trabajador|desempleo|formaci[oó]n|incentivo|cooperativa|turismo|hosteler|kit digital|modernizaci[oó]n|digital|innovaci|rural|transporte|medio ambiente/.test(txt);
       }
       if (subAyudaActiva === 'energia') {
         return /energ[ií]a|el[eé]ctric|t[eé]rmic|beca|estudio|educaci|fotovoltaic|calefacci|luz|gas|combustible|biomasa|autoconsumo|universidad|matricula|caldera|aislamiento|movilidad el[eé]ctrica/.test(txt);
