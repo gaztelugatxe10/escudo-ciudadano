@@ -45,7 +45,7 @@ window.obtenerItemsCentroMiranda = function(c, listaItems) {
     if (/idiomas|escuelas oficiales/.test(t)) return c.id === 'eoi_miranda';
     return false;
   });
-  const perm = [], addP = (tit, desc, url) => perm.push({ titulo: tit, descripcion: desc, enlace: url, fuente: 'Educacyl · Junta CyL', categoria: 'Mi Ciudad', permanente: true });
+  const perm = [], addP = (tit, desc, url) => perm.push({ titulo: tit, descripcion: desc, enlace: url, fuente: 'Educacyl · Junta CyL', categoria: 'Ayudas', accion: 'Ver en fuente oficial ↗', permanente: true });
   if (es03) addP('Comedores Escolares y Ayudas Gratuidad 0–3 años', 'Ayudas oficiales de comedor en centros adheridos a la gratuidad del primer ciclo de Educación Infantil.', ed + '/alumnado/es/servicios/comedores-escolares');
   if (esCol && esPub) { addP('Comedores Escolares y Becas (Centros Públicos)', 'Precios, menús y ayudas de gratuidad de comedor escolar en colegios públicos.', ed + '/alumnado/es/servicios/comedores-escolares'); addP('Programa Madrugadores y Tardes en el Cole', 'Ampliación horaria antes y después de clase para conciliación familiar en colegios públicos.', ed + '/alumnado/es/servicios/programa-madrugadores-tardes-cole'); }
   if ((esCol || esIns) && esPub && !esFp) addP('Transporte Escolar Gratuito (JCyL)', 'Rutas escolares para alumnado escolarizado fuera de su localidad o pedanía.', ed + '/alumnado/es/servicios/transporte-escolar');
