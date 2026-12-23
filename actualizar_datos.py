@@ -767,19 +767,49 @@ def auditar_enlaces_y_guardar_salud(datos, ahora_es):
             ult_alarma = int(prev_st.get("ultima_alarma_ts", 0))
         except Exception:
             ult_alarma = 0
-    fallos_seg = (prev_st.get("fallos_seguidos", 0) + 1) if len(enlaces_caidos) >= 2 else 0
+    hay_fallo_fuente = len(FALLOS_FUENTES) > 0
+    fallos_seg = (prev_st.get("fallos_seguidos", 0) + 1) if (hay_fallo_fuente or len(enlaces_caidos) >= 2) else 0
     estado["fallos_seguidos"] = fallos_seg
-    if fallos_seg >= 2 and (ahora_ts - ult_alarma) >= 86400:
+    estado["fallos_fuentes"] = list(FALLOS_FUENTES)
+    if "AEMET" in estado["fuentes"]:
+        estado["fuentes"]["AEMET"]["ok"] = not any("AEMET" in f for f in FALLOS_FUENTES)
+    if "DGT" in estado["fuentes"]:
+        estado["fuentes"]["DGT"]["ok"] = not any("DGT" in f for f in FALLOS_FUENTES)
+
+    forzar_prueba = os.environ.get("PROBAR_CORREO_CENTINELA") == "1"
+    debe_avisar = forzar_prueba or (hay_fallo_fuente and (ahora_ts - ult_alarma) >= 21600) or (fallos_seg >= 2 and (ahora_ts - ult_alarma) >= 21600)
+    if debe_avisar:
         try:
             u_al = "https://formsubmit." + "co/ajax/a78b2502ec257c7c8af1f62655814cf6"
-            resumen = "\n".join([f"- {e['titulo']} ({e['error']})" for e in enlaces_caidos[:8]])
-            payload = json.dumps({"_subject": f"⚠️ Alarma Robot Miranda al Día ({len(enlaces_caidos)} caídos)", "mensaje": resumen}).encode("utf-8")
-            req = urllib.request.Request(u_al, data=payload, headers={"Content-Type": "application/json", "Accept": "application/json", "User-Agent": "Mozilla/5.0"})
-            urllib.request.urlopen(req, timeout=12)
-            ult_alarma = ahora_ts
-            print("📧 Alarma automática enviada al creador.")
+            partes = []
+            if forzar_prueba:
+                partes.append("PRUEBA VERIFICADA DEL CENTINELA DE SALUD (El robot sigue operando con normalidad).")
+            if FALLOS_FUENTES:
+                partes.append("FUENTES OFICIALES CON FALLO:\n" + "\n".join(FALLOS_FUENTES))
+            if enlaces_caidos:
+                partes.append("ENLACES DE TARJETAS CAÍDOS:\n" + "\n".join([f"- {e['titulo']} ({e['error']})" for e in enlaces_caidos[:8]]))
+            ficha_ia = (
+                "\n--- FICHA MAESTRA DEL PROYECTO (COPIAR Y PEGAR A LA IA) ---\n"
+                "Proyecto: PWA 'Miranda al Día' (repo: gaztelugatxe10/escudo-ciudadano).\n"
+                "Archivos: index.html (UI congelada), sw.js, actualizar_datos.py, contenido.json, estado_robot.json.\n"
+                "Reglas: 100% español, permiso previo antes de dar código, candados .git/hooks y py_compile/node --check."
+            )
+            asunto = "✅ Prueba Centinela Miranda al Día (Tuta Mail OK)" if forzar_prueba else f"🚨 Alerta Fuente Caída — Miranda al Día ({len(FALLOS_FUENTES)} fuentes / {len(enlaces_caidos)} enlaces)"
+            payload = json.dumps({"_subject": asunto, "mensaje": "\n\n".join(partes) + ficha_ia}).encode("utf-8")
+            headers_fs = {
+                "Content-Type": "application/json",
+                "Accept": "application/json",
+                "Origin": "https://github.io",
+                "Referer": "https://github.io",
+                "User-Agent": "Mozilla/5.0"
+            }
+            req = urllib.request.Request(u_al, data=payload, headers=headers_fs)
+            resp_fs = urllib.request.urlopen(req, timeout=12).read().decode("utf-8", "ignore")
+            if not forzar_prueba:
+                ult_alarma = ahora_ts
+            print("📧 Centinela Tuta Mail enviado:", resp_fs[:120])
         except Exception as e_mail:
-            print(f"⚠️ No se pudo enviar alarma por correo: {e_mail}")
+            print(f"⚠️ Caja estanca correo (el robot continúa sin detenerse): {e_mail}")
     estado["ultima_alarma_ts"] = ult_alarma
     estado["urls_descartadas"] = _cargar_cache_descartados()
     with open("estado_robot.json", "w", encoding="utf-8") as f:
