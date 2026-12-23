@@ -29,3 +29,8 @@
 27. **Centinela de Salud Universal (`INFORME_FALLO_IA.txt`):** Anota fallos técnicos con Ficha Maestra del Proyecto (pendiente conectar envío por correo mañana en `.github/workflows/actualizar.yml`).
 28. **Honestidad técnica radical y cero complacencia:** Prohibido dar la razón si hay un error técnico o limitación; informar siempre con la verdad y datos exactos.
 29. **Permiso previo obligatorio antes de enviar código y ejecución paso a paso.**
+
+## Estado Final Certificado (v127)
+- **Cabecera:** 5 emblemas mirandeses troquelados en blanco (Ermita de San Juan del Monte, Castillo de Miranda, Puente de Carlos III, Ferrocarril Histórico y Escudo triangular oficial del CD Mirandés), título `Miranda al Día` y botones `Buzón` (izq) + `Mi Perfil` (der).
+- **Barra inferior (4 secciones con iconos SVG blancos):** `Urgencias` (`016` primero, `112/061`, `Farmacias de Guardia`, `Policía Local + Nacional + Guardia Civil`, `Tren/Bus`, `Paro SEPE`, botón `Compartir por WhatsApp` con llamadas directas y `⬆️ Subir arriba`), `Alertas`, `Ayudas` y `Miranda`.
+- **Motor autónomo y Centinela:** `actualizar_datos.py` (cajas estancas) + `centinela_check.py` (alerta directa a Tuta Mail si falla cualquier fuente o enlace).

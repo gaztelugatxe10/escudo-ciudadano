@@ -56,3 +56,8 @@ description: Habilidad oficial, reglas de datos y mandatos de Miranda al Día (S
 - **Criterio inclusivo absoluto:** Empresas locales, comercios, autónomos, pymes y asociaciones forman parte de los vecinos de Miranda; jamás se excluyen de las ayudas ni de las secciones.
 - **Cabecera congelada:** Puente de Carlos III blanco (`54x44`) centrado en columna sobre `Miranda al Día` (`1.55rem`), botón `⚙️ Mi Perfil` ampliado (`1.05rem`, `padding: 10px 18px`) a la derecha y franja inferior con `Miranda de Ebro · Burgos` + `✉️ Buzón` (`1rem`).
 - **Mi Perfil congelado:** Etiqueta `👁️ Tamaño de letra y pantalla` ampliada (`1.12rem`, icono `1.45rem`) sobre las 3 píldoras `Normal / Media / Grande`.
+
+## Estado Final Certificado (v127)
+- **Cabecera:** 5 emblemas mirandeses troquelados en blanco (Ermita de San Juan del Monte, Castillo de Miranda, Puente de Carlos III, Ferrocarril Histórico y Escudo triangular oficial del CD Mirandés), título `Miranda al Día` y botones `Buzón` (izq) + `Mi Perfil` (der).
+- **Barra inferior (4 secciones con iconos SVG blancos):** `Urgencias` (`016` primero, `112/061`, `Farmacias de Guardia`, `Policía Local + Nacional + Guardia Civil`, `Tren/Bus`, `Paro SEPE`, botón `Compartir por WhatsApp` con llamadas directas y `⬆️ Subir arriba`), `Alertas`, `Ayudas` y `Miranda`.
+- **Motor autónomo y Centinela:** `actualizar_datos.py` (cajas estancas) + `centinela_check.py` (alerta directa a Tuta Mail si falla cualquier fuente o enlace).

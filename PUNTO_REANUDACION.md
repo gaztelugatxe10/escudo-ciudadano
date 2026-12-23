@@ -181,3 +181,8 @@ Para que nunca se cruce ninguna categoría, botón ni preferencia entre lo que v
 
 ### Cierre verificado v101 (22-12-2026 15:26)
 - Producción activa en `v101` con Auditoría Profunda del Cuerpo Web (`56` tarjetas vigentes, `0` caídos), `sw.js` Red-Primero y ganchos `.git/hooks` activos.
+
+## Estado Final Certificado (v127)
+- **Cabecera:** 5 emblemas mirandeses troquelados en blanco (Ermita de San Juan del Monte, Castillo de Miranda, Puente de Carlos III, Ferrocarril Histórico y Escudo triangular oficial del CD Mirandés), título `Miranda al Día` y botones `Buzón` (izq) + `Mi Perfil` (der).
+- **Barra inferior (4 secciones con iconos SVG blancos):** `Urgencias` (`016` primero, `112/061`, `Farmacias de Guardia`, `Policía Local + Nacional + Guardia Civil`, `Tren/Bus`, `Paro SEPE`, botón `Compartir por WhatsApp` con llamadas directas y `⬆️ Subir arriba`), `Alertas`, `Ayudas` y `Miranda`.
+- **Motor autónomo y Centinela:** `actualizar_datos.py` (cajas estancas) + `centinela_check.py` (alerta directa a Tuta Mail si falla cualquier fuente o enlace).
