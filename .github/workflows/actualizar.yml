@@ -43,5 +43,4 @@ jobs:
         with:
           python-version: '3.12'
       - name: Auditar salud de fuentes oficiales
-        run: python3 -c "import json, os, sys; st = json.load(open('estado_robot.json', encoding='utf-8')) if os.path.exists('estado_robot.json') else {}; inf = open('INFORME_FALLO_IA.txt', encoding='utf-8').read() if os.path.exists('INFORME_FALLO_IA.txt') else ''; fallos = st.get('fallos_fuentes', []); seg = int(st.get('fallos_seguidos', 0)); ok = (not fallos) and (seg < 2) and ('🚨' not in inf); print('✅ Centinela OK: fuentes y enlaces sanos.' if ok else '🚨 FALLO DETECTADO:
-' + inf); sys.exit(0 if ok else 1)"
+        run: python3 centinela_check.py
