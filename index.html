@@ -566,7 +566,7 @@ function _mostrarErrorPantalla(msg) {
     box.style.cssText = 'position:fixed;top:10px;left:10px;right:10px;z-index:99999;background:#fef2f2;border:2px solid #dc2626;color:#991b1b;border-radius:12px;padding:12px;font-size:0.82rem;box-shadow:0 8px 24px rgba(0,0,0,0.25);';
     (document.body || document.documentElement).appendChild(box);
   }
-  const txt = '🚨 FALLO EN APP (v117):\n' + window._erroresApp.join('\n---\n');
+  const txt = '🚨 FALLO EN APP (v118):\n' + window._erroresApp.join('\n---\n');
   box.innerHTML = '<div style="font-weight:800;margin-bottom:6px;">⚠️ Se ha detectado un fallo técnico en la app</div>' +
     '<pre style="white-space:pre-wrap;word-break:break-word;background:#fff;padding:6px;border-radius:6px;max-height:140px;overflow:auto;margin-bottom:8px;">' + txt.replace(/</g,'&lt;') + '</pre>' +
     '<button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(window._erroresApp.join(\'\\n\')).then(()=>alert(\'✅ Error copiado. Pégalo en el chat.\'))" style="background:#dc2626;color:#fff;border:none;border-radius:8px;padding:6px 10px;font-weight:700;margin-right:6px;">📋 Copiar error</button>' +
@@ -581,7 +581,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
   <header>
     <div class="header-top" style="justify-content:center;padding:0;">
       <div class="header-title-row" style="display:inline-flex;flex-direction:column;align-items:center;text-align:center;gap:3px;">
-        <span class="logo" onclick="toquePuenteAdmin()" style="display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;cursor:pointer;" aria-hidden="true"><svg width="56" height="44" viewBox="0 0 44 36" fill="none"><path d="M4 13 H40 V16.5 H4 Z" fill="#ffffff"/><path d="M5 11.2 H39" stroke="#bae6fd" stroke-width="1.6" stroke-linecap="round"/><path d="M6 16.5 H38 V25 H33.5 V21.5 C33.5 18.8 29.5 18.8 29.5 21.5 V25 H24 V21.2 C24 18.2 20 18.2 20 21.2 V25 H14.5 V21.5 C14.5 18.8 10.5 18.8 10.5 21.5 V25 H6 Z" fill="#ffffff"/><polygon points="14.5,17 16.2,25 12.8,25" fill="#bae6fd"/><polygon points="29.5,17 31.2,25 27.8,25" fill="#bae6fd"/><path d="M4 28.2 Q10 26.4 16 28.2 T28 28.2 T40 28.2" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round"/><path d="M8 32.2 Q13.5 30.8 19 32.2 T30 32.2 T38 32.2" stroke="#bae6fd" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+        <div style="display:inline-flex;align-items:center;justify-content:center;gap:18px;" aria-hidden="true"><svg width="38" height="36" viewBox="0 0 38 36" fill="none" style="opacity:0.9;"><path d="M6 13V9H9V11H12V9H15V13H17V10H20V12H23V10H26V13H28V9H31V11H33V13L31 16V28H7V16L6 13Z" stroke="#ffffff" stroke-width="1.8" stroke-linejoin="round"/><path d="M16 28V22C16 20.3 22 20.3 22 22V28" stroke="#bae6fd" stroke-width="1.8"/><path d="M4 31Q19 28.5 34 31" stroke="#bae6fd" stroke-width="1.7" stroke-linecap="round"/></svg><span class="logo" onclick="toquePuenteAdmin()" style="display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;cursor:pointer;"><svg width="56" height="44" viewBox="0 0 44 36" fill="none"><path d="M4 13 H40 V16.5 H4 Z" fill="#ffffff"/><path d="M5 11.2 H39" stroke="#bae6fd" stroke-width="1.6" stroke-linecap="round"/><path d="M6 16.5 H38 V25 H33.5 V21.5 C33.5 18.8 29.5 18.8 29.5 21.5 V25 H24 V21.2 C24 18.2 20 18.2 20 21.2 V25 H14.5 V21.5 C14.5 18.8 10.5 18.8 10.5 21.5 V25 H6 Z" fill="#ffffff"/><polygon points="14.5,17 16.2,25 12.8,25" fill="#bae6fd"/><polygon points="29.5,17 31.2,25 27.8,25" fill="#bae6fd"/><path d="M4 28.2 Q10 26.4 16 28.2 T28 28.2 T40 28.2" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round"/><path d="M8 32.2 Q13.5 30.8 19 32.2 T30 32.2 T38 32.2" stroke="#bae6fd" stroke-width="1.8" stroke-linecap="round"/></svg></span><svg width="38" height="36" viewBox="0 0 38 36" fill="none" style="opacity:0.9;"><rect x="9" y="8" width="20" height="17" rx="3.5" stroke="#ffffff" stroke-width="1.8"/><path d="M9 17H29" stroke="#ffffff" stroke-width="1.7"/><circle cx="14" cy="21" r="1.4" fill="#bae6fd"/><circle cx="24" cy="21" r="1.4" fill="#bae6fd"/><path d="M15 5H23" stroke="#bae6fd" stroke-width="1.8" stroke-linecap="round"/><path d="M12 25L9 30M26 25L29 30M11 28H27" stroke="#bae6fd" stroke-width="1.8" stroke-linecap="round"/></svg></div>
         <h1 style="font-size:1.6rem;line-height:1.15;margin:0;letter-spacing:-0.2px;">Miranda al Día</h1>
       </div>
     </div>
@@ -615,7 +615,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
     </div>
     
         <button class="btn-guardar-perfil" onclick="guardarPerfil()">✅ Guardar y cerrar</button>
-    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:8px;padding:9px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-size:0.8rem;font-weight:700;cursor:pointer;">🔄 Buscar última versión (v117)</button>
+    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:8px;padding:9px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-size:0.8rem;font-weight:700;cursor:pointer;">🔄 Buscar última versión (v118)</button>
   </div>
 
 
@@ -1311,32 +1311,12 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
       localStorage.setItem('escudo_vistos', JSON.stringify(vistos));
       actualizarBadges();
     }
-    function toggleRapidos() {
-      const g = document.getElementById('grid-rapidos');
-      const f = document.getElementById('flecha-rapidos');
-      const ok = g.classList.toggle('abierto');
-      if (f) f.textContent = ok ? '▴' : '▾';
-    }
+
     function compartirTarjeta(t, u) {
       const s = 'Miranda al Día: ' + t + '\n' + u;
       if (navigator.share) { navigator.share({ title: t, text: t, url: u }).catch(() => {}); }
       else { window.open('https://api.whatsapp' + '.com/send?text=' + encodeURIComponent(s), '_blank', 'noopener'); }
     }
-    function abrirRapido(tipo) {
-      const b = document.getElementById('modal-rapido-body');
-      const m = document.getElementById('modal-rapido');
-      const mapas = {
-        violencia: renderTarjetaViolencia(),
-        urgencias: renderTarjetaUrgencias(),
-        policia: renderTarjetaPolicia(),
-        farmacias: renderTarjetaFarmacias(),
-        transporte: `<div class="tarjeta" style="border-left:4px solid #2563eb;background:#ffffff;"><span class="etiqueta" style="background:#eff6ff;color:#1d4ed8;">Transporte</span><h2>Trenes y Autobuses</h2><div style="margin-top:6px;">${filaLink('Trenes Renfe (Horarios)', 'Estación de Miranda de Ebro · Consulta oficial', 'https://www.renfe.com/es/es/viajar/informacion-util/horarios')}${filaLink('Bus Urbano (Horarios)', 'Líneas y frecuencias en tiempo real', 'https://busmiranda.com/horarios/')}</div></div>`,
-        paro: `<div class="tarjeta" style="border-left:4px solid #2563eb;background:#ffffff;"><span class="etiqueta" style="background:#eff6ff;color:#1d4ed8;">Empleo y Prestaciones</span><h2>Paro: SEPE y ECYL</h2><div style="margin-top:6px;">${filaLink('Sede Electrónica SEPE', 'Prestaciones y subsidios por desempleo', 'https://sede.sepe.gob.es/')}${filaLink('Portal Empleo ECYL', 'Sellar demanda · Oficina C/ Ronda del Ferrocarril, 31', 'https://empleo.jcyl.es/')}${filaTel('Información Empleo CyL (012)', 'Atención telefónica autonómica', '012')}</div></div>`
-      };
-      b.innerHTML = mapas[tipo] || '';
-      m.classList.add('activo');
-    }
-    function cerrarRapido() { document.getElementById('modal-rapido').classList.remove('activo'); }
     function filtrar(cat) {
       window.scrollTo({ top: 0, behavior: 'smooth' });
       window._extraVisibles = 0;
@@ -1441,7 +1421,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
     });
     // ===== TECLADO =====
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') { cerrarModalVista(); cerrarPerfil(); cerrarRapido(); }
+      if (e.key === 'Escape') { cerrarModalVista(); cerrarPerfil(); }
     });
 
     // ===== INICIO =====
