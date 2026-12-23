@@ -194,7 +194,7 @@ def obtener_alertas_aemet():
             root = ET.fromstring(raw.decode('utf-8', errors='ignore'))
             hoy_str = datetime.now(ZoneInfo("Europe/Madrid")).strftime('%Y-%m-%d')
             for it in root.findall('.//item'):
-                titulo = html.unescape(it.findtext('title', '').strip())
+                titulo = _html.unescape(it.findtext('title', '').strip())
                 if not any(z in titulo.upper() for z in zonas_clave):
                     continue
                 partes = [p.strip().rstrip('.') for p in titulo.split('.') if p.strip()]
@@ -202,7 +202,7 @@ def obtener_alertas_aemet():
                 fenomeno = partes[2] if len(partes) > 2 else 'Meteorología'
                 zona = partes[3] if len(partes) > 3 else 'Burgos'
                 desc_raw = it.findtext('description', '')
-                desc_limpia = re.sub('<[^<]+?>', ' ', html.unescape(desc_raw))
+                desc_limpia = re.sub('<[^<]+?>', ' ', _html.unescape(desc_raw))
                 desc_limpia = re.sub(r'\s+', ' ', desc_limpia).strip()
                 link_cap = it.findtext('link', '').strip()
                 clave = (nivel.lower(), fenomeno.lower())
@@ -222,7 +222,7 @@ def obtener_alertas_aemet():
                             cap_txt = rc.read(2 * 1024 * 1024).decode('utf-8', errors='ignore')
                             m_desc = re.search(r'<description>([^<]+)</description>', cap_txt)
                             if m_desc:
-                                g['dato_extra'] = html.unescape(m_desc.group(1)).strip().replace(' mm', ' litros por metro cuadrado')
+                                g['dato_extra'] = _html.unescape(m_desc.group(1)).strip().replace(' mm', ' litros por metro cuadrado')
                             g['horario'], g['param_w'] = frase_horario_aemet(cap_txt)
                     except Exception:
                         pass
@@ -416,7 +416,7 @@ def extraer_resumen_web(url, headers):
             raw = r.read(2 * 1024 * 1024).decode('utf-8', errors='ignore')
         parrafos = re.findall(r'<p[^>]*>(.*?)</p>', raw, flags=re.S | re.I)
         for p in parrafos:
-            txt = re.sub(r'\s+', ' ', html.unescape(re.sub('<[^<]+?>', ' ', p))).strip()
+            txt = re.sub(r'\s+', ' ', _html.unescape(re.sub('<[^<]+?>', ' ', p))).strip()
             if len(txt) < 55:
                 continue
             if any(k in txt.lower() for k in ('cookie', 'javascrip', 'política de privacidad', 'navegador', 'iniciar sesión', 'sede electrónica', 'todos los derechos')):
@@ -438,7 +438,7 @@ def obtener_locales_extra_miranda(enlaces_vistos, titulos_vistos):
         req = urllib.request.Request(u_cdm, headers=headers)
         raw = urllib.request.urlopen(req, context=ctx, timeout=10).read(2 * 1024 * 1024).decode('utf-8', errors='ignore')
         for href, body in re.findall(r'<a[^>]+href=["\'](/noticias/[^"\']+)["\'][^>]*>(.*?)</a>', raw, flags=re.S | re.I):
-            txt = re.sub(r'\s+', ' ', html.unescape(re.sub('<[^<]+?>', ' ', body))).strip()
+            txt = re.sub(r'\s+', ' ', _html.unescape(re.sub('<[^<]+?>', ' ', body))).strip()
             txt = re.sub(r'^(CLUB|ACTUALIDAD|PRIMER EQUIPO|CDM PROMESAS)\s*', '', txt)
             txt = re.sub(r'\s*(CLUB|ACTUALIDAD|PRIMER EQUIPO|CDM PROMESAS)$', '', txt).strip()
             full_url = u_cdm + href
@@ -605,7 +605,7 @@ def obtener_datos():
                     pub_elem = item.find('pubDate')
                     
                     if title_elem is not None and link_elem is not None:
-                        title = html.unescape(title_elem.text.strip()) if title_elem.text else ""
+                        title = _html.unescape(title_elem.text.strip()) if title_elem.text else ""
                         link = link_elem.text.strip() if link_elem.text else ""
                         pub = pub_elem.text.strip() if pub_elem is not None and pub_elem.text else ""
                         
@@ -859,7 +859,7 @@ def obtener_documentacion_oculta_miranda(existentes):
                 enlace = m_href.group(1) if m_href else (base + ruta)
                 if enlace.startswith('/'):
                     enlace = base + enlace
-                tit = html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', b))).strip()
+                tit = _html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', b))).strip()
                 if len(tit) < 12 or 'categorías' in tit.lower() or 'filtra para' in tit.lower():
                     continue
                 if any(y in tit for y in ('2024', '2025')) and anio_act not in tit and anio_sig not in tit:
@@ -906,7 +906,7 @@ def obtener_documentacion_oculta_miranda(existentes):
                 he = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), timeout=6).read(200000).decode('utf-8', errors='ignore')
                 mh = re.search(r'<h1[^>]*>(.*?)</h1>', he, re.I | re.S)
                 if mh:
-                    t_real = html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', mh.group(1)))).strip()
+                    t_real = _html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', mh.group(1)))).strip()
                     if len(t_real) > 6:
                         slug = t_real
             except Exception:
@@ -1189,6 +1189,7 @@ def obtener_educacion_miranda(items_previos):
                 nuevos.append({"titulo": f"{t} (ITM Miranda)", "descripcion": f"Convocatoria oficial vigente ITM Miranda · Curso {ini}/{ini+1}.", "enlace": l, "fuente": "ITM Miranda", "categoria": "Mi Ciudad", "subcategoria": "educacion", "centro_id": "itm_miranda", "orden_edu": 50, "fecha": dt_pub.strftime("%Y-%m-%d")})
     except Exception:
         nuevos.extend([x for x in (items_previos or []) if x.get("centro_id") == "itm_miranda" and not x.get("permanente")])
+    import html as _html
     b_ed = "/".join(["https:/", "www.educa" + ".jcyl.es"])
     vistos_ed = set()
     docentes = ("interin", "oposicion", "traslado", "inspector", "carrera profesional", "profesorado", "maestros", "catedrático", "aisi", "religión", "especial dificultad", "tribunal", "comisión de selección")
@@ -1200,8 +1201,8 @@ def obtener_educacion_miranda(items_previos):
                 tm = re.search(r"<title>(.*?)</title>", it, flags=re.S)
                 lm = re.search(r"<link>(.*?)</link>", it, flags=re.S)
                 pm = re.search(r"<pubDate>(.*?)</pubDate>", it, flags=re.S)
-                t = html.unescape(html.unescape(re.sub(r"<!\[CDATA\[|\]\]>", "", tm.group(1)))).strip() if tm else ""
-                l = html.unescape(lm.group(1).strip()) if lm else ""
+                t = _html.unescape(_html.unescape(re.sub(r"<!\[CDATA\[|\]\]>", "", tm.group(1)))).strip() if tm else ""
+                l = _html.unescape(lm.group(1).strip()) if lm else ""
                 if not t or not l or l in vistos_ed or any(d in t.lower() for d in docentes): continue
                 dt_p = parsedate_to_datetime(pm.group(1).strip()).replace(tzinfo=None) if pm else hoy
                 if (hoy.date() - dt_p.date()).days > 45: continue

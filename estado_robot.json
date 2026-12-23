@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "23-12-26 23:15",
-  "total_items": 150,
+  "ultima_revision": "23-12-26 23:17",
+  "total_items": 158,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -240,6 +240,16 @@
     "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285675176142/Propuesta": "2026-12-22",
     "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285687929135/Propuesta": "2026-12-22",
     "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285324637348/Propuesta": "2026-12-22",
-    "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285662790130/Propuesta": "2026-12-22"
+    "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285662790130/Propuesta": "2026-12-22",
+    "https://www.educa.jcyl.es/es/resumenbocyl/extracto-orden-1-diciembre-2026-consejeria-educacion--e31f7": "2026-12-23",
+    "https://www.educa.jcyl.es/es/resumenbocyl/orden-edu-1359-2026-4-diciembre-resuelve-convocatoria-selec": "2026-12-23",
+    "https://www.educa.jcyl.es/es/resumenbocyl/extracto-orden-1-diciembre-2026-consejeria-educacion-convoc": "2026-12-23",
+    "https://www.educa.jcyl.es/es/resumenbocyl/resolucion-2-diciembre-2026-direccion-general-planificacion": "2026-12-23",
+    "https://www.educa.jcyl.es/es/resumenbocyl/decreto-29-2026-17-diciembre-regulan-acceso-admision-matric": "2026-12-23",
+    "https://www.educa.jcyl.es/es/resumenbocyl/resolucion-14-diciembre-2026-direccion-general-profesionale": "2026-12-23",
+    "https://www.educa.jcyl.es/es/resumenbocyl/orden-edu-1366-2026-4-diciembre-efectua-nombramiento-vicepr": "2026-12-23",
+    "https://www.educa.jcyl.es/es/resumenbocyl/correccion-errores-orden-edu-478-2026-25-mayo-aprueba-calen": "2026-12-23",
+    "https://www.educa.jcyl.es/es/resumenbocyl/orden-edu-1439-2026-17-diciembre-establece-servicio-atencio": "2026-12-23",
+    "https://www.educa.jcyl.es/es/resumenbocyl/orden-edu-1440-2026-17-diciembre-modifican-centros-publicos": "2026-12-23"
   }
 }
