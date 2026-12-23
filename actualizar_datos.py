@@ -1189,6 +1189,25 @@ def obtener_educacion_miranda(items_previos):
                 nuevos.append({"titulo": f"{t} (ITM Miranda)", "descripcion": f"Convocatoria oficial vigente ITM Miranda · Curso {ini}/{ini+1}.", "enlace": l, "fuente": "ITM Miranda", "categoria": "Mi Ciudad", "subcategoria": "educacion", "centro_id": "itm_miranda", "orden_edu": 50, "fecha": dt_pub.strftime("%Y-%m-%d")})
     except Exception:
         nuevos.extend([x for x in (items_previos or []) if x.get("centro_id") == "itm_miranda" and not x.get("permanente")])
+    b_ed = "/".join(["https:/", "www.educa" + ".jcyl.es"])
+    docentes = ("interin", "oposicion", "traslado", "inspector", "carrera profesional", "profesorado", "maestros", "catedrático", "aisi", "religión", "especial dificultad", "tribunal", "comisión de selección")
+    for cid_rss in ("5", "2820", "8724"):
+        try:
+            u_rss = f"{b_ed}/educacyl/cm/rss?locale=es_ES&textOnly=false&rssContent={cid_rss}"
+            xml_ed = urllib.request.urlopen(urllib.request.Request(u_rss, headers={"User-Agent": "Mozilla/5.0"}), timeout=8).read(2 * 1024 * 1024).decode("utf-8", errors="ignore")
+            for it in re.findall(r"<item>(.*?)</item>", xml_ed, flags=re.S):
+                tm = re.search(r"<title>(.*?)</title>", it, flags=re.S)
+                lm = re.search(r"<link>(.*?)</link>", it, flags=re.S)
+                pm = re.search(r"<pubDate>(.*?)</pubDate>", it, flags=re.S)
+                t = html.unescape(html.unescape(re.sub(r"<!\[CDATA\[|\]\]>", "", tm.group(1)))).strip() if tm else ""
+                l = html.unescape(lm.group(1).strip()) if lm else ""
+                if not t or not l or l in vistos or any(d in t.lower() for d in docentes): continue
+                dt_p = parsedate_to_datetime(pm.group(1).strip()).replace(tzinfo=None) if pm else hoy
+                if (hoy - dt_p).days > 45: continue
+                vistos.add(l)
+                nuevos.append({"titulo": t, "descripcion": "Convocatoria o resolución educativa oficial de la Junta de Castilla y León.", "enlace": l, "fuente": "Educacyl · Junta CyL", "categoria": "Ayudas", "subcategoria": "energia", "fecha": dt_p.strftime("%Y-%m-%d")})
+        except Exception:
+            pass
     return nuevos
 
 if __name__ == '__main__':

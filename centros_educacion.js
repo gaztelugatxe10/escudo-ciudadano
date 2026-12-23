@@ -26,15 +26,43 @@ window.abrirCentroMiranda = function(id) {
   if (typeof renderizar === 'function') renderizar(ultimaListaFiltrada);
   window.scrollTo({ top: 0, behavior: 'smooth' });
 };
+window.obtenerItemsCentroMiranda = function(c, listaItems) {
+  const ed = ['https:/', 'www.educa' + '.jcyl.es'].join('/');
+  const tc = ['https:/', 'tucerticyl' + '.es', ''].join('/');
+  const esPub = /p[uú]blic/i.test(c.tipo || ''), esCon = /concertad/i.test(c.tipo || '');
+  const es03 = /0.3/.test(c.etapa || ''), esCol = /Colegios/.test(c.etapa || ''), esIns = /Institutos/.test(c.etapa || '');
+  const esAd = c.id === 'cepa_aquende', esFp = c.id === 'cifp_rioebro' || c.id === 'itm_miranda';
+  const propios = (listaItems || []).filter(it => it && it.centro_id === c.id)
+    .sort((a, b) => ((b.orden_edu || 0) - (a.orden_edu || 0)) || ((extraerFechaItem(b)?.getTime() || 0) - (extraerFechaItem(a)?.getTime() || 0)));
+  const rel = (listaItems || []).filter(it => {
+    if (!it || it.centro_id || it.permanente || it.categoria !== 'Ayudas') return false;
+    const t = ((it.titulo || '') + ' ' + (it.descripcion || '')).toLowerCase();
+    if (/comedor|madrugadores|transporte escolar/.test(t)) return (es03 && /0.3|primer ciclo/.test(t)) || (esCol && esPub);
+    if (/releo|libros de texto/.test(t)) return (esCol || esIns) && (esPub || esCon) && !esFp;
+    if (/ampa|asociaciones de madres y padres/.test(t)) return (es03 || esCol || esIns) && (esPub || esCon);
+    if (/bachillerato|formaci[oó]n profesional|\bfp\b/.test(t)) return esIns || esCon;
+    if (/adultos|peac|competencias profesionales/.test(t)) return esAd || esFp;
+    if (/idiomas|escuelas oficiales/.test(t)) return c.id === 'eoi_miranda';
+    return false;
+  });
+  const perm = [], addP = (tit, desc, url) => perm.push({ titulo: tit, descripcion: desc, enlace: url, fuente: 'Educacyl · Junta CyL', categoria: 'Mi Ciudad', permanente: true });
+  if (es03) addP('Comedores Escolares y Ayudas Gratuidad 0–3 años', 'Ayudas oficiales de comedor en centros adheridos a la gratuidad del primer ciclo de Educación Infantil.', ed + '/alumnado/es/servicios/comedores-escolares');
+  if (esCol && esPub) { addP('Comedores Escolares y Becas (Centros Públicos)', 'Precios, menús y ayudas de gratuidad de comedor escolar en colegios públicos.', ed + '/alumnado/es/servicios/comedores-escolares'); addP('Programa Madrugadores y Tardes en el Cole', 'Ampliación horaria antes y después de clase para conciliación familiar en colegios públicos.', ed + '/alumnado/es/servicios/programa-madrugadores-tardes-cole'); }
+  if ((esCol || esIns) && esPub && !esFp) addP('Transporte Escolar Gratuito (JCyL)', 'Rutas escolares para alumnado escolarizado fuera de su localidad o pedanía.', ed + '/alumnado/es/servicios/transporte-escolar');
+  if ((esIns || esCon) && !es03) { addP('Seguro Escolar (3.º ESO, Bachillerato y FP)', 'Cobertura de accidentes escolares, enfermedad e infortunio familiar incluida en la matrícula.', ed + '/alumnado/es/servicios/seguro-escolar'); addP('TuCertiCyL: Certificación Gratuita de Competencias Digitales', 'Exámenes oficiales gratuitos (online o presencial) para mayores de 14 años; válidos para CV y créditos.', tc); }
+  if (esFp) addP('Oferta Modular de Formación Profesional', 'Matrícula en módulos profesionales independientes con plazas vacantes sin cursar el ciclo completo.', ed + '/fp/es/admision-alumnado-87329/proceso-admision-oferta-modular-general');
+  if (c.id === 'cifp_rioebro' || esAd) addP('Oferta de Ciclos Formativos (FP) a Distancia / Virtual', 'Catálogo oficial de Formación Profesional online en Castilla y León.', ed + '/adultos/es/oferta-educativa/ensenanzas-distancia/ciclos-formativos-modalidad-virtual/oferta-ciclos-formativos-modalidad-virtual');
+  if (esAd) { addP('PEAC Abierto Permanente: Acreditación por Experiencia Laboral', 'Abierto todo el año para acreditar competencias adquiridas trabajando.', ed + '/adultos/es/acreditacion-competencias-profesionales/peac-abierto-permanente'); addP('Enseñanza Secundaria para Personas Adultas (ESPA / ESPAD)', 'Obtención del título de Graduado en ESO para adultos presencial o a distancia.', ed + '/adultos/es/oferta-educativa/ensenanzas-presenciales/ensenanza-secundaria-personas-adultas-espa'); addP('TuCertiCyL: Certificación Gratuita de Competencias Digitales', 'Exámenes oficiales gratuitos para acreditar nivel digital DIGCOMP de la Junta CyL.', tc); }
+  return [...propios, ...rel, ...perm];
+};
+
 window.renderSeccionEducacionMiranda = function(listaItems) {
   const centros = window.CENTROS_MIRANDA || [];
   if (window.centroEducativoActivo) {
     const c = centros.find(x => x.id === window.centroEducativoActivo);
     if (c) {
       const telLimpio = (c.tel || '').split('·')[0].replace(/\s+/g, '');
-      const noticias = (listaItems || [])
-        .filter(it => it && it.centro_id === c.id)
-        .sort((a, b) => ((b.orden_edu || 0) - (a.orden_edu || 0)) || ((extraerFechaItem(b)?.getTime() || 0) - (extraerFechaItem(a)?.getTime() || 0)));
+      const noticias = window.obtenerItemsCentroMiranda(c, listaItems);
 
       let out = `<div style="padding:4px 0 12px;">
         <button onclick="abrirCentroMiranda(null)" style="width:100%;min-height:42px;margin-bottom:10px;background:#eff6ff;color:#1d4ed8;border:1.5px solid #93c5fd;border-radius:10px;font-weight:800;font-size:0.88rem;cursor:pointer;">← Volver al listado de centros</button>
@@ -81,8 +109,12 @@ window.renderSeccionEducacionMiranda = function(listaItems) {
       const margenSup = idx === 0 ? '6px' : '22px';
       html += `<div style="font-size:0.8rem;font-weight:800;color:#1e3a8a;text-transform:uppercase;margin:${margenSup} 4px 8px;letter-spacing:0.3px;">${escHtml(etapaActual)}</div>`;
     }
+    const esP = /p[uú]blic/i.test(c.tipo || ''), esC = /concertad/i.test(c.tipo || '');
+    const etq = esP ? 'Público' : (esC ? 'Concertado' : 'Privado');
+    const st = esP ? 'background:#eff6ff;color:#1d4ed8;border:1px solid #bfdbfe;' : (esC ? 'background:#fffbeb;color:#b45309;border:1px solid #fde68a;' : 'background:#f5f3ff;color:#6d28d9;border:1px solid #ddd6fe;');
     html += `<button onclick="abrirCentroMiranda('${c.id}')" class="fila-rapida" style="width:100%;text-align:left;background:#ffffff;border:1px solid #cbd5e1;border-left:4px solid #2563eb;border-radius:10px;padding:11px 12px;margin-bottom:7px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:8px;box-shadow:0 1px 2px rgba(0,0,0,0.04);">
-      <div style="font-weight:800;font-size:0.94rem;color:#1e293b;">${escHtml(c.nombre)}</div>
+      <div style="font-weight:800;font-size:0.94rem;color:#1e293b;flex:1;">${escHtml(c.nombre)}</div>
+      <span style="font-size:0.72rem;font-weight:800;padding:2px 7px;border-radius:999px;white-space:nowrap;${st}">${etq}</span>
       <span class="fila-rapida-ico" aria-hidden="true">↗</span>
     </button>`;
   });
