@@ -1038,7 +1038,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
       const barSub = document.getElementById('subfiltros-ayudas');
       const sinBusq = (!busquedaActual || busquedaActual.trim() === '');
       if (barSub) barSub.style.display = (filtroActual === 'Ayudas' && sinBusq) ? 'grid' : 'none'; const bm = document.getElementById('subfiltros-miranda'); if (bm) bm.style.display = (filtroActual === 'Miranda' && sinBusq) ? 'grid' : 'none';
-      if (filtroActual === 'Urgencias') {
+      if (filtroActual === 'Urgencias') { setTimeout(() => document.querySelectorAll('#contenedor .tarjeta').forEach(t => { if (!t.querySelector('[onclick*="btnWhatsAppFicha"]')) t.insertAdjacentHTML('beforeend', _BTN_WA_FICHA); }), 0);
         contenedor.innerHTML =
           renderTarjetaViolencia() +
           renderTarjetaUrgencias() +
@@ -1186,13 +1186,35 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
           <h2>${escHtml(item.titulo)}</h2>
           <p>${descLimpia}</p>
           <div style="display:flex; justify-content:space-between; align-items:flex-end; gap:10px; margin-top:4px;">
-            <div style="display:flex; flex-direction:column; align-items:flex-start; gap:10px;">${item.link_caido ? `<span style="font-size:0.8rem; color:#b45309; background:#fef3c7; border:1px solid #f59e0b; padding:5px 9px; border-radius:8px; font-weight:600;">⏳ Web oficial caída</span>` : `<a href="${urlSegura(item.enlace)}" target="_blank" rel="noopener noreferrer" class="accion-link">${escHtml(item.accion)}</a>`}<button type="button" data-t="${escHtml(item.titulo)}" data-u="${urlSegura(item.enlace)}" onclick="compartirTarjeta(this.dataset.t, this.dataset.u)" style="background:transparent; border:none; padding:2px 0; color:#1e293b; font-size:0.83rem; font-weight:700; display:inline-flex; align-items:center; gap:6px; cursor:pointer;"><svg width="16" height="16" viewBox="0 0 32 32" aria-hidden="true"><path fill="#25D366" d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.8 6.5L3 29l6.7-1.8c1.9 1 4.1 1.6 6.3 1.6 7.2 0 13-5.8 13-13S23.2 3 16 3z"/><path fill="#fff" d="M22.5 19.3c-.3-.2-2-.9-2.3-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1.1-1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.3-.2-.3 0-.5.1-.7.1-.1.3-.4.5-.6.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6-.1-.2-.7-1.8-1-2.4-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.1-.3-.2-.6-.4z"/></svg><span>Compartir</span></button></div>
+            <div style="display:flex; flex-direction:column; align-items:flex-start; gap:10px;">${item.link_caido ? `<span style="font-size:0.8rem; color:#b45309; background:#fef3c7; border:1px solid #f59e0b; padding:5px 9px; border-radius:8px; font-weight:600;">⏳ Web oficial caída</span>` : `<a href="${urlSegura(item.enlace)}" target="_blank" rel="noopener noreferrer" class="accion-link">${escHtml(item.accion)}</a>`}<button type="button" data-t="${escHtml(item.titulo)}" data-u="${urlSegura(item.enlace)}" onclick="compartirTarjeta(this.dataset.t, this.dataset.u)" style="background:transparent; border:none; padding:2px 0; color:#1e293b; font-size:0.83rem; font-weight:700; display:inline-flex; align-items:center; gap:6px; cursor:pointer;"><svg width="16" height="16" viewBox="0 0 32 32" aria-hidden="true"><path fill="#25D366" d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.8 6.5L3 29l6.7-1.8c1.9 1 4.1 1.6 6.3 1.6 7.2 0 13-5.8 13-13S23.2 3 16 3z"/><path fill="#fff" d="M22.5 19.3c-.3-.2-2-.9-2.3-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1.1-1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.3-.2-.3 0-.5.1-.7.1-.1.3-.4.5-.6.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6-.1-.2-.7-1.8-1-2.4-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.1-.3-.2-.6-.4z"/></svg><span>Compartir por WhatsApp</span></button></div>
             ${emblema}
           </div>
         </div>
       `;
     }
 
+    const _ICO_WA_SVG = '<svg width="16" height="16" viewBox="0 0 32 32" aria-hidden="true"><path fill="#25D366" d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.8 6.5L3 29l6.7-1.8c1.9 1 4.1 1.6 6.3 1.6 7.2 0 13-5.8 13-13S23.2 3 16 3z"/><path fill="#fff" d="M22.5 19.3c-.3-.2-2-.9-2.3-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1.1-1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.3-.2-.3 0-.5.1-.7.1-.1.3-.4.5-.6.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6-.1-.2-.7-1.8-1-2.4-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.1-.3-.2-.6-.4z"/></svg>';
+    function btnWhatsAppFicha(btn) {
+      const card = btn.closest('.tarjeta');
+      const tit = card.querySelector('h2')?.textContent?.trim() || 'Miranda al Día';
+      const lineas = ['*Miranda al Día · ' + tit + '*'];
+      card.querySelectorAll('a.fila-rapida').forEach(a => {
+        const nom = a.querySelector('div > div:first-child')?.textContent?.trim() || '';
+        const href = a.getAttribute('href') || '';
+        if (href.startsWith('tel:')) {
+          lineas.push('
+' + nom + ':
+' + href.replace('tel:', ''));
+        } else if (href.startsWith('http')) {
+          lineas.push('
+' + nom + ':
+' + href);
+        }
+      });
+      window.open('https://api.whatsapp' + '.com/send?text=' + encodeURIComponent(lineas.join('
+')), '_blank', 'noopener');
+    }
+    const _BTN_WA_FICHA = `<div style="margin-top:10px;padding-top:8px;border-top:1px solid #f1f5f9;"><button type="button" onclick="btnWhatsAppFicha(this)" style="background:transparent;border:none;padding:2px 0;color:#1e293b;font-size:0.83rem;font-weight:700;display:inline-flex;align-items:center;gap:6px;cursor:pointer;">${_ICO_WA_SVG}<span>Compartir por WhatsApp</span></button></div>`;
     function filaTel(tit, sub, tel) {
       return `<a href="tel:${tel}" class="fila-rapida"><div><div style="font-weight:700;font-size:0.9rem;color:#1e293b;">${tit}</div>${sub ? `<div style="font-size:0.78rem;color:#64748b;margin-top:2px;">${sub}</div>` : ''}</div><span class="fila-rapida-ico" aria-hidden="true">📞</span></a>`;
     }
