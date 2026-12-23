@@ -37,16 +37,11 @@ window.renderSeccionEducacionMiranda = function(listaItems) {
         return clave.length >= 4 && t.includes(clave);
       }).sort((a, b) => (extraerFechaItem(b)?.getTime() || 0) - (extraerFechaItem(a)?.getTime() || 0));
 
-      let msgWa = '🎓 *' + c.nombre + '* (' + c.tipo + ')\n📍 ' + c.dir + '\n📞 Tel: ' + c.tel;
-      if (c.email) msgWa += '\n✉️ ' + c.email;
-      if (c.web) msgWa += '\n🌐 ' + c.web;
-      const waHref = 'https://api.whatsapp' + '.com/send?text=' + encodeURIComponent(msgWa);
-
       let out = `<div style="padding:4px 0 12px;">
         <button onclick="abrirCentroMiranda(null)" style="width:100%;min-height:42px;margin-bottom:10px;background:#eff6ff;color:#1d4ed8;border:1.5px solid #93c5fd;border-radius:10px;font-weight:800;font-size:0.88rem;cursor:pointer;">← Volver al listado de centros</button>
-        <div class="tarjeta" style="border-left:4px solid #1d4ed8;">
+        <div class="tarjeta" style="border-left:4px solid #2563eb;background:#ffffff;">
           <div style="font-size:0.76rem;font-weight:800;color:#1d4ed8;text-transform:uppercase;margin-bottom:4px;">${escHtml(c.etapa)}</div>
-          <h3 style="font-size:1.15rem;color:#1e3a8a;margin:0 0 4px;">${escHtml(c.nombre)}</h3>
+          <h2 style="margin:0 0 4px;">${escHtml(c.nombre)}</h2>
           <div style="font-size:0.86rem;color:#475569;margin-bottom:10px;">${escHtml(c.tipo)}</div>
           <div style="font-size:0.9rem;color:#1e293b;line-height:1.55;">
             <div>📍 <b>Dirección:</b> ${escHtml(c.dir)}</div>
@@ -55,9 +50,7 @@ window.renderSeccionEducacionMiranda = function(listaItems) {
             ${c.email ? `<div>✉️ <b>Correo:</b> <a href="mailto:${escHtml(c.email)}" style="color:#1d4ed8;font-weight:700;text-decoration:underline;">${escHtml(c.email)}</a></div>` : ''}
             ${c.web ? `<div style="margin-top:6px;">🌐 <a href="${escHtml(c.web)}" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;font-weight:800;text-decoration:underline;">Abrir web oficial del centro ↗</a></div>` : ''}
           </div>
-          <div style="margin-top:12px;padding-top:10px;border-top:1px solid #e2e8f0;">
-            <a href="${waHref}" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;color:#15803d;font-weight:800;font-size:0.88rem;text-decoration:none;">🟢 Compartir ficha por WhatsApp</a>
-          </div>
+          ${typeof _BTN_WA_FICHA !== 'undefined' ? _BTN_WA_FICHA : ''}
         </div>`;
 
       if (noticias.length > 0) {
@@ -78,19 +71,17 @@ window.renderSeccionEducacionMiranda = function(listaItems) {
 
   let html = '<div style="padding:2px 0 10px;">';
   let etapaActual = '';
-  centros.forEach(c => {
+  centros.forEach((c, idx) => {
     if (c.etapa !== etapaActual) {
       etapaActual = c.etapa;
-      html += `<div style="font-size:0.8rem;font-weight:800;color:#1e3a8a;text-transform:uppercase;margin:12px 4px 6px;letter-spacing:0.3px;">🎓 ${escHtml(etapaActual)}</div>`;
+      const margenSup = idx === 0 ? '6px' : '22px';
+      html += `<div style="font-size:0.8rem;font-weight:800;color:#1e3a8a;text-transform:uppercase;margin:${margenSup} 4px 8px;letter-spacing:0.3px;">${escHtml(etapaActual)}</div>`;
     }
-    html += `<button onclick="abrirCentroMiranda('${c.id}')" style="width:100%;text-align:left;background:#ffffff;border:1px solid #cbd5e1;border-left:4px solid #2563eb;border-radius:10px;padding:11px 12px;margin-bottom:7px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:8px;box-shadow:0 1px 2px rgba(0,0,0,0.04);">
-      <div>
-        <div style="font-weight:800;font-size:0.94rem;color:#1e293b;">${escHtml(c.nombre)}</div>
-        <div style="font-size:0.8rem;color:#475569;margin-top:2px;">${escHtml(c.tipo)} · 📞 ${escHtml(c.tel)}</div>
-      </div>
-      <span style="color:#1d4ed8;font-weight:800;font-size:1.1rem;">›</span>
+    html += `<button onclick="abrirCentroMiranda('${c.id}')" class="fila-rapida" style="width:100%;text-align:left;background:#ffffff;border:1px solid #cbd5e1;border-left:4px solid #2563eb;border-radius:10px;padding:11px 12px;margin-bottom:7px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:8px;box-shadow:0 1px 2px rgba(0,0,0,0.04);">
+      <div style="font-weight:800;font-size:0.94rem;color:#1e293b;">${escHtml(c.nombre)}</div>
+      <span class="fila-rapida-ico" aria-hidden="true">↗</span>
     </button>`;
   });
-  html += `<button onclick="window.scrollTo({top:0,behavior:'smooth'})" style="width:100%;min-height:42px;margin-top:8px;background:#eff6ff;color:#1d4ed8;border:1.5px solid #93c5fd;border-radius:10px;font-weight:800;font-size:0.86rem;cursor:pointer;">⬆️ Subir arriba</button></div>`;
+  html += `<button onclick="window.scrollTo({top:0,behavior:'smooth'})" style="width:100%;min-height:42px;margin-top:12px;background:#eff6ff;color:#1d4ed8;border:1.5px solid #93c5fd;border-radius:10px;font-weight:800;font-size:0.86rem;cursor:pointer;">⬆️ Subir arriba</button></div>`;
   return html;
 };
