@@ -1,16 +1,44 @@
 {
-  "ultima_actualizacion": "23-12-26 10:46",
+  "ultima_actualizacion": "23-12-26 13:02",
   "contenido": [
     {
       "tipo": "alerta",
       "categoria": "Alertas",
       "titulo": "🌫️ AEMET: Nivel amarillo por Nieblas en Meseta de Burgos",
-      "descripcion": "Visibilidad: 100 m. Empieza hoy miércoles a las 22:00 y acaba a las 23:59. Zonas: Meseta de Burgos.",
+      "descripcion": "Visibilidad: 100 m. Pueden ser engelantes. Empieza hoy miércoles a las 22:00 y acaba a las mañana jueves a las 11:59. Zonas: Meseta de Burgos.",
       "accion": "Ver mapa AEMET (Nieblas) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#nieblas",
       "ambito": "Burgos",
       "fecha": "2026-12-23",
       "tiempo_real": true
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Miranda",
+      "titulo": "⚽ CD Mirandés: Aprobados todos los puntos del Orden del día de la Junta de accionistas del Club Deportivo Mirandés",
+      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
+      "accion": "Ver noticia oficial ↗",
+      "enlace": "https://cdmirandes.com/noticias/aprobados-todos-los-puntos-del-orden-del-dia-de-la-junta-de-accionistas-del-club-deportivo-mirandes",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-23",
+      "subcategoria": "mirandes",
+      "subcategorias": [
+        "mirandes"
+      ]
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Miranda",
+      "titulo": "⚽ CD Mirandés: Presentados los actos del centenario del Club Deportivo Mirandés",
+      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
+      "accion": "Ver noticia oficial ↗",
+      "enlace": "https://cdmirandes.com/noticias/presentados-los-actos-del-centenario-del-club-deportivo-mirandes",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-23",
+      "subcategoria": "mirandes",
+      "subcategorias": [
+        "mirandes"
+      ]
     },
     {
       "tipo": "ayuda",
