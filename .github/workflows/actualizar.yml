@@ -21,8 +21,7 @@ jobs:
           python-version: '3.12'
       - run: python3 actualizar_datos.py
       - name: Test de humo de integridad antes de publicar
-        run: |
-          python3 -c "import json, os; assert os.path.getsize('contenido.json') > 10000; d = json.load(open('contenido.json', encoding='utf-8')); assert len(d.get('contenido', [])) >= 15"
+        run: python3 -c "import json, os; assert os.path.getsize('contenido.json') > 10000; d = json.load(open('contenido.json', encoding='utf-8')); assert len(d.get('contenido', [])) >= 15"
       - run: |
           git config user.name "Robot Escudo Ciudadano"
           git config user.email "bot@escudociudadano.local"
@@ -43,44 +42,6 @@ jobs:
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12'
-      - name: Auditar salud de fuentes oficiales (sin afectar a la app)
-        run: |
-          python3 - << 'PY'
-          import json, os
-
-          st = json.load(open("estado_robot.json", encoding="utf-8")) if os.path.exists("estado_robot.json") else {}
-          inf = open("INFORME_FALLO_IA.txt", encoding="utf-8").read() if os.path.exists("INFORME_FALLO_IA.txt") else ""
-          fallos_f = st.get("fallos_fuentes", [])
-          caidos = st.get("enlaces_caidos", [])
-          fallos_seg = int(st.get("fallos_seguidos", 0))
-
-          if not fallos_f and fallos_seg < 2 and "🚨" not in inf:
-              print("✅ Centinela OK: Todas las fuentes oficiales y enlaces sanos.")
-              raise SystemExit(0)
-
-          resumen = [
-              "## 🚨 Alerta de Salud — Miranda al Día",
-              "La aplicación y el buscador siguen funcionando con normalidad, pero se ha detectado una incidencia:",
-              "",
-              "### Detalle técnico",
-              "```text",
-              inf.strip() or json.dumps(st, ensure_ascii=False, indent=2),
-              "```",
-              "",
-              "### 📋 Ficha Maestra del Proyecto (copiar y pegar a la IA)",
-              "```text",
-              "Proyecto: PWA 'Miranda al Día' (repo: gaztelugatxe10/escudo-ciudadano).",
-              "Archivos: index.html (UI congelada), sw.js, actualizar_datos.py, contenido.json, estado_robot.json.",
-              "Categorías: Alertas, Ayudas (todo_el_ano, vivienda, familia, mayores, empleo, energia), Miranda (info_local, obras, cultura, ayudas, bandos, mirandes), Guías.",
-              "Reglas: 100% español, honestidad técnica radical, permiso previo antes de dar código, candados .git/hooks y py_compile/node --check.",
-              "```"
-          ]
-          step_sum = os.environ.get("GITHUB_STEP_SUMMARY")
-          if step_sum:
-              open(step_sum, "a", encoding="utf-8").write("
-".join(resumen) + "
-")
-          print("
-".join(resumen))
-          raise SystemExit(1)
-          PY
+      - name: Auditar salud de fuentes oficiales
+        run: python3 -c "import json, os, sys; st = json.load(open('estado_robot.json', encoding='utf-8')) if os.path.exists('estado_robot.json') else {}; inf = open('INFORME_FALLO_IA.txt', encoding='utf-8').read() if os.path.exists('INFORME_FALLO_IA.txt') else ''; fallos = st.get('fallos_fuentes', []); seg = int(st.get('fallos_seguidos', 0)); ok = (not fallos) and (seg < 2) and ('🚨' not in inf); print('✅ Centinela OK: fuentes y enlaces sanos.' if ok else '🚨 FALLO DETECTADO:
+' + inf); sys.exit(0 if ok else 1)"
