@@ -25,12 +25,24 @@ jobs:
       - run: |
           git config user.name "Robot Escudo Ciudadano"
           git config user.email "bot@escudociudadano.local"
-          git add contenido.json contenido.bak1.json contenido.bak2.json estado_robot.json INFORME_FALLO_IA.txt
-          if ! git diff --staged --quiet; then
+          ARCHS="contenido.json contenido.bak1.json contenido.bak2.json estado_robot.json INFORME_FALLO_IA.txt"
+          for i in 1 2 3; do
+            mkdir -p /tmp/gh_datos && cp -f $ARCHS /tmp/gh_datos/
+            git fetch origin main
+            git reset --hard origin/main
+            cp -f /tmp/gh_datos/* .
+            git add $ARCHS
+            if git diff --staged --quiet; then
+              echo "✅ Sin cambios nuevos que publicar."
+              break
+            fi
             git commit -m "Actualizacion automatica"
-            git pull --rebase origin main || true
-            git push origin main
-          fi
+            if git push origin main; then
+              echo "✅ Publicado limpio en intento $i."
+              break
+            fi
+            sleep 3
+          done
 
   centinela_salud:
     needs: actualizar
