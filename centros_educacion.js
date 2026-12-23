@@ -14,6 +14,7 @@ window.CENTROS_MIRANDA = [
   { id: 'ies_urbina', etapa: 'Institutos y Formación Profesional', nombre: 'IES Fray Pedro de Urbina', tipo: 'Público (ESO, Bachillerato y FP)', dir: 'Avda. República Argentina, 2 · 09200 Miranda de Ebro', tel: '947 31 04 90', email: '09004142@educa.jcyl.es', horario: 'Consultar secretaría del centro', web: 'http://iesfraypedrodeurbina' + '.centros.educa.' + 'jcyl.es/sitio/' },
   { id: 'ies_obarenes', etapa: 'Institutos y Formación Profesional', nombre: 'IES Montes Obarenes', tipo: 'Público (ESO, Bachillerato y FP)', dir: 'C/ Francia, 28 · 09200 Miranda de Ebro', tel: '947 34 79 70 · Tutorías: 947 42 76 69', email: '', horario: 'Consultar secretaría del centro', web: 'http://iesmontesobarenes' + '.centros.educa.' + 'jcyl.es/sitio/' },
   { id: 'cifp_rioebro', etapa: 'Institutos y Formación Profesional', nombre: 'CIFP Río Ebro', tipo: 'Centro Público Integrado de FP', dir: 'Ctra. de Orón, 78 · 09200 Miranda de Ebro', tel: '947 10 28 21', email: '09012229@educa.jcyl.es', horario: 'Consultar secretaría del centro', web: '' },
+  { id: 'itm_miranda', etapa: 'Institutos y Formación Profesional', nombre: 'ITM — Instituto Técnico Industrial', tipo: 'Centro FP (Grado Medio, Superior y Formación Continua)', dir: 'Carretera de Orón, 28 · 09200 Miranda de Ebro', tel: '947 31 09 41', email: 'itm@itimiranda.com', horario: 'FP Grado Medio/Superior y Cursos Empleo', web: 'https://www.itimiranda' + '.com/' },
   { id: 'eoi_miranda', etapa: 'Idiomas, Música y Adultos', nombre: 'Escuela Oficial de Idiomas (EOI)', tipo: 'Pública (Alemán, Euskera, Francés, Inglés, Italiano)', dir: 'Avda. República Argentina, 2 · 09200 Miranda de Ebro', tel: '947 31 72 78', email: '09008561@educa.jcyl.es', horario: 'Secretaría: L-V 09:00–14:00 (Jueves también 17:00–19:00)', web: 'http://eoimirandadeebro' + '.centros.educa.' + 'jcyl.es/sitio/' },
   { id: 'cons_miranda', etapa: 'Idiomas, Música y Adultos', nombre: 'Conservatorio de Música de Miranda', tipo: 'Público (Enseñanzas Musicales)', dir: 'C/ Entrehuertas, 10 · 09200 Miranda de Ebro', tel: '947 33 58 44', email: '09008093@educa.jcyl.es', horario: 'Consultar secretaría del centro', web: '' },
   { id: 'cepa_aquende', etapa: 'Idiomas, Música y Adultos', nombre: 'CEPA Real Aquende (Adultos)', tipo: 'Público (Educación Personas Adultas)', dir: 'C/ Arboleda, 6 · 09200 Miranda de Ebro', tel: '947 34 71 06', email: '09008275@educa.jcyl.es', horario: 'Consultar secretaría del centro', web: '' }
@@ -21,7 +22,7 @@ window.CENTROS_MIRANDA = [
 
 window.centroEducativoActivo = null;
 window.abrirCentroMiranda = function(id) {
-  window.centroEducativoActivo = id;
+  window.centroEducativoActivo = id; window._eduExtraVisibles = 0;
   if (typeof renderizar === 'function') renderizar(ultimaListaFiltrada);
   window.scrollTo({ top: 0, behavior: 'smooth' });
 };
@@ -52,7 +53,12 @@ window.renderSeccionEducacionMiranda = function(listaItems) {
         </div>`;
 
       if (noticias.length > 0) {
-        noticias.forEach(n => { out += renderTarjeta(n); });
+        const limEdu = 6 + (window._eduExtraVisibles || 0);
+        noticias.slice(0, limEdu).forEach(n => { out += renderTarjeta(n); });
+        const quedanEdu = noticias.length - Math.min(limEdu, noticias.length);
+        if (quedanEdu > 0) {
+          out += `<button onclick="window._eduExtraVisibles=(window._eduExtraVisibles||0)+10;renderizar(ultimaListaFiltrada);" style="width:100%;min-height:44px;margin:6px 0 8px;background:#2563eb;color:#fff;border:none;border-radius:10px;font-weight:800;font-size:0.88rem;cursor:pointer;">⬇️ Ver ${Math.min(10, quedanEdu)} más</button>`;
+        }
       } else {
         out += `<div class="tarjeta" style="background:#f8fafc;border-left:4px solid #94a3b8;color:#475569;font-size:0.9rem;">
           Este centro no publica más información abierta; para más detalles, contacte directamente con el centro.

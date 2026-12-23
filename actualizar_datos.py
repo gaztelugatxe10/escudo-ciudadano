@@ -1151,6 +1151,44 @@ def obtener_educacion_miranda(items_previos):
         except Exception:
             heredados = [x for x in (items_previos or []) if x.get("centro_id") == cid]
             nuevos.extend(heredados)
+    from email.utils import parsedate_to_datetime
+    b_itm = "https://www.itimiranda" + ".com"
+    fijos_itm = [
+        ("Secretaría Virtual ITM (Certificados, Convalidaciones, Títulos y Trámites)", "/secretaria-virtual-del-itm/", 45),
+        ("Bolsa de Empleo Alumnos ITM (Ofertas activas en Miranda)", "/itm-quienes-somos/bolsa-empleo-alumnos/", 44),
+        ("Agencia de Colocación ITM (Intermediación laboral gratuita)", "/agencia-de-colocacion/", 43),
+        ("Cursos gratuitos para Desempleados y Trabajadores (ITM)", "/formacion-para-desempleados/", 42),
+        ("Formación para Trabajadores en activo (ITM)", "/formacion-para-trabajadores/", 41),
+        ("Catálogo de Cursos Online y Presenciales (Excel, Word, Carretilla, Grúa...)", "/cursos/", 40),
+        ("Curso Básico de Protección Radiológica (CSN — Online y Presencial)", "/formacion-continua/curso-basico-de-proteccion-radiologica/", 39),
+        ("FP Dual (Formación compartida centro y empresa — ITM)", "/que-es-formacion-profesional/fp-dual/", 38),
+        ("FP Comercio, Marketing y Administración (Grado Medio y Superior)", "/que-es-formacion-profesional/comercio-marketing-y-administracion/", 37),
+        ("FP Fabricación Mecánica (Mecanizado, Diseño y Programación)", "/que-es-formacion-profesional/fabricacion-mecanica/", 36),
+        ("FP Instalación y Mantenimiento (Electromecánica y Mecatrónica)", "/que-es-formacion-profesional/instalacion-y-mantenimiento/", 35),
+        ("FP Hostelería y Turismo (Cocina, Gastronomía y Dirección)", "/que-es-formacion-profesional/hosteleria-y-turismo/", 34),
+        ("Servicio de Orientación Académica y Profesional (Alumnado y Familias)", "/servicio-de-orientacion/", 33),
+        ("Prácticas en Empresa (FFE) y Régimen Intensivo (ITM)", "/ofertas-ffe/", 32),
+        ("Trabaja con nosotros (Envío de CV al ITM Miranda)", "/itm-quienes-somos/trabaja-con-nosotros/", 31),
+        ("Quejas y Sugerencias (Atención al usuario — ITM)", "/itm-quienes-somos/quejas/", 30),
+        ("Servicio de Catering (ITM Miranda)", "/otros-servicios/servicio-de-catering/", 29),
+        ("Servicio de Restaurante (ITM Miranda)", "/otros-servicios/servicio-de-restaurante/", 28),
+        ("Otros Servicios y Alquiler de Espacios para Reuniones/Charlas (ITM)", "/otros-servicios/", 27),
+    ]
+    for tit_i, ruta_i, pr_i in fijos_itm:
+        nuevos.append({"titulo": tit_i, "descripcion": "Recurso oficial permanente del ITM — Instituto Técnico Industrial de Miranda.", "enlace": b_itm + ruta_i, "fuente": "ITM Miranda", "categoria": "Mi Ciudad", "subcategoria": "educacion", "centro_id": "itm_miranda", "permanente": True, "orden_edu": pr_i, "fecha": hoy.strftime("%Y-%m-%d")})
+    try:
+        rss_itm = urllib.request.urlopen(urllib.request.Request(b_itm + "/feed/", headers={"User-Agent": "Mozilla/5.0"}), timeout=8).read(2 * 1024 * 1024).decode("utf-8", errors="ignore")
+        for it in re.findall(r"<item>(.*?)</item>", rss_itm, flags=re.S)[:8]:
+            tm = re.search(r"<title>(.*?)</title>", it, flags=re.S)
+            lm = re.search(r"<link>(.*?)</link>", it, flags=re.S)
+            pm = re.search(r"<pubDate>(.*?)</pubDate>", it, flags=re.S)
+            t = re.sub(r"<!\[CDATA\[|\]\]>", "", tm.group(1)).strip() if tm else ""
+            l = lm.group(1).strip() if lm else (b_itm + "/")
+            dt_pub = parsedate_to_datetime(pm.group(1).strip()).replace(tzinfo=None) if pm else hoy
+            if t and (hoy - dt_pub).days <= 45 and not any(str(y) in t for y in range(2005, ini)):
+                nuevos.append({"titulo": f"{t} (ITM Miranda)", "descripcion": f"Convocatoria oficial vigente ITM Miranda · Curso {ini}/{ini+1}.", "enlace": l, "fuente": "ITM Miranda", "categoria": "Mi Ciudad", "subcategoria": "educacion", "centro_id": "itm_miranda", "orden_edu": 50, "fecha": dt_pub.strftime("%Y-%m-%d")})
+    except Exception:
+        nuevos.extend([x for x in (items_previos or []) if x.get("centro_id") == "itm_miranda" and not x.get("permanente")])
     return nuevos
 
 if __name__ == '__main__':
