@@ -1,10 +1,10 @@
 {
-  "ultima_revision": "22-12-26 21:17",
-  "total_items": 55,
+  "ultima_revision": "23-12-26 03:16",
+  "total_items": 54,
   "fuentes": {
     "AEMET": {
       "ok": true,
-      "items": 1
+      "items": 0
     },
     "DGT": {
       "ok": true,
