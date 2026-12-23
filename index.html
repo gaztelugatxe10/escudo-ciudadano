@@ -561,7 +561,7 @@ function _mostrarErrorPantalla(msg) {
     box.style.cssText = 'position:fixed;top:10px;left:10px;right:10px;z-index:99999;background:#fef2f2;border:2px solid #dc2626;color:#991b1b;border-radius:12px;padding:12px;font-size:0.82rem;box-shadow:0 8px 24px rgba(0,0,0,0.25);';
     (document.body || document.documentElement).appendChild(box);
   }
-  const txt = '🚨 FALLO EN APP (v127):\n' + window._erroresApp.join('\n---\n');
+  const txt = '🚨 FALLO EN APP (v128):\n' + window._erroresApp.join('\n---\n');
   box.innerHTML = '<div style="font-weight:800;margin-bottom:6px;">⚠️ Se ha detectado un fallo técnico en la app</div>' +
     '<pre style="white-space:pre-wrap;word-break:break-word;background:#fff;padding:6px;border-radius:6px;max-height:140px;overflow:auto;margin-bottom:8px;">' + txt.replace(/</g,'&lt;') + '</pre>' +
     '<button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(window._erroresApp.join(\'\\n\')).then(()=>alert(\'✅ Error copiado. Pégalo en el chat.\'))" style="background:#dc2626;color:#fff;border:none;border-radius:8px;padding:6px 10px;font-weight:700;margin-right:6px;">📋 Copiar error</button>' +
@@ -610,7 +610,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
     </div>
     
         <button class="btn-guardar-perfil" onclick="guardarPerfil()">✅ Guardar y cerrar</button>
-    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:8px;padding:9px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-size:0.8rem;font-weight:700;cursor:pointer;">🔄 Buscar última versión (v127)</button>
+    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:8px;padding:9px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-size:0.8rem;font-weight:700;cursor:pointer;">🔄 Buscar última versión (v128)</button>
   </div>
 
 
@@ -630,7 +630,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
 
   <!-- ===== CONTENIDO PRINCIPAL ===== -->
   <div id="subfiltros-ayudas" style="display:none; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:7px; padding:10px 14px 4px;">
-    <button type="button" class="sub-pill" onclick="filtrarSubAyuda('todo_el_ano', this)" style="border-color:#1d4ed8; background:#1d4ed8; color:#fff;">🔄 Todo el año<span class="sub-badge" id="sbadge-Ayudas-todo_el_ano"></span></button>
+    <button type="button" class="sub-pill" onclick="filtrarSubAyuda('todo_el_ano', this)" style="border-color:#1d4ed8; background:#1d4ed8; color:#fff;">🔄 Continuas<span class="sub-badge" id="sbadge-Ayudas-todo_el_ano"></span></button>
     <button type="button" class="sub-pill" onclick="filtrarSubAyuda('vivienda', this)">🏠 Vivienda<span class="sub-badge" id="sbadge-Ayudas-vivienda"></span></button>
     <button type="button" class="sub-pill" onclick="filtrarSubAyuda('familia', this)">👨‍👩‍👧 Familia<span class="sub-badge" id="sbadge-Ayudas-familia"></span></button>
     <button type="button" class="sub-pill" onclick="filtrarSubAyuda('mayores', this)">👵 Mayores<span class="sub-badge" id="sbadge-Ayudas-mayores"></span></button>
@@ -639,7 +639,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
   </div>
   <div id="subfiltros-miranda" style="display:none; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:7px; padding:10px 14px 4px;">
     <button class="sub-pill-m" onclick="filtrarSubMiranda('info_local', this)" style="min-height:42px; border-radius:10px; padding:6px 4px; font-size:0.8rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #1d4ed8; background:#1d4ed8; color:#fff;">ℹ️ Info Local<span class="sub-badge" id="sbadge-Miranda-info_local"></span></button>
-    <button class="sub-pill-m" onclick="filtrarSubMiranda('obras', this)" style="min-height:42px; border-radius:10px; padding:6px 4px; font-size:0.8rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">🚧 Obras<span class="sub-badge" id="sbadge-Miranda-obras"></span></button>
+    <button class="sub-pill-m" onclick="filtrarSubMiranda('educacion', this)" style="min-height:42px; border-radius:10px; padding:6px 4px; font-size:0.8rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">🎓 Educación<span class="sub-badge" id="sbadge-Miranda-educacion"></span></button>
     <button class="sub-pill-m" onclick="filtrarSubMiranda('cultura', this)" style="min-height:42px; border-radius:10px; padding:6px 4px; font-size:0.8rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">🎭 Cultura<span class="sub-badge" id="sbadge-Miranda-cultura"></span></button>
     <button class="sub-pill-m" onclick="filtrarSubMiranda('ayudas', this)" style="min-height:42px; border-radius:10px; padding:6px 4px; font-size:0.8rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">💰 Ayudas<span class="sub-badge" id="sbadge-Miranda-ayudas"></span></button>
     <button class="sub-pill-m" onclick="filtrarSubMiranda('bandos', this)" style="min-height:42px; border-radius:10px; padding:6px 4px; font-size:0.8rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">📢 Bandos<span class="sub-badge" id="sbadge-Miranda-bandos"></span></button>
@@ -901,7 +901,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
     }
     let subMirandaActiva = 'info_local';
     function filtrarSubMiranda(tipo, btn) {
-      window._extraVisibles = 0; subMirandaActiva = tipo;
+      window._extraVisibles = 0; if (tipo !== 'educacion') window.centroEducativoActivo = null; subMirandaActiva = tipo;
       marcarVisto('Miranda', tipo);
       document.querySelectorAll('.sub-pill-m').forEach(b => { b.style.background = '#fff'; b.style.color = '#1e293b'; b.style.borderColor = '#cbd5e1'; });
       if (btn) { btn.style.background = '#1d4ed8'; btn.style.color = '#fff'; btn.style.borderColor = '#1d4ed8'; }
@@ -919,8 +919,9 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
     }
     function coincideSubMiranda(item) {
       if (subMirandaActiva === 'todas') return true;
-      if (item.subcategoria) return item.subcategoria === subMirandaActiva;
-      return detectarSubMiranda(item) === subMirandaActiva;
+      const sub = item.subcategoria || detectarSubMiranda(item);
+      if (subMirandaActiva === 'info_local') return sub === 'info_local' || sub === 'obras';
+      return sub === subMirandaActiva;
     }
     function coincideSubAyuda(item) {
       if (subAyudaActiva === 'todas') return true;
@@ -1068,6 +1069,11 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
         return item.categoria === filtroActual;
       });
 
+      if (filtroActual === 'Miranda' && subMirandaActiva === 'educacion' && sinBusq && typeof renderSeccionEducacionMiranda === 'function') {
+        html += renderSeccionEducacionMiranda(lista);
+        document.getElementById('contenedor').innerHTML = html;
+        return;
+      }
       if (filtroActual === 'Miranda' && subMirandaActiva === 'info_local' && sinBusq) {
         html += renderTarjetaInfoLocalMiranda();
       } else if (items.length === 0) {
@@ -1539,5 +1545,6 @@ if (location.search.includes('admin=1')) setTimeout(abrirAdmin, 400);
       }
     })();
 </script>
+<script src="centros_educacion.js?v=128"></script>
 </body>
 </html>
