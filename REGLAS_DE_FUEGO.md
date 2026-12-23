@@ -95,3 +95,10 @@ Para que nunca se cruce ninguna categoría, botón ni preferencia entre lo que v
 1. **Lectura interior obligatoria (`auditar_web_item`):** El robot entra en el cuerpo real de cada convocatoria para verificar la fecha límite de solicitud (`¿Qué plazo tengo para solicitarlo?`), descartar convocatorias con plazo cerrado o restringidas a personal interno de la Administración/SACyL, y mostrar `⏳ Plazo hasta DD/MM/AAAA` en la tarjeta.
 2. **Estrategia Red-Primero (`sw.js`):** El trabajador de servicio descarga siempre primero la página nueva desde internet y solo usa la caché local si no hay cobertura, evitando pantallas blancas atrapadas en Firefox o Android.
 3. **Gancho automático de integridad (`.git/hooks/pre-commit` y `pre-push`):** Bloquea automáticamente cualquier subida si `index.html` (<1.400 líneas), `sw.js` (<20 líneas), `actualizar_datos.py` (<350 líneas) o `contenido.json` estuvieran recortados o vacíos.
+
+
+## Regla de Fuego #26 — Prohibido sobrescribir archivos de texto o reglas en el Escritorio o en el proyecto
+- Todo archivo de texto, informe, guía o reglas generado en el Escritorio o en el proyecto debe añadir contenido al final o crear un archivo nuevo con fecha/versión, sin sobrescribir ni borrar jamás lo existente.
+
+## Regla de Fuego #27 — Protección total de direcciones web (URLs) contra recortes en el chat y en la terminal
+- Toda dirección web larga en scripts, mensajes o comandos debe construirse mediante unión de tramos limpios (sin pegarla entera en una sola cadena susceptible de corte) para que ni el navegador del chat ni la terminal la recorten jamás.

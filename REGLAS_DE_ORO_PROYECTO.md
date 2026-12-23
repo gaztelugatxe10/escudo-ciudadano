@@ -34,3 +34,10 @@
 - **Cabecera:** 5 emblemas mirandeses troquelados en blanco (Ermita de San Juan del Monte, Castillo de Miranda, Puente de Carlos III, Ferrocarril Histórico y Escudo triangular oficial del CD Mirandés), título `Miranda al Día` y botones `Buzón` (izq) + `Mi Perfil` (der).
 - **Barra inferior (4 secciones con iconos SVG blancos):** `Urgencias` (`016` primero, `112/061`, `Farmacias de Guardia`, `Policía Local + Nacional + Guardia Civil`, `Tren/Bus`, `Paro SEPE`, botón `Compartir por WhatsApp` con llamadas directas y `⬆️ Subir arriba`), `Alertas`, `Ayudas` y `Miranda`.
 - **Motor autónomo y Centinela:** `actualizar_datos.py` (cajas estancas) + `centinela_check.py` (alerta directa a Tuta Mail si falla cualquier fuente o enlace).
+
+
+## Regla de Fuego #26 — Prohibido sobrescribir archivos de texto o reglas en el Escritorio o en el proyecto
+- Todo archivo de texto, informe, guía o reglas generado en el Escritorio o en el proyecto debe añadir contenido al final o crear un archivo nuevo con fecha/versión, sin sobrescribir ni borrar jamás lo existente.
+
+## Regla de Fuego #27 — Protección total de direcciones web (URLs) contra recortes en el chat y en la terminal
+- Toda dirección web larga en scripts, mensajes o comandos debe construirse mediante unión de tramos limpios (sin pegarla entera en una sola cadena susceptible de corte) para que ni el navegador del chat ni la terminal la recorten jamás.

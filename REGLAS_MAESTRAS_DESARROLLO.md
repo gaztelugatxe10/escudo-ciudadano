@@ -69,3 +69,10 @@
 20. **Conservación íntegra de historial:** Ningún archivo de reglas, estado o habilidad se sobrescribe jamás destruyendo contenido previo; toda actualización se anexa conservando lo anterior.
 21. **Inclusión total sin exclusión de colectivos:** En *Miranda al Día* no se excluye jamás a ningún vecino, familia, mayor, joven, autónomo, comercio local, pyme, empresa ni asociación; todos forman parte de Miranda y sus ayudas, convocatorias y noticias deben estar siempre visibles y bien clasificadas. Si un tema requiere más claridad, se añaden nuevas secciones o botones, nunca exclusiones.
 22. **Blindaje estricto del diseño visual aprobado:** La estructura visual actual (cabecera compacta con Puente de Carlos III centrado sobre *Miranda al Día*, botones `⚙️ Mi Perfil` y `✉️ Buzón` ampliados, barra inferior de 5 pestañas, subfiltros de 3 columnas, paleta blanco + azul y vistas *Normal / Media / Grande*) queda congelada y protegida; prohibido alterar tamaños, márgenes o disposición en futuras actualizaciones sin orden expresa del creador.
+
+
+## Regla de Fuego #26 — Prohibido sobrescribir archivos de texto o reglas en el Escritorio o en el proyecto
+- Todo archivo de texto, informe, guía o reglas generado en el Escritorio o en el proyecto debe añadir contenido al final o crear un archivo nuevo con fecha/versión, sin sobrescribir ni borrar jamás lo existente.
+
+## Regla de Fuego #27 — Protección total de direcciones web (URLs) contra recortes en el chat y en la terminal
+- Toda dirección web larga en scripts, mensajes o comandos debe construirse mediante unión de tramos limpios (sin pegarla entera en una sola cadena susceptible de corte) para que ni el navegador del chat ni la terminal la recorten jamás.
