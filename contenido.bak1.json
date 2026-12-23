@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "23-12-26 12:46",
+  "ultima_actualizacion": "23-12-26 13:02",
   "contenido": [
     {
       "tipo": "alerta",
@@ -19,6 +19,20 @@
       "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
       "accion": "Ver noticia oficial ↗",
       "enlace": "https://cdmirandes.com/noticias/aprobados-todos-los-puntos-del-orden-del-dia-de-la-junta-de-accionistas-del-club-deportivo-mirandes",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-23",
+      "subcategoria": "mirandes",
+      "subcategorias": [
+        "mirandes"
+      ]
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Miranda",
+      "titulo": "⚽ CD Mirandés: Presentados los actos del centenario del Club Deportivo Mirandés",
+      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
+      "accion": "Ver noticia oficial ↗",
+      "enlace": "https://cdmirandes.com/noticias/presentados-los-actos-del-centenario-del-club-deportivo-mirandes",
       "ambito": "Miranda de Ebro",
       "fecha": "2026-12-23",
       "subcategoria": "mirandes",
