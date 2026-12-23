@@ -1190,6 +1190,7 @@ def obtener_educacion_miranda(items_previos):
     except Exception:
         nuevos.extend([x for x in (items_previos or []) if x.get("centro_id") == "itm_miranda" and not x.get("permanente")])
     b_ed = "/".join(["https:/", "www.educa" + ".jcyl.es"])
+    vistos_ed = set()
     docentes = ("interin", "oposicion", "traslado", "inspector", "carrera profesional", "profesorado", "maestros", "catedrático", "aisi", "religión", "especial dificultad", "tribunal", "comisión de selección")
     for cid_rss in ("5", "2820", "8724"):
         try:
@@ -1201,10 +1202,10 @@ def obtener_educacion_miranda(items_previos):
                 pm = re.search(r"<pubDate>(.*?)</pubDate>", it, flags=re.S)
                 t = html.unescape(html.unescape(re.sub(r"<!\[CDATA\[|\]\]>", "", tm.group(1)))).strip() if tm else ""
                 l = html.unescape(lm.group(1).strip()) if lm else ""
-                if not t or not l or l in vistos or any(d in t.lower() for d in docentes): continue
+                if not t or not l or l in vistos_ed or any(d in t.lower() for d in docentes): continue
                 dt_p = parsedate_to_datetime(pm.group(1).strip()).replace(tzinfo=None) if pm else hoy
                 if (hoy - dt_p).days > 45: continue
-                vistos.add(l)
+                vistos_ed.add(l)
                 nuevos.append({"titulo": t, "descripcion": "Convocatoria o resolución educativa oficial de la Junta de Castilla y León.", "enlace": l, "fuente": "Educacyl · Junta CyL", "categoria": "Ayudas", "subcategoria": "energia", "fecha": dt_p.strftime("%Y-%m-%d")})
         except Exception:
             pass
