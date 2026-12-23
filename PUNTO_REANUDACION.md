@@ -10,7 +10,7 @@ Hola. Seguimos trabajando en equipo en la PWA **"Escudo Ciudadano"** (tono direc
 **Fecha de cierre:** 2026-12-21 15:25 CET
 
 ## Completado y en Producción
-- **Cabecera:** Logo Puente de Carlos III blanco incrustado, título `Miranda al Día`, `⚙️ Mi Perfil`, ubicación `Miranda de Ebro · Burgos` alineada a la izquierda y desplegable `📞 Ayuda rápida ▾` en texto limpio a la derecha.
+- **Cabecera:** Logo Puente de Carlos III blanco incrustado, título `Miranda al Día`, `⚙️ Mi Perfil`, ubicación `Miranda de Ebro · Burgos` alineada a la izquierda y desplegable `✉️ Buzón` en texto limpio a la derecha.
 - **Pie de página:** Barra azul con 4 iconos SVG vectoriales blancos (`Alertas`, `Ayudas`, `Miranda`, `Buzón`) y botón activo en `#3b82f6` sin borde blanco.
 - **Sub-filtros y Fechas Reales:** Botón `Nuevos` con icono SVG en `Ayudas` y `Miranda`; `extraer_fecha_web()` en `actualizar_datos.py` extrae la fecha real de publicación en Ayuntamiento de Miranda y CD Mirandés.
 - **Farmacia de Guardia Nativa (`💊 Farmacias`):** `obtener_farmacia_miranda()` guarda el turno diario en `contenido.json` y lo muestra en letra legible dentro de la propia ventana de la app sin enlaces externos diminutos.
@@ -121,7 +121,7 @@ Ejecutar en Ubuntu para comprobar que todo está sincronizado:
 - **Canales ocultos del Ayuntamiento de Miranda conectados (`actualizar_datos.py`):** Incorporadas ayudas y subvenciones municipales (`/tipo-documentacion/ayudas-y-subvenciones/`), ofertas de empleo público (`/tipo-documentacion/ofertas-de-empleo/`) y agenda cultural/eventos (`/evento-sitemap.xml`), subiendo `Mi Ciudad` a `34` elementos reales (`243` totales, `0` enlaces caídos).
 - **Clasificación inclusiva al 300.000 % (`SW v80`):** Empresas locales, comercios, autónomos, pymes y asociaciones incluidos en `💰 Ayudas`; obras públicas separadas a `🚧 Obras`.
 - **Blindaje forense completado (`SW v81`):** Tope estricto de `2 MB` en descargas de `actualizar_datos.py`, tiempo de espera máximo de `3,5 s` (`AbortController`) en `sw.js`, sal criptográfica (`mad_admin_salt`) en contraseña Admin y paginación ligera de `10` tarjetas iniciales para móviles antiguos.
-- **Diseño visual congelado (`Regla #22`):** Cabecera compacta con Puente centrado sobre `Miranda al Día`, botones `⚙️ Mi Perfil` y `📞 Ayuda rápida` ampliados, y etiqueta `👁️ Tamaño de letra y pantalla` ampliada.
+- **Diseño visual congelado (`Regla #22`):** Cabecera compacta con Puente centrado sobre `Miranda al Día`, botones `⚙️ Mi Perfil` y `✉️ Buzón` ampliados, y etiqueta `👁️ Tamaño de letra y pantalla` ampliada.
 
 ---
 

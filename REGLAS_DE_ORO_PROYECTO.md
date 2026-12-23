@@ -10,7 +10,7 @@
 8. **Taxonomía unificada:** Categorías principales `Alertas`, `Ayudas` (`todo_el_ano`, `vivienda`, `familia`, `mayores`, `empleo`, `energia`), `Miranda` (`info_local`, `obras`, `cultura`, `ayudas`, `bandos`, `mirandes`) y `Guías`.
 9. **Etiquetado exclusivo de `🔄 Todo el año`:** Solo ayudas verdaderamente permanentes o abiertas todo el año sin fecha de cierre vencida.
 10. **Orden cronológico real por timestamp** (`Año -> Mes -> Día`, más reciente primero) en todas las secciones y subbotones.
-11. **Sin tarjetas duplicadas** ni repetición entre `Ayuda rápida ▾` e `ℹ️ Info Local`.
+11. **Sin tarjetas duplicadas** ni repetición entre `Urgencias` e `ℹ️ Info Local`.
 12. **Paginación ligera:** Máximo 10 tarjetas iniciales por vista con botón `⬇️ Ver X más` y `⬆️ Subir arriba`.
 13. **Escalado visual accesible (`Normal`, `Media`, `Grande`)** sin solapamientos en móvil ni deformación en escritorio (`@media (max-width: 600px)`).
 14. **Globos de novedades en tiempo real** en pestañas, subbotones e icono PWA (`sw.js`), descontando al instante al leer.

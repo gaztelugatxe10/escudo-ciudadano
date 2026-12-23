@@ -39,7 +39,7 @@ description: Habilidad oficial, reglas de datos y mandatos de Miranda al Día (S
 9. **Estilo de Trabajo por Defecto — Arquitectura Crítica e Infranqueable:** Proponer siempre soluciones con redundancia, auto-sanación, escritura atómica y resistencia a fallos externos (nunca parches mínimos), pensando 3 pasos por delante sin esperar a que el creador lo pida.
 
 ## 6. Actualizaciones Incorporadas (`SW v67` y Mandatos Activos)
-* **Cabecera y Pie (`Miranda al Día`):** Puente de Carlos III blanco incrustado sobre fondo azul, desplegable `📞 Ayuda rápida ▾` y barra inferior azul con 4 iconos SVG blancos (`Alertas`, `Ayudas`, `Miranda`, `Buzón`).
+* **Cabecera y Pie (`Miranda al Día`):** Puente de Carlos III blanco incrustado sobre fondo azul, desplegable `✉️ Buzón` y barra inferior azul con 4 iconos SVG blancos (`Alertas`, `Ayudas`, `Miranda`, `Buzón`).
 * **Farmacia de Guardia Nativa (`obtener_farmacia_miranda()`):** Extracción diaria automática de Miranda de Ebro mostrada en letra legible sin salir de la aplicación.
 * **Fechas Reales y Subfiltros:** `extraer_fecha_web()` en Ayuntamiento de Miranda y CD Mirandés + botón `Nuevos` adaptativo.
 * **Mandato #13 (Español 100 % obligatorio):** Totalmente prohibido mostrar ni una sola palabra en inglés salvo petición expresa del creador.
@@ -54,5 +54,5 @@ description: Habilidad oficial, reglas de datos y mandatos de Miranda al Día (S
 ---
 ## Fotografía del Diseño Protegido y Criterio Inclusivo (`SW v80` · 22/12/2026)
 - **Criterio inclusivo absoluto:** Empresas locales, comercios, autónomos, pymes y asociaciones forman parte de los vecinos de Miranda; jamás se excluyen de las ayudas ni de las secciones.
-- **Cabecera congelada:** Puente de Carlos III blanco (`54x44`) centrado en columna sobre `Miranda al Día` (`1.55rem`), botón `⚙️ Mi Perfil` ampliado (`1.05rem`, `padding: 10px 18px`) a la derecha y franja inferior con `Miranda de Ebro · Burgos` + `📞 Ayuda rápida` (`1rem`).
+- **Cabecera congelada:** Puente de Carlos III blanco (`54x44`) centrado en columna sobre `Miranda al Día` (`1.55rem`), botón `⚙️ Mi Perfil` ampliado (`1.05rem`, `padding: 10px 18px`) a la derecha y franja inferior con `Miranda de Ebro · Burgos` + `✉️ Buzón` (`1rem`).
 - **Mi Perfil congelado:** Etiqueta `👁️ Tamaño de letra y pantalla` ampliada (`1.12rem`, icono `1.45rem`) sobre las 3 píldoras `Normal / Media / Grande`.

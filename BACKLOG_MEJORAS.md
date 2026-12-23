@@ -2,7 +2,7 @@
 **Fecha de cierre:** 2026-12-21 15:25 CET
 
 ## Completado y en Producción
-- **Cabecera:** Logo Puente de Carlos III blanco incrustado, título `Miranda al Día`, `⚙️ Mi Perfil`, ubicación `Miranda de Ebro · Burgos` alineada a la izquierda y desplegable `📞 Ayuda rápida ▾` en texto limpio a la derecha.
+- **Cabecera:** Logo Puente de Carlos III blanco incrustado, título `Miranda al Día`, `⚙️ Mi Perfil`, ubicación `Miranda de Ebro · Burgos` alineada a la izquierda y desplegable `✉️ Buzón` en texto limpio a la derecha.
 - **Pie de página:** Barra azul con 4 iconos SVG vectoriales blancos (`Alertas`, `Ayudas`, `Miranda`, `Buzón`) y botón activo en `#3b82f6` sin borde blanco.
 - **Sub-filtros y Fechas Reales:** Botón `Nuevos` con icono SVG en `Ayudas` y `Miranda`; `extraer_fecha_web()` en `actualizar_datos.py` extrae la fecha real de publicación en Ayuntamiento de Miranda y CD Mirandés.
 - **Farmacia de Guardia Nativa (`💊 Farmacias`):** `obtener_farmacia_miranda()` guarda el turno diario en `contenido.json` y lo muestra en letra legible dentro de la propia ventana de la app sin enlaces externos diminutos.

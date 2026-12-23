@@ -566,7 +566,7 @@ function _mostrarErrorPantalla(msg) {
     box.style.cssText = 'position:fixed;top:10px;left:10px;right:10px;z-index:99999;background:#fef2f2;border:2px solid #dc2626;color:#991b1b;border-radius:12px;padding:12px;font-size:0.82rem;box-shadow:0 8px 24px rgba(0,0,0,0.25);';
     (document.body || document.documentElement).appendChild(box);
   }
-  const txt = '🚨 FALLO EN APP (v112):\n' + window._erroresApp.join('\n---\n');
+  const txt = '🚨 FALLO EN APP (v113):\n' + window._erroresApp.join('\n---\n');
   box.innerHTML = '<div style="font-weight:800;margin-bottom:6px;">⚠️ Se ha detectado un fallo técnico en la app</div>' +
     '<pre style="white-space:pre-wrap;word-break:break-word;background:#fff;padding:6px;border-radius:6px;max-height:140px;overflow:auto;margin-bottom:8px;">' + txt.replace(/</g,'&lt;') + '</pre>' +
     '<button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(window._erroresApp.join(\'\\n\')).then(()=>alert(\'✅ Error copiado. Pégalo en el chat.\'))" style="background:#dc2626;color:#fff;border:none;border-radius:8px;padding:6px 10px;font-weight:700;margin-right:6px;">📋 Copiar error</button>' +
@@ -590,7 +590,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
     </div>
     <div class="ubicacion-franja" id="ubicacion-franja" style="background:transparent !important; border:none !important; border-radius:0; justify-content:space-between; padding:4px 0 0 0; margin-top:22px; gap:12px;">
       <span id="ubicacion-texto" style="font-weight:600; opacity:0.95; white-space:nowrap;">Miranda de Ebro · Burgos</span>
-      <button type="button" class="rapidos-btn" onclick="toggleRapidos()"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.07 21 3 13.93 3 5a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/></svg><span>Ayuda rápida</span><span id="flecha-rapidos">▾</span></button>
+      <button type="button" class="rapidos-btn" onclick="filtrar('Buzón')" aria-label="Buzón Ciudadano"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg><span>Buzón</span></button>
     </div>
   </header>
 
@@ -618,17 +618,10 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
     </div>
     
         <button class="btn-guardar-perfil" onclick="guardarPerfil()">✅ Guardar y cerrar</button>
-    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:8px;padding:9px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-size:0.8rem;font-weight:700;cursor:pointer;">🔄 Buscar última versión (v112)</button>
+    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:8px;padding:9px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-size:0.8rem;font-weight:700;cursor:pointer;">🔄 Buscar última versión (v113)</button>
   </div>
 
-  <section class="rapidos-wrap"><div class="rapidos-grid" id="grid-rapidos" style="margin-top:8px;">
-      <button type="button" class="btn-r" onclick="abrirRapido('urgencias')"><span>🚨</span><span>112 / 061</span></button>
-      <button type="button" class="btn-r" onclick="abrirRapido('policia')"><span>🛡️</span><span>Seguridad</span></button>
-      <button type="button" class="btn-r" onclick="abrirRapido('violencia')"><span>💜</span><span>V. de Género</span></button>
-      <button type="button" class="btn-r" onclick="abrirRapido('farmacias')"><span>💊</span><span>Farmacias</span></button>
-      <button type="button" class="btn-r" onclick="abrirRapido('transporte')"><span>🚆</span><span>Tren / Bus</span></button>
-      <button type="button" class="btn-r" onclick="abrirRapido('paro')"><span>💼</span><span>Paro SEPE</span></button>
-    </div></section>
+
   <!-- ===== BUSCADOR GLOBAL ===== -->
   <div class="buscador-wrapper">
     <input 
@@ -668,10 +661,10 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
 
   <!-- ===== NAV INFERIOR ===== -->
   <nav>
+    <button onclick="filtrar('Urgencias')" data-cat="Urgencias"><span class="icono"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg></span><span>Urgencias</span></button>
     <button onclick="filtrar('Alertas')" class="activo" data-cat="Alertas"><span class="badge-nav" id="badge-Alertas">0</span><span class="icono"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></span><span>Alertas</span></button>
     <button onclick="filtrar('Ayudas')" data-cat="Ayudas"><span class="badge-nav" id="badge-Ayudas">0</span><span class="icono"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M14.5 9.5a3.5 3.5 0 1 0 0 5M8.5 11h5M8.5 13h5"/></svg></span><span>Ayudas</span></button>
     <button onclick="filtrar('Miranda')" data-cat="Miranda"><span class="badge-nav" id="badge-Miranda">0</span><span class="icono"><svg width="24" height="22" viewBox="0 0 44 36" fill="none" aria-hidden="true"><path d="M4 13 H40 V16.5 H4 Z" fill="#ffffff"/><path d="M6 16.5 H38 V25 H33.5 V21.5 C33.5 18.8 29.5 18.8 29.5 21.5 V25 H24 V21.2 C24 18.2 20 18.2 20 21.2 V25 H14.5 V21.5 C14.5 18.8 10.5 18.8 10.5 21.5 V25 H6 Z" fill="#ffffff"/><path d="M4 29 Q10 27.2 16 29 T28 29 T40 29" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/></svg></span><span>Miranda</span></button>
-    <button onclick="filtrar('Buzón')" data-cat="Buzón"><span class="icono"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg></span><span>Buzón</span></button>
   </nav>
 
   <script>
@@ -1045,6 +1038,16 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
       const barSub = document.getElementById('subfiltros-ayudas');
       const sinBusq = (!busquedaActual || busquedaActual.trim() === '');
       if (barSub) barSub.style.display = (filtroActual === 'Ayudas' && sinBusq) ? 'grid' : 'none'; const bm = document.getElementById('subfiltros-miranda'); if (bm) bm.style.display = (filtroActual === 'Miranda' && sinBusq) ? 'grid' : 'none';
+      if (filtroActual === 'Urgencias') {
+        contenedor.innerHTML =
+          renderTarjetaUrgencias() +
+          renderTarjetaFarmacias() +
+          renderTarjetaPolicia() +
+          renderTarjetaViolencia() +
+          `<div class="tarjeta" style="border-left:4px solid #2563eb;background:#ffffff;"><span class="etiqueta" style="background:#eff6ff;color:#1d4ed8;">Transporte</span><h2>Trenes y Autobuses</h2><div style="margin-top:6px;">${filaLink('Trenes Renfe (Horarios)', 'Estación de Miranda de Ebro · Consulta oficial', 'https://renfe.com')}${filaLink('Bus Urbano (Horarios)', 'Líneas y frecuencias en tiempo real', 'https://busmiranda.com')}</div></div>` +
+          `<div class="tarjeta" style="border-left:4px solid #2563eb;background:#ffffff;"><span class="etiqueta" style="background:#eff6ff;color:#1d4ed8;">Empleo y Prestaciones</span><h2>Paro: SEPE y ECYL</h2><div style="margin-top:6px;">${filaLink('Sede Electrónica SEPE', 'Prestaciones y subsidios por desempleo', 'https://sepe.gob.es')}${filaLink('Portal Empleo ECYL', 'Sellar demanda · Oficina C/ Ronda del Ferrocarril, 31', 'https://jcyl.es')}${filaTel('Información Empleo CyL (012)', 'Atención telefónica autonómica', '012')}</div></div>`;
+        return;
+      }
       if (filtroActual === 'Buzón') { contenedor.innerHTML = vistaBuzon(); return; }
       if (window._busqAnterior !== (busquedaActual || '')) {
         window._busqAnterior = (busquedaActual || '');
