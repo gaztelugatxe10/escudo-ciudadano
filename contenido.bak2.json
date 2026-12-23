@@ -1,6 +1,17 @@
 {
-  "ultima_actualizacion": "23-12-26 06:32",
+  "ultima_actualizacion": "23-12-26 10:32",
   "contenido": [
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🌫️ AEMET: Nivel amarillo por Nieblas en Meseta de Burgos",
+      "descripcion": "Visibilidad: 100 m. Empieza hoy miércoles a las 22:00 y acaba a las 23:59. Zonas: Meseta de Burgos.",
+      "accion": "Ver mapa AEMET (Nieblas) ↗",
+      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#nieblas",
+      "ambito": "Burgos",
+      "fecha": "2026-12-23",
+      "tiempo_real": true
+    },
     {
       "tipo": "ayuda",
       "categoria": "Miranda",
@@ -796,8 +807,8 @@
   ],
   "farmacia_guardia": {
     "fecha_texto": "Miércoles 23/12/2026",
-    "nombre": "Lda. S. Torrecilla San Millán",
-    "direccion": "Ronda del Ferrocarril, 45",
+    "nombre": "Lda.T. Prior de Castro",
+    "direccion": "Estación, 32",
     "horario": "De 9:30h a 9:30h del día siguiente"
   }
 }
