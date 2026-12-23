@@ -561,7 +561,7 @@ function _mostrarErrorPantalla(msg) {
     box.style.cssText = 'position:fixed;top:10px;left:10px;right:10px;z-index:99999;background:#fef2f2;border:2px solid #dc2626;color:#991b1b;border-radius:12px;padding:12px;font-size:0.82rem;box-shadow:0 8px 24px rgba(0,0,0,0.25);';
     (document.body || document.documentElement).appendChild(box);
   }
-  const txt = '🚨 FALLO EN APP (v136):\n' + window._erroresApp.join('\n---\n');
+  const txt = '🚨 FALLO EN APP (v137):\n' + window._erroresApp.join('\n---\n');
   box.innerHTML = '<div style="font-weight:800;margin-bottom:6px;">⚠️ Se ha detectado un fallo técnico en la app</div>' +
     '<pre style="white-space:pre-wrap;word-break:break-word;background:#fff;padding:6px;border-radius:6px;max-height:140px;overflow:auto;margin-bottom:8px;">' + txt.replace(/</g,'&lt;') + '</pre>' +
     '<button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(window._erroresApp.join(\'\\n\')).then(()=>alert(\'✅ Error copiado. Pégalo en el chat.\'))" style="background:#dc2626;color:#fff;border:none;border-radius:8px;padding:6px 10px;font-weight:700;margin-right:6px;">📋 Copiar error</button>' +
@@ -610,7 +610,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
     </div>
     
         <button class="btn-guardar-perfil" onclick="guardarPerfil()">✅ Guardar y cerrar</button>
-    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:8px;padding:9px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-size:0.8rem;font-weight:700;cursor:pointer;">🔄 Buscar última versión (v136)</button>
+    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:8px;padding:9px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-size:0.8rem;font-weight:700;cursor:pointer;">🔄 Buscar última versión (v137)</button>
   </div>
 
 
@@ -1182,7 +1182,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
           <h2>${escHtml(item.titulo)}</h2>
           <p>${descLimpia}</p>
           <div style="display:flex; justify-content:space-between; align-items:flex-end; gap:10px; margin-top:4px;">
-            <div style="display:flex; flex-direction:column; align-items:flex-start; gap:10px;">${item.link_caido ? `<span style="font-size:0.8rem; color:#b45309; background:#fef3c7; border:1px solid #f59e0b; padding:5px 9px; border-radius:8px; font-weight:600;">⏳ Web oficial caída</span>` : `<a href="${urlSegura(item.enlace)}" target="_blank" rel="noopener noreferrer" class="accion-link">${escHtml(item.accion)}</a>`}<button type="button" data-t="${escHtml(item.titulo)}" data-u="${urlSegura(item.enlace)}" onclick="compartirTarjeta(this.dataset.t, this.dataset.u)" style="background:transparent; border:none; padding:2px 0; color:#1e293b; font-size:0.83rem; font-weight:700; display:inline-flex; align-items:center; gap:6px; cursor:pointer;"><svg width="16" height="16" viewBox="0 0 32 32" aria-hidden="true"><path fill="#25D366" d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.8 6.5L3 29l6.7-1.8c1.9 1 4.1 1.6 6.3 1.6 7.2 0 13-5.8 13-13S23.2 3 16 3z"/><path fill="#fff" d="M22.5 19.3c-.3-.2-2-.9-2.3-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1.1-1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.3-.2-.3 0-.5.1-.7.1-.1.3-.4.5-.6.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6-.1-.2-.7-1.8-1-2.4-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.1-.3-.2-.6-.4z"/></svg><span>Compartir por WhatsApp</span></button></div>
+            <div style="display:flex; flex-direction:column; align-items:flex-start; gap:10px;">${item.link_caido ? `<span style="font-size:0.8rem; color:#b45309; background:#fef3c7; border:1px solid #f59e0b; padding:5px 9px; border-radius:8px; font-weight:600;">⏳ Web oficial caída</span>` : `<a href="${urlSegura(item.enlace)}" target="_blank" rel="noopener noreferrer" class="accion-link">${escHtml(item.accion || 'Ver en fuente oficial ↗')}</a>`}<button type="button" data-t="${escHtml(item.titulo)}" data-u="${urlSegura(item.enlace)}" onclick="compartirTarjeta(this.dataset.t, this.dataset.u)" style="background:transparent; border:none; padding:2px 0; color:#1e293b; font-size:0.83rem; font-weight:700; display:inline-flex; align-items:center; gap:6px; cursor:pointer;"><svg width="16" height="16" viewBox="0 0 32 32" aria-hidden="true"><path fill="#25D366" d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.8 6.5L3 29l6.7-1.8c1.9 1 4.1 1.6 6.3 1.6 7.2 0 13-5.8 13-13S23.2 3 16 3z"/><path fill="#fff" d="M22.5 19.3c-.3-.2-2-.9-2.3-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1.1-1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.3-.2-.3 0-.5.1-.7.1-.1.3-.4.5-.6.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6-.1-.2-.7-1.8-1-2.4-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.1-.3-.2-.6-.4z"/></svg><span>Compartir por WhatsApp</span></button></div>
             ${emblema}
           </div>
         </div>

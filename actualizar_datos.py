@@ -1191,7 +1191,7 @@ def obtener_educacion_miranda(items_previos):
     except Exception:
         nuevos.extend([x for x in (items_previos or []) if x.get("centro_id") == "itm_miranda" and not x.get("permanente")])
     b_ed = "/".join(["https:/", "www.educa" + ".jcyl.es"])
-    vistos_ed = set()
+    vistos_ed = {x.get("enlace") for x in (items_previos or []) if x.get("enlace")}
     docentes = ("interin", "oposicion", "traslado", "inspector", "carrera profesional", "profesorado", "maestros", "catedrático", "aisi", "religión", "especial dificultad", "tribunal", "comisión de selección")
     for cid_rss in ("5", "2820", "8724"):
         try:
