@@ -1202,17 +1202,12 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
         const nom = a.querySelector('div > div:first-child')?.textContent?.trim() || '';
         const href = a.getAttribute('href') || '';
         if (href.startsWith('tel:')) {
-          lineas.push('
-' + nom + ':
-' + href.replace('tel:', ''));
+          lineas.push('\n' + nom + ':\n' + href.replace('tel:', ''));
         } else if (href.startsWith('http')) {
-          lineas.push('
-' + nom + ':
-' + href);
+          lineas.push('\n' + nom + ':\n' + href);
         }
       });
-      window.open('https://api.whatsapp' + '.com/send?text=' + encodeURIComponent(lineas.join('
-')), '_blank', 'noopener');
+      window.open('https://api.whatsapp' + '.com/send?text=' + encodeURIComponent(lineas.join('\n')), '_blank', 'noopener');
     }
     const _BTN_WA_FICHA = `<div style="margin-top:10px;padding-top:8px;border-top:1px solid #f1f5f9;"><button type="button" onclick="btnWhatsAppFicha(this)" style="background:transparent;border:none;padding:2px 0;color:#1e293b;font-size:0.83rem;font-weight:700;display:inline-flex;align-items:center;gap:6px;cursor:pointer;">${_ICO_WA_SVG}<span>Compartir por WhatsApp</span></button></div>`;
     function filaTel(tit, sub, tel) {
