@@ -9,3 +9,4 @@
 7. **Curso escolar dinámico:** Calcular `ini = hoy.year if hoy.month >= 9 else hoy.year - 1` sin años fijos.
 8. **Sincronización Git completa:** Incluir siempre `contenido.bak1.json` y `contenido.bak2.json` en `git add` antes de `git pull` / `git push`.
 9. **Protección intocable del Escritorio:** Jamás borrar, mover ni sobrescribir archivos `.md`, `.zip` o documentos del Escritorio del usuario.
+10. **Blindaje de sincronización en GitHub Actions:** En el workflow `.yml`, guardar siempre los datos nuevos en `/tmp/gh_datos`, ejecutar `git fetch` + `git reset --hard origin/main`, restaurar los datos encima y subir con 3 reintentos (`for i in 1 2 3`) para evitar choques de `git push` simultáneos.
