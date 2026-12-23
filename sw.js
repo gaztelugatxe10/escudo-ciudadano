@@ -1,4 +1,4 @@
-const CACHE_NAME = 'miranda-al-dia-v122';
+const CACHE_NAME = 'miranda-al-dia-v123';
 const ASSETS = ['./', './index.html', './manifest.json', './icono.svg'];
 
 async function aplicarGloboIcono(total) {
