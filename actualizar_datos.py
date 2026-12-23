@@ -1105,11 +1105,60 @@ def clasificar_y_etiquetar_todo(items):
     items.sort(key=lambda x: str(x.get('fecha', '0000-00-00')), reverse=True)
     print(f"🧭 Desglose v102: {res}")
 
+
+def obtener_educacion_miranda(items_previos):
+    hoy = datetime.now()
+    ini = hoy.year if hoy.month >= 9 else hoy.year - 1
+    viejos = tuple(str(y) for y in range(2005, ini))
+    base_j = ".centros.educa." + "jcyl.es/sitio/"
+    centros = [
+        ("ceip_anduva", "CEIP Anduva", "https://ceipanduva" + base_j),
+        ("ceip_lacharca", "CEIP La Charca", "https://ceiplacharca" + base_j),
+        ("ceip_matillas", "CEIP Las Matillas", "https://ceiplasmatillas" + base_j),
+        ("ceip_principe", "CEIP Príncipe de España", "https://ceipprincipedeespana" + base_j),
+        ("ies_urbina", "IES Fray Pedro de Urbina", "https://iesfraypedrodeurbina" + base_j),
+        ("ies_obarenes", "IES Montes Obarenes", "https://iesmontesobarenes" + base_j),
+        ("eoi_miranda", "EOI Miranda", "https://eoimirandadeebro" + base_j),
+    ]
+    blanca = ("admisi", "matr", "escolariza", "puertas abiertas", "baremo", "beca", "ayuda", "libro", "releo", "comedor", "madrug", "transport", "calendario", "horario", "atención a familias", "atención a padres", "tutor", "stilus", "justificante", "título", "titulo", "formación profesional", "bachillerato a distancia", "itinerario", "ausencias del profesorado")
+    negra = ("programaci", "propuesta", "erasmus", "biling", "consejo escolar", "elecci", "anulaci", "renuncia", "biblioteca", "mercadillo", "certamen", "convalidaci", "tasa", "that´s english en las redes", "página oficial e información", "formación del profesorado", "competencia digital", "escuelas amigas")
+    nuevos = []
+    for cid, cnom, url in centros:
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            html = urllib.request.urlopen(req, timeout=8).read(2 * 1024 * 1024).decode("iso-8859-1", errors="ignore")
+            vistos = set()
+            for href, txt in re.findall(r'<a[^>]+href="([^"]*wid_item=[^"]+)"[^>]*>(.*?)</a>', html, flags=re.S):
+                t = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", txt)).strip()
+                tl = t.lower()
+                ruta = href.split("sitio/")[-1].replace("&amp;", "&")
+                if not t or ruta in vistos or len(t) < 5: continue
+                if any(n in tl for n in negra) or not any(b in tl for b in blanca): continue
+                if any(v in tl for v in viejos) and str(ini) not in tl and str(ini + 1) not in tl: continue
+                vistos.add(ruta)
+                prio = 50 if any(k in tl for k in ("admisi", "matr", "escolariza", "puertas")) else (40 if any(k in tl for k in ("beca", "ayuda", "libro", "releo")) else (30 if any(k in tl for k in ("comedor", "madrug", "transport")) else 20))
+                nuevos.append({
+                    "titulo": f"{t} ({cnom})",
+                    "descripcion": f"Información oficial de {cnom} · Curso {ini}/{ini+1}.",
+                    "enlace": url + ruta,
+                    "fuente": cnom,
+                    "categoria": "Mi Ciudad",
+                    "subcategoria": "educacion",
+                    "centro_id": cid,
+                    "orden_edu": prio,
+                    "fecha": hoy.strftime("%Y-%m-%d")
+                })
+        except Exception:
+            heredados = [x for x in (items_previos or []) if x.get("centro_id") == cid]
+            nuevos.extend(heredados)
+    return nuevos
+
 if __name__ == '__main__':
     print(f"🔄 Actualizando datos... ({datetime.now().strftime('%Y-%m-%d %H:%M')})")
     auto_sanar_contenido()
     data = obtener_datos()
     data['contenido'].extend(obtener_documentacion_oculta_miranda(data['contenido']))
+    data['contenido'].extend(obtener_educacion_miranda(data['contenido']))
     print('🧭 Desglose:', clasificar_y_etiquetar_todo(data['contenido']))
     data['farmacia_guardia'] = obtener_farmacia_miranda()
     auditar_enlaces_y_guardar_salud(data['contenido'], data['ultima_actualizacion'])
