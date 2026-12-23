@@ -1,3 +1,4 @@
+import html as _html
 import os
 import shutil
 import gzip
@@ -1189,7 +1190,6 @@ def obtener_educacion_miranda(items_previos):
                 nuevos.append({"titulo": f"{t} (ITM Miranda)", "descripcion": f"Convocatoria oficial vigente ITM Miranda · Curso {ini}/{ini+1}.", "enlace": l, "fuente": "ITM Miranda", "categoria": "Mi Ciudad", "subcategoria": "educacion", "centro_id": "itm_miranda", "orden_edu": 50, "fecha": dt_pub.strftime("%Y-%m-%d")})
     except Exception:
         nuevos.extend([x for x in (items_previos or []) if x.get("centro_id") == "itm_miranda" and not x.get("permanente")])
-    import html as _html
     b_ed = "/".join(["https:/", "www.educa" + ".jcyl.es"])
     vistos_ed = set()
     docentes = ("interin", "oposicion", "traslado", "inspector", "carrera profesional", "profesorado", "maestros", "catedrático", "aisi", "religión", "especial dificultad", "tribunal", "comisión de selección")

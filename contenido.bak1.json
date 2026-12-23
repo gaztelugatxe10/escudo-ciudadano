@@ -1,17 +1,6 @@
 {
-  "ultima_actualizacion": "23-12-26 23:15",
+  "ultima_actualizacion": "23-12-26 23:17",
   "contenido": [
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🌫️ AEMET: Nivel amarillo por Nieblas en Meseta de Burgos",
-      "descripcion": "Visibilidad: 100 m. Pueden ser engelantes. Empieza hoy miércoles a las 22:00 y acaba a las mañana jueves a las 11:59. Zonas: Meseta de Burgos.",
-      "accion": "Ver mapa AEMET (Nieblas) ↗",
-      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#nieblas",
-      "ambito": "Burgos",
-      "fecha": "2026-12-23",
-      "tiempo_real": true
-    },
     {
       "tipo": "noticia",
       "categoria": "Miranda",
@@ -52,6 +41,19 @@
       "subcategoria": "mirandes",
       "subcategorias": [
         "mirandes"
+      ]
+    },
+    {
+      "titulo": "V Edición del Certamen Internacional de Poesía para Jóvenes Magdalena Sánchez Blesa.",
+      "descripcion": "⏳ Plazo hasta 17/03/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/v-edicion-certamen-internacional-poesia-jovenes-magdalena-s",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Ayudas",
+      "subcategoria": "todo_el_ano",
+      "fecha": "2026-12-23",
+      "auditado_web": true,
+      "subcategorias": [
+        "todo_el_ano"
       ]
     },
     {
@@ -1578,6 +1580,19 @@
       "subcategoria": "empleo"
     },
     {
+      "titulo": "13ª edición del Concurso de Investigación Química VICENTE GARRIDO CAPA",
+      "descripcion": "⏳ Plazo hasta 07/01/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/13-edicion-concurso-investigacion-quimica-vicente-garrido-c",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Ayudas",
+      "subcategoria": "todo_el_ano",
+      "fecha": "2026-12-21",
+      "auditado_web": true,
+      "subcategorias": [
+        "todo_el_ano"
+      ]
+    },
+    {
       "tipo": "ayuda",
       "categoria": "Ayudas",
       "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
@@ -1743,6 +1758,32 @@
       "auditado_web": true
     },
     {
+      "titulo": "Concurso Escolar de Educación Financiera 2026-2027",
+      "descripcion": "⏳ Plazo hasta 30/06/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/temas/calidad-evaluacion/competencia-financiera-emprendimiento/concurso-escolar-educacion-financiera-2026-2027",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Ayudas",
+      "subcategoria": "todo_el_ano",
+      "fecha": "2026-12-15",
+      "auditado_web": true,
+      "subcategorias": [
+        "todo_el_ano"
+      ]
+    },
+    {
+      "titulo": "Concurso escolar para la realización de trabajos relacionados con la prevención de riesgos laborales 2026",
+      "descripcion": "⏳ Plazo hasta 04/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/concurso-escolar-realizacion-trabajos-relacionados-prevenci",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Ayudas",
+      "subcategoria": "todo_el_ano",
+      "fecha": "2026-12-14",
+      "auditado_web": true,
+      "subcategorias": [
+        "todo_el_ano"
+      ]
+    },
+    {
       "tipo": "ayuda",
       "categoria": "Miranda",
       "titulo": "`Una Navidad de cine´ofrece tres películas a 1 euros en el Cine Novedades",
@@ -1803,6 +1844,19 @@
       "auditado_web": true
     },
     {
+      "titulo": "3.ª edición del Concurso de Carteles de la V Miniolimpiada de Química de Castilla y León.",
+      "descripcion": "⏳ Plazo hasta 22/01/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/3-edicion-concurso-carteles-v-miniolimpiada-quimica-castill",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Ayudas",
+      "subcategoria": "todo_el_ano",
+      "fecha": "2026-12-04",
+      "auditado_web": true,
+      "subcategorias": [
+        "todo_el_ano"
+      ]
+    },
+    {
       "tipo": "ayuda",
       "categoria": "Miranda",
       "titulo": "Sesiones de cuentacuentos para crecer en igualdad, respeto y buen trato en los barrios",
@@ -1833,6 +1887,45 @@
       "auditado_web": true
     },
     {
+      "titulo": "Programa de gratuidad de libros de texto RELEO PLUS 2026/2027. Ayudas dinerarias. Resolución definitiva",
+      "descripcion": "⏳ Plazo hasta 11/01/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/becas_alumnado/programa-gratuidad-libros-texto-releo-plus/programa-gratuidad-libros-texto-releo-plus-2026-2027/programa-gratuidad-libros-texto-releo-plus-2026-2027-ayudas",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Ayudas",
+      "subcategoria": "todo_el_ano",
+      "fecha": "2026-11-27",
+      "auditado_web": true,
+      "subcategorias": [
+        "todo_el_ano"
+      ]
+    },
+    {
+      "titulo": "5.ª edición del concurso escolar 2040 - Si nada cambia",
+      "descripcion": "⏳ Plazo hasta 28/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/5-edicion-concurso-escolar-2040-cambia",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Ayudas",
+      "subcategoria": "todo_el_ano",
+      "fecha": "2026-11-19",
+      "auditado_web": true,
+      "subcategorias": [
+        "todo_el_ano"
+      ]
+    },
+    {
+      "titulo": "XXIII edición del Concurso de Cuentos Solidarios",
+      "descripcion": "Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/xxiii-edicion-concurso-cuentos-solidarios",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Ayudas",
+      "subcategoria": "todo_el_ano",
+      "fecha": "2026-11-19",
+      "auditado_web": true,
+      "subcategorias": [
+        "todo_el_ano"
+      ]
+    },
+    {
       "tipo": "ayuda",
       "categoria": "Miranda",
       "titulo": "Rotonda José Luis Solana Sojo",
@@ -1860,6 +1953,19 @@
       "subcategoria": "ayudas",
       "subcategorias": [
         "ayudas"
+      ]
+    },
+    {
+      "titulo": "X Premios al Mérito y Liderazgo",
+      "descripcion": "⏳ Plazo hasta 15/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/x-premios-merito-liderazgo",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Ayudas",
+      "subcategoria": "todo_el_ano",
+      "fecha": "2026-11-11",
+      "auditado_web": true,
+      "subcategorias": [
+        "todo_el_ano"
       ]
     },
     {
