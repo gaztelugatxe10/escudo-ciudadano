@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "23-12-26 18:02",
+  "ultima_actualizacion": "23-12-26 18:17",
   "contenido": [
     {
       "tipo": "alerta",
@@ -33,6 +33,20 @@
       "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
       "accion": "Ver noticia oficial ↗",
       "enlace": "https://cdmirandes.com/noticias/presentados-los-actos-del-centenario-del-club-deportivo-mirandes",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-23",
+      "subcategoria": "mirandes",
+      "subcategorias": [
+        "mirandes"
+      ]
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Miranda",
+      "titulo": "⚽ CD Mirandés: Iker Undabarrena, fichaje de invierno del Club Deportivo Mirandés",
+      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
+      "accion": "Ver noticia oficial ↗",
+      "enlace": "https://cdmirandes.com/noticias/iker-undabarrena-fichaje-de-invierno-del-club-deportivo-mirandes",
       "ambito": "Miranda de Ebro",
       "fecha": "2026-12-23",
       "subcategoria": "mirandes",
