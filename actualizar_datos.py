@@ -1204,7 +1204,7 @@ def obtener_educacion_miranda(items_previos):
                 l = html.unescape(lm.group(1).strip()) if lm else ""
                 if not t or not l or l in vistos_ed or any(d in t.lower() for d in docentes): continue
                 dt_p = parsedate_to_datetime(pm.group(1).strip()).replace(tzinfo=None) if pm else hoy
-                if (hoy - dt_p).days > 45: continue
+                if (hoy.date() - dt_p.date()).days > 45: continue
                 vistos_ed.add(l)
                 nuevos.insert(0, {"titulo": t, "descripcion": "Convocatoria o resolución educativa oficial de la Junta de Castilla y León.", "enlace": l, "fuente": "Educacyl · Junta CyL", "categoria": "Ayudas", "subcategoria": "energia", "fecha": dt_p.strftime("%Y-%m-%d")})
         except Exception:
