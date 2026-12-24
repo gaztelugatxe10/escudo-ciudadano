@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "24-12-26 22:31",
+  "ultima_actualizacion": "24-12-26 22:47",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1336,6 +1336,17 @@
       "tiempo_real": true
     },
     {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT A-1: 4 tramos afectados",
+      "descripcion": "Incidencias activas en A-1: Meteorología adversa en Rubena, Burgos km 252.0 · Meteorología adversa en Fuentespina, Burgos km 153.0 · Meteorología adversa en Fontioso, Burgos km 187.0 · Obstáculo en la vía en Burgos, Burgos km 247.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.378532,-3.5912225&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
+    },
+    {
       "tipo": "ayuda",
       "categoria": "Ayudas",
       "titulo": "Subvenciones para la financiación del programa específico de itinerarios personalizados de inserción sociolaboral para personas con discapacidad (Años 2025 y 2026)",
@@ -1570,17 +1581,6 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚧 DGT A-1: 3 tramos afectados",
-      "descripcion": "Incidencias activas en A-1: Meteorología adversa en Rubena, Burgos km 252.0 · Meteorología adversa en Fuentespina, Burgos km 153.0 · Meteorología adversa en Fontioso, Burgos km 187.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.378532,-3.5912225&z=13",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
       "titulo": "🚨 DGT N-122: 2 tramos afectados",
       "descripcion": "Incidencias activas en N-122: Vehículo detenido / averiado en La Vid y Barrios, Burgos km 249.0 · Vehículo detenido / averiado en Nava de Roa, Burgos km 294.018.",
       "accion": "Ver tramo en mapa ↗",
@@ -1658,6 +1658,17 @@
       ],
       "centro_id": "cons_miranda",
       "orden_edu": 47
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT N-234: Vehículo detenido / averiado en Barbadillo del Mercado, Burgos km 445.886",
+      "descripcion": "Incidencia activa en N-234: Vehículo detenido / averiado en Barbadillo del Mercado, Burgos km 445.886.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.04978,-3.3714&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
     },
     {
       "tipo": "ayuda",
@@ -2493,17 +2504,6 @@
       "subcategorias": [
         "todo_el_ano"
       ]
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT BU-30: Meteorología adversa en Burgos, Burgos km 25.0",
-      "descripcion": "Incidencia activa en BU-30: Meteorología adversa en Burgos, Burgos km 25.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.373184,-3.6433656&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
     },
     {
       "titulo": "Madrugadores: Cuota 16 €/mes y Solicitud (CEIP Cervantes)",
