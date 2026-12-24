@@ -1209,6 +1209,20 @@ def obtener_educacion_miranda(items_previos):
         if url_w not in enlaces_globales:
             nuevos.append({"titulo": tit_w, "descripcion": desc_w, "enlace": url_w, "fuente": nom_w, "categoria": "Mi Ciudad", "subcategoria": "educacion", "centro_id": cid_w, "orden_edu": pr_w, "fecha": hoy.strftime("%Y-%m-%d")})
 
+    # Web #5 (CIFP Río Ebro) — criba verificada por mensaje completo
+    u_rio = "/".join(["https:/", "cifprioebro.centros.educa" + ".jcyl.es", "sitio", ""])
+    fichas_w5 = [
+        ("cifp_rioebro", "CIFP Río Ebro", f"Admisión y Matrícula FP {ini}/{ini+1} · Vacantes (CIFP Río Ebro)", "Calendario oficial de admisión, fase de resultas, matrícula y vacantes en Miranda.", u_rio + "index.cgi?wid_seccion=13&wid_item=250", 48),
+        ("cifp_rioebro", "CIFP Río Ebro", "FP Grado Básico: Peluquería, Electricidad e Informática (CIFP Río Ebro)", "Especialidades y requisitos de acceso a Formación Profesional Básica en Miranda.", u_rio + "index.cgi?wid_seccion=8&wid_item=57", 45),
+        ("cifp_rioebro", "CIFP Río Ebro", "FP Grado Medio: Sanidad, Vehículos, Ferroviario, Electricidad e Informática", "Ciclos formativos de Técnico en el CIFP Río Ebro de Miranda de Ebro.", u_rio + "index.cgi?wid_seccion=8&wid_item=56", 44),
+        ("cifp_rioebro", "CIFP Río Ebro", "FP Grado Superior: Laboratorio Clínico, Anatomía, Robótica y Estética", "Ciclos formativos de Técnico Superior en el CIFP Río Ebro de Miranda.", u_rio + "index.cgi?wid_seccion=8&wid_item=55", 43),
+        ("cifp_rioebro", "CIFP Río Ebro", "Impresos Secretaría FP: Títulos, Convalidaciones y Exención FCT", "14 formularios oficiales descargables (Títulos Técnico/Superior, módulos y FCT).", u_rio + "index.cgi?wid_seccion=13&wid_item=272", 40),
+        ("cifp_rioebro", "CIFP Río Ebro", "Bolsa de Empleo FP Alumnos y Empresas (bolsaempleo@rioebrofp.es)", "Intermediación laboral FPempresa (Sanidad, Industria, Informática, Vehículos). Tel: 947 102 821.", u_rio + "index.cgi?wid_seccion=25", 39),
+    ]
+    for cid_w, nom_w, tit_w, desc_w, url_w, pr_w in fichas_w5:
+        if url_w not in enlaces_globales:
+            nuevos.append({"titulo": tit_w, "descripcion": desc_w, "enlace": url_w, "fuente": nom_w, "categoria": "Mi Ciudad", "subcategoria": "educacion", "centro_id": cid_w, "orden_edu": pr_w, "fecha": hoy.strftime("%Y-%m-%d")})
+
     from email.utils import parsedate_to_datetime
     b_itm = "https://www.itimiranda" + ".com"
     fijos_itm = [
