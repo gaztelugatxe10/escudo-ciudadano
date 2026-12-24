@@ -1194,6 +1194,21 @@ def obtener_educacion_miranda(items_previos):
         if url_w not in enlaces_globales:
             nuevos.append({"titulo": tit_w, "descripcion": desc_w, "enlace": url_w, "fuente": nom_w, "categoria": "Mi Ciudad", "subcategoria": "educacion", "centro_id": cid_w, "orden_edu": pr_w, "fecha": hoy.strftime("%Y-%m-%d")})
 
+    # Web #4 (CEPA Real Aquende) — criba verificada por mensaje completo
+    u_aq = "/".join(["https:/", "ceparealaquende.centros.educa" + ".jcyl.es", "sitio", ""])
+    fichas_w4 = [
+        ("cepa_aquende", "CEPA Real Aquende", f"Oferta Formativa {ini}/{ini+1} Adultos (CEPA Real Aquende)", "ESPA (Secundaria), Español para extranjeros, Inglés, Informática, Fontanería y Pruebas Libres.", u_aq + "index.cgi?wid_seccion=26&wid_item=73", 48),
+        ("cepa_aquende", "CEPA Real Aquende", f"Información y Plazos de Matrícula Miranda {ini}/{ini+1} (CEPA Real Aquende)", "Plazos ordinario/extraordinario y requisitos de admisión en Miranda de Ebro.", u_aq + "index.cgi?wid_seccion=26&wid_item=72", 47),
+        ("cepa_aquende", "CEPA Real Aquende", f"Impreso Matrícula Secundaria Adultos ESPA {ini}/{ini+1} (CEPA Real Aquende)", "Formulario oficial PDF de matrícula para Educación Secundaria de Personas Adultas.", u_aq + "upload/Solicitud_matricula_ESPA_2026-27.pdf", 46),
+        ("cepa_aquende", "CEPA Real Aquende", f"Impreso Matrícula Talleres (Inglés, Informática, Fontanería) {ini}/{ini+1}", "Formulario oficial PDF de inscripción en talleres formativos del CEPA Real Aquende.", u_aq + "upload/Solicitud_matricula_TALLERES_2026-27.pdf", 45),
+        ("cepa_aquende", "CEPA Real Aquende", "Aula Mentor: Cursos Online Oficiales y Matrícula (CEPA Real Aquende)", "Formación abierta a distancia con certificación oficial e impreso de inscripción.", u_aq + "index.cgi?wid_seccion=4&wid_item=100", 40),
+        ("cepa_aquende", "CEPA Real Aquende", f"Libros de Texto Secundaria ESPA {ini}/{ini+1} (CEPA Real Aquende)", "Relación oficial de libros e ISBN para 1º a 4º de ESPA en Miranda de Ebro.", u_aq + "index.cgi?wid_seccion=20&wid_item=79", 32),
+        ("cepa_aquende", "CEPA Real Aquende", f"Libros Talleres de Inglés {ini}/{ini+1} (CEPA Real Aquende)", "Manuales oficiales por niveles para los talleres de inglés de adultos.", u_aq + "index.cgi?wid_seccion=20&wid_item=80", 31),
+    ]
+    for cid_w, nom_w, tit_w, desc_w, url_w, pr_w in fichas_w4:
+        if url_w not in enlaces_globales:
+            nuevos.append({"titulo": tit_w, "descripcion": desc_w, "enlace": url_w, "fuente": nom_w, "categoria": "Mi Ciudad", "subcategoria": "educacion", "centro_id": cid_w, "orden_edu": pr_w, "fecha": hoy.strftime("%Y-%m-%d")})
+
     from email.utils import parsedate_to_datetime
     b_itm = "https://www.itimiranda" + ".com"
     fijos_itm = [
