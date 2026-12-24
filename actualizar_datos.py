@@ -817,6 +817,27 @@ def limpiar_backups_antiguos(dias=15):
 def guardar_datos(datos):
     limpiar_backups_antiguos()
     items = datos.get('contenido', [])
+    enlaces_unicos, huellas_sem, descartados_sem, items_limpios = set(), set(), [], []
+    for it in items:
+        enl_f = it.get('enlace', '').strip()
+        if not enl_f: continue
+        cid_i = it.get('centro_id', '')
+        k_enl = f"{cid_i}|{enl_f}" if cid_i == "cons_miranda" else enl_f
+        if k_enl in enlaces_unicos: continue
+        tn = re.sub(r'\W+', '', re.sub(r'\([^)]*\)$', '', it.get('titulo', '')).lower())[:60]
+        dn = re.sub(r'\W+', '', it.get('descripcion', '').lower())[:90]
+        h_loc = f"{cid_i}|{tn}|{dn}" if cid_i else f"GLOBAL|{tn}|{dn}"
+        h_glb = f"GLOBAL|{tn}|{dn}"
+        if h_loc in huellas_sem or (cid_i and h_glb in huellas_sem):
+            descartados_sem.append(it.get('titulo', '')[:70])
+            continue
+        enlaces_unicos.add(k_enl)
+        huellas_sem.add(h_loc)
+        if not cid_i: huellas_sem.add(h_glb)
+        items_limpios.append(it)
+    if descartados_sem:
+        print(f"🧹 Dedup semántico transversal: {len(descartados_sem)} evitados -> {descartados_sem[:4]}")
+    datos['contenido'] = items = items_limpios
     if os.path.exists('contenido.bak1.json'):
         try:
             bak = json.load(open('contenido.bak1.json', encoding='utf-8')).get('contenido', [])
@@ -1222,6 +1243,27 @@ def obtener_educacion_miranda(items_previos):
     for cid_w, nom_w, tit_w, desc_w, url_w, pr_w in fichas_w5:
         if url_w not in enlaces_globales:
             nuevos.append({"titulo": tit_w, "descripcion": desc_w, "enlace": url_w, "fuente": nom_w, "categoria": "Mi Ciudad", "subcategoria": "educacion", "centro_id": cid_w, "orden_edu": pr_w, "fecha": hoy.strftime("%Y-%m-%d")})
+
+    u_eei = "/".join(["https:/", "eeinuestrasenoradealtamira.centros.educa" + ".jcyl.es", "sitio", ""])
+    u_sf = "/".join(["https:/", "safamiranda.blogspot" + ".com", ""])
+    u_sc = "/".join(["https:/", "www.ssccmiranda" + ".com", ""])
+    u_ay = "/".join(["https:/", "www.mirandadeebro" + ".es", ""])
+    fichas_w69 = [
+        ("eei_altamira", "EEI Nuestra Señora de Altamira", "Portal Oficial EEI Nuestra Señora de Altamira (0–3 años)", "Escuela Pública Infantil (Camino de Anduva, s/n · Tel: 947 31 03 73). Horario 07:30–17:00.", u_eei, 45),
+        ("col_safam", "Colegio Sagrada Familia", f"Libros de Texto {ini}/{ini+1} y Guía Compra Educamos (Sagrada Familia)", "Compra por lotes en Educamos (pago antes del 3 sept). Dudas: libros@sfm.fundacioneducere.es.", u_sf + "p/libros-de-texto.html", 46),
+        ("col_safam", "Colegio Sagrada Familia", "Impreso Alta/Renovación Educamos y Comedor (Sagrada Familia)", "Trámite continuo: descargar solicitud y remitir escaneada a 09004026@educa.jcyl.es.", u_sf + "p/impreso-educamos.html", 42),
+        ("col_safam", "Colegio Sagrada Familia", "Comedor Escolar y Programa Activa-Madrugadores (Sagrada Familia)", "Madrugadores 07:45–09:30, Comedor (Gastronomía Cantábrica) 12:30–15:00 y Extraescolares AMPA.", u_sf + "p/servicios.html", 38),
+        ("col_safam", "Colegio Sagrada Familia", f"Calendario Escolar {ini}/{ini+1} y Horarios (Sagrada Familia)", "Inicio Infantil/Primaria 9 sept, ESO 15 sept, festivos locales Miranda y fin de curso 24 jun.", u_sf + "p/calendario-escolar-2026-2027.html", 33),
+        ("col_sscc", "Colegio Sagrados Corazones", "Oferta Educativa, Carta de Servicios y Libros de Texto (SS.CC.)", "Etapas (Infantil, EPO, ESO, Bachillerato Dual), Carta de Servicios y libros por curso.", u_sc + "oferta-educativa-del-curso-actual/", 45),
+        ("col_sscc", "Colegio Sagrados Corazones", "Admisiones y Solicitud de Entrevista Familias (Sagrados Corazones)", "Presentación de proyectos educativos por etapa y solicitud de entrevista en C/ San Francisco, 15.", u_sc + "admisiones/", 44),
+        ("col_sscc", "Colegio Sagrados Corazones", "Comedor Escolar con Cocina Propia (Colegio Sagrados Corazones)", "Todos los niveles de septiembre a junio, cuidadoras en Infantil y opción continuada o días sueltos.", u_sc + "comedor/", 38),
+        ("col_sscc", "Colegio Sagrados Corazones", "Transporte Escolar Urbano Infantil y Primaria (Sagrados Corazones)", "Modalidad ordinaria de 4 viajes diarios (entradas y salidas) o modalidad de 2 servicios.", u_sc + "transporte-escolar/", 37),
+        ("col_sscc", "Colegio Sagrados Corazones", "Programa Madrugadores 07:45–09:15 y 08:45–09:15 (Sagrados Corazones)", "Servicio continuo de septiembre a junio con dos franjas horarias y dinamización lúdica.", u_sc + "madrugadores/", 36),
+        ("cons_miranda", "Conservatorio Dionisio Díez", "Conservatorio Profesional de Música Dionisio Díez (Información y Tasas)", "C/ Entrehuertas, 10 · L–V 15:00–22:00 · Tel: 947 33 58 44 / 670 50 62 06 · secretaria.conservatorio@mirandadeebro.es.", u_ay, 42),
+    ]
+    for cid_w, nom_w, tit_w, desc_w, url_w, pr_w in fichas_w69:
+        if url_w not in enlaces_globales or cid_w == "cons_miranda":
+            nuevos.append({"titulo": tit_w, "descripcion": desc_w, "enlace": url_w, "fuente": nom_w, "categoria": "Mi Ciudad", "subcategoria": "educacion", "centro_id": cid_w, "permanente": True, "orden_edu": pr_w, "fecha": hoy.strftime("%Y-%m-%d")})
 
     from email.utils import parsedate_to_datetime
     b_itm = "https://www.itimiranda" + ".com"
