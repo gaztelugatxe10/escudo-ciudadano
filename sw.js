@@ -1,10 +1,12 @@
-const CACHE_NAME = 'miranda-al-dia-v151';
+const CACHE_NAME = 'miranda-al-dia-v152';
+const CACHE_ESTADO = 'miranda-estado-vistos';
 const ASSETS = ['./', './index.html', './manifest.json', './icono.svg', './centros_educacion.js'];
 
-async function aplicarGloboIcono(total) {
+async function aplicarGloboIcono(total, titulosNuevos) {
   try {
+    const nTotal = Math.max(0, Number(total) || 0);
     if (self.registration && 'setAppBadge' in self.registration) {
-      if (total > 0) await self.registration.setAppBadge(total);
+      if (nTotal > 0) await self.registration.setAppBadge(nTotal);
       else if ('clearAppBadge' in self.registration) await self.registration.clearAppBadge();
     }
     if (self.registration && typeof Notification !== 'undefined' && Notification.permission === 'granted') {
@@ -12,17 +14,43 @@ async function aplicarGloboIcono(total) {
       prev.forEach(n => {
         if ((n.tag || '').startsWith('miranda-')) n.close();
       });
-      if (total > 0) {
-        await self.registration.showNotification('Miranda al Día', {
-          body: total === 1 ? 'Tienes 1 novedad sin leer' : `Tienes ${total} novedades sin leer`,
-          icon: './icono.svg',
-          badge: './icono.svg',
-          tag: 'miranda-resumen-novedades', renotify: false,
-          silent: true,
-          data: { url: './' }
-        });
+      if (nTotal > 0) {
+        const tope = Math.min(nTotal, 20);
+        const lista = Array.isArray(titulosNuevos) ? titulosNuevos : [];
+        for (let idx = 0; idx < tope; idx++) {
+          const txt = lista[idx] || `Novedad ciudadana #${idx + 1} en Miranda al Día`;
+          await self.registration.showNotification('Miranda al Día', {
+            body: txt,
+            icon: './icono.svg',
+            badge: './icono.svg',
+            tag: 'miranda-novedad-' + idx,
+            renotify: false,
+            silent: true,
+            data: { url: './' }
+          });
+        }
       }
     }
+  } catch (_) {}
+}
+
+async function comprobarNovedadesSegundoPlano() {
+  try {
+    const cEst = await caches.open(CACHE_ESTADO);
+    const rV = await cEst.match('/vistos.json');
+    if (!rV) return;
+    const vistos = await rV.json();
+    const res = await fetch('./contenido.json?t=' + Date.now(), { cache: 'no-store' });
+    if (!res || !res.ok) return;
+    const json = await res.json();
+    const datos = json.contenido || [];
+    const pendientes = [];
+    ['Alertas', 'Ayudas', 'Miranda'].forEach(cat => {
+      const items = datos.filter(i => cat === 'Miranda' ? (i.categoria === 'Miranda' || (i.categoria === 'Mi Ciudad' && !i.es_guia)) : i.categoria === cat);
+      const arrV = Array.isArray(vistos[cat]) ? vistos[cat] : [];
+      items.forEach(i => { if (i.titulo && !arrV.includes(i.titulo)) pendientes.push(i.titulo); });
+    });
+    await aplicarGloboIcono(pendientes.length, pendientes);
   } catch (_) {}
 }
 
@@ -36,7 +64,7 @@ self.addEventListener('install', event => {
 self.addEventListener('activate', event => {
   event.waitUntil(
     caches.keys()
-      .then(keys => Promise.all(keys.filter(k => k !== CACHE_NAME).map(k => caches.delete(k))))
+      .then(keys => Promise.all(keys.filter(k => k !== CACHE_NAME && k !== CACHE_ESTADO).map(k => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
@@ -44,7 +72,21 @@ self.addEventListener('activate', event => {
 self.addEventListener('message', event => {
   const msg = event.data || {};
   if (msg.type === 'SYNC_BADGE') {
-    event.waitUntil(aplicarGloboIcono(Number(msg.total) || 0));
+    event.waitUntil((async () => {
+      if (msg.vistos) {
+        try {
+          const cEst = await caches.open(CACHE_ESTADO);
+          await cEst.put('/vistos.json', new Response(JSON.stringify(msg.vistos)));
+        } catch (_) {}
+      }
+      await aplicarGloboIcono(Number(msg.total) || 0, msg.titulos || []);
+    })());
+  }
+});
+
+self.addEventListener('periodicsync', event => {
+  if (event.tag === 'check-novedades') {
+    event.waitUntil(comprobarNovedadesSegundoPlano());
   }
 });
 
