@@ -1,4 +1,4 @@
-const CACHE_NAME = 'miranda-al-dia-v150';
+const CACHE_NAME = 'miranda-al-dia-v151';
 const ASSETS = ['./', './index.html', './manifest.json', './icono.svg', './centros_educacion.js'];
 
 async function aplicarGloboIcono(total) {
@@ -17,7 +17,7 @@ async function aplicarGloboIcono(total) {
           body: total === 1 ? 'Tienes 1 novedad sin leer' : `Tienes ${total} novedades sin leer`,
           icon: './icono.svg',
           badge: './icono.svg',
-          tag: 'miranda-pendientes-' + total + '-' + Date.now(),
+          tag: 'miranda-resumen-novedades', renotify: false,
           silent: true,
           data: { url: './' }
         });
