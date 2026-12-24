@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "24-12-26 10:47",
+  "ultima_actualizacion": "24-12-26 10:55",
   "contenido": [
     {
       "tipo": "alerta",
@@ -48,10 +48,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT N-122: Vehículo detenido / averiado en La Vid y Barrios, Burgos km 249.0",
-      "descripcion": "Incidencia activa en N-122: Vehículo detenido / averiado en La Vid y Barrios, Burgos km 249.0.",
+      "titulo": "🚨 DGT N-122: 2 tramos afectados",
+      "descripcion": "Incidencias activas en N-122: Vehículo detenido / averiado en La Vid y Barrios, Burgos km 249.0 · Vehículo detenido / averiado en Aranda de Duero, Burgos km 270.754.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.62585,-3.457162&z=15",
+      "enlace": "https://www.google.com/maps?q=41.62585,-3.457162&z=13",
       "ambito": "Burgos",
       "fecha": "2026-12-24",
       "tiempo_real": true
