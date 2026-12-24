@@ -820,13 +820,22 @@ def limpiar_backups_antiguos(dias=15):
 def guardar_datos(datos):
     limpiar_backups_antiguos()
     items = datos.get('contenido', [])
-    enlaces_unicos, huellas_sem, descartados_sem, items_limpios = set(), set(), [], []
+    items.sort(key=lambda x: (1 if '⏳ Plazo hasta' in x.get('descripcion', '') else 0, len(x.get('descripcion', '')), 1 if x.get('fuente') else 0), reverse=True)
+    enlaces_unicos, huellas_sem, huellas_tokens, descartados_sem, items_limpios = set(), set(), [], [], []
     for it in items:
         enl_f = it.get('enlace', '').strip()
         if not enl_f: continue
         cid_i = it.get('centro_id', '')
         k_enl = f"{cid_i}|{enl_f}" if cid_i else enl_f
         if k_enl in enlaces_unicos: continue
+        cat_sem = it.get('categoria', '')
+        stop_w = {'para','con','por','los','las','del','una','unos','unas','sobre','entre','mediante','ayudas','ayuda','subvenciones','subvencion','convocatoria','extracto','resolucion','orden','bases','curso','ano','castilla','leon','miranda','ebro','programa','fomento','desarrollo','financiacion','destinadas','dirigidas'}
+        set_w = {w for w in re.findall(r'[a-záéíóúñ]{4,}', re.sub(r'\([^)]*\)$', '', it.get('titulo', '')).lower()) if w not in stop_w}
+        if not cid_i and len(set_w) >= 3:
+            if any(prev_cat == cat_sem and (len(set_w & prev_set) / len(set_w | prev_set)) >= 0.72 for prev_cat, prev_set in huellas_tokens):
+                descartados_sem.append(it.get('titulo', '')[:70])
+                continue
+            huellas_tokens.append((cat_sem, set_w))
         tn = re.sub(r'\W+', '', re.sub(r'\([^)]*\)$', '', it.get('titulo', '')).lower())[:60]
         dn = re.sub(r'\W+', '', it.get('descripcion', '').lower())[:90]
         h_loc = f"{cid_i}|{tn}|{dn}" if cid_i else f"GLOBAL|{tn}|{dn}"
@@ -1137,8 +1146,34 @@ def clasificar_y_etiquetar_todo(items):
         res["Ayudas -> energia"] = res.get("Ayudas -> energia", 0) + 1
 
     proyectados = []
+    rx_urg = re.compile(r"corte de agua|corte de tr[aá]fico|calle cortada|emergencia|alerta|aviso urgente|desv[ií]o|inundaci|nevada|hielo", re.I)
     for it in list(items):
-        if it.get('categoria') == 'Ayudas' and 'becas' in (it.get('subcategorias') or []):
+        cat_i = it.get('categoria', '')
+        sub_i = it.get('subcategoria', '')
+        tf = (it.get('titulo', '') + ' ' + it.get('descripcion', '')).lower()
+        if cat_i == 'Miranda' and sub_i == 'ayudas':
+            cp_ay = dict(it)
+            cp_ay['categoria'] = 'Ayudas'
+            es_c = bool(re.search(r"agricult|agr[ií]col|ganad", tf))
+            pts = {k: len(rx.findall(tf)) for k, (u, rx) in bloques.items() if not (es_c and k in ('familia','energia','becas')) and len(rx.findall(tf)) >= 1}
+            tms = [k for k, _ in sorted(pts.items(), key=lambda x: x[1], reverse=True)[:2]] or ['todo_el_ano']
+            cp_ay['subcategorias'], cp_ay['subcategoria'] = tms, tms[0]
+            proyectados.append(cp_ay)
+        if cat_i == 'Ayudas' and re.search(r"miranda de ebro|comarca del ebro", tf):
+            cp_mi = dict(it)
+            cp_mi['categoria'] = 'Miranda'
+            cp_mi['subcategoria'], cp_mi['subcategorias'] = 'ayudas', ['ayudas']
+            proyectados.append(cp_mi)
+        if cat_i == 'Miranda' and rx_urg.search(tf):
+            cp_al = dict(it)
+            cp_al['categoria'] = 'Alertas'
+            proyectados.append(cp_al)
+        if cat_i == 'Alertas' and re.search(r"miranda de ebro|ap-1|n-1\b", tf):
+            cp_ma = dict(it)
+            cp_ma['categoria'] = 'Miranda'
+            cp_ma['subcategoria'], cp_ma['subcategorias'] = 'bandos', ['bandos']
+            proyectados.append(cp_ma)
+        if (cat_i == 'Ayudas' and 'becas' in (it.get('subcategorias') or [])) or (cat_i == 'Miranda' and re.search(r"beca|escolar|colegio|instituto|estudiante|educaci[oó]n", tf)):
             tf = (it.get('titulo', '') + ' ' + it.get('descripcion', '')).lower()
             if re.search(r"formaci[oó]n profesional|\bfp\b|grado medio|grado superior", tf):
                 dests = ["cifp_rioebro", "itm_miranda"]
@@ -1367,7 +1402,7 @@ if __name__ == '__main__':
     data = obtener_datos()
     data['contenido'].extend(obtener_documentacion_oculta_miranda(data['contenido']))
     data['contenido'].extend(obtener_educacion_miranda(data['contenido']))
-    print('🧭 Desglose:', clasificar_y_etiquetar_todo(data['contenido']))
+    clasificar_y_etiquetar_todo(data['contenido'])
     data['farmacia_guardia'] = obtener_farmacia_miranda()
     auditar_enlaces_y_guardar_salud(data['contenido'], data['ultima_actualizacion'])
     guardar_datos(data)
