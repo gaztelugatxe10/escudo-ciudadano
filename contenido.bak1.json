@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "25-12-26 00:17",
+  "ultima_actualizacion": "25-12-26 00:31",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1649,17 +1649,6 @@
       "orden_edu": 47
     },
     {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT N-234: Vehículo detenido / averiado en Barbadillo del Mercado, Burgos km 445.886",
-      "descripcion": "Incidencia activa en N-234: Vehículo detenido / averiado en Barbadillo del Mercado, Burgos km 445.886.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.04978,-3.3714&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
-    },
-    {
       "tipo": "ayuda",
       "categoria": "Miranda",
       "titulo": "Bases que han de regir la constitucion de una bolsa de empleo de tecnico a en cultura del ayuntamiento de miranda de ebro (Empleo Público · Miranda)",
@@ -1777,6 +1766,17 @@
       "permanente": true,
       "orden_edu": 46,
       "fecha": "2026-12-24"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT A-231: Meteorología adversa en Villalbilla de Burgos, Burgos km 157.0",
+      "descripcion": "Incidencia activa en A-231: Meteorología adversa en Villalbilla de Burgos, Burgos km 157.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.34826,-3.79394&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
     },
     {
       "titulo": "Portal Oficial EEI Nuestra Señora de Altamira (0–3 años)",
