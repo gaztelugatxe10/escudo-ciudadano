@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "24-12-26 20:46",
-  "total_items": 268,
+  "ultima_revision": "24-12-26 21:01",
+  "total_items": 198,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -20,7 +20,7 @@
     },
     "Educacion": {
       "ok": true,
-      "items": 195
+      "items": 122
     },
     "Enlaces_Web": {
       "ok": true,
