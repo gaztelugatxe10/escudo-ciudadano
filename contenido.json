@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "25-12-26 00:02",
+  "ultima_actualizacion": "25-12-26 00:17",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1581,17 +1581,6 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT N-122: 2 tramos afectados",
-      "descripcion": "Incidencias activas en N-122: Vehículo detenido / averiado en La Vid y Barrios, Burgos km 249.0 · Vehículo detenido / averiado en Nava de Roa, Burgos km 294.018.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.62585,-3.457162&z=13",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
       "titulo": "🌫️ AEMET: Nivel amarillo por Nieblas en Meseta de Burgos",
       "descripcion": "Visibilidad: 100 m. Pueden ser engelantes. Empieza el jueves 24 a las 22:00 y acaba a las hoy viernes a las 11:59. Zonas: Meseta de Burgos.",
       "accion": "Ver mapa AEMET (Nieblas) ↗",
@@ -1732,6 +1721,17 @@
       "fecha": "2026-12-24"
     },
     {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT N-122: Vehículo detenido / averiado en La Vid y Barrios, Burgos km 249.0",
+      "descripcion": "Incidencia activa en N-122: Vehículo detenido / averiado en La Vid y Barrios, Burgos km 249.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=41.62585,-3.457162&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
+    },
+    {
       "titulo": "Comedor Escolar y Programa Activa-Madrugadores (Sagrada Familia)",
       "descripcion": "Madrugadores 07:45–09:30, Comedor (Gastronomía Cantábrica) 12:30–15:00 y Extraescolares AMPA.",
       "enlace": "https://safamiranda.blogspot.com/p/servicios.html",
@@ -1789,17 +1789,6 @@
       "permanente": true,
       "orden_edu": 45,
       "fecha": "2026-12-24"
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT CL-117: Vehículo detenido / averiado en Moncalvillo, Burgos km 9.588",
-      "descripcion": "Incidencia activa en CL-117: Vehículo detenido / averiado en Moncalvillo, Burgos km 9.588.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.986393,-3.198678&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
     },
     {
       "tipo": "noticia",
@@ -2504,6 +2493,17 @@
       "subcategorias": [
         "todo_el_ano"
       ]
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT BU-30: Meteorología adversa en Burgos, Burgos km 25.0",
+      "descripcion": "Incidencia activa en BU-30: Meteorología adversa en Burgos, Burgos km 25.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.373184,-3.6433656&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
     },
     {
       "titulo": "Madrugadores: Cuota 16 €/mes y Solicitud (CEIP Cervantes)",
