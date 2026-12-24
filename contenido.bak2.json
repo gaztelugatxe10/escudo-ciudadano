@@ -5,9 +5,20 @@
       "tipo": "alerta",
       "categoria": "Alertas",
       "titulo": "🌫️ AEMET: Nivel amarillo por Nieblas en Meseta de Burgos",
-      "descripcion": "Visibilidad: 100 m. Pueden ser engelantes. Empieza el miércoles 23 a las 22:00 y acaba a las hoy jueves a las 11:59. Zonas: Meseta de Burgos.",
+      "descripcion": "Visibilidad: 100 m. Pueden ser engelantes. Empieza hoy jueves a las 22:00 y acaba a las 23:59. Zonas: Meseta de Burgos.",
       "accion": "Ver mapa AEMET (Nieblas) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#nieblas",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT AP-1: 5 tramos afectados",
+      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0 · Daños en infraestructura en Pancorbo, Burgos km 59.0 · Meteorología adversa en Miranda de Ebro, Burgos km 76.0 (+1 más).",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
       "ambito": "Burgos",
       "fecha": "2026-12-24",
       "tiempo_real": true
@@ -37,10 +48,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT N-122: Vehículo detenido / averiado en La Vid y Barrios, Burgos km 249.0",
-      "descripcion": "Incidencia activa en N-122: Vehículo detenido / averiado en La Vid y Barrios, Burgos km 249.0.",
+      "titulo": "🚨 DGT N-122: 2 tramos afectados",
+      "descripcion": "Incidencias activas en N-122: Vehículo detenido / averiado en La Vid y Barrios, Burgos km 249.0 · Vehículo detenido / averiado en Aranda de Duero, Burgos km 270.754.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.62585,-3.457162&z=15",
+      "enlace": "https://www.google.com/maps?q=41.62585,-3.457162&z=13",
       "ambito": "Burgos",
       "fecha": "2026-12-24",
       "tiempo_real": true
@@ -59,21 +70,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚧 DGT AP-1: 4 tramos afectados",
-      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0 · Daños en infraestructura en Pancorbo, Burgos km 59.0 · Meteorología adversa en Miranda de Ebro, Burgos km 76.0.",
+      "titulo": "🚨 DGT N-1: Vehículo detenido / averiado en Burgos, Burgos km 245.318",
+      "descripcion": "Incidencia activa en N-1: Vehículo detenido / averiado en Burgos, Burgos km 245.318.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT N-1: Meteorología adversa en Bugedo, Burgos km 312.0",
-      "descripcion": "Incidencia activa en N-1: Meteorología adversa en Bugedo, Burgos km 312.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.66473,-3.0217497&z=15",
+      "enlace": "https://www.google.com/maps?q=42.363728,-3.6251082&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-24",
       "tiempo_real": true
@@ -2327,8 +2327,8 @@
   ],
   "farmacia_guardia": {
     "fecha_texto": "Jueves 24/12/2026",
-    "nombre": "Lda.T. Prior de Castro",
-    "direccion": "Estación, 32",
+    "nombre": "Lda. M. Garcia Puelles",
+    "direccion": "Concepción Arenal, 3",
     "horario": "De 9:30h a 9:30h del día siguiente"
   }
 }

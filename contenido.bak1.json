@@ -15,6 +15,17 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
+      "titulo": "🚨 DGT AP-1: 5 tramos afectados",
+      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0 · Daños en infraestructura en Pancorbo, Burgos km 59.0 · Meteorología adversa en Miranda de Ebro, Burgos km 76.0 (+1 más).",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
       "titulo": "🚨 DGT BU-550: Obstáculo en calzada en Valle de Mena, Burgos km 34.0",
       "descripcion": "Incidencia activa en BU-550: Obstáculo en calzada en Valle de Mena, Burgos km 34.0.",
       "accion": "Ver tramo en mapa ↗",
@@ -48,10 +59,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT A-231: 3 tramos afectados",
-      "descripcion": "Incidencias activas en A-231: Meteorología adversa en Villalbilla de Burgos, Burgos km 157.0 · Vehículo detenido / averiado en Sasamón, Burgos km 138.111 · Vehículo detenido / averiado en Sasamón, Burgos km 138.203.",
+      "titulo": "🚨 DGT CL-117: Vehículo detenido / averiado en Salas de los Infantes, Burgos km 0.942",
+      "descripcion": "Incidencia activa en CL-117: Vehículo detenido / averiado en Salas de los Infantes, Burgos km 0.942.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.34826,-3.79394&z=13",
+      "enlace": "https://www.google.com/maps?q=42.019543,-3.2778819&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-24",
       "tiempo_real": true
@@ -73,7 +84,7 @@
       "titulo": "🚧 DGT AP-1: 4 tramos afectados",
       "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0 · Daños en infraestructura en Pancorbo, Burgos km 59.0 · Meteorología adversa en Miranda de Ebro, Burgos km 76.0.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
+      "enlace": "https://www.google.com/maps?q=42.363728,-3.6251082&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-24",
       "tiempo_real": true
@@ -81,10 +92,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚧 DGT N-1: Meteorología adversa en Bugedo, Burgos km 312.0",
-      "descripcion": "Incidencia activa en N-1: Meteorología adversa en Bugedo, Burgos km 312.0.",
+      "titulo": "🚨 DGT BU-11: Vehículo detenido / averiado en Burgos, Burgos km 3.984",
+      "descripcion": "Incidencia activa en BU-11: Vehículo detenido / averiado en Burgos, Burgos km 3.984.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.66473,-3.0217497&z=15",
+      "enlace": "https://www.google.com/maps?q=42.31406,-3.70314&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-24",
       "tiempo_real": true
