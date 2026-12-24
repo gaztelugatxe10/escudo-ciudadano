@@ -563,7 +563,7 @@ function _mostrarErrorPantalla(msg) {
     box.style.cssText = 'position:fixed;top:10px;left:10px;right:10px;z-index:99999;background:#fef2f2;border:2px solid #dc2626;color:#991b1b;border-radius:12px;padding:12px;font-size:0.82rem;box-shadow:0 8px 24px rgba(0,0,0,0.25);';
     (document.body || document.documentElement).appendChild(box);
   }
-  const txt = '🚨 FALLO EN APP (v152):\n' + window._erroresApp.join('\n---\n');
+  const txt = '🚨 FALLO EN APP (v153):\n' + window._erroresApp.join('\n---\n');
   box.innerHTML = '<div style="font-weight:800;margin-bottom:6px;">⚠️ Se ha detectado un fallo técnico en la app</div>' +
     '<pre style="white-space:pre-wrap;word-break:break-word;background:#fff;padding:6px;border-radius:6px;max-height:140px;overflow:auto;margin-bottom:8px;">' + txt.replace(/</g,'&lt;') + '</pre>' +
     '<button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(window._erroresApp.join(\'\\n\')).then(()=>alert(\'✅ Error copiado. Pégalo en el chat.\'))" style="background:#dc2626;color:#fff;border:none;border-radius:8px;padding:6px 10px;font-weight:700;margin-right:6px;">📋 Copiar error</button>' +
@@ -612,7 +612,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
     </div>
     
         <button class="btn-guardar-perfil" onclick="guardarPerfil()">✅ Guardar y cerrar</button>
-    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:8px;padding:9px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-size:0.8rem;font-weight:700;cursor:pointer;">🔄 Buscar última versión (v152)</button>
+    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:8px;padding:9px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-size:0.8rem;font-weight:700;cursor:pointer;">🔄 Buscar última versión (v153)</button>
   </div>
 
 
@@ -907,7 +907,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
     let subMirandaActiva = 'info_local';
     function filtrarSubMiranda(tipo, btn) {
       window._extraVisibles = 0; if (tipo !== 'educacion') window.centroEducativoActivo = null; subMirandaActiva = tipo;
-      marcarVisto('Miranda', tipo);
+      if (tipo !== 'educacion') marcarVisto('Miranda', tipo);
       document.querySelectorAll('.sub-pill-m').forEach(b => { b.style.background = '#fff'; b.style.color = '#1e293b'; b.style.borderColor = '#cbd5e1'; });
       if (btn) { btn.style.background = '#1d4ed8'; btn.style.color = '#fff'; btn.style.borderColor = '#1d4ed8'; }
       renderizar(ultimaListaFiltrada);
@@ -1283,7 +1283,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
     function actualizarBadges() {
       let vistos = {};
       try { vistos = JSON.parse(localStorage.getItem('escudo_vistos') || '{}'); } catch (e) { vistos = {}; }
-      let totalAppNuevos = 0, titulosAppNuevos = [];
+      const setUnicosApp = new Set();
       ['Alertas', 'Ayudas', 'Miranda'].forEach(cat => {
         const b = document.getElementById('badge-' + cat);
         const items = datos.filter(i => esItemDeCatBadge(i, cat));
@@ -1293,7 +1293,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
           b.textContent = nuevos.length > 9 ? '9+' : nuevos.length;
           b.classList.toggle('visible', nuevos.length > 0);
         }
-        totalAppNuevos += nuevos.length; nuevos.forEach(x => { if (x.titulo) titulosAppNuevos.push(x.titulo); });
+        nuevos.forEach(x => { if (x.titulo) setUnicosApp.add(x.titulo); });
         const subs = cat === 'Ayudas' ? ['todo_el_ano','vivienda','familia','becas','empleo','energia'] : (cat === 'Miranda' ? ['info_local','educacion','cultura','ayudas','bandos','mirandes'] : []);
         subs.forEach(s => {
           const sb = document.getElementById('sbadge-' + cat + '-' + s);
@@ -1309,12 +1309,12 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
       }
       window._totalAppNuevos = totalAppNuevos;
       if ('setAppBadge' in navigator) {
-        if (totalAppNuevos > 0) navigator.setAppBadge(totalAppNuevos).catch(() => {});
+        if (setUnicosApp.size > 0) navigator.setAppBadge(setUnicosApp.size).catch(() => {});
         else if ('clearAppBadge' in navigator) navigator.clearAppBadge().catch(() => {});
       }
       if ('serviceWorker' in navigator) {
         navigator.serviceWorker.ready.then(reg => {
-          if (reg.active) reg.active.postMessage({ type: 'SYNC_BADGE', total: totalAppNuevos, titulos: titulosAppNuevos, vistos });
+          if (reg.active) reg.active.postMessage({ type: 'SYNC_BADGE', total: setUnicosApp.size, titulos: Array.from(setUnicosApp), vistos });
           if ('periodicSync' in reg) reg.periodicSync.register('check-novedades', { minInterval: 15 * 60 * 1000 }).catch(() => {});
         }).catch(() => {});
       }

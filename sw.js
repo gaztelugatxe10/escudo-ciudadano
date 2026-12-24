@@ -1,4 +1,4 @@
-const CACHE_NAME = 'miranda-al-dia-v152';
+const CACHE_NAME = 'miranda-al-dia-v153';
 const CACHE_ESTADO = 'miranda-estado-vistos';
 const ASSETS = ['./', './index.html', './manifest.json', './icono.svg', './centros_educacion.js'];
 
@@ -28,6 +28,7 @@ async function aplicarGloboIcono(total, titulosNuevos) {
             silent: true,
             data: { url: './' }
           });
+          await new Promise(r => setTimeout(r, 80));
         }
       }
     }

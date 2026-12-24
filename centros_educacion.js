@@ -81,6 +81,13 @@ window.renderSeccionEducacionMiranda = function(listaItems) {
         </div>`;
 
       if (noticias.length > 0) {
+        try {
+          const vObj = JSON.parse(localStorage.getItem('escudo_vistos') || '{}');
+          if (!Array.isArray(vObj.Miranda)) vObj.Miranda = [];
+          let huboCambio = false;
+          noticias.forEach(n => { if (n.titulo && !vObj.Miranda.includes(n.titulo)) { vObj.Miranda.push(n.titulo); huboCambio = true; } });
+          if (huboCambio) { localStorage.setItem('escudo_vistos', JSON.stringify(vObj)); if (typeof actualizarBadges === 'function') actualizarBadges(); }
+        } catch (e) {}
         const limEdu = 6 + (window._eduExtraVisibles || 0);
         noticias.slice(0, limEdu).forEach(n => { out += renderTarjeta(n); });
         const quedanEdu = noticias.length - Math.min(limEdu, noticias.length);
@@ -101,9 +108,12 @@ window.renderSeccionEducacionMiranda = function(listaItems) {
     }
   }
 
+  let vistosMir = [];
+  try { vistosMir = (JSON.parse(localStorage.getItem('escudo_vistos') || '{}').Miranda) || []; } catch (e) {}
   let html = '<div style="padding:2px 0 10px;">';
   let etapaActual = '';
   centros.forEach((c, idx) => {
+    const nNuevasC = (typeof datos !== 'undefined' ? datos : []).filter(n => n.categoria === 'Mi Ciudad' && n.centro_id === c.id && !n.es_guia && !vistosMir.includes(n.titulo)).length;
     if (c.etapa !== etapaActual) {
       etapaActual = c.etapa;
       const margenSup = idx === 0 ? '6px' : '22px';
@@ -114,6 +124,7 @@ window.renderSeccionEducacionMiranda = function(listaItems) {
     const st = esP ? 'background:#eff6ff;color:#1d4ed8;border:1px solid #bfdbfe;' : (esC ? 'background:#fffbeb;color:#b45309;border:1px solid #fde68a;' : 'background:#f5f3ff;color:#6d28d9;border:1px solid #ddd6fe;');
     html += `<button onclick="abrirCentroMiranda('${c.id}')" class="fila-rapida" style="width:100%;text-align:left;background:#ffffff;border:1px solid #cbd5e1;border-left:4px solid #2563eb;border-radius:10px;padding:11px 12px;margin-bottom:7px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:8px;box-shadow:0 1px 2px rgba(0,0,0,0.04);">
       <div style="font-weight:800;font-size:0.94rem;color:#1e293b;flex:1;">${escHtml(c.nombre)}</div>
+      ${nNuevasC > 0 ? `<span style="background:#dc2626;color:#fff;font-size:0.74rem;font-weight:800;padding:2px 7px;border-radius:999px;white-space:nowrap;">${nNuevasC}</span>` : ''}
       <span style="font-size:0.72rem;font-weight:800;padding:2px 7px;border-radius:999px;white-space:nowrap;${st}">${etq}</span>
       <span class="fila-rapida-ico" aria-hidden="true">↗</span>
     </button>`;
