@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "24-12-26 09:04",
+  "ultima_actualizacion": "24-12-26 11:16",
   "contenido": [
     {
       "tipo": "alerta",
@@ -48,54 +48,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT CL-117: Vehículo detenido / averiado en Salas de los Infantes, Burgos km 0.942",
-      "descripcion": "Incidencia activa en CL-117: Vehículo detenido / averiado en Salas de los Infantes, Burgos km 0.942.",
+      "titulo": "🚨 DGT N-1: Vehículo detenido / averiado en Burgos, Burgos km 245.318",
+      "descripcion": "Incidencia activa en N-1: Vehículo detenido / averiado en Burgos, Burgos km 245.318.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.019543,-3.2778819&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT CL-117: 2 tramos afectados",
-      "descripcion": "Incidencias activas en CL-117: Vehículo detenido / averiado en Salas de los Infantes, Burgos km 0.809 · Vehículo detenido / averiado en Salas de los Infantes, Burgos km 1.007.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.020164,-3.2792153&z=13",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT AP-1: 4 tramos afectados",
-      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0 · Daños en infraestructura en Pancorbo, Burgos km 59.0 · Meteorología adversa en Miranda de Ebro, Burgos km 76.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.775333,-3.914586&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT AP-1: 4 tramos afectados",
-      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0 · Daños en infraestructura en Pancorbo, Burgos km 59.0 · Meteorología adversa en Santa Olalla de Bureba, Burgos km 25.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-11: Vehículo detenido / averiado en Burgos, Burgos km 3.984",
-      "descripcion": "Incidencia activa en BU-11: Vehículo detenido / averiado en Burgos, Burgos km 3.984.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.31406,-3.70314&z=15",
+      "enlace": "https://www.google.com/maps?q=42.363728,-3.6251082&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-24",
       "tiempo_real": true
@@ -107,6 +63,28 @@
       "descripcion": "Incidencia activa en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3.",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT BU-30: Meteorología adversa en Burgos, Burgos km 25.0",
+      "descripcion": "Incidencia activa en BU-30: Meteorología adversa en Burgos, Burgos km 25.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.373184,-3.6433656&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT A-1: Meteorología adversa en Rubena, Burgos km 252.0",
+      "descripcion": "Incidencia activa en A-1: Meteorología adversa en Rubena, Burgos km 252.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.378532,-3.5912225&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-24",
       "tiempo_real": true
@@ -1176,6 +1154,138 @@
       "subcategoria": "educacion",
       "centro_id": "cifp_rioebro",
       "orden_edu": 39,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Portal Oficial EEI Nuestra Señora de Altamira (0–3 años)",
+      "descripcion": "Escuela Pública Infantil (Camino de Anduva, s/n · Tel: 947 31 03 73). Horario 07:30–17:00.",
+      "enlace": "https://eeinuestrasenoradealtamira.centros.educa.jcyl.es/sitio/",
+      "fuente": "EEI Nuestra Señora de Altamira",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "eei_altamira",
+      "permanente": true,
+      "orden_edu": 45,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Libros de Texto 2026/2027 y Guía Compra Educamos (Sagrada Familia)",
+      "descripcion": "Compra por lotes en Educamos (pago antes del 3 sept). Dudas: libros@sfm.fundacioneducere.es.",
+      "enlace": "https://safamiranda.blogspot.com/p/libros-de-texto.html",
+      "fuente": "Colegio Sagrada Familia",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "col_safam",
+      "permanente": true,
+      "orden_edu": 46,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Impreso Alta/Renovación Educamos y Comedor (Sagrada Familia)",
+      "descripcion": "Trámite continuo: descargar solicitud y remitir escaneada a 09004026@educa.jcyl.es.",
+      "enlace": "https://safamiranda.blogspot.com/p/impreso-educamos.html",
+      "fuente": "Colegio Sagrada Familia",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "col_safam",
+      "permanente": true,
+      "orden_edu": 42,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Comedor Escolar y Programa Activa-Madrugadores (Sagrada Familia)",
+      "descripcion": "Madrugadores 07:45–09:30, Comedor (Gastronomía Cantábrica) 12:30–15:00 y Extraescolares AMPA.",
+      "enlace": "https://safamiranda.blogspot.com/p/servicios.html",
+      "fuente": "Colegio Sagrada Familia",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "col_safam",
+      "permanente": true,
+      "orden_edu": 38,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Calendario Escolar 2026/2027 y Horarios (Sagrada Familia)",
+      "descripcion": "Inicio Infantil/Primaria 9 sept, ESO 15 sept, festivos locales Miranda y fin de curso 24 jun.",
+      "enlace": "https://safamiranda.blogspot.com/p/calendario-escolar-2026-2027.html",
+      "fuente": "Colegio Sagrada Familia",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "col_safam",
+      "permanente": true,
+      "orden_edu": 33,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Oferta Educativa, Carta de Servicios y Libros de Texto (SS.CC.)",
+      "descripcion": "Etapas (Infantil, EPO, ESO, Bachillerato Dual), Carta de Servicios y libros por curso.",
+      "enlace": "https://www.ssccmiranda.com/oferta-educativa-del-curso-actual/",
+      "fuente": "Colegio Sagrados Corazones",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "col_sscc",
+      "permanente": true,
+      "orden_edu": 45,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Admisiones y Solicitud de Entrevista Familias (Sagrados Corazones)",
+      "descripcion": "Presentación de proyectos educativos por etapa y solicitud de entrevista en C/ San Francisco, 15.",
+      "enlace": "https://www.ssccmiranda.com/admisiones/",
+      "fuente": "Colegio Sagrados Corazones",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "col_sscc",
+      "permanente": true,
+      "orden_edu": 44,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Comedor Escolar con Cocina Propia (Colegio Sagrados Corazones)",
+      "descripcion": "Todos los niveles de septiembre a junio, cuidadoras en Infantil y opción continuada o días sueltos.",
+      "enlace": "https://www.ssccmiranda.com/comedor/",
+      "fuente": "Colegio Sagrados Corazones",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "col_sscc",
+      "permanente": true,
+      "orden_edu": 38,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Transporte Escolar Urbano Infantil y Primaria (Sagrados Corazones)",
+      "descripcion": "Modalidad ordinaria de 4 viajes diarios (entradas y salidas) o modalidad de 2 servicios.",
+      "enlace": "https://www.ssccmiranda.com/transporte-escolar/",
+      "fuente": "Colegio Sagrados Corazones",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "col_sscc",
+      "permanente": true,
+      "orden_edu": 37,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Programa Madrugadores 07:45–09:15 y 08:45–09:15 (Sagrados Corazones)",
+      "descripcion": "Servicio continuo de septiembre a junio con dos franjas horarias y dinamización lúdica.",
+      "enlace": "https://www.ssccmiranda.com/madrugadores/",
+      "fuente": "Colegio Sagrados Corazones",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "col_sscc",
+      "permanente": true,
+      "orden_edu": 36,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Conservatorio Profesional de Música Dionisio Díez (Información y Tasas)",
+      "descripcion": "C/ Entrehuertas, 10 · L–V 15:00–22:00 · Tel: 947 33 58 44 / 670 50 62 06 · secretaria.conservatorio@mirandadeebro.es.",
+      "enlace": "https://www.mirandadeebro.es/",
+      "fuente": "Conservatorio Dionisio Díez",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "cons_miranda",
+      "permanente": true,
+      "orden_edu": 42,
       "fecha": "2026-12-24"
     },
     {

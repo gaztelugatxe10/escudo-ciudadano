@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "24-12-26 11:16",
+  "ultima_actualizacion": "24-12-26 12:51",
   "contenido": [
     {
       "tipo": "alerta",
@@ -48,10 +48,43 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT N-1: Vehículo detenido / averiado en Burgos, Burgos km 245.318",
-      "descripcion": "Incidencia activa en N-1: Vehículo detenido / averiado en Burgos, Burgos km 245.318.",
+      "titulo": "🚨 DGT A-1: 2 tramos afectados",
+      "descripcion": "Incidencias activas en A-1: Meteorología adversa en Rubena, Burgos km 252.0 · Vehículo detenido / averiado en Aranda de Duero, Burgos km 154.356.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.363728,-3.6251082&z=15",
+      "enlace": "https://www.google.com/maps?q=42.378532,-3.5912225&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT CL-619: Vehículo detenido / averiado en Olmedillo de Roa, Burgos km 53.103",
+      "descripcion": "Incidencia activa en CL-619: Vehículo detenido / averiado en Olmedillo de Roa, Burgos km 53.103.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=41.775333,-3.914586&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT VS-AP-1-D: Vehículo detenido / averiado en Briviesca, Burgos km 36.081",
+      "descripcion": "Incidencia activa en VS-AP-1-D: Vehículo detenido / averiado en Briviesca, Burgos km 36.081.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.528934,-3.332208&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT AP-1: 4 tramos afectados",
+      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0 · Daños en infraestructura en Pancorbo, Burgos km 59.0 · Meteorología adversa en Santa Olalla de Bureba, Burgos km 25.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
       "ambito": "Burgos",
       "fecha": "2026-12-24",
       "tiempo_real": true
@@ -63,28 +96,6 @@
       "descripcion": "Incidencia activa en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3.",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT BU-30: Meteorología adversa en Burgos, Burgos km 25.0",
-      "descripcion": "Incidencia activa en BU-30: Meteorología adversa en Burgos, Burgos km 25.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.373184,-3.6433656&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT A-1: Meteorología adversa en Rubena, Burgos km 252.0",
-      "descripcion": "Incidencia activa en A-1: Meteorología adversa en Rubena, Burgos km 252.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.378532,-3.5912225&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-24",
       "tiempo_real": true
@@ -1637,7 +1648,8 @@
       "fecha": "2026-12-22",
       "auditado_web": true,
       "subcategorias": [
-        "todo_el_ano"
+        "todo_el_ano",
+        "empleo"
       ],
       "subcategoria": "todo_el_ano"
     },
@@ -1662,7 +1674,8 @@
       "fecha": "2026-12-22",
       "auditado_web": true,
       "subcategorias": [
-        "todo_el_ano"
+        "todo_el_ano",
+        "familia"
       ],
       "subcategoria": "todo_el_ano"
     },
@@ -1677,7 +1690,9 @@
       "fecha": "2026-12-22",
       "auditado_web": true,
       "subcategorias": [
-        "todo_el_ano"
+        "todo_el_ano",
+        "familia",
+        "becas"
       ],
       "subcategoria": "todo_el_ano"
     },
@@ -1737,7 +1752,8 @@
       "fecha": "2026-12-22",
       "auditado_web": true,
       "subcategorias": [
-        "todo_el_ano"
+        "todo_el_ano",
+        "empleo"
       ],
       "subcategoria": "todo_el_ano"
     },
@@ -1812,7 +1828,8 @@
       "fecha": "2026-12-22",
       "auditado_web": true,
       "subcategorias": [
-        "todo_el_ano"
+        "todo_el_ano",
+        "empleo"
       ],
       "subcategoria": "todo_el_ano"
     },
@@ -1842,9 +1859,9 @@
       "fecha": "2026-12-22",
       "auditado_web": true,
       "subcategorias": [
-        "familia"
+        "becas"
       ],
-      "subcategoria": "familia"
+      "subcategoria": "becas"
     },
     {
       "tipo": "noticia",
@@ -2086,7 +2103,8 @@
       "ambito": "Castilla y León",
       "fecha": "2026-12-20",
       "subcategorias": [
-        "empleo"
+        "empleo",
+        "becas"
       ],
       "subcategoria": "empleo",
       "auditado_web": true
@@ -2101,7 +2119,9 @@
       "ambito": "Castilla y León",
       "fecha": "2026-12-20",
       "subcategorias": [
-        "todo_el_ano"
+        "todo_el_ano",
+        "empleo",
+        "familia"
       ],
       "subcategoria": "todo_el_ano",
       "auditado_web": true
@@ -2161,9 +2181,9 @@
       "ambito": "Castilla y León",
       "fecha": "2026-12-20",
       "subcategorias": [
-        "familia"
+        "becas"
       ],
-      "subcategoria": "familia",
+      "subcategoria": "becas",
       "auditado_web": true
     },
     {
@@ -2247,11 +2267,11 @@
       "enlace": "https://www.educa.jcyl.es/es/temas/calidad-evaluacion/competencia-financiera-emprendimiento/concurso-escolar-educacion-financiera-2026-2027",
       "fuente": "Educacyl · Junta CyL",
       "categoria": "Ayudas",
-      "subcategoria": "todo_el_ano",
+      "subcategoria": "becas",
       "fecha": "2026-12-15",
       "auditado_web": true,
       "subcategorias": [
-        "todo_el_ano"
+        "becas"
       ]
     },
     {
@@ -2260,11 +2280,11 @@
       "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/concurso-escolar-realizacion-trabajos-relacionados-prevenci",
       "fuente": "Educacyl · Junta CyL",
       "categoria": "Ayudas",
-      "subcategoria": "todo_el_ano",
+      "subcategoria": "becas",
       "fecha": "2026-12-14",
       "auditado_web": true,
       "subcategorias": [
-        "todo_el_ano"
+        "becas"
       ]
     },
     {
@@ -2376,11 +2396,11 @@
       "enlace": "https://www.educa.jcyl.es/es/becas_alumnado/programa-gratuidad-libros-texto-releo-plus/programa-gratuidad-libros-texto-releo-plus-2026-2027/programa-gratuidad-libros-texto-releo-plus-2026-2027-ayudas",
       "fuente": "Educacyl · Junta CyL",
       "categoria": "Ayudas",
-      "subcategoria": "todo_el_ano",
+      "subcategoria": "becas",
       "fecha": "2026-11-27",
       "auditado_web": true,
       "subcategorias": [
-        "todo_el_ano"
+        "becas"
       ]
     },
     {
@@ -2389,11 +2409,11 @@
       "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/5-edicion-concurso-escolar-2040-cambia",
       "fuente": "Educacyl · Junta CyL",
       "categoria": "Ayudas",
-      "subcategoria": "todo_el_ano",
+      "subcategoria": "becas",
       "fecha": "2026-11-19",
       "auditado_web": true,
       "subcategorias": [
-        "todo_el_ano"
+        "becas"
       ]
     },
     {
@@ -2466,6 +2486,20 @@
       "subcategorias": [
         "cultura"
       ]
+    },
+    {
+      "titulo": "Bono Social Eléctrico y Térmico (Descuento Factura Luz y Calefacción)",
+      "descripcion": "Ayuda continua del Ministerio para consumidores vulnerables y familias numerosas.",
+      "enlace": "https://www.bonosocial.gob.es/",
+      "fuente": "Ministerio Transición Ecológica",
+      "categoria": "Ayudas",
+      "subcategoria": "todo_el_ano",
+      "subcategorias": [
+        "todo_el_ano",
+        "energia"
+      ],
+      "permanente": true,
+      "fecha": "2026-12-24"
     }
   ],
   "farmacia_guardia": {

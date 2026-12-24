@@ -825,13 +825,13 @@ def guardar_datos(datos):
         enl_f = it.get('enlace', '').strip()
         if not enl_f: continue
         cid_i = it.get('centro_id', '')
-        k_enl = f"{cid_i}|{enl_f}" if cid_i == "cons_miranda" else enl_f
+        k_enl = f"{cid_i}|{enl_f}" if cid_i else enl_f
         if k_enl in enlaces_unicos: continue
         tn = re.sub(r'\W+', '', re.sub(r'\([^)]*\)$', '', it.get('titulo', '')).lower())[:60]
         dn = re.sub(r'\W+', '', it.get('descripcion', '').lower())[:90]
         h_loc = f"{cid_i}|{tn}|{dn}" if cid_i else f"GLOBAL|{tn}|{dn}"
         h_glb = f"GLOBAL|{tn}|{dn}"
-        if h_loc in huellas_sem or (cid_i and h_glb in huellas_sem):
+        if h_loc in huellas_sem:
             descartados_sem.append(it.get('titulo', '')[:70])
             continue
         enlaces_unicos.add(k_enl)
