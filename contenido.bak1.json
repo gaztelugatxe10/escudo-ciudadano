@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "24-12-26 06:02",
+  "ultima_actualizacion": "24-12-26 07:59",
   "contenido": [
     {
       "tipo": "alerta",
@@ -813,6 +813,105 @@
       "subcategoria": "educacion",
       "centro_id": "eoi_miranda",
       "orden_edu": 20,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Libros de Texto 2026/2027 (CEIP Cervantes)",
+      "descripcion": "Listado oficial de libros de texto vigentes. Cambios de optativas por correo en junio.",
+      "enlace": "https://ceip-cervantes.centros.educa.jcyl.es/sitio/upload/LIBROS_DE_TEXTO.pdf",
+      "fuente": "CEIP Cervantes",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_cervantes",
+      "orden_edu": 46,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Comedor Escolar: Normas y Solicitud de Plaza (CEIP Cervantes)",
+      "descripcion": "Modalidad habitual y esporádica (<50%). Baja con 2 días de antelación en el centro.",
+      "enlace": "https://ceip-cervantes.centros.educa.jcyl.es/sitio/upload/SOLICITUD_PLAZA_COMEDOR.pdf",
+      "fuente": "CEIP Cervantes",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_cervantes",
+      "orden_edu": 35,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Madrugadores: Cuota 16 €/mes y Solicitud (CEIP Cervantes)",
+      "descripcion": "Enviar impreso a 09003861@educa.jcyl.es y madrugadorescervantes@gmail.com.",
+      "enlace": "https://ceip-cervantes.centros.educa.jcyl.es/sitio/upload/SOLICITUD_PLAZA_MADRUGADORES.pdf",
+      "fuente": "CEIP Cervantes",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_cervantes",
+      "orden_edu": 34,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Libros de Texto 2026/2027 (CEIP Los Ángeles)",
+      "descripcion": "Listado oficial de libros de texto del curso vigente en el CEIP Comarcal Los Ángeles.",
+      "enlace": "https://ceiplosangeles.centros.educa.jcyl.es/sitio/upload/LIBROS_2026-2027_1.pdf",
+      "fuente": "CEIP Los Ángeles",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_angeles",
+      "orden_edu": 46,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Material Escolar 2026/2027 (CEIP Los Ángeles)",
+      "descripcion": "Listado oficial de material escolar por curso en el CEIP Comarcal Los Ángeles.",
+      "enlace": "https://ceiplosangeles.centros.educa.jcyl.es/sitio/upload/Listado_de_materiales_2026-2027_.pdf",
+      "fuente": "CEIP Los Ángeles",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_angeles",
+      "orden_edu": 45,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Calendario Escolar 2026/2027 (CEIP Los Ángeles)",
+      "descripcion": "Calendario escolar propio y días no lectivos del CEIP Comarcal Los Ángeles.",
+      "enlace": "https://ceiplosangeles.centros.educa.jcyl.es/sitio/upload/calendario_26-27.pdf",
+      "fuente": "CEIP Los Ángeles",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_angeles",
+      "orden_edu": 30,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Transporte Escolar Gratuito Rural (CEIP Los Ángeles)",
+      "descripcion": "Autobuses Herrera S.A. desde pedanías. Salidas 15:00 (jun/sep) y 16:00 (oct-may).",
+      "enlace": "https://ceiplosangeles.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=7&wid_item=63",
+      "fuente": "CEIP Los Ángeles",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_angeles",
+      "orden_edu": 36,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Madrugadores: Horario 08:30 y Cuotas 16 €/mes o 3 €/día (CEIP Los Ángeles)",
+      "descripcion": "Entrada flexible 08:30–09:30. Justificante de ingreso a madrugadores.burgos@cidi.com.",
+      "enlace": "https://ceiplosangeles.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=7&wid_item=440",
+      "fuente": "CEIP Los Ángeles",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_angeles",
+      "orden_edu": 35,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Impresos Comedor y Madrugadores 2026/2027 (CEIP Los Ángeles)",
+      "descripcion": "Descarga oficial de solicitudes de plaza, esporádicos, bonificaciones y bajas.",
+      "enlace": "https://ceiplosangeles.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=43&wid_item=414",
+      "fuente": "CEIP Los Ángeles",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_angeles",
+      "orden_edu": 34,
       "fecha": "2026-12-24"
     },
     {

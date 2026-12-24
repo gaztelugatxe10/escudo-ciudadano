@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "24-12-26 07:59",
+  "ultima_actualizacion": "24-12-26 08:20",
   "contenido": [
     {
       "tipo": "alerta",
@@ -912,6 +912,61 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_angeles",
       "orden_edu": 34,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Libros de Texto 2026/2027 Infantil y Primaria (CEIP Altamira)",
+      "descripcion": "Listado oficial por etapas publicado en la web del CEIP Virgen de Altamira.",
+      "enlace": "https://ceipaltamira.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=20&wid_item=81",
+      "fuente": "CEIP Virgen de Altamira",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_altamira",
+      "orden_edu": 46,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Material Escolar 2026/2027 por cursos (CEIP Altamira)",
+      "descripcion": "Relación oficial de material escolar vigente en el CEIP Virgen de Altamira.",
+      "enlace": "https://ceipaltamira.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=20&wid_item=88",
+      "fuente": "CEIP Virgen de Altamira",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_altamira",
+      "orden_edu": 45,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Madrugadores: Entrada flexible 07:45 a 09:00 (CEIP Altamira)",
+      "descripcion": "Lunes a viernes de septiembre a junio. Solicitud presencial en Dirección.",
+      "enlace": "https://ceipaltamira.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=16&wid_item=73",
+      "fuente": "CEIP Virgen de Altamira",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_altamira",
+      "orden_edu": 35,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Actividades Extraescolares 2026/2027 · 16:00 a 17:00 (CEIP Altamira)",
+      "descripcion": "De lunes a jueves (promovidas por el centro y la AMPA). Inscripción vía enlace/QR.",
+      "enlace": "https://ceipaltamira.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=24&wid_item=92",
+      "fuente": "CEIP Virgen de Altamira",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_altamira",
+      "orden_edu": 34,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Calendario Escolar 2026/2027 (CEIP Altamira)",
+      "descripcion": "Calendario lectivo oficial del curso vigente en el CEIP Virgen de Altamira.",
+      "enlace": "https://ceipaltamira.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=3&wid_item=20",
+      "fuente": "CEIP Virgen de Altamira",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_altamira",
+      "orden_edu": 30,
       "fecha": "2026-12-24"
     },
     {

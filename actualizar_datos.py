@@ -1179,6 +1179,19 @@ def obtener_educacion_miranda(items_previos):
                 pass
         nuevos.append({"titulo": tit_w, "descripcion": desc_w, "enlace": url_w, "fuente": nom_w, "categoria": "Mi Ciudad", "subcategoria": "educacion", "centro_id": cid_w, "orden_edu": pr_w, "fecha": hoy.strftime("%Y-%m-%d")})
 
+    # Web #3 (CEIP Virgen de Altamira) — criba verificada por mensaje completo
+    u_alt = "/".join(["https:/", "ceipaltamira.centros.educa" + ".jcyl.es", "sitio", ""])
+    fichas_w3 = [
+        ("ceip_altamira", "CEIP Virgen de Altamira", f"Libros de Texto {ini}/{ini+1} Infantil y Primaria (CEIP Altamira)", "Listado oficial por etapas publicado en la web del CEIP Virgen de Altamira.", u_alt + "index.cgi?wid_seccion=20&wid_item=81", 46),
+        ("ceip_altamira", "CEIP Virgen de Altamira", f"Material Escolar {ini}/{ini+1} por cursos (CEIP Altamira)", "Relación oficial de material escolar vigente en el CEIP Virgen de Altamira.", u_alt + "index.cgi?wid_seccion=20&wid_item=88", 45),
+        ("ceip_altamira", "CEIP Virgen de Altamira", "Madrugadores: Entrada flexible 07:45 a 09:00 (CEIP Altamira)", "Lunes a viernes de septiembre a junio. Solicitud presencial en Dirección.", u_alt + "index.cgi?wid_seccion=16&wid_item=73", 35),
+        ("ceip_altamira", "CEIP Virgen de Altamira", f"Actividades Extraescolares {ini}/{ini+1} · 16:00 a 17:00 (CEIP Altamira)", "De lunes a jueves (promovidas por el centro y la AMPA). Inscripción vía enlace/QR.", u_alt + "index.cgi?wid_seccion=24&wid_item=92", 34),
+        ("ceip_altamira", "CEIP Virgen de Altamira", f"Calendario Escolar {ini}/{ini+1} (CEIP Altamira)", "Calendario lectivo oficial del curso vigente en el CEIP Virgen de Altamira.", u_alt + "index.cgi?wid_seccion=3&wid_item=20", 30),
+    ]
+    for cid_w, nom_w, tit_w, desc_w, url_w, pr_w in fichas_w3:
+        if url_w not in enlaces_globales:
+            nuevos.append({"titulo": tit_w, "descripcion": desc_w, "enlace": url_w, "fuente": nom_w, "categoria": "Mi Ciudad", "subcategoria": "educacion", "centro_id": cid_w, "orden_edu": pr_w, "fecha": hoy.strftime("%Y-%m-%d")})
+
     from email.utils import parsedate_to_datetime
     b_itm = "https://www.itimiranda" + ".com"
     fijos_itm = [
