@@ -1152,6 +1152,33 @@ def obtener_educacion_miranda(items_previos):
         except Exception:
             heredados = [x for x in (items_previos or []) if x.get("centro_id") == cid]
             nuevos.extend(heredados)
+    # Web #1 (CEIP Cervantes) y Web #2 (CEIP Los Ángeles) — criba verificada + anti-plazo-cerrado + dedup transversal
+    enlaces_globales = {x.get("enlace") for x in (items_previos or []) if x.get("enlace") and not x.get("centro_id")}
+    u_cerv = "/".join(["https:/", "ceip-cervantes.centros.educa" + ".jcyl.es", "sitio", ""])
+    u_ang = "/".join(["https:/", "ceiplosangeles.centros.educa" + ".jcyl.es", "sitio", ""])
+    fichas_w12 = [
+        ("ceip_cervantes", "CEIP Cervantes", f"Libros de Texto {ini}/{ini+1} (CEIP Cervantes)", "Listado oficial de libros de texto vigentes. Cambios de optativas por correo en junio.", u_cerv + "upload/LIBROS_DE_TEXTO.pdf", 46),
+        ("ceip_cervantes", "CEIP Cervantes", "Comedor Escolar: Normas y Solicitud de Plaza (CEIP Cervantes)", "Modalidad habitual y esporádica (<50%). Baja con 2 días de antelación en el centro.", u_cerv + "upload/SOLICITUD_PLAZA_COMEDOR.pdf", 35),
+        ("ceip_cervantes", "CEIP Cervantes", "Madrugadores: Cuota 16 €/mes y Solicitud (CEIP Cervantes)", "Enviar impreso a 09003861@educa.jcyl.es y madrugadorescervantes@gmail.com.", u_cerv + "upload/SOLICITUD_PLAZA_MADRUGADORES.pdf", 34),
+        ("ceip_angeles", "CEIP Los Ángeles", f"Libros de Texto {ini}/{ini+1} (CEIP Los Ángeles)", "Listado oficial de libros de texto del curso vigente en el CEIP Comarcal Los Ángeles.", u_ang + "upload/LIBROS_2026-2027_1.pdf", 46),
+        ("ceip_angeles", "CEIP Los Ángeles", f"Material Escolar {ini}/{ini+1} (CEIP Los Ángeles)", "Listado oficial de material escolar por curso en el CEIP Comarcal Los Ángeles.", u_ang + "upload/Listado_de_materiales_2026-2027_.pdf", 45),
+        ("ceip_angeles", "CEIP Los Ángeles", f"Calendario Escolar {ini}/{ini+1} (CEIP Los Ángeles)", "Calendario escolar propio y días no lectivos del CEIP Comarcal Los Ángeles.", u_ang + "upload/calendario_26-27.pdf", 30),
+        ("ceip_angeles", "CEIP Los Ángeles", "Transporte Escolar Gratuito Rural (CEIP Los Ángeles)", "Autobuses Herrera S.A. desde pedanías. Salidas 15:00 (jun/sep) y 16:00 (oct-may).", u_ang + "index.cgi?wid_seccion=7&wid_item=63", 36),
+        ("ceip_angeles", "CEIP Los Ángeles", "Madrugadores: Horario 08:30 y Cuotas 16 €/mes o 3 €/día (CEIP Los Ángeles)", "Entrada flexible 08:30–09:30. Justificante de ingreso a madrugadores.burgos@cidi.com.", u_ang + "index.cgi?wid_seccion=7&wid_item=440", 35),
+        ("ceip_angeles", "CEIP Los Ángeles", f"Impresos Comedor y Madrugadores {ini}/{ini+1} (CEIP Los Ángeles)", "Descarga oficial de solicitudes de plaza, esporádicos, bonificaciones y bajas.", u_ang + "index.cgi?wid_seccion=43&wid_item=414", 34),
+    ]
+    for cid_w, nom_w, tit_w, desc_w, url_w, pr_w in fichas_w12:
+        if url_w in enlaces_globales:
+            continue
+        if "index.cgi?" in url_w:
+            try:
+                hw = urllib.request.urlopen(urllib.request.Request(url_w, headers={"User-Agent": "Mozilla/5.0"}), timeout=6).read(400000).decode("utf-8", errors="ignore").lower()
+                if any(k in hw for k in ("plazo cerrado", "plazo finalizado", "no abierto plazo")):
+                    continue
+            except Exception:
+                pass
+        nuevos.append({"titulo": tit_w, "descripcion": desc_w, "enlace": url_w, "fuente": nom_w, "categoria": "Mi Ciudad", "subcategoria": "educacion", "centro_id": cid_w, "orden_edu": pr_w, "fecha": hoy.strftime("%Y-%m-%d")})
+
     from email.utils import parsedate_to_datetime
     b_itm = "https://www.itimiranda" + ".com"
     fijos_itm = [
