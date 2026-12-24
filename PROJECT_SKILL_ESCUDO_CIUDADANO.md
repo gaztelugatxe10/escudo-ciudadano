@@ -89,3 +89,12 @@ description: Habilidad oficial, reglas de datos y mandatos de Miranda al Día (S
 - **Botón `🎓 Becas` + `👨‍👩‍👧 Familia` + `⚡ Energía`:** Sustituido el botón inactivo `👵 Mayores` (`'mayores'`) por `🎓 Becas` (`'becas'`); `👨‍👩‍👧 Familia` absorbe familia y mayores; `⚡ Energía` mantiene activo el Bono Social Eléctrico y Térmico continuo.
 - **Motor Único Transversal (`actualizar_datos.py`):** Multi-etiqueta transversal en todas las pestañas y botones, proyección automática de becas y ayudas educativas hacia los centros educativos afectados en `Miranda -> 🎓 Educación`, deduplicación semántica global y monitorización ampliada en `estado_robot.json`.
 - **Estado de datos:** `267` elementos activos (`Alertas: 11`, `Ayudas: 37`, `Miranda: 28`, `Educación/Mi Ciudad: 191`), `17/19` webs educativas completas con `https://` y `0` enlaces caídos.
+
+## Punto de Reanudación Certificado — v148 (2026-12-24 14:20 CET)
+- **Versión en producción (`sw.js` e `index.html`):** `v148` (commit `6b3680e`).
+- **Auditoría OpenCode completada y aplicada:**
+  1. Reparadas las 17 URLs `https://` de `centros_educacion.js` (eliminados sufijos duplicados).
+  2. Añadido tope de `2 MB` en `auditar_web_item`, umbral Jaccard `0.78` y sincronización exacta de `total_items` (`267`) en `estado_robot.json`.
+  3. Buzón ciudadano con verificación real de `res.ok`, aviso con botón **Reintentar** si falla `cargarDatos()`, y token Admin en `sessionStorage`.
+  4. Centinela (`centinela_check.py`) endurecido contra silencios falsos (`0` ítems en fuentes críticas) + `.gitignore` creado y backups antiguos sacados del índice Git.
+- **Regla a Fuego #15:** PROHIBIDO enviar un segundo bloque de código antes de recibir y leer la salida del bloque anterior en la terminal del usuario.
