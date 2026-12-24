@@ -1,4 +1,4 @@
-const CACHE_NAME = 'miranda-al-dia-v154';
+const CACHE_NAME = 'miranda-al-dia-v155';
 const CACHE_ESTADO = 'miranda-estado-vistos';
 const ASSETS = ['./', './index.html', './manifest.json', './icono.svg', './centros_educacion.js'];
 
