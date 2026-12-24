@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "24-12-26 12:51",
+  "ultima_actualizacion": "24-12-26 12:54",
   "contenido": [
     {
       "tipo": "alerta",
@@ -48,17 +48,6 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT A-1: 2 tramos afectados",
-      "descripcion": "Incidencias activas en A-1: Meteorología adversa en Rubena, Burgos km 252.0 · Vehículo detenido / averiado en Aranda de Duero, Burgos km 154.356.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.378532,-3.5912225&z=13",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
       "titulo": "🚨 DGT CL-619: Vehículo detenido / averiado en Olmedillo de Roa, Burgos km 53.103",
       "descripcion": "Incidencia activa en CL-619: Vehículo detenido / averiado en Olmedillo de Roa, Burgos km 53.103.",
       "accion": "Ver tramo en mapa ↗",
@@ -74,6 +63,17 @@
       "descripcion": "Incidencia activa en VS-AP-1-D: Vehículo detenido / averiado en Briviesca, Burgos km 36.081.",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.528934,-3.332208&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT VS-A-1-D: Vehículo detenido / averiado en Milagros, Burgos km 149.104",
+      "descripcion": "Incidencia activa en VS-A-1-D: Vehículo detenido / averiado en Milagros, Burgos km 149.104.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=41.594963,-3.6961532&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-24",
       "tiempo_real": true
@@ -99,6 +99,20 @@
       "ambito": "Burgos",
       "fecha": "2026-12-24",
       "tiempo_real": true
+    },
+    {
+      "titulo": "Bono Social Eléctrico y Térmico (Descuento Factura Luz y Calefacción)",
+      "descripcion": "⏳ Plazo hasta 23/02/2027 · Ayuda continua del Ministerio para consumidores vulnerables y familias numerosas.",
+      "enlace": "https://www.bonosocial.gob.es/",
+      "fuente": "Ministerio Transición Ecológica",
+      "categoria": "Ayudas",
+      "subcategoria": "energia",
+      "subcategorias": [
+        "energia"
+      ],
+      "permanente": true,
+      "fecha": "2026-12-24",
+      "auditado_web": true
     },
     {
       "titulo": "Horario del centro (CEIP Anduva)",
@@ -2488,18 +2502,1004 @@
       ]
     },
     {
-      "titulo": "Bono Social Eléctrico y Térmico (Descuento Factura Luz y Calefacción)",
-      "descripcion": "Ayuda continua del Ministerio para consumidores vulnerables y familias numerosas.",
-      "enlace": "https://www.bonosocial.gob.es/",
-      "fuente": "Ministerio Transición Ecológica",
-      "categoria": "Ayudas",
-      "subcategoria": "todo_el_ano",
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayuda económica y acceso gratuito a estudios universitarios para huérfanos y huérfanas de víctimas de violencia de género",
+      "descripcion": "Regular los requisitos, condiciones y el procedimiento aplicable para la concesión de una ayuda económica a los hijos e hijas menores de edad de las mujeres víctimas mortales por violencia de género.",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284814848738/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
       "subcategorias": [
-        "todo_el_ano",
-        "energia"
+        "educacion"
       ],
-      "permanente": true,
-      "fecha": "2026-12-24"
+      "subcategoria": "educacion",
+      "centro_id": "ies_urbina",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayuda económica y acceso gratuito a estudios universitarios para huérfanos y huérfanas de víctimas de violencia de género",
+      "descripcion": "Regular los requisitos, condiciones y el procedimiento aplicable para la concesión de una ayuda económica a los hijos e hijas menores de edad de las mujeres víctimas mortales por violencia de género.",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284814848738/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "centro_id": "ies_obarenes",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayuda económica y acceso gratuito a estudios universitarios para huérfanos y huérfanas de víctimas de violencia de género",
+      "descripcion": "Regular los requisitos, condiciones y el procedimiento aplicable para la concesión de una ayuda económica a los hijos e hijas menores de edad de las mujeres víctimas mortales por violencia de género.",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284814848738/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "centro_id": "col_sscc",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Subvenciones para la financiación de actividades de participación educativa llevadas a cabo por las asociaciones de madres y padres de alumnos de enseñanza no universitaria de la Comunidad de Castilla y León (Curso 2026-2027)",
+      "descripcion": "⏳ Plazo hasta 05/02/2027 · Convocar subvenciones, en régimen de concurrencia competitiva, destinadas a la financiación de las actividades de participación educativa llevadas a cabo por asociaciones de madres y padres de alumnos de enseñanza no ...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705338589/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "centro_id": "ies_urbina",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Subvenciones para la financiación de actividades de participación educativa llevadas a cabo por las asociaciones de madres y padres de alumnos de enseñanza no universitaria de la Comunidad de Castilla y León (Curso 2026-2027)",
+      "descripcion": "⏳ Plazo hasta 05/02/2027 · Convocar subvenciones, en régimen de concurrencia competitiva, destinadas a la financiación de las actividades de participación educativa llevadas a cabo por asociaciones de madres y padres de alumnos de enseñanza no ...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705338589/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "centro_id": "ies_obarenes",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Subvenciones para la financiación de actividades de participación educativa llevadas a cabo por las asociaciones de madres y padres de alumnos de enseñanza no universitaria de la Comunidad de Castilla y León (Curso 2026-2027)",
+      "descripcion": "⏳ Plazo hasta 05/02/2027 · Convocar subvenciones, en régimen de concurrencia competitiva, destinadas a la financiación de las actividades de participación educativa llevadas a cabo por asociaciones de madres y padres de alumnos de enseñanza no ...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705338589/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "centro_id": "col_sscc",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ceip_anduva",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ceip_cervantes",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ceip_lacharca",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ceip_matillas",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ceip_angeles",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ceip_principe",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ceip_altamira",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "col_safam",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "col_sscc",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ies_urbina",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ies_obarenes",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Subvenciones para financiar actividades de las federaciones y confederaciones de asociaciones de madres y padres de alumnos de enseñanza no universitaria (Curso Escolar 2026-2027)",
+      "descripcion": "⏳ Plazo hasta 05/02/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705434434/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ies_urbina",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Subvenciones para financiar actividades de las federaciones y confederaciones de asociaciones de madres y padres de alumnos de enseñanza no universitaria (Curso Escolar 2026-2027)",
+      "descripcion": "⏳ Plazo hasta 05/02/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705434434/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ies_obarenes",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Subvenciones para financiar actividades de las federaciones y confederaciones de asociaciones de madres y padres de alumnos de enseñanza no universitaria (Curso Escolar 2026-2027)",
+      "descripcion": "⏳ Plazo hasta 05/02/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705434434/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "col_sscc",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso Escolar de Educación Financiera 2026-2027",
+      "descripcion": "⏳ Plazo hasta 30/06/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/temas/calidad-evaluacion/competencia-financiera-emprendimiento/concurso-escolar-educacion-financiera-2026-2027",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-15",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_anduva",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso Escolar de Educación Financiera 2026-2027",
+      "descripcion": "⏳ Plazo hasta 30/06/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/temas/calidad-evaluacion/competencia-financiera-emprendimiento/concurso-escolar-educacion-financiera-2026-2027",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-15",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_cervantes",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso Escolar de Educación Financiera 2026-2027",
+      "descripcion": "⏳ Plazo hasta 30/06/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/temas/calidad-evaluacion/competencia-financiera-emprendimiento/concurso-escolar-educacion-financiera-2026-2027",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-15",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_lacharca",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso Escolar de Educación Financiera 2026-2027",
+      "descripcion": "⏳ Plazo hasta 30/06/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/temas/calidad-evaluacion/competencia-financiera-emprendimiento/concurso-escolar-educacion-financiera-2026-2027",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-15",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_matillas",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso Escolar de Educación Financiera 2026-2027",
+      "descripcion": "⏳ Plazo hasta 30/06/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/temas/calidad-evaluacion/competencia-financiera-emprendimiento/concurso-escolar-educacion-financiera-2026-2027",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-15",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_angeles",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso Escolar de Educación Financiera 2026-2027",
+      "descripcion": "⏳ Plazo hasta 30/06/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/temas/calidad-evaluacion/competencia-financiera-emprendimiento/concurso-escolar-educacion-financiera-2026-2027",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-15",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_principe",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso Escolar de Educación Financiera 2026-2027",
+      "descripcion": "⏳ Plazo hasta 30/06/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/temas/calidad-evaluacion/competencia-financiera-emprendimiento/concurso-escolar-educacion-financiera-2026-2027",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-15",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_altamira",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso Escolar de Educación Financiera 2026-2027",
+      "descripcion": "⏳ Plazo hasta 30/06/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/temas/calidad-evaluacion/competencia-financiera-emprendimiento/concurso-escolar-educacion-financiera-2026-2027",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-15",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "col_safam",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso Escolar de Educación Financiera 2026-2027",
+      "descripcion": "⏳ Plazo hasta 30/06/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/temas/calidad-evaluacion/competencia-financiera-emprendimiento/concurso-escolar-educacion-financiera-2026-2027",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-15",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "col_sscc",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso Escolar de Educación Financiera 2026-2027",
+      "descripcion": "⏳ Plazo hasta 30/06/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/temas/calidad-evaluacion/competencia-financiera-emprendimiento/concurso-escolar-educacion-financiera-2026-2027",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-15",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ies_urbina",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso Escolar de Educación Financiera 2026-2027",
+      "descripcion": "⏳ Plazo hasta 30/06/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/temas/calidad-evaluacion/competencia-financiera-emprendimiento/concurso-escolar-educacion-financiera-2026-2027",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-15",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ies_obarenes",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso escolar para la realización de trabajos relacionados con la prevención de riesgos laborales 2026",
+      "descripcion": "⏳ Plazo hasta 04/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/concurso-escolar-realizacion-trabajos-relacionados-prevenci",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-14",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_anduva",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso escolar para la realización de trabajos relacionados con la prevención de riesgos laborales 2026",
+      "descripcion": "⏳ Plazo hasta 04/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/concurso-escolar-realizacion-trabajos-relacionados-prevenci",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-14",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_cervantes",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso escolar para la realización de trabajos relacionados con la prevención de riesgos laborales 2026",
+      "descripcion": "⏳ Plazo hasta 04/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/concurso-escolar-realizacion-trabajos-relacionados-prevenci",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-14",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_lacharca",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso escolar para la realización de trabajos relacionados con la prevención de riesgos laborales 2026",
+      "descripcion": "⏳ Plazo hasta 04/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/concurso-escolar-realizacion-trabajos-relacionados-prevenci",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-14",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_matillas",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso escolar para la realización de trabajos relacionados con la prevención de riesgos laborales 2026",
+      "descripcion": "⏳ Plazo hasta 04/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/concurso-escolar-realizacion-trabajos-relacionados-prevenci",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-14",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_angeles",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso escolar para la realización de trabajos relacionados con la prevención de riesgos laborales 2026",
+      "descripcion": "⏳ Plazo hasta 04/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/concurso-escolar-realizacion-trabajos-relacionados-prevenci",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-14",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_principe",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso escolar para la realización de trabajos relacionados con la prevención de riesgos laborales 2026",
+      "descripcion": "⏳ Plazo hasta 04/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/concurso-escolar-realizacion-trabajos-relacionados-prevenci",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-14",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_altamira",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso escolar para la realización de trabajos relacionados con la prevención de riesgos laborales 2026",
+      "descripcion": "⏳ Plazo hasta 04/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/concurso-escolar-realizacion-trabajos-relacionados-prevenci",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-14",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "col_safam",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso escolar para la realización de trabajos relacionados con la prevención de riesgos laborales 2026",
+      "descripcion": "⏳ Plazo hasta 04/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/concurso-escolar-realizacion-trabajos-relacionados-prevenci",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-14",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "col_sscc",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso escolar para la realización de trabajos relacionados con la prevención de riesgos laborales 2026",
+      "descripcion": "⏳ Plazo hasta 04/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/concurso-escolar-realizacion-trabajos-relacionados-prevenci",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-14",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ies_urbina",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso escolar para la realización de trabajos relacionados con la prevención de riesgos laborales 2026",
+      "descripcion": "⏳ Plazo hasta 04/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/concurso-escolar-realizacion-trabajos-relacionados-prevenci",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-14",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ies_obarenes",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Programa de gratuidad de libros de texto RELEO PLUS 2026/2027. Ayudas dinerarias. Resolución definitiva",
+      "descripcion": "⏳ Plazo hasta 11/01/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/becas_alumnado/programa-gratuidad-libros-texto-releo-plus/programa-gratuidad-libros-texto-releo-plus-2026-2027/programa-gratuidad-libros-texto-releo-plus-2026-2027-ayudas",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-27",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_anduva",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Programa de gratuidad de libros de texto RELEO PLUS 2026/2027. Ayudas dinerarias. Resolución definitiva",
+      "descripcion": "⏳ Plazo hasta 11/01/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/becas_alumnado/programa-gratuidad-libros-texto-releo-plus/programa-gratuidad-libros-texto-releo-plus-2026-2027/programa-gratuidad-libros-texto-releo-plus-2026-2027-ayudas",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-27",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_cervantes",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Programa de gratuidad de libros de texto RELEO PLUS 2026/2027. Ayudas dinerarias. Resolución definitiva",
+      "descripcion": "⏳ Plazo hasta 11/01/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/becas_alumnado/programa-gratuidad-libros-texto-releo-plus/programa-gratuidad-libros-texto-releo-plus-2026-2027/programa-gratuidad-libros-texto-releo-plus-2026-2027-ayudas",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-27",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_lacharca",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Programa de gratuidad de libros de texto RELEO PLUS 2026/2027. Ayudas dinerarias. Resolución definitiva",
+      "descripcion": "⏳ Plazo hasta 11/01/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/becas_alumnado/programa-gratuidad-libros-texto-releo-plus/programa-gratuidad-libros-texto-releo-plus-2026-2027/programa-gratuidad-libros-texto-releo-plus-2026-2027-ayudas",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-27",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_matillas",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Programa de gratuidad de libros de texto RELEO PLUS 2026/2027. Ayudas dinerarias. Resolución definitiva",
+      "descripcion": "⏳ Plazo hasta 11/01/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/becas_alumnado/programa-gratuidad-libros-texto-releo-plus/programa-gratuidad-libros-texto-releo-plus-2026-2027/programa-gratuidad-libros-texto-releo-plus-2026-2027-ayudas",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-27",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_angeles",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Programa de gratuidad de libros de texto RELEO PLUS 2026/2027. Ayudas dinerarias. Resolución definitiva",
+      "descripcion": "⏳ Plazo hasta 11/01/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/becas_alumnado/programa-gratuidad-libros-texto-releo-plus/programa-gratuidad-libros-texto-releo-plus-2026-2027/programa-gratuidad-libros-texto-releo-plus-2026-2027-ayudas",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-27",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_principe",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Programa de gratuidad de libros de texto RELEO PLUS 2026/2027. Ayudas dinerarias. Resolución definitiva",
+      "descripcion": "⏳ Plazo hasta 11/01/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/becas_alumnado/programa-gratuidad-libros-texto-releo-plus/programa-gratuidad-libros-texto-releo-plus-2026-2027/programa-gratuidad-libros-texto-releo-plus-2026-2027-ayudas",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-27",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_altamira",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Programa de gratuidad de libros de texto RELEO PLUS 2026/2027. Ayudas dinerarias. Resolución definitiva",
+      "descripcion": "⏳ Plazo hasta 11/01/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/becas_alumnado/programa-gratuidad-libros-texto-releo-plus/programa-gratuidad-libros-texto-releo-plus-2026-2027/programa-gratuidad-libros-texto-releo-plus-2026-2027-ayudas",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-27",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "col_safam",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Programa de gratuidad de libros de texto RELEO PLUS 2026/2027. Ayudas dinerarias. Resolución definitiva",
+      "descripcion": "⏳ Plazo hasta 11/01/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/becas_alumnado/programa-gratuidad-libros-texto-releo-plus/programa-gratuidad-libros-texto-releo-plus-2026-2027/programa-gratuidad-libros-texto-releo-plus-2026-2027-ayudas",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-27",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "col_sscc",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Programa de gratuidad de libros de texto RELEO PLUS 2026/2027. Ayudas dinerarias. Resolución definitiva",
+      "descripcion": "⏳ Plazo hasta 11/01/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/becas_alumnado/programa-gratuidad-libros-texto-releo-plus/programa-gratuidad-libros-texto-releo-plus-2026-2027/programa-gratuidad-libros-texto-releo-plus-2026-2027-ayudas",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-27",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ies_urbina",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Programa de gratuidad de libros de texto RELEO PLUS 2026/2027. Ayudas dinerarias. Resolución definitiva",
+      "descripcion": "⏳ Plazo hasta 11/01/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/becas_alumnado/programa-gratuidad-libros-texto-releo-plus/programa-gratuidad-libros-texto-releo-plus-2026-2027/programa-gratuidad-libros-texto-releo-plus-2026-2027-ayudas",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-27",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ies_obarenes",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "5.ª edición del concurso escolar 2040 - Si nada cambia",
+      "descripcion": "⏳ Plazo hasta 28/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/5-edicion-concurso-escolar-2040-cambia",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-19",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_anduva",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "5.ª edición del concurso escolar 2040 - Si nada cambia",
+      "descripcion": "⏳ Plazo hasta 28/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/5-edicion-concurso-escolar-2040-cambia",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-19",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_cervantes",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "5.ª edición del concurso escolar 2040 - Si nada cambia",
+      "descripcion": "⏳ Plazo hasta 28/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/5-edicion-concurso-escolar-2040-cambia",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-19",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_lacharca",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "5.ª edición del concurso escolar 2040 - Si nada cambia",
+      "descripcion": "⏳ Plazo hasta 28/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/5-edicion-concurso-escolar-2040-cambia",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-19",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_matillas",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "5.ª edición del concurso escolar 2040 - Si nada cambia",
+      "descripcion": "⏳ Plazo hasta 28/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/5-edicion-concurso-escolar-2040-cambia",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-19",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_angeles",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "5.ª edición del concurso escolar 2040 - Si nada cambia",
+      "descripcion": "⏳ Plazo hasta 28/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/5-edicion-concurso-escolar-2040-cambia",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-19",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_principe",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "5.ª edición del concurso escolar 2040 - Si nada cambia",
+      "descripcion": "⏳ Plazo hasta 28/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/5-edicion-concurso-escolar-2040-cambia",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-19",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_altamira",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "5.ª edición del concurso escolar 2040 - Si nada cambia",
+      "descripcion": "⏳ Plazo hasta 28/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/5-edicion-concurso-escolar-2040-cambia",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-19",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "col_safam",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "5.ª edición del concurso escolar 2040 - Si nada cambia",
+      "descripcion": "⏳ Plazo hasta 28/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/5-edicion-concurso-escolar-2040-cambia",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-19",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "col_sscc",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "5.ª edición del concurso escolar 2040 - Si nada cambia",
+      "descripcion": "⏳ Plazo hasta 28/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/5-edicion-concurso-escolar-2040-cambia",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-19",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ies_urbina",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "5.ª edición del concurso escolar 2040 - Si nada cambia",
+      "descripcion": "⏳ Plazo hasta 28/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/5-edicion-concurso-escolar-2040-cambia",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-19",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ies_obarenes",
+      "orden_edu": 47
     }
   ],
   "farmacia_guardia": {
