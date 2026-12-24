@@ -697,7 +697,7 @@ def obtener_datos():
             datos.append(item)
     
     ahora_es = datetime.now(ZoneInfo("Europe/Madrid")).strftime("%d-%m-%y %H:%M")
-    datos = datos[:250]
+    datos = datos[:1500]
     return {"ultima_actualizacion": ahora_es, "contenido": datos}
 
 
@@ -727,7 +727,7 @@ def verificar_enlace_ligero(url):
 def auditar_enlaces_y_guardar_salud(datos, ahora_es):
     enlaces_caidos = []
     # Comprobar guias, alertas activas y las 25 novedades mas recientes
-    candidatos = [i for i in datos if i.get('categoria') in ('Guías', 'Alertas', 'Miranda')][:35]
+    candidatos = [i for i in datos if i.get('categoria') in ('Guías', 'Alertas', 'Miranda', 'Mi Ciudad')][:35]
     candidatos += [i for i in datos if i.get('categoria') == 'Ayudas'][:15]
     vistos_audit = set()
     for item in candidatos:
@@ -823,7 +823,7 @@ def guardar_datos(datos):
                     items.extend([i for i in bak if i.get('categoria') == cat_req][:15])
         except Exception:
             pass
-    items = items[:260]
+    items = items[:1500]
     cats = {i.get('categoria') for i in items}
     if len(items) < 15 or not {'Alertas', 'Ayudas', 'Miranda'}.issubset(cats):
         print(f"🛡️ Guardarraíl activado: lote anómalo ({len(items)} items), se conserva {CONTENIDO_FILE} intacto.")
