@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "24-12-26 21:16",
+  "ultima_actualizacion": "24-12-26 21:32",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1570,6 +1570,17 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
+      "titulo": "🚧 DGT A-1: 3 tramos afectados",
+      "descripcion": "Incidencias activas en A-1: Meteorología adversa en Rubena, Burgos km 252.0 · Meteorología adversa en Fuentespina, Burgos km 153.0 · Meteorología adversa en Fontioso, Burgos km 187.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.378532,-3.5912225&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
       "titulo": "🚨 DGT A-231: 2 tramos afectados",
       "descripcion": "Incidencias activas en A-231: Meteorología adversa en Villalbilla de Burgos, Burgos km 157.0 · Vehículo detenido / averiado en Sasamón, Burgos km 136.898.",
       "accion": "Ver tramo en mapa ↗",
@@ -1743,17 +1754,6 @@
       "permanente": true,
       "orden_edu": 33,
       "fecha": "2026-12-24"
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-121: Vehículo detenido / averiado en Hoyales de Roa, Burgos km 4.002",
-      "descripcion": "Incidencia activa en BU-121: Vehículo detenido / averiado en Hoyales de Roa, Burgos km 4.002.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.65557,-3.86208&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
     },
     {
       "tipo": "alerta",
