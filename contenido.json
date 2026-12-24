@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "24-12-26 14:17",
+  "ultima_actualizacion": "24-12-26 17:32",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1570,10 +1570,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT A-231: 2 tramos afectados",
-      "descripcion": "Incidencias activas en A-231: Meteorología adversa en Villalbilla de Burgos, Burgos km 157.0 · Vehículo detenido / averiado en Villanueva de Argaño, Burgos km 144.024.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.34826,-3.79394&z=13",
+      "titulo": "🌫️ AEMET: Nivel amarillo por Nieblas en Meseta de Burgos",
+      "descripcion": "Visibilidad: 100 m. Pueden ser engelantes. Empieza hoy jueves a las 22:00 y acaba a las mañana viernes a las 11:59. Zonas: Meseta de Burgos.",
+      "accion": "Ver mapa AEMET (Nieblas) ↗",
+      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#nieblas",
       "ambito": "Burgos",
       "fecha": "2026-12-24",
       "tiempo_real": true
@@ -1581,10 +1581,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🌫️ AEMET: Nivel amarillo por Nieblas en Meseta de Burgos",
-      "descripcion": "Visibilidad: 100 m. Pueden ser engelantes. Empieza hoy jueves a las 22:00 y acaba a las mañana viernes a las 11:59. Zonas: Meseta de Burgos.",
-      "accion": "Ver mapa AEMET (Nieblas) ↗",
-      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#nieblas",
+      "titulo": "🚨 DGT A-1: 2 tramos afectados",
+      "descripcion": "Incidencias activas en A-1: Meteorología adversa en Burgos, Burgos km 244.0 · Vehículo detenido / averiado en Pardilla, Burgos km 144.284.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.339184,-3.6307464&z=13",
       "ambito": "Burgos",
       "fecha": "2026-12-24",
       "tiempo_real": true
@@ -1674,6 +1674,17 @@
       "permanente": true,
       "orden_edu": 38,
       "fecha": "2026-12-24"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT BU-V-6281: Vehículo detenido / averiado en Quintanilla Vivar, Burgos km 0.462",
+      "descripcion": "Incidencia activa en BU-V-6281: Vehículo detenido / averiado en Quintanilla Vivar, Burgos km 0.462.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.412754,-3.6862912&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
     },
     {
       "titulo": "Admisiones y Solicitud de Entrevista Familias (Sagrados Corazones)",
@@ -1888,21 +1899,6 @@
       "ambito": "Burgos",
       "fecha": "2026-12-24",
       "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Miranda",
-      "titulo": "🚨 DGT N-1: Vehículo detenido / averiado en Burgos, Burgos km 245.329",
-      "descripcion": "Incidencia activa en N-1: Vehículo detenido / averiado en Burgos, Burgos km 245.329.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.363884,-3.6250653&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true,
-      "subcategoria": "bandos",
-      "subcategorias": [
-        "bandos"
-      ]
     },
     {
       "titulo": "Comedor Escolar: Normas y Solicitud de Plaza (CEIP Cervantes)",
@@ -2497,6 +2493,17 @@
       "subcategorias": [
         "todo_el_ano"
       ]
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT BU-30: Meteorología adversa en Burgos, Burgos km 25.0",
+      "descripcion": "Incidencia activa en BU-30: Meteorología adversa en Burgos, Burgos km 25.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.373184,-3.6433656&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
     },
     {
       "titulo": "Madrugadores: Cuota 16 €/mes y Solicitud (CEIP Cervantes)",
