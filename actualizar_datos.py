@@ -832,7 +832,7 @@ def guardar_datos(datos):
         stop_w = {'para','con','por','los','las','del','una','unos','unas','sobre','entre','mediante','ayudas','ayuda','subvenciones','subvencion','convocatoria','extracto','resolucion','orden','bases','curso','ano','castilla','leon','miranda','ebro','programa','fomento','desarrollo','financiacion','destinadas','dirigidas'}
         set_w = {w for w in re.findall(r'[a-záéíóúñ]{4,}', re.sub(r'\([^)]*\)$', '', it.get('titulo', '')).lower()) if w not in stop_w}
         if not cid_i and len(set_w) >= 3:
-            if any(prev_cat == cat_sem and (len(set_w & prev_set) / len(set_w | prev_set)) >= 0.72 for prev_cat, prev_set in huellas_tokens):
+            if any(prev_cat == cat_sem and (len(set_w & prev_set) / len(set_w | prev_set)) >= 0.78 for prev_cat, prev_set in huellas_tokens):
                 descartados_sem.append(it.get('titulo', '')[:70])
                 continue
             huellas_tokens.append((cat_sem, set_w))
@@ -850,6 +850,13 @@ def guardar_datos(datos):
     if descartados_sem:
         print(f"🧹 Dedup semántico transversal: {len(descartados_sem)} evitados -> {descartados_sem[:4]}")
     datos['contenido'] = items = items_limpios
+    if os.path.exists("estado_robot.json"):
+        try:
+            st_g = json.load(open("estado_robot.json", encoding="utf-8"))
+            st_g["total_items"] = len(items_limpios)
+            json.dump(st_g, open("estado_robot.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+        except Exception:
+            pass
     if os.path.exists('contenido.bak1.json'):
         try:
             bak = json.load(open('contenido.bak1.json', encoding='utf-8')).get('contenido', [])
@@ -998,7 +1005,7 @@ def auditar_web_item(it):
     if not url.startswith("http"): return it
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-        html = urllib.request.urlopen(req, timeout=8).read().decode("utf-8", "ignore")
+        html = urllib.request.urlopen(req, timeout=8).read(2 * 1024 * 1024).decode("utf-8", "ignore")
         cuerpo = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", html, flags=re.S | re.I)
         cuerpo = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", cuerpo))
         c_low = cuerpo.lower()
