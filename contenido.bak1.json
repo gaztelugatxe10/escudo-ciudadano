@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "24-12-26 16:32",
+  "ultima_actualizacion": "24-12-26 16:46",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1570,32 +1570,21 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
+      "titulo": "🚨 DGT N-627: 2 tramos afectados",
+      "descripcion": "Incidencias activas en N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2 · Vehículo detenido / averiado en Quintanilla Vivar, Burgos km 9.511.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
       "titulo": "🌫️ AEMET: Nivel amarillo por Nieblas en Meseta de Burgos",
       "descripcion": "Visibilidad: 100 m. Pueden ser engelantes. Empieza hoy jueves a las 22:00 y acaba a las mañana viernes a las 11:59. Zonas: Meseta de Burgos.",
       "accion": "Ver mapa AEMET (Nieblas) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#nieblas",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT A-1: 2 tramos afectados",
-      "descripcion": "Incidencias activas en A-1: Meteorología adversa en Rubena, Burgos km 252.0 · Vehículo detenido / averiado en Cogollos, Burgos km 223.42.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.378532,-3.5912225&z=13",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-30: 2 tramos afectados",
-      "descripcion": "Incidencias activas en BU-30: Meteorología adversa en Burgos, Burgos km 25.0 · Vehículo detenido / averiado en Burgos, Burgos km 25.194.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.373184,-3.6433656&z=13",
       "ambito": "Burgos",
       "fecha": "2026-12-24",
       "tiempo_real": true
@@ -1699,17 +1688,6 @@
       "fecha": "2026-12-24"
     },
     {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT CL-127: Vehículo detenido / averiado en Condado de Treviño, Burgos km 5.244",
-      "descripcion": "Incidencia activa en CL-127: Vehículo detenido / averiado en Condado de Treviño, Burgos km 5.244.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.73581,-2.78255&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
-    },
-    {
       "titulo": "Bolsa de Empleo FP Alumnos y Empresas (bolsaempleo@rioebrofp.es)",
       "descripcion": "Intermediación laboral FPempresa (Sanidad, Industria, Informática, Vehículos). Tel: 947 102 821.",
       "enlace": "https://cifprioebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=25",
@@ -1788,6 +1766,17 @@
       "permanente": true,
       "orden_edu": 46,
       "fecha": "2026-12-24"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT A-231: Meteorología adversa en Villalbilla de Burgos, Burgos km 157.0",
+      "descripcion": "Incidencia activa en A-231: Meteorología adversa en Villalbilla de Burgos, Burgos km 157.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.34826,-3.79394&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
     },
     {
       "titulo": "Portal Oficial EEI Nuestra Señora de Altamira (0–3 años)",
@@ -1899,17 +1888,6 @@
       "centro_id": "ceip_angeles",
       "orden_edu": 35,
       "fecha": "2026-12-24"
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2",
-      "descripcion": "Incidencia activa en N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
     },
     {
       "titulo": "Comedor Escolar: Normas y Solicitud de Plaza (CEIP Cervantes)",
@@ -2506,6 +2484,17 @@
       ]
     },
     {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT BU-30: Meteorología adversa en Burgos, Burgos km 25.0",
+      "descripcion": "Incidencia activa en BU-30: Meteorología adversa en Burgos, Burgos km 25.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.373184,-3.6433656&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
+    },
+    {
       "titulo": "Madrugadores: Cuota 16 €/mes y Solicitud (CEIP Cervantes)",
       "descripcion": "Enviar impreso a 09003861@educa.jcyl.es y madrugadorescervantes@gmail.com.",
       "enlace": "https://ceip-cervantes.centros.educa.jcyl.es/sitio/upload/SOLICITUD_PLAZA_MADRUGADORES.pdf",
@@ -2526,6 +2515,17 @@
       "centro_id": "cepa_aquende",
       "orden_edu": 32,
       "fecha": "2026-12-24"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT A-1: Meteorología adversa en Rubena, Burgos km 252.0",
+      "descripcion": "Incidencia activa en A-1: Meteorología adversa en Rubena, Burgos km 252.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.378532,-3.5912225&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
     },
     {
       "titulo": "Madrugadores: Entrada flexible 07:45 a 09:00 (CEIP Altamira)",
