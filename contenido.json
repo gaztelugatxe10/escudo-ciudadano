@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "24-12-26 17:46",
+  "ultima_actualizacion": "24-12-26 18:01",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1710,6 +1710,17 @@
       "fecha": "2026-12-24"
     },
     {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT N-122a: Vehículo detenido / averiado en Aranda de Duero, Burgos km 270.577",
+      "descripcion": "Incidencia activa en N-122a: Vehículo detenido / averiado en Aranda de Duero, Burgos km 270.577.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=41.67263,-3.6955&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
+    },
+    {
       "titulo": "Oferta Formativa 2026/2027 Adultos (CEPA Real Aquende)",
       "descripcion": "ESPA (Secundaria), Español para extranjeros, Inglés, Informática, Fontanería y Pruebas Libres.",
       "enlace": "https://ceparealaquende.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=26&wid_item=73",
@@ -1727,6 +1738,17 @@
       "descripcion": "Incidencia activa en N-122: Vehículo detenido / averiado en La Vid y Barrios, Burgos km 249.0.",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=41.62585,-3.457162&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT CL-629: Vehículo detenido / averiado en Valle de Mena, Burgos km 102.702",
+      "descripcion": "Incidencia activa en CL-629: Vehículo detenido / averiado en Valle de Mena, Burgos km 102.702.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=43.122547,-3.2614453&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-24",
       "tiempo_real": true
@@ -1777,17 +1799,6 @@
       "permanente": true,
       "orden_edu": 46,
       "fecha": "2026-12-24"
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT A-231: Meteorología adversa en Villalbilla de Burgos, Burgos km 157.0",
-      "descripcion": "Incidencia activa en A-231: Meteorología adversa en Villalbilla de Burgos, Burgos km 157.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.34826,-3.79394&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
     },
     {
       "titulo": "Portal Oficial EEI Nuestra Señora de Altamira (0–3 años)",
@@ -2493,17 +2504,6 @@
       "subcategorias": [
         "todo_el_ano"
       ]
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT BU-30: Meteorología adversa en Burgos, Burgos km 25.0",
-      "descripcion": "Incidencia activa en BU-30: Meteorología adversa en Burgos, Burgos km 25.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.373184,-3.6433656&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
     },
     {
       "titulo": "Madrugadores: Cuota 16 €/mes y Solicitud (CEIP Cervantes)",
