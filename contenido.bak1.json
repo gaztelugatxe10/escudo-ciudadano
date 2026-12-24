@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "24-12-26 14:17",
+  "ultima_actualizacion": "24-12-26 14:32",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1325,17 +1325,6 @@
       "orden_edu": 47
     },
     {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT AP-1: 4 tramos afectados",
-      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0 · Daños en infraestructura en Pancorbo, Burgos km 59.0 · Meteorología adversa en Rubena, Burgos km 10.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
-    },
-    {
       "tipo": "ayuda",
       "categoria": "Ayudas",
       "titulo": "Subvenciones para la financiación del programa específico de itinerarios personalizados de inserción sociolaboral para personas con discapacidad (Años 2025 y 2026)",
@@ -1676,6 +1665,17 @@
       "fecha": "2026-12-24"
     },
     {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT CL-629: Vehículo detenido / averiado en Merindad de Montija, Burgos km 84.093",
+      "descripcion": "Incidencia activa en CL-629: Vehículo detenido / averiado en Merindad de Montija, Burgos km 84.093.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=43.087517,-3.444476&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
+    },
+    {
       "titulo": "Admisiones y Solicitud de Entrevista Familias (Sagrados Corazones)",
       "descripcion": "Presentación de proyectos educativos por etapa y solicitud de entrevista en C/ San Francisco, 15.",
       "enlace": "https://www.ssccmiranda.com/admisiones/",
@@ -1745,17 +1745,6 @@
       "fecha": "2026-12-24"
     },
     {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3",
-      "descripcion": "Incidencia activa en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
-    },
-    {
       "titulo": "Libros de Texto 2026/2027 y Guía Compra Educamos (Sagrada Familia)",
       "descripcion": "Compra por lotes en Educamos (pago antes del 3 sept). Dudas: libros@sfm.fundacioneducere.es.",
       "enlace": "https://safamiranda.blogspot.com/p/libros-de-texto.html",
@@ -1820,6 +1809,17 @@
       "permanente": true,
       "orden_edu": 37,
       "fecha": "2026-12-24"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT VS-A-1-C: Vehículo detenido / averiado en Lerma, Burgos km 203.215",
+      "descripcion": "Incidencia activa en VS-A-1-C: Vehículo detenido / averiado en Lerma, Burgos km 203.215.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.03765,-3.75462&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
     },
     {
       "titulo": "Programa Madrugadores 07:45–09:15 y 08:45–09:15 (Sagrados Corazones)",
@@ -1892,10 +1892,10 @@
     {
       "tipo": "alerta",
       "categoria": "Miranda",
-      "titulo": "🚨 DGT N-1: Vehículo detenido / averiado en Burgos, Burgos km 245.329",
-      "descripcion": "Incidencia activa en N-1: Vehículo detenido / averiado en Burgos, Burgos km 245.329.",
+      "titulo": "🚨 DGT N-1: Vehículo detenido / averiado en Burgos, Burgos km 243.149",
+      "descripcion": "Incidencia activa en N-1: Vehículo detenido / averiado en Burgos, Burgos km 243.149.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.363884,-3.6250653&z=15",
+      "enlace": "https://www.google.com/maps?q=42.35308,-3.64874&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-24",
       "tiempo_real": true,
