@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "24-12-26 09:46",
+  "ultima_actualizacion": "24-12-26 10:02",
   "contenido": [
     {
       "tipo": "alerta",
@@ -37,10 +37,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2",
-      "descripcion": "Incidencia activa en N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2.",
+      "titulo": "🚨 DGT N-627: 2 tramos afectados",
+      "descripcion": "Incidencias activas en N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2 · Vehículo detenido / averiado en Merindad de Río Ubierna, Burgos km 10.301.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=15",
+      "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=13",
       "ambito": "Burgos",
       "fecha": "2026-12-24",
       "tiempo_real": true
@@ -59,8 +59,8 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT A-231: 3 tramos afectados",
-      "descripcion": "Incidencias activas en A-231: Meteorología adversa en Villalbilla de Burgos, Burgos km 157.0 · Vehículo detenido / averiado en Sasamón, Burgos km 138.111 · Vehículo detenido / averiado en Sasamón, Burgos km 138.203.",
+      "titulo": "🚨 DGT A-231: 2 tramos afectados",
+      "descripcion": "Incidencias activas en A-231: Meteorología adversa en Villalbilla de Burgos, Burgos km 157.0 · Vehículo detenido / averiado en Sasamón, Burgos km 138.203.",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.34826,-3.79394&z=13",
       "ambito": "Burgos",
@@ -81,10 +81,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT VS-A-1-D: Vehículo detenido / averiado en Villagonzalo Pedernales, Burgos km 234.349",
-      "descripcion": "Incidencia activa en VS-A-1-D: Vehículo detenido / averiado en Villagonzalo Pedernales, Burgos km 234.349.",
+      "titulo": "🚧 DGT N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3",
+      "descripcion": "Incidencia activa en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.30542,-3.70298&z=15",
+      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-24",
       "tiempo_real": true
@@ -92,10 +92,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-P-1001: 2 tramos afectados",
-      "descripcion": "Incidencias activas en BU-P-1001: Vehículo detenido / averiado en Burgos, Burgos km 0.325 · Vehículo detenido / averiado en Villagonzalo Pedernales, Burgos km 4.581.",
+      "titulo": "🚧 DGT BU-30: Meteorología adversa en Burgos, Burgos km 25.0",
+      "descripcion": "Incidencia activa en BU-30: Meteorología adversa en Burgos, Burgos km 25.0.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.33263,-3.70374&z=13",
+      "enlace": "https://www.google.com/maps?q=42.373184,-3.6433656&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-24",
       "tiempo_real": true
