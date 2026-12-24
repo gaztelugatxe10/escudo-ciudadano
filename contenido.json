@@ -1688,6 +1688,17 @@
       "fecha": "2026-12-24"
     },
     {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT BU-P-1102: Vehículo detenido / averiado en Aranda de Duero, Burgos km 0.513",
+      "descripcion": "Incidencia activa en BU-P-1102: Vehículo detenido / averiado en Aranda de Duero, Burgos km 0.513.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=41.67875,-3.70167&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
+    },
+    {
       "titulo": "Bolsa de Empleo FP Alumnos y Empresas (bolsaempleo@rioebrofp.es)",
       "descripcion": "Intermediación laboral FPempresa (Sanidad, Industria, Informática, Vehículos). Tel: 947 102 821.",
       "enlace": "https://cifprioebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=25",

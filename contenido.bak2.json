@@ -2,6 +2,1572 @@
   "ultima_actualizacion": "24-12-26 12:54",
   "contenido": [
     {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Bono alquiler joven en la Comunidad de Castilla y León",
+      "descripcion": "⏳ Plazo hasta 20/01/2027 · Convocar el Bono Alquiler Joven para facilitar el acceso y disfrute de una vivienda o habitación en régimen de alquiler o cesión de uso a personas jóvenes con escasos recursos económicos residentes en Castilla y León,...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285193085226/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "vivienda"
+      ],
+      "subcategoria": "vivienda"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a financiar proyectos de expansión internacional de las PYMES de Castilla y León (2026)",
+      "descripcion": "⏳ Plazo hasta 28/02/2027 · Convocatoria, en régimen de concurrencia no competitiva, para la concesión de subvenciones destinadas a financiar los proyectos de expansión internacional de las pymes de Castilla y León con el fin de mejorar su compe...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285663561098/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para facilitar la obtención del permiso de conducción de la clase B a las personas jóvenes de Castilla y León",
+      "descripcion": "⏳ Plazo hasta 15/01/2027 · Convocar, en régimen de concurrencia competitiva, la concesión de subvenciones para facilitar la obtención del permiso de conducción de la clase B a las personas jóvenes de Castilla y León, con la finalidad de fomenta...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285684640457/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "familia"
+      ],
+      "subcategoria": "familia"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para la financiación de actividades de participación educativa llevadas a cabo por las asociaciones de madres y padres de alumnos de enseñanza no universitaria de la Comunidad de Castilla y León (Curso 2026-2027)",
+      "descripcion": "⏳ Plazo hasta 05/02/2027 · Convocar subvenciones, en régimen de concurrencia competitiva, destinadas a la financiación de las actividades de participación educativa llevadas a cabo por asociaciones de madres y padres de alumnos de enseñanza no ...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705338589/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "becas"
+      ],
+      "subcategoria": "becas"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones del programa de formación a la carta en empresas con carácter dual (FORCAREM II)",
+      "descripcion": "⏳ Plazo hasta 31/03/2027 · Convocar para el año 2026, en régimen de concesión directa, las subvenciones del Programa de formación a la carta en empresas con carácter dual (FORCAREM II) que tienen por objeto promover la formalización de contrato...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285632140652/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones del Programa de formación de trabajadores ocupados en empresas que desarrollen proyectos o actividades con efecto incentivador (FORTRA) período 2026-2027",
+      "descripcion": "⏳ Plazo hasta 31/05/2027 · Convocar, para los años 2026 y 2027, subvenciones del Programa de formación de personas trabajadoras ocupadas, con la finalidad de financiar acciones de formación profesional para el empleo organizadas por empresas qu...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638706518/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para la financiación de costes salariales de trabajadores con discapacidad en centros especiales de empleo (2027)",
+      "descripcion": "⏳ Plazo hasta 31/12/2026 · Convocatoria de subvenciones dirigidas a la financiación de los costes salariales de los trabajadores con discapacidad en los centros especiales de empleo para el año 2027. Serán subvencionables los costes salariales ...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285695518131/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas a inversiones materiales e inmateriales en instalaciones de transformación y en infraestructuras vitivinícolas así como en estructuras e instrumentos de comercialización (Línea V13)",
+      "descripcion": "⏳ Plazo hasta 31/03/2027 · Prestar apoyo financiero a las inversiones materiales e inmateriales en instalaciones de transformación e infraestructuras vinícolas, así como en estructuras e instrumentos de comercialización, incluso con el fin de m...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285692494937/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Subvenciones para la financiación de actividades de participación educativa llevadas a cabo por las asociaciones de madres y padres de alumnos de enseñanza no universitaria de la Comunidad de Castilla y León (Curso 2026-2027)",
+      "descripcion": "⏳ Plazo hasta 05/02/2027 · Convocar subvenciones, en régimen de concurrencia competitiva, destinadas a la financiación de las actividades de participación educativa llevadas a cabo por asociaciones de madres y padres de alumnos de enseñanza no ...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705338589/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "centro_id": "ies_urbina",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Subvenciones para la financiación de actividades de participación educativa llevadas a cabo por las asociaciones de madres y padres de alumnos de enseñanza no universitaria de la Comunidad de Castilla y León (Curso 2026-2027)",
+      "descripcion": "⏳ Plazo hasta 05/02/2027 · Convocar subvenciones, en régimen de concurrencia competitiva, destinadas a la financiación de las actividades de participación educativa llevadas a cabo por asociaciones de madres y padres de alumnos de enseñanza no ...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705338589/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "centro_id": "ies_obarenes",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Subvenciones para la financiación de actividades de participación educativa llevadas a cabo por las asociaciones de madres y padres de alumnos de enseñanza no universitaria de la Comunidad de Castilla y León (Curso 2026-2027)",
+      "descripcion": "⏳ Plazo hasta 05/02/2027 · Convocar subvenciones, en régimen de concurrencia competitiva, destinadas a la financiación de las actividades de participación educativa llevadas a cabo por asociaciones de madres y padres de alumnos de enseñanza no ...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705338589/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "centro_id": "col_sscc",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a favorecer la digitalización básica en las microempresas de Castilla y León",
+      "descripcion": "⏳ Plazo hasta 15/02/2027 · Concesión de subvenciones, en régimen de concurrencia no competitiva atendiendo a su orden de presentación, destinadas a financiar los proyectos de digitalización básica en las microempresas de Castilla y León.",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285693554264/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo"
+    },
+    {
+      "titulo": "Bono Social Eléctrico y Térmico (Descuento Factura Luz y Calefacción)",
+      "descripcion": "⏳ Plazo hasta 23/02/2027 · Ayuda continua del Ministerio para consumidores vulnerables y familias numerosas.",
+      "enlace": "https://www.bonosocial.gob.es/",
+      "fuente": "Ministerio Transición Ecológica",
+      "categoria": "Ayudas",
+      "subcategoria": "energia",
+      "subcategorias": [
+        "energia"
+      ],
+      "permanente": true,
+      "fecha": "2026-12-24",
+      "auditado_web": true
+    },
+    {
+      "titulo": "V Edición del Certamen Internacional de Poesía para Jóvenes Magdalena Sánchez Blesa.",
+      "descripcion": "⏳ Plazo hasta 17/03/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/v-edicion-certamen-internacional-poesia-jovenes-magdalena-s",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Ayudas",
+      "subcategoria": "todo_el_ano",
+      "fecha": "2026-12-23",
+      "auditado_web": true,
+      "subcategorias": [
+        "todo_el_ano"
+      ]
+    },
+    {
+      "titulo": "13ª edición del Concurso de Investigación Química VICENTE GARRIDO CAPA",
+      "descripcion": "⏳ Plazo hasta 07/01/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/13-edicion-concurso-investigacion-quimica-vicente-garrido-c",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Ayudas",
+      "subcategoria": "todo_el_ano",
+      "fecha": "2026-12-21",
+      "auditado_web": true,
+      "subcategorias": [
+        "todo_el_ano"
+      ]
+    },
+    {
+      "titulo": "Concurso Escolar de Educación Financiera 2026-2027",
+      "descripcion": "⏳ Plazo hasta 30/06/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/temas/calidad-evaluacion/competencia-financiera-emprendimiento/concurso-escolar-educacion-financiera-2026-2027",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Ayudas",
+      "subcategoria": "becas",
+      "fecha": "2026-12-15",
+      "auditado_web": true,
+      "subcategorias": [
+        "becas"
+      ]
+    },
+    {
+      "titulo": "Concurso escolar para la realización de trabajos relacionados con la prevención de riesgos laborales 2026",
+      "descripcion": "⏳ Plazo hasta 04/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/concurso-escolar-realizacion-trabajos-relacionados-prevenci",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Ayudas",
+      "subcategoria": "becas",
+      "fecha": "2026-12-14",
+      "auditado_web": true,
+      "subcategorias": [
+        "becas"
+      ]
+    },
+    {
+      "titulo": "3.ª edición del Concurso de Carteles de la V Miniolimpiada de Química de Castilla y León.",
+      "descripcion": "⏳ Plazo hasta 22/01/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/3-edicion-concurso-carteles-v-miniolimpiada-quimica-castill",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Ayudas",
+      "subcategoria": "todo_el_ano",
+      "fecha": "2026-12-04",
+      "auditado_web": true,
+      "subcategorias": [
+        "todo_el_ano"
+      ]
+    },
+    {
+      "titulo": "Programa de gratuidad de libros de texto RELEO PLUS 2026/2027. Ayudas dinerarias. Resolución definitiva",
+      "descripcion": "⏳ Plazo hasta 11/01/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/becas_alumnado/programa-gratuidad-libros-texto-releo-plus/programa-gratuidad-libros-texto-releo-plus-2026-2027/programa-gratuidad-libros-texto-releo-plus-2026-2027-ayudas",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Ayudas",
+      "subcategoria": "becas",
+      "fecha": "2026-11-27",
+      "auditado_web": true,
+      "subcategorias": [
+        "becas"
+      ]
+    },
+    {
+      "titulo": "5.ª edición del concurso escolar 2040 - Si nada cambia",
+      "descripcion": "⏳ Plazo hasta 28/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/5-edicion-concurso-escolar-2040-cambia",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Ayudas",
+      "subcategoria": "becas",
+      "fecha": "2026-11-19",
+      "auditado_web": true,
+      "subcategorias": [
+        "becas"
+      ]
+    },
+    {
+      "titulo": "X Premios al Mérito y Liderazgo",
+      "descripcion": "⏳ Plazo hasta 15/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/x-premios-merito-liderazgo",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Ayudas",
+      "subcategoria": "todo_el_ano",
+      "fecha": "2026-11-11",
+      "auditado_web": true,
+      "subcategorias": [
+        "todo_el_ano"
+      ]
+    },
+    {
+      "titulo": "Concurso Escolar de Educación Financiera 2026-2027",
+      "descripcion": "⏳ Plazo hasta 30/06/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/temas/calidad-evaluacion/competencia-financiera-emprendimiento/concurso-escolar-educacion-financiera-2026-2027",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-15",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_anduva",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso Escolar de Educación Financiera 2026-2027",
+      "descripcion": "⏳ Plazo hasta 30/06/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/temas/calidad-evaluacion/competencia-financiera-emprendimiento/concurso-escolar-educacion-financiera-2026-2027",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-15",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_cervantes",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso Escolar de Educación Financiera 2026-2027",
+      "descripcion": "⏳ Plazo hasta 30/06/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/temas/calidad-evaluacion/competencia-financiera-emprendimiento/concurso-escolar-educacion-financiera-2026-2027",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-15",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_lacharca",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso Escolar de Educación Financiera 2026-2027",
+      "descripcion": "⏳ Plazo hasta 30/06/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/temas/calidad-evaluacion/competencia-financiera-emprendimiento/concurso-escolar-educacion-financiera-2026-2027",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-15",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_matillas",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso Escolar de Educación Financiera 2026-2027",
+      "descripcion": "⏳ Plazo hasta 30/06/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/temas/calidad-evaluacion/competencia-financiera-emprendimiento/concurso-escolar-educacion-financiera-2026-2027",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-15",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_angeles",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso Escolar de Educación Financiera 2026-2027",
+      "descripcion": "⏳ Plazo hasta 30/06/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/temas/calidad-evaluacion/competencia-financiera-emprendimiento/concurso-escolar-educacion-financiera-2026-2027",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-15",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_principe",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso Escolar de Educación Financiera 2026-2027",
+      "descripcion": "⏳ Plazo hasta 30/06/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/temas/calidad-evaluacion/competencia-financiera-emprendimiento/concurso-escolar-educacion-financiera-2026-2027",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-15",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_altamira",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso Escolar de Educación Financiera 2026-2027",
+      "descripcion": "⏳ Plazo hasta 30/06/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/temas/calidad-evaluacion/competencia-financiera-emprendimiento/concurso-escolar-educacion-financiera-2026-2027",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-15",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "col_safam",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso Escolar de Educación Financiera 2026-2027",
+      "descripcion": "⏳ Plazo hasta 30/06/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/temas/calidad-evaluacion/competencia-financiera-emprendimiento/concurso-escolar-educacion-financiera-2026-2027",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-15",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "col_sscc",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso Escolar de Educación Financiera 2026-2027",
+      "descripcion": "⏳ Plazo hasta 30/06/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/temas/calidad-evaluacion/competencia-financiera-emprendimiento/concurso-escolar-educacion-financiera-2026-2027",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-15",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ies_urbina",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso Escolar de Educación Financiera 2026-2027",
+      "descripcion": "⏳ Plazo hasta 30/06/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/temas/calidad-evaluacion/competencia-financiera-emprendimiento/concurso-escolar-educacion-financiera-2026-2027",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-15",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ies_obarenes",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso escolar para la realización de trabajos relacionados con la prevención de riesgos laborales 2026",
+      "descripcion": "⏳ Plazo hasta 04/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/concurso-escolar-realizacion-trabajos-relacionados-prevenci",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-14",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_anduva",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso escolar para la realización de trabajos relacionados con la prevención de riesgos laborales 2026",
+      "descripcion": "⏳ Plazo hasta 04/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/concurso-escolar-realizacion-trabajos-relacionados-prevenci",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-14",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_cervantes",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso escolar para la realización de trabajos relacionados con la prevención de riesgos laborales 2026",
+      "descripcion": "⏳ Plazo hasta 04/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/concurso-escolar-realizacion-trabajos-relacionados-prevenci",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-14",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_lacharca",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso escolar para la realización de trabajos relacionados con la prevención de riesgos laborales 2026",
+      "descripcion": "⏳ Plazo hasta 04/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/concurso-escolar-realizacion-trabajos-relacionados-prevenci",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-14",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_matillas",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso escolar para la realización de trabajos relacionados con la prevención de riesgos laborales 2026",
+      "descripcion": "⏳ Plazo hasta 04/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/concurso-escolar-realizacion-trabajos-relacionados-prevenci",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-14",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_angeles",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso escolar para la realización de trabajos relacionados con la prevención de riesgos laborales 2026",
+      "descripcion": "⏳ Plazo hasta 04/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/concurso-escolar-realizacion-trabajos-relacionados-prevenci",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-14",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_principe",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso escolar para la realización de trabajos relacionados con la prevención de riesgos laborales 2026",
+      "descripcion": "⏳ Plazo hasta 04/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/concurso-escolar-realizacion-trabajos-relacionados-prevenci",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-14",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_altamira",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso escolar para la realización de trabajos relacionados con la prevención de riesgos laborales 2026",
+      "descripcion": "⏳ Plazo hasta 04/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/concurso-escolar-realizacion-trabajos-relacionados-prevenci",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-14",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "col_safam",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso escolar para la realización de trabajos relacionados con la prevención de riesgos laborales 2026",
+      "descripcion": "⏳ Plazo hasta 04/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/concurso-escolar-realizacion-trabajos-relacionados-prevenci",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-14",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "col_sscc",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso escolar para la realización de trabajos relacionados con la prevención de riesgos laborales 2026",
+      "descripcion": "⏳ Plazo hasta 04/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/concurso-escolar-realizacion-trabajos-relacionados-prevenci",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-14",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ies_urbina",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Concurso escolar para la realización de trabajos relacionados con la prevención de riesgos laborales 2026",
+      "descripcion": "⏳ Plazo hasta 04/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/concurso-escolar-realizacion-trabajos-relacionados-prevenci",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-12-14",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ies_obarenes",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Programa de gratuidad de libros de texto RELEO PLUS 2026/2027. Ayudas dinerarias. Resolución definitiva",
+      "descripcion": "⏳ Plazo hasta 11/01/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/becas_alumnado/programa-gratuidad-libros-texto-releo-plus/programa-gratuidad-libros-texto-releo-plus-2026-2027/programa-gratuidad-libros-texto-releo-plus-2026-2027-ayudas",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-27",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_anduva",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Programa de gratuidad de libros de texto RELEO PLUS 2026/2027. Ayudas dinerarias. Resolución definitiva",
+      "descripcion": "⏳ Plazo hasta 11/01/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/becas_alumnado/programa-gratuidad-libros-texto-releo-plus/programa-gratuidad-libros-texto-releo-plus-2026-2027/programa-gratuidad-libros-texto-releo-plus-2026-2027-ayudas",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-27",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_cervantes",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Programa de gratuidad de libros de texto RELEO PLUS 2026/2027. Ayudas dinerarias. Resolución definitiva",
+      "descripcion": "⏳ Plazo hasta 11/01/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/becas_alumnado/programa-gratuidad-libros-texto-releo-plus/programa-gratuidad-libros-texto-releo-plus-2026-2027/programa-gratuidad-libros-texto-releo-plus-2026-2027-ayudas",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-27",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_lacharca",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Programa de gratuidad de libros de texto RELEO PLUS 2026/2027. Ayudas dinerarias. Resolución definitiva",
+      "descripcion": "⏳ Plazo hasta 11/01/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/becas_alumnado/programa-gratuidad-libros-texto-releo-plus/programa-gratuidad-libros-texto-releo-plus-2026-2027/programa-gratuidad-libros-texto-releo-plus-2026-2027-ayudas",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-27",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_matillas",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Programa de gratuidad de libros de texto RELEO PLUS 2026/2027. Ayudas dinerarias. Resolución definitiva",
+      "descripcion": "⏳ Plazo hasta 11/01/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/becas_alumnado/programa-gratuidad-libros-texto-releo-plus/programa-gratuidad-libros-texto-releo-plus-2026-2027/programa-gratuidad-libros-texto-releo-plus-2026-2027-ayudas",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-27",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_angeles",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Programa de gratuidad de libros de texto RELEO PLUS 2026/2027. Ayudas dinerarias. Resolución definitiva",
+      "descripcion": "⏳ Plazo hasta 11/01/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/becas_alumnado/programa-gratuidad-libros-texto-releo-plus/programa-gratuidad-libros-texto-releo-plus-2026-2027/programa-gratuidad-libros-texto-releo-plus-2026-2027-ayudas",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-27",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_principe",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Programa de gratuidad de libros de texto RELEO PLUS 2026/2027. Ayudas dinerarias. Resolución definitiva",
+      "descripcion": "⏳ Plazo hasta 11/01/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/becas_alumnado/programa-gratuidad-libros-texto-releo-plus/programa-gratuidad-libros-texto-releo-plus-2026-2027/programa-gratuidad-libros-texto-releo-plus-2026-2027-ayudas",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-27",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_altamira",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Programa de gratuidad de libros de texto RELEO PLUS 2026/2027. Ayudas dinerarias. Resolución definitiva",
+      "descripcion": "⏳ Plazo hasta 11/01/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/becas_alumnado/programa-gratuidad-libros-texto-releo-plus/programa-gratuidad-libros-texto-releo-plus-2026-2027/programa-gratuidad-libros-texto-releo-plus-2026-2027-ayudas",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-27",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "col_safam",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Programa de gratuidad de libros de texto RELEO PLUS 2026/2027. Ayudas dinerarias. Resolución definitiva",
+      "descripcion": "⏳ Plazo hasta 11/01/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/becas_alumnado/programa-gratuidad-libros-texto-releo-plus/programa-gratuidad-libros-texto-releo-plus-2026-2027/programa-gratuidad-libros-texto-releo-plus-2026-2027-ayudas",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-27",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "col_sscc",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Programa de gratuidad de libros de texto RELEO PLUS 2026/2027. Ayudas dinerarias. Resolución definitiva",
+      "descripcion": "⏳ Plazo hasta 11/01/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/becas_alumnado/programa-gratuidad-libros-texto-releo-plus/programa-gratuidad-libros-texto-releo-plus-2026-2027/programa-gratuidad-libros-texto-releo-plus-2026-2027-ayudas",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-27",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ies_urbina",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "Programa de gratuidad de libros de texto RELEO PLUS 2026/2027. Ayudas dinerarias. Resolución definitiva",
+      "descripcion": "⏳ Plazo hasta 11/01/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/becas_alumnado/programa-gratuidad-libros-texto-releo-plus/programa-gratuidad-libros-texto-releo-plus-2026-2027/programa-gratuidad-libros-texto-releo-plus-2026-2027-ayudas",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-27",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ies_obarenes",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "5.ª edición del concurso escolar 2040 - Si nada cambia",
+      "descripcion": "⏳ Plazo hasta 28/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/5-edicion-concurso-escolar-2040-cambia",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-19",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_anduva",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "5.ª edición del concurso escolar 2040 - Si nada cambia",
+      "descripcion": "⏳ Plazo hasta 28/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/5-edicion-concurso-escolar-2040-cambia",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-19",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_cervantes",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "5.ª edición del concurso escolar 2040 - Si nada cambia",
+      "descripcion": "⏳ Plazo hasta 28/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/5-edicion-concurso-escolar-2040-cambia",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-19",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_lacharca",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "5.ª edición del concurso escolar 2040 - Si nada cambia",
+      "descripcion": "⏳ Plazo hasta 28/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/5-edicion-concurso-escolar-2040-cambia",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-19",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_matillas",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "5.ª edición del concurso escolar 2040 - Si nada cambia",
+      "descripcion": "⏳ Plazo hasta 28/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/5-edicion-concurso-escolar-2040-cambia",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-19",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_angeles",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "5.ª edición del concurso escolar 2040 - Si nada cambia",
+      "descripcion": "⏳ Plazo hasta 28/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/5-edicion-concurso-escolar-2040-cambia",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-19",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_principe",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "5.ª edición del concurso escolar 2040 - Si nada cambia",
+      "descripcion": "⏳ Plazo hasta 28/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/5-edicion-concurso-escolar-2040-cambia",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-19",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ceip_altamira",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "5.ª edición del concurso escolar 2040 - Si nada cambia",
+      "descripcion": "⏳ Plazo hasta 28/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/5-edicion-concurso-escolar-2040-cambia",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-19",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "col_safam",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "5.ª edición del concurso escolar 2040 - Si nada cambia",
+      "descripcion": "⏳ Plazo hasta 28/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/5-edicion-concurso-escolar-2040-cambia",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-19",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "col_sscc",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "5.ª edición del concurso escolar 2040 - Si nada cambia",
+      "descripcion": "⏳ Plazo hasta 28/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/5-edicion-concurso-escolar-2040-cambia",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-19",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ies_urbina",
+      "orden_edu": 47
+    },
+    {
+      "titulo": "5.ª edición del concurso escolar 2040 - Si nada cambia",
+      "descripcion": "⏳ Plazo hasta 28/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/5-edicion-concurso-escolar-2040-cambia",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "fecha": "2026-11-19",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "centro_id": "ies_obarenes",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas a la suscripción de pólizas de seguros agrarios incluidos en los Planes Anuales de Seguros Agrarios Combinados (2026)",
+      "descripcion": "⏳ Plazo hasta 01/06/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285644012206/Propuesta",
+      "ambito": "Castilla y León",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo",
+      "fecha": "2026-12-22",
+      "auditado_web": true
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas a la vacunación frente a salmonela en avicultura de puesta (2027)",
+      "descripcion": "⏳ Plazo hasta 10/02/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705453642/Propuesta",
+      "ambito": "Castilla y León",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo",
+      "fecha": "2026-12-22",
+      "auditado_web": true
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo",
+        "becas"
+      ],
+      "subcategoria": "empleo",
+      "auditado_web": true
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Declaración responsable para agricultores y ganaderos a efectos de valorar los daños en relación con las ayudas establecidas en el punto 10 del Acuerdo 135/2026, de actuaciones para la recuperación de  zonas afectadas por incendios forestales verano ...",
+      "descripcion": "⏳ Plazo hasta 29/12/2026 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285680309258/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo",
+      "auditado_web": true
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a financiar proyectos de creación de empresas (2026)",
+      "descripcion": "⏳ Plazo hasta 31/12/2026 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638707227/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo",
+      "auditado_web": true
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para complementar los costes salariales de trabajadores con discapacidad con especiales dificultades de empleabilidad, en Centros Especiales de Empleo (Octubre, Noviembre y Diciembre de 2026)",
+      "descripcion": "⏳ Plazo hasta 31/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285702479010/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo",
+      "auditado_web": true
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para financiar actividades de las federaciones y confederaciones de asociaciones de madres y padres de alumnos de enseñanza no universitaria (Curso Escolar 2026-2027)",
+      "descripcion": "⏳ Plazo hasta 05/02/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705434434/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "becas"
+      ],
+      "subcategoria": "becas",
+      "auditado_web": true
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para financiar proyectos empresariales de inversión (2026)",
+      "descripcion": "⏳ Plazo hasta 30/12/2026 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285619475146/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "empleo"
+      ],
+      "subcategoria": "empleo",
+      "auditado_web": true
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ceip_anduva",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ceip_cervantes",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ceip_lacharca",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ceip_matillas",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ceip_angeles",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ceip_principe",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ceip_altamira",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "col_safam",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "col_sscc",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ies_urbina",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ies_obarenes",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Subvenciones para financiar actividades de las federaciones y confederaciones de asociaciones de madres y padres de alumnos de enseñanza no universitaria (Curso Escolar 2026-2027)",
+      "descripcion": "⏳ Plazo hasta 05/02/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705434434/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ies_urbina",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Subvenciones para financiar actividades de las federaciones y confederaciones de asociaciones de madres y padres de alumnos de enseñanza no universitaria (Curso Escolar 2026-2027)",
+      "descripcion": "⏳ Plazo hasta 05/02/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705434434/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ies_obarenes",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Subvenciones para financiar actividades de las federaciones y confederaciones de asociaciones de madres y padres de alumnos de enseñanza no universitaria (Curso Escolar 2026-2027)",
+      "descripcion": "⏳ Plazo hasta 05/02/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705434434/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "col_sscc",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT AP-1: 4 tramos afectados",
+      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0 · Daños en infraestructura en Pancorbo, Burgos km 59.0 · Meteorología adversa en Santa Olalla de Bureba, Burgos km 25.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones para la financiación del programa específico de itinerarios personalizados de inserción sociolaboral para personas con discapacidad (Años 2025 y 2026)",
+      "descripcion": "Convocar para los años 2025 y 2026, en régimen de concesión directa, subvenciones destinadas a la financiación de los gastos derivados del desarrollo del programa de itinerarios personalizados de inclusión sociolabora...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285530038525/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "todo_el_ano",
+        "empleo"
+      ],
+      "subcategoria": "todo_el_ano"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayuda económica a las mujeres víctimas de violencia de género",
+      "descripcion": "Ayuda económica de pago único dirigida a mujeres víctimas de violencia de género que residan en la Comunidad de Castilla y León, carezcan de recursos económicos suficientes y tengan especiales dificultades para obtene...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1217924366309/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "todo_el_ano",
+        "familia"
+      ],
+      "subcategoria": "todo_el_ano"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas a los fondos y programas operativos de las organizaciones de productores de frutas y hortalizas",
+      "descripcion": "Tramitación de las solicitudes de las organizaciones de productores de frutas y hortalizas y de sus asociaciones para la aprobación de los programas operativos y sus modificaciones, del importe de los fondos operativo...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284880072494/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "todo_el_ano"
+      ],
+      "subcategoria": "todo_el_ano"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas por desplazamiento, manutención y alojamiento derivados de asistencia sanitaria",
+      "descripcion": "Regulación de las ayudas para el desplazamiento con fines asistenciales, así como el alojamiento y la manutención a los pacientes y, en su caso, a sus acompañantes, cuando se trasladen para recibir asistencia sanitari...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1270037568449/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "todo_el_ano"
+      ],
+      "subcategoria": "todo_el_ano"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Incentivos regionales",
+      "descripcion": "Fomentar la actividad empresarial y orientar su localización hacia zonas previamente determinadas, al objeto de reducir las diferencias de situación económica en el territorio nacional, repartir más equilibradamente l...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1237191611421/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "todo_el_ano",
+        "empleo"
+      ],
+      "subcategoria": "todo_el_ano"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Pagos compensatorios derivados de los daños producidos por el lobo en las explotaciones ganaderas en Castilla y León",
+      "descripcion": "Regular el régimen de los pagos compensatorios derivados de los daños ocasionados por el lobo en el territorio de la comunidad de Castilla y León, tanto a las explotaciones ganaderas de la Comunidad de Castilla y León...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285268706462/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "todo_el_ano"
+      ],
+      "subcategoria": "todo_el_ano"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Pagos derivados de los daños a la agricultura y ganadería ocasionados por las especies cazables dentro de los terrenos cinegéticos",
+      "descripcion": "Regular el régimen de los pagos derivados de los daños y perjuicios ocasionados por las especies cazables dentro de los terrenos cinegéticos cuya titularidad corresponde a la Comunidad de Castilla y León, así como el ...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284723802487/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "todo_el_ano"
+      ],
+      "subcategoria": "todo_el_ano"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Subvenciones destinadas a la financiación del programa específico de formación y acciones de apoyo al empleo de personas con discapacidad",
+      "descripcion": "Convocatoria de subvenciones, en régimen de concesión directa, y cofinanciadas por el Fondo Social Europeo (Programa Operativo 2014/2020), para la financiación de los gastos generados a las entidades sin ánimo de lucr...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285062935344/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "todo_el_ano",
+        "empleo"
+      ],
+      "subcategoria": "todo_el_ano"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Miranda",
+      "titulo": "Miranda de Ebro arranca 2027 con una completa programación cultural para todos los públicos",
+      "descripcion": "Buscar Trámites Inicio Noticias Miranda de Ebro arranca 2027 con una completa programación cultural para todos los públicos Miranda de Ebro arranca 2027 con una completa programación cultural para todos los públicos 2...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.mirandadeebro.es/miranda-de-ebro-arranca-2027-con-una-completa-programacion-cultural-para-todos-los-publicos/",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategoria": "cultura",
+      "subcategorias": [
+        "cultura"
+      ]
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Miranda",
+      "titulo": "Miranda de Ebro, protagonista en los premios a la transformación empresarial del año 2026, al recibir dos premios a nivel estatal",
+      "descripcion": "Buscar Trámites Inicio Noticias Miranda de Ebro, protagonista en los premios a la transformación empresarial del año 2026, al recibir dos premios a nivel estatal Miranda de Ebro, protagonista en los premios a la trans...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.mirandadeebro.es/miranda-de-ebro-protagonista-en-los-premios-a-la-transformacion-empresarial-del-ano-2026-al-recibir-dos-premios-a-nivel-estatal/",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategoria": "ayudas",
+      "subcategorias": [
+        "ayudas"
+      ]
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "Recomendaciones de ciberseguridad ante ciberincidentes",
+      "descripcion": "Cualquier persona que reciba una comunicación sobre un supuesto incidente, especialmente si utiliza los servicios de la entidad suplantada o si esta le ha informado de que sus datos han quedado expuestos.",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.incibe.es/ciudadania/avisos/recomendaciones-de-ciberseguridad-ante-ciberincidentes",
+      "ambito": "Nacional",
+      "fecha": "2026-12-22"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayuda económica y acceso gratuito a estudios universitarios para huérfanos y huérfanas de víctimas de violencia de género",
+      "descripcion": "Regular los requisitos, condiciones y el procedimiento aplicable para la concesión de una ayuda económica a los hijos e hijas menores de edad de las mujeres víctimas mortales por violencia de género.",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284814848738/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "todo_el_ano",
+        "familia",
+        "becas"
+      ],
+      "subcategoria": "todo_el_ano"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayuda económica y acceso gratuito a estudios universitarios para huérfanos y huérfanas de víctimas de violencia de género",
+      "descripcion": "Regular los requisitos, condiciones y el procedimiento aplicable para la concesión de una ayuda económica a los hijos e hijas menores de edad de las mujeres víctimas mortales por violencia de género.",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284814848738/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "centro_id": "ies_urbina",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayuda económica y acceso gratuito a estudios universitarios para huérfanos y huérfanas de víctimas de violencia de género",
+      "descripcion": "Regular los requisitos, condiciones y el procedimiento aplicable para la concesión de una ayuda económica a los hijos e hijas menores de edad de las mujeres víctimas mortales por violencia de género.",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284814848738/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "centro_id": "ies_obarenes",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayuda económica y acceso gratuito a estudios universitarios para huérfanos y huérfanas de víctimas de violencia de género",
+      "descripcion": "Regular los requisitos, condiciones y el procedimiento aplicable para la concesión de una ayuda económica a los hijos e hijas menores de edad de las mujeres víctimas mortales por violencia de género.",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284814848738/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-22",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "centro_id": "col_sscc",
+      "orden_edu": 47
+    },
+    {
       "tipo": "alerta",
       "categoria": "Alertas",
       "titulo": "🌫️ AEMET: Nivel amarillo por Nieblas en Meseta de Burgos",
@@ -15,10 +1581,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-550: Obstáculo en calzada en Valle de Mena, Burgos km 34.0",
-      "descripcion": "Incidencia activa en BU-550: Obstáculo en calzada en Valle de Mena, Burgos km 34.0.",
+      "titulo": "🚨 DGT CL-628: Vehículo detenido / averiado en Villarcayo de Merindad de Castilla la Vieja, Burgos km 7.503",
+      "descripcion": "Incidencia activa en CL-628: Vehículo detenido / averiado en Villarcayo de Merindad de Castilla la Vieja, Burgos km 7.503.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=43.033558,-3.1903322&z=15",
+      "enlace": "https://www.google.com/maps?q=42.93763,-3.568585&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-24",
       "tiempo_real": true
@@ -1149,28 +2715,6 @@
       "fecha": "2026-12-24"
     },
     {
-      "titulo": "FP Grado Superior: Laboratorio Clínico, Anatomía, Robótica y Estética",
-      "descripcion": "Ciclos formativos de Técnico Superior en el CIFP Río Ebro de Miranda.",
-      "enlace": "https://cifprioebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=8&wid_item=55",
-      "fuente": "CIFP Río Ebro",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "cifp_rioebro",
-      "orden_edu": 43,
-      "fecha": "2026-12-24"
-    },
-    {
-      "titulo": "Impresos Secretaría FP: Títulos, Convalidaciones y Exención FCT",
-      "descripcion": "14 formularios oficiales descargables (Títulos Técnico/Superior, módulos y FCT).",
-      "enlace": "https://cifprioebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=13&wid_item=272",
-      "fuente": "CIFP Río Ebro",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "cifp_rioebro",
-      "orden_edu": 40,
-      "fecha": "2026-12-24"
-    },
-    {
       "titulo": "Bolsa de Empleo FP Alumnos y Empresas (bolsaempleo@rioebrofp.es)",
       "descripcion": "Intermediación laboral FPempresa (Sanidad, Industria, Informática, Vehículos). Tel: 947 102 821.",
       "enlace": "https://cifprioebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=25",
@@ -1182,40 +2726,26 @@
       "fecha": "2026-12-24"
     },
     {
-      "titulo": "Portal Oficial EEI Nuestra Señora de Altamira (0–3 años)",
-      "descripcion": "Escuela Pública Infantil (Camino de Anduva, s/n · Tel: 947 31 03 73). Horario 07:30–17:00.",
-      "enlace": "https://eeinuestrasenoradealtamira.centros.educa.jcyl.es/sitio/",
-      "fuente": "EEI Nuestra Señora de Altamira",
+      "titulo": "Oferta Formativa 2026/2027 Adultos (CEPA Real Aquende)",
+      "descripcion": "ESPA (Secundaria), Español para extranjeros, Inglés, Informática, Fontanería y Pruebas Libres.",
+      "enlace": "https://ceparealaquende.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=26&wid_item=73",
+      "fuente": "CEPA Real Aquende",
       "categoria": "Mi Ciudad",
       "subcategoria": "educacion",
-      "centro_id": "eei_altamira",
-      "permanente": true,
-      "orden_edu": 45,
+      "centro_id": "cepa_aquende",
+      "orden_edu": 48,
       "fecha": "2026-12-24"
     },
     {
-      "titulo": "Libros de Texto 2026/2027 y Guía Compra Educamos (Sagrada Familia)",
-      "descripcion": "Compra por lotes en Educamos (pago antes del 3 sept). Dudas: libros@sfm.fundacioneducere.es.",
-      "enlace": "https://safamiranda.blogspot.com/p/libros-de-texto.html",
-      "fuente": "Colegio Sagrada Familia",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "col_safam",
-      "permanente": true,
-      "orden_edu": 46,
-      "fecha": "2026-12-24"
-    },
-    {
-      "titulo": "Impreso Alta/Renovación Educamos y Comedor (Sagrada Familia)",
-      "descripcion": "Trámite continuo: descargar solicitud y remitir escaneada a 09004026@educa.jcyl.es.",
-      "enlace": "https://safamiranda.blogspot.com/p/impreso-educamos.html",
-      "fuente": "Colegio Sagrada Familia",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "col_safam",
-      "permanente": true,
-      "orden_edu": 42,
-      "fecha": "2026-12-24"
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT N-122: Vehículo detenido / averiado en La Vid y Barrios, Burgos km 249.0",
+      "descripcion": "Incidencia activa en N-122: Vehículo detenido / averiado en La Vid y Barrios, Burgos km 249.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=41.62585,-3.457162&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
     },
     {
       "titulo": "Comedor Escolar y Programa Activa-Madrugadores (Sagrada Familia)",
@@ -1242,40 +2772,91 @@
       "fecha": "2026-12-24"
     },
     {
-      "titulo": "Oferta Educativa, Carta de Servicios y Libros de Texto (SS.CC.)",
-      "descripcion": "Etapas (Infantil, EPO, ESO, Bachillerato Dual), Carta de Servicios y libros por curso.",
-      "enlace": "https://www.ssccmiranda.com/oferta-educativa-del-curso-actual/",
-      "fuente": "Colegio Sagrados Corazones",
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3",
+      "descripcion": "Incidencia activa en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
+    },
+    {
+      "titulo": "Libros de Texto 2026/2027 y Guía Compra Educamos (Sagrada Familia)",
+      "descripcion": "Compra por lotes en Educamos (pago antes del 3 sept). Dudas: libros@sfm.fundacioneducere.es.",
+      "enlace": "https://safamiranda.blogspot.com/p/libros-de-texto.html",
+      "fuente": "Colegio Sagrada Familia",
       "categoria": "Mi Ciudad",
       "subcategoria": "educacion",
-      "centro_id": "col_sscc",
+      "centro_id": "col_safam",
+      "permanente": true,
+      "orden_edu": 46,
+      "fecha": "2026-12-24"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT VS-AP-1-D: Vehículo detenido / averiado en Briviesca, Burgos km 36.081",
+      "descripcion": "Incidencia activa en VS-AP-1-D: Vehículo detenido / averiado en Briviesca, Burgos km 36.081.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.528934,-3.332208&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT VS-A-1-D: Vehículo detenido / averiado en Milagros, Burgos km 149.104",
+      "descripcion": "Incidencia activa en VS-A-1-D: Vehículo detenido / averiado en Milagros, Burgos km 149.104.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=41.594963,-3.6961532&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
+    },
+    {
+      "titulo": "Portal Oficial EEI Nuestra Señora de Altamira (0–3 años)",
+      "descripcion": "Escuela Pública Infantil (Camino de Anduva, s/n · Tel: 947 31 03 73). Horario 07:30–17:00.",
+      "enlace": "https://eeinuestrasenoradealtamira.centros.educa.jcyl.es/sitio/",
+      "fuente": "EEI Nuestra Señora de Altamira",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "eei_altamira",
       "permanente": true,
       "orden_edu": 45,
       "fecha": "2026-12-24"
     },
     {
-      "titulo": "Admisiones y Solicitud de Entrevista Familias (Sagrados Corazones)",
-      "descripcion": "Presentación de proyectos educativos por etapa y solicitud de entrevista en C/ San Francisco, 15.",
-      "enlace": "https://www.ssccmiranda.com/admisiones/",
-      "fuente": "Colegio Sagrados Corazones",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "col_sscc",
-      "permanente": true,
-      "orden_edu": 44,
-      "fecha": "2026-12-24"
+      "tipo": "noticia",
+      "categoria": "Miranda",
+      "titulo": "Agenda Miranda: Taller fotografia digital enero marzo 2027",
+      "descripcion": "Actividad o taller municipal publicado en la agenda oficial de eventos de Miranda de Ebro.",
+      "fecha": "2026-12-09",
+      "accion": "Consultar horarios e inscripción",
+      "enlace": "https://www.mirandadeebro.es/evento/taller-fotografia-digital-enero-marzo-2027/",
+      "ambito": "Miranda de Ebro",
+      "auditado_web": true,
+      "subcategoria": "cultura",
+      "subcategorias": [
+        "cultura"
+      ]
     },
     {
-      "titulo": "Comedor Escolar con Cocina Propia (Colegio Sagrados Corazones)",
-      "descripcion": "Todos los niveles de septiembre a junio, cuidadoras en Infantil y opción continuada o días sueltos.",
-      "enlace": "https://www.ssccmiranda.com/comedor/",
-      "fuente": "Colegio Sagrados Corazones",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "col_sscc",
-      "permanente": true,
-      "orden_edu": 38,
-      "fecha": "2026-12-24"
+      "tipo": "noticia",
+      "categoria": "Miranda",
+      "titulo": "Agenda Miranda: Talleres municipales 2026 2027",
+      "descripcion": "Actividad o taller municipal publicado en la agenda oficial de eventos de Miranda de Ebro.",
+      "fecha": "2026-08-26",
+      "accion": "Consultar horarios e inscripción",
+      "enlace": "https://www.mirandadeebro.es/evento/talleres-municipales-2026-2027/",
+      "ambito": "Miranda de Ebro",
+      "auditado_web": true,
+      "subcategoria": "cultura",
+      "subcategorias": [
+        "cultura"
+      ]
     },
     {
       "titulo": "Transporte Escolar Urbano Infantil y Primaria (Sagrados Corazones)",
@@ -1302,16 +2883,358 @@
       "fecha": "2026-12-24"
     },
     {
-      "titulo": "Conservatorio Profesional de Música Dionisio Díez (Información y Tasas)",
-      "descripcion": "C/ Entrehuertas, 10 · L–V 15:00–22:00 · Tel: 947 33 58 44 / 670 50 62 06 · secretaria.conservatorio@mirandadeebro.es.",
-      "enlace": "https://www.mirandadeebro.es/",
-      "fuente": "Conservatorio Dionisio Díez",
+      "titulo": "Libros de Texto 2026/2027 (CEIP Cervantes)",
+      "descripcion": "Listado oficial de libros de texto vigentes. Cambios de optativas por correo en junio.",
+      "enlace": "https://ceip-cervantes.centros.educa.jcyl.es/sitio/upload/LIBROS_DE_TEXTO.pdf",
+      "fuente": "CEIP Cervantes",
       "categoria": "Mi Ciudad",
       "subcategoria": "educacion",
-      "centro_id": "cons_miranda",
+      "centro_id": "ceip_cervantes",
+      "orden_edu": 46,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Oferta Educativa, Carta de Servicios y Libros de Texto (SS.CC.)",
+      "descripcion": "Etapas (Infantil, EPO, ESO, Bachillerato Dual), Carta de Servicios y libros por curso.",
+      "enlace": "https://www.ssccmiranda.com/oferta-educativa-del-curso-actual/",
+      "fuente": "Colegio Sagrados Corazones",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "col_sscc",
+      "permanente": true,
+      "orden_edu": 45,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Libros de Texto 2026/2027 (CEIP Los Ángeles)",
+      "descripcion": "Listado oficial de libros de texto del curso vigente en el CEIP Comarcal Los Ángeles.",
+      "enlace": "https://ceiplosangeles.centros.educa.jcyl.es/sitio/upload/LIBROS_2026-2027_1.pdf",
+      "fuente": "CEIP Los Ángeles",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_angeles",
+      "orden_edu": 46,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Madrugadores: Horario 08:30 y Cuotas 16 €/mes o 3 €/día (CEIP Los Ángeles)",
+      "descripcion": "Entrada flexible 08:30–09:30. Justificante de ingreso a madrugadores.burgos@cidi.com.",
+      "enlace": "https://ceiplosangeles.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=7&wid_item=440",
+      "fuente": "CEIP Los Ángeles",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_angeles",
+      "orden_edu": 35,
+      "fecha": "2026-12-24"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2",
+      "descripcion": "Incidencia activa en N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
+    },
+    {
+      "titulo": "Comedor Escolar: Normas y Solicitud de Plaza (CEIP Cervantes)",
+      "descripcion": "Modalidad habitual y esporádica (<50%). Baja con 2 días de antelación en el centro.",
+      "enlace": "https://ceip-cervantes.centros.educa.jcyl.es/sitio/upload/SOLICITUD_PLAZA_COMEDOR.pdf",
+      "fuente": "CEIP Cervantes",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_cervantes",
+      "orden_edu": 35,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Impreso Matrícula Talleres (Inglés, Informática, Fontanería) 2026/2027",
+      "descripcion": "Formulario oficial PDF de inscripción en talleres formativos del CEPA Real Aquende.",
+      "enlace": "https://ceparealaquende.centros.educa.jcyl.es/sitio/upload/Solicitud_matricula_TALLERES_2026-27.pdf",
+      "fuente": "CEPA Real Aquende",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "cepa_aquende",
+      "orden_edu": 45,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Impreso Alta/Renovación Educamos y Comedor (Sagrada Familia)",
+      "descripcion": "Trámite continuo: descargar solicitud y remitir escaneada a 09004026@educa.jcyl.es.",
+      "enlace": "https://safamiranda.blogspot.com/p/impreso-educamos.html",
+      "fuente": "Colegio Sagrada Familia",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "col_safam",
       "permanente": true,
       "orden_edu": 42,
       "fecha": "2026-12-24"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT BU-550: Obstáculo en calzada en Valle de Mena, Burgos km 34.0",
+      "descripcion": "Incidencia activa en BU-550: Obstáculo en calzada en Valle de Mena, Burgos km 34.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=43.033558,-3.1903322&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
+    },
+    {
+      "titulo": "Actividades Extraescolares 2026/2027 · 16:00 a 17:00 (CEIP Altamira)",
+      "descripcion": "De lunes a jueves (promovidas por el centro y la AMPA). Inscripción vía enlace/QR.",
+      "enlace": "https://ceipaltamira.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=24&wid_item=92",
+      "fuente": "CEIP Virgen de Altamira",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_altamira",
+      "orden_edu": 34,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Impreso Matrícula Secundaria Adultos ESPA 2026/2027 (CEPA Real Aquende)",
+      "descripcion": "Formulario oficial PDF de matrícula para Educación Secundaria de Personas Adultas.",
+      "enlace": "https://ceparealaquende.centros.educa.jcyl.es/sitio/upload/Solicitud_matricula_ESPA_2026-27.pdf",
+      "fuente": "CEPA Real Aquende",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "cepa_aquende",
+      "orden_edu": 46,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Admisión y Matrícula FP 2026/2027 · Vacantes (CIFP Río Ebro)",
+      "descripcion": "Calendario oficial de admisión, fase de resultas, matrícula y vacantes en Miranda.",
+      "enlace": "https://cifprioebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=13&wid_item=250",
+      "fuente": "CIFP Río Ebro",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "cifp_rioebro",
+      "orden_edu": 48,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Transporte Escolar Gratuito Rural (CEIP Los Ángeles)",
+      "descripcion": "Autobuses Herrera S.A. desde pedanías. Salidas 15:00 (jun/sep) y 16:00 (oct-may).",
+      "enlace": "https://ceiplosangeles.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=7&wid_item=63",
+      "fuente": "CEIP Los Ángeles",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_angeles",
+      "orden_edu": 36,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Aula Mentor: Cursos Online Oficiales y Matrícula (CEPA Real Aquende)",
+      "descripcion": "Formación abierta a distancia con certificación oficial e impreso de inscripción.",
+      "enlace": "https://ceparealaquende.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=4&wid_item=100",
+      "fuente": "CEPA Real Aquende",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "cepa_aquende",
+      "orden_edu": 40,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "FP Grado Básico: Peluquería, Electricidad e Informática (CIFP Río Ebro)",
+      "descripcion": "Especialidades y requisitos de acceso a Formación Profesional Básica en Miranda.",
+      "enlace": "https://cifprioebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=8&wid_item=57",
+      "fuente": "CIFP Río Ebro",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "cifp_rioebro",
+      "orden_edu": 45,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Impresos Secretaría FP: Títulos, Convalidaciones y Exención FCT",
+      "descripcion": "14 formularios oficiales descargables (Títulos Técnico/Superior, módulos y FCT).",
+      "enlace": "https://cifprioebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=13&wid_item=272",
+      "fuente": "CIFP Río Ebro",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "cifp_rioebro",
+      "orden_edu": 40,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Material Escolar 2026/2027 (CEIP Los Ángeles)",
+      "descripcion": "Listado oficial de material escolar por curso en el CEIP Comarcal Los Ángeles.",
+      "enlace": "https://ceiplosangeles.centros.educa.jcyl.es/sitio/upload/Listado_de_materiales_2026-2027_.pdf",
+      "fuente": "CEIP Los Ángeles",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_angeles",
+      "orden_edu": 45,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Impresos Comedor y Madrugadores 2026/2027 (CEIP Los Ángeles)",
+      "descripcion": "Descarga oficial de solicitudes de plaza, esporádicos, bonificaciones y bajas.",
+      "enlace": "https://ceiplosangeles.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=43&wid_item=414",
+      "fuente": "CEIP Los Ángeles",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_angeles",
+      "orden_edu": 34,
+      "fecha": "2026-12-24"
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Miranda",
+      "titulo": "⚽ CD Mirandés: Aprobados todos los puntos del Orden del día de la Junta de accionistas del Club Deportivo Mirandés",
+      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
+      "accion": "Ver noticia oficial ↗",
+      "enlace": "https://cdmirandes.com/noticias/aprobados-todos-los-puntos-del-orden-del-dia-de-la-junta-de-accionistas-del-club-deportivo-mirandes",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-23",
+      "subcategoria": "mirandes",
+      "subcategorias": [
+        "mirandes"
+      ]
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Miranda",
+      "titulo": "⚽ CD Mirandés: Presentados los actos del centenario del Club Deportivo Mirandés",
+      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
+      "accion": "Ver noticia oficial ↗",
+      "enlace": "https://cdmirandes.com/noticias/presentados-los-actos-del-centenario-del-club-deportivo-mirandes",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-23",
+      "subcategoria": "mirandes",
+      "subcategorias": [
+        "mirandes"
+      ]
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Miranda",
+      "titulo": "⚽ CD Mirandés: Iker Undabarrena, fichaje de invierno del Club Deportivo Mirandés",
+      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
+      "accion": "Ver noticia oficial ↗",
+      "enlace": "https://cdmirandes.com/noticias/iker-undabarrena-fichaje-de-invierno-del-club-deportivo-mirandes",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-23",
+      "subcategoria": "mirandes",
+      "subcategorias": [
+        "mirandes"
+      ]
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Miranda",
+      "titulo": "⚽ CD Mirandés: El primer equipo regresa a los entrenamientos el 28 de diciembre",
+      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
+      "accion": "Ver noticia oficial ↗",
+      "enlace": "https://cdmirandes.com/noticias/el-primer-equipo-regresa-a-los-entrenamientos-el-28-de-diciembre",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-22",
+      "subcategoria": "mirandes",
+      "subcategorias": [
+        "mirandes"
+      ]
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Miranda",
+      "titulo": "⚽ CD Mirandés: JUNTA GENERAL ORDINARIA",
+      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
+      "accion": "Ver noticia oficial ↗",
+      "enlace": "https://cdmirandes.com/noticias/junta-general-ordinaria_2026",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-22",
+      "subcategoria": "mirandes",
+      "subcategorias": [
+        "mirandes"
+      ]
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Miranda",
+      "titulo": "⚽ CD Mirandés: Los empresarios de Miranda de Ebro brindan por el centenario del Club Deportivo Mirandés",
+      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
+      "accion": "Ver noticia oficial ↗",
+      "enlace": "https://cdmirandes.com/noticias/los-empresarios-de-miranda-brindan-por-el-centenario-del-club-deportivo-mirandes",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-22",
+      "subcategoria": "mirandes",
+      "subcategorias": [
+        "mirandes"
+      ]
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Miranda",
+      "titulo": "⚽ CD Mirandés: El CD Mirandés presenta la camiseta del Centenario: 100 años de historia, un sentimiento eterno",
+      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
+      "accion": "Ver noticia oficial ↗",
+      "enlace": "https://cdmirandes.com/noticias/el-cd-mirandes-presenta-la-camiseta-del-centenario-100-anos-de-historia-un-sentimiento-eterno",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-22",
+      "subcategoria": "mirandes",
+      "subcategorias": [
+        "mirandes"
+      ]
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Miranda",
+      "titulo": "⚽ CD Mirandés: Cinco victorias en este fin de semana de cantera Nuestra cantera sumó cinco victorias en los ocho partidos disputados este fin de semana, en una jornada marcada por las suspensiones por la climatología. Destacaron la primera victoria de la temporada de nuestro filial, la quinta consecutiva del Juvenil 1ª Regional y la goleada del Benjamín 1ª Provincial a domicilio.",
+      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
+      "accion": "Ver noticia oficial ↗",
+      "enlace": "https://cdmirandes.com/noticias/cinco-victorias-en-este-fin-de-semana-de-cantera",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-22",
+      "subcategoria": "mirandes",
+      "subcategorias": [
+        "mirandes"
+      ]
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Miranda",
+      "titulo": "⚽ CD Mirandés: Fin de semana completo para nuestra cantera",
+      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
+      "accion": "Ver noticia oficial ↗",
+      "enlace": "https://cdmirandes.com/noticias/fin-de-semana-completo-para-nuestra-cantera",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-22",
+      "subcategoria": "mirandes",
+      "subcategorias": [
+        "mirandes"
+      ]
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Miranda",
+      "titulo": "⚽ CD Mirandés: COMUNICADO OFICIAL, CLUB DEPORTIVO MIRANDÉS S.A.D.",
+      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
+      "accion": "Ver noticia oficial ↗",
+      "enlace": "https://cdmirandes.com/noticias/comunicado-oficial-club-deportivo-mirandes-sad-1612",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-22",
+      "subcategoria": "mirandes",
+      "subcategorias": [
+        "mirandes"
+      ]
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Miranda",
+      "titulo": "⚽ CD Mirandés: Entradas a la venta para el Pontevedra CF - CD Mirandés",
+      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
+      "accion": "Ver noticia oficial ↗",
+      "enlace": "https://cdmirandes.com/noticias/entradas-a-la-venta-para-el-pontevedra-cf-cd-mirandes",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-22",
+      "subcategoria": "mirandes",
+      "subcategorias": [
+        "mirandes"
+      ]
     },
     {
       "titulo": "Secretaría Virtual ITM (Certificados, Convalidaciones, Títulos y Trámites)",
@@ -1542,59 +3465,908 @@
       "fecha": "2026-12-24"
     },
     {
-      "tipo": "noticia",
-      "categoria": "Miranda",
-      "titulo": "⚽ CD Mirandés: Aprobados todos los puntos del Orden del día de la Junta de accionistas del Club Deportivo Mirandés",
-      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
-      "accion": "Ver noticia oficial ↗",
-      "enlace": "https://cdmirandes.com/noticias/aprobados-todos-los-puntos-del-orden-del-dia-de-la-junta-de-accionistas-del-club-deportivo-mirandes",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-23",
-      "subcategoria": "mirandes",
-      "subcategorias": [
-        "mirandes"
-      ]
+      "titulo": "Información y Plazos de Matrícula Miranda 2026/2027 (CEPA Real Aquende)",
+      "descripcion": "Plazos ordinario/extraordinario y requisitos de admisión en Miranda de Ebro.",
+      "enlace": "https://ceparealaquende.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=26&wid_item=72",
+      "fuente": "CEPA Real Aquende",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "cepa_aquende",
+      "orden_edu": 47,
+      "fecha": "2026-12-24"
     },
     {
-      "tipo": "noticia",
-      "categoria": "Miranda",
-      "titulo": "⚽ CD Mirandés: Presentados los actos del centenario del Club Deportivo Mirandés",
-      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
-      "accion": "Ver noticia oficial ↗",
-      "enlace": "https://cdmirandes.com/noticias/presentados-los-actos-del-centenario-del-club-deportivo-mirandes",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-23",
-      "subcategoria": "mirandes",
-      "subcategorias": [
-        "mirandes"
-      ]
+      "titulo": "Calendario Escolar 2026/2027 (CEIP Los Ángeles)",
+      "descripcion": "Calendario escolar propio y días no lectivos del CEIP Comarcal Los Ángeles.",
+      "enlace": "https://ceiplosangeles.centros.educa.jcyl.es/sitio/upload/calendario_26-27.pdf",
+      "fuente": "CEIP Los Ángeles",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_angeles",
+      "orden_edu": 30,
+      "fecha": "2026-12-24"
     },
     {
-      "tipo": "noticia",
-      "categoria": "Miranda",
-      "titulo": "⚽ CD Mirandés: Iker Undabarrena, fichaje de invierno del Club Deportivo Mirandés",
-      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
-      "accion": "Ver noticia oficial ↗",
-      "enlace": "https://cdmirandes.com/noticias/iker-undabarrena-fichaje-de-invierno-del-club-deportivo-mirandes",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-23",
-      "subcategoria": "mirandes",
-      "subcategorias": [
-        "mirandes"
-      ]
+      "titulo": "Libros de Texto 2026/2027 Infantil y Primaria (CEIP Altamira)",
+      "descripcion": "Listado oficial por etapas publicado en la web del CEIP Virgen de Altamira.",
+      "enlace": "https://ceipaltamira.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=20&wid_item=81",
+      "fuente": "CEIP Virgen de Altamira",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_altamira",
+      "orden_edu": 46,
+      "fecha": "2026-12-24"
     },
     {
-      "titulo": "V Edición del Certamen Internacional de Poesía para Jóvenes Magdalena Sánchez Blesa.",
-      "descripcion": "⏳ Plazo hasta 17/03/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
-      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/v-edicion-certamen-internacional-poesia-jovenes-magdalena-s",
+      "titulo": "Material Escolar 2026/2027 por cursos (CEIP Altamira)",
+      "descripcion": "Relación oficial de material escolar vigente en el CEIP Virgen de Altamira.",
+      "enlace": "https://ceipaltamira.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=20&wid_item=88",
+      "fuente": "CEIP Virgen de Altamira",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_altamira",
+      "orden_edu": 45,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Calendario Escolar 2026/2027 (CEIP Altamira)",
+      "descripcion": "Calendario lectivo oficial del curso vigente en el CEIP Virgen de Altamira.",
+      "enlace": "https://ceipaltamira.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=3&wid_item=20",
+      "fuente": "CEIP Virgen de Altamira",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_altamira",
+      "orden_edu": 30,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "XXIII edición del Concurso de Cuentos Solidarios",
+      "descripcion": "Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/xxiii-edicion-concurso-cuentos-solidarios",
       "fuente": "Educacyl · Junta CyL",
       "categoria": "Ayudas",
       "subcategoria": "todo_el_ano",
-      "fecha": "2026-12-23",
+      "fecha": "2026-11-19",
       "auditado_web": true,
       "subcategorias": [
         "todo_el_ano"
       ]
+    },
+    {
+      "titulo": "Madrugadores: Cuota 16 €/mes y Solicitud (CEIP Cervantes)",
+      "descripcion": "Enviar impreso a 09003861@educa.jcyl.es y madrugadorescervantes@gmail.com.",
+      "enlace": "https://ceip-cervantes.centros.educa.jcyl.es/sitio/upload/SOLICITUD_PLAZA_MADRUGADORES.pdf",
+      "fuente": "CEIP Cervantes",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_cervantes",
+      "orden_edu": 34,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Libros de Texto Secundaria ESPA 2026/2027 (CEPA Real Aquende)",
+      "descripcion": "Relación oficial de libros e ISBN para 1º a 4º de ESPA en Miranda de Ebro.",
+      "enlace": "https://ceparealaquende.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=20&wid_item=79",
+      "fuente": "CEPA Real Aquende",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "cepa_aquende",
+      "orden_edu": 32,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Madrugadores: Entrada flexible 07:45 a 09:00 (CEIP Altamira)",
+      "descripcion": "Lunes a viernes de septiembre a junio. Solicitud presencial en Dirección.",
+      "enlace": "https://ceipaltamira.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=16&wid_item=73",
+      "fuente": "CEIP Virgen de Altamira",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_altamira",
+      "orden_edu": 35,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Libros Talleres de Inglés 2026/2027 (CEPA Real Aquende)",
+      "descripcion": "Manuales oficiales por niveles para los talleres de inglés de adultos.",
+      "enlace": "https://ceparealaquende.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=20&wid_item=80",
+      "fuente": "CEPA Real Aquende",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "cepa_aquende",
+      "orden_edu": 31,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "FP Grado Superior: Laboratorio Clínico, Anatomía, Robótica y Estética",
+      "descripcion": "Ciclos formativos de Técnico Superior en el CIFP Río Ebro de Miranda.",
+      "enlace": "https://cifprioebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=8&wid_item=55",
+      "fuente": "CIFP Río Ebro",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "cifp_rioebro",
+      "orden_edu": 43,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "FP Grado Medio: Sanidad, Vehículos, Ferroviario, Electricidad e Informática",
+      "descripcion": "Ciclos formativos de Técnico en el CIFP Río Ebro de Miranda de Ebro.",
+      "enlace": "https://cifprioebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=8&wid_item=56",
+      "fuente": "CIFP Río Ebro",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "cifp_rioebro",
+      "orden_edu": 44,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Horario (IES Fray Pedro de Urbina)",
+      "descripcion": "Información oficial de IES Fray Pedro de Urbina · Curso 2026/2027.",
+      "enlace": "https://iesfraypedrodeurbina.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=1&wid_item=72",
+      "fuente": "IES Fray Pedro de Urbina",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ies_urbina",
+      "orden_edu": 20,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Admisión curso 2026/2027 (IES Fray Pedro de Urbina)",
+      "descripcion": "Información oficial de IES Fray Pedro de Urbina · Curso 2026/2027.",
+      "enlace": "https://iesfraypedrodeurbina.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=62&wid_item=154",
+      "fuente": "IES Fray Pedro de Urbina",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ies_urbina",
+      "orden_edu": 50,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Libros curso 2026/2027 (IES Fray Pedro de Urbina)",
+      "descripcion": "Información oficial de IES Fray Pedro de Urbina · Curso 2026/2027.",
+      "enlace": "https://iesfraypedrodeurbina.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=62&wid_item=155",
+      "fuente": "IES Fray Pedro de Urbina",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ies_urbina",
+      "orden_edu": 40,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Atención a familias 2026/2027 (IES Fray Pedro de Urbina)",
+      "descripcion": "Información oficial de IES Fray Pedro de Urbina · Curso 2026/2027.",
+      "enlace": "https://iesfraypedrodeurbina.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=62&wid_item=157",
+      "fuente": "IES Fray Pedro de Urbina",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ies_urbina",
+      "orden_edu": 20,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Justificante de faltas (IES Fray Pedro de Urbina)",
+      "descripcion": "Información oficial de IES Fray Pedro de Urbina · Curso 2026/2027.",
+      "enlace": "https://iesfraypedrodeurbina.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=44&wid_item=73",
+      "fuente": "IES Fray Pedro de Urbina",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ies_urbina",
+      "orden_edu": 20,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Títulos (IES Fray Pedro de Urbina)",
+      "descripcion": "Información oficial de IES Fray Pedro de Urbina · Curso 2026/2027.",
+      "enlace": "https://iesfraypedrodeurbina.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=44&wid_item=125",
+      "fuente": "IES Fray Pedro de Urbina",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ies_urbina",
+      "orden_edu": 20,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "RELEO PLUS (IES Fray Pedro de Urbina)",
+      "descripcion": "Información oficial de IES Fray Pedro de Urbina · Curso 2026/2027.",
+      "enlace": "https://iesfraypedrodeurbina.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=44&wid_item=146",
+      "fuente": "IES Fray Pedro de Urbina",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ies_urbina",
+      "orden_edu": 40,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Formación Profesional (IES Fray Pedro de Urbina)",
+      "descripcion": "Información oficial de IES Fray Pedro de Urbina · Curso 2026/2027.",
+      "enlace": "https://iesfraypedrodeurbina.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=8&wid_item=77",
+      "fuente": "IES Fray Pedro de Urbina",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ies_urbina",
+      "orden_edu": 20,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Bachillerato a distancia (IES Fray Pedro de Urbina)",
+      "descripcion": "Información oficial de IES Fray Pedro de Urbina · Curso 2026/2027.",
+      "enlace": "https://iesfraypedrodeurbina.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=8&wid_item=140",
+      "fuente": "IES Fray Pedro de Urbina",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ies_urbina",
+      "orden_edu": 20,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Día del Libro (IES Fray Pedro de Urbina)",
+      "descripcion": "Información oficial de IES Fray Pedro de Urbina · Curso 2026/2027.",
+      "enlace": "https://iesfraypedrodeurbina.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=20&wid_item=101",
+      "fuente": "IES Fray Pedro de Urbina",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ies_urbina",
+      "orden_edu": 40,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Stilus familias (IES Fray Pedro de Urbina)",
+      "descripcion": "Información oficial de IES Fray Pedro de Urbina · Curso 2026/2027.",
+      "enlace": "https://iesfraypedrodeurbina.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=45&wid_item=117",
+      "fuente": "IES Fray Pedro de Urbina",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ies_urbina",
+      "orden_edu": 20,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "listado de libros del curso 2026/2027. (IES Fray Pedro de Urbina)",
+      "descripcion": "Información oficial de IES Fray Pedro de Urbina · Curso 2026/2027.",
+      "enlace": "https://iesfraypedrodeurbina.centros.educa.jcyl.es/sitio/index.cgi?wid_item=155&wid_seccion=62",
+      "fuente": "IES Fray Pedro de Urbina",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ies_urbina",
+      "orden_edu": 40,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Madrugadores (CEIP Príncipe de España)",
+      "descripcion": "Información oficial de CEIP Príncipe de España · Curso 2026/2027.",
+      "enlace": "https://ceipprincipedeespana.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=7&wid_item=66",
+      "fuente": "CEIP Príncipe de España",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_principe",
+      "orden_edu": 30,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Comedor escolar (CEIP Príncipe de España)",
+      "descripcion": "Información oficial de CEIP Príncipe de España · Curso 2026/2027.",
+      "enlace": "https://ceipprincipedeespana.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=7&wid_item=67",
+      "fuente": "CEIP Príncipe de España",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_principe",
+      "orden_edu": 30,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Puertas Abiertas (CEIP Príncipe de España)",
+      "descripcion": "Información oficial de CEIP Príncipe de España · Curso 2026/2027.",
+      "enlace": "https://ceipprincipedeespana.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=38&wid_item=387",
+      "fuente": "CEIP Príncipe de España",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_principe",
+      "orden_edu": 50,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Libros de Texto 2025-2026 (CEIP Príncipe de España)",
+      "descripcion": "Información oficial de CEIP Príncipe de España · Curso 2026/2027.",
+      "enlace": "https://ceipprincipedeespana.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=36&wid_item=373",
+      "fuente": "CEIP Príncipe de España",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_principe",
+      "orden_edu": 40,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Transporte escolar (IES Montes Obarenes)",
+      "descripcion": "Información oficial de IES Montes Obarenes · Curso 2026/2027.",
+      "enlace": "https://iesmontesobarenes.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=1&wid_item=179",
+      "fuente": "IES Montes Obarenes",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ies_obarenes",
+      "orden_edu": 30,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Horario del centro (IES Montes Obarenes)",
+      "descripcion": "Información oficial de IES Montes Obarenes · Curso 2026/2027.",
+      "enlace": "https://iesmontesobarenes.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=1&wid_item=5",
+      "fuente": "IES Montes Obarenes",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ies_obarenes",
+      "orden_edu": 20,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Horario de interacción digital (IES Montes Obarenes)",
+      "descripcion": "Información oficial de IES Montes Obarenes · Curso 2026/2027.",
+      "enlace": "https://iesmontesobarenes.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=1&wid_item=183",
+      "fuente": "IES Montes Obarenes",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ies_obarenes",
+      "orden_edu": 20,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Tutorías (IES Montes Obarenes)",
+      "descripcion": "Información oficial de IES Montes Obarenes · Curso 2026/2027.",
+      "enlace": "https://iesmontesobarenes.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=9&wid_item=35",
+      "fuente": "IES Montes Obarenes",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ies_obarenes",
+      "orden_edu": 20,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Admisión y matrícula curso 26-27 (IES Montes Obarenes)",
+      "descripcion": "Información oficial de IES Montes Obarenes · Curso 2026/2027.",
+      "enlace": "https://iesmontesobarenes.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=13&wid_item=64",
+      "fuente": "IES Montes Obarenes",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ies_obarenes",
+      "orden_edu": 50,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Libros de Texto (IES Montes Obarenes)",
+      "descripcion": "Información oficial de IES Montes Obarenes · Curso 2026/2027.",
+      "enlace": "https://iesmontesobarenes.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=13&wid_item=71",
+      "fuente": "IES Montes Obarenes",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ies_obarenes",
+      "orden_edu": 40,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "RELEO+ (IES Montes Obarenes)",
+      "descripcion": "Información oficial de IES Montes Obarenes · Curso 2026/2027.",
+      "enlace": "https://iesmontesobarenes.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=13&wid_item=79",
+      "fuente": "IES Montes Obarenes",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ies_obarenes",
+      "orden_edu": 40,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Becas y ayudas (IES Montes Obarenes)",
+      "descripcion": "Información oficial de IES Montes Obarenes · Curso 2026/2027.",
+      "enlace": "https://iesmontesobarenes.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=13&wid_item=194",
+      "fuente": "IES Montes Obarenes",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ies_obarenes",
+      "orden_edu": 40,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Materias e itinerarios (IES Montes Obarenes)",
+      "descripcion": "Información oficial de IES Montes Obarenes · Curso 2026/2027.",
+      "enlace": "https://iesmontesobarenes.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=8&wid_item=131",
+      "fuente": "IES Montes Obarenes",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ies_obarenes",
+      "orden_edu": 20,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Calendario (IES Montes Obarenes)",
+      "descripcion": "Información oficial de IES Montes Obarenes · Curso 2026/2027.",
+      "enlace": "https://iesmontesobarenes.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=19&wid_item=163",
+      "fuente": "IES Montes Obarenes",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ies_obarenes",
+      "orden_edu": 20,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "STILUS Familias (IES Montes Obarenes)",
+      "descripcion": "Información oficial de IES Montes Obarenes · Curso 2026/2027.",
+      "enlace": "https://iesmontesobarenes.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=45&wid_item=182",
+      "fuente": "IES Montes Obarenes",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ies_obarenes",
+      "orden_edu": 20,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Libros de texto (CEIP Las Matillas)",
+      "descripcion": "Información oficial de CEIP Las Matillas · Curso 2026/2027.",
+      "enlace": "https://ceiplasmatillas.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=30&wid_item=154",
+      "fuente": "CEIP Las Matillas",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_matillas",
+      "orden_edu": 40,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Horario del centro (CEIP Las Matillas)",
+      "descripcion": "Información oficial de CEIP Las Matillas · Curso 2026/2027.",
+      "enlace": "https://ceiplasmatillas.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=3&wid_item=60",
+      "fuente": "CEIP Las Matillas",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_matillas",
+      "orden_edu": 20,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Atención a padres (CEIP Las Matillas)",
+      "descripcion": "Información oficial de CEIP Las Matillas · Curso 2026/2027.",
+      "enlace": "https://ceiplasmatillas.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=3&wid_item=61",
+      "fuente": "CEIP Las Matillas",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_matillas",
+      "orden_edu": 20,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Calendario Escolar. (CEIP Las Matillas)",
+      "descripcion": "Información oficial de CEIP Las Matillas · Curso 2026/2027.",
+      "enlace": "https://ceiplasmatillas.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=3&wid_item=138",
+      "fuente": "CEIP Las Matillas",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_matillas",
+      "orden_edu": 20,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "MADRUGADORES (CEIP Las Matillas)",
+      "descripcion": "Información oficial de CEIP Las Matillas · Curso 2026/2027.",
+      "enlace": "https://ceiplasmatillas.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=7&wid_item=135",
+      "fuente": "CEIP Las Matillas",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_matillas",
+      "orden_edu": 30,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "COMEDOR ESCOLAR (CEIP Las Matillas)",
+      "descripcion": "Información oficial de CEIP Las Matillas · Curso 2026/2027.",
+      "enlace": "https://ceiplasmatillas.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=7&wid_item=136",
+      "fuente": "CEIP Las Matillas",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_matillas",
+      "orden_edu": 30,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Justificante de faltas de asistencia (CEIP Las Matillas)",
+      "descripcion": "Información oficial de CEIP Las Matillas · Curso 2026/2027.",
+      "enlace": "https://ceiplasmatillas.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=22&wid_item=141",
+      "fuente": "CEIP Las Matillas",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_matillas",
+      "orden_edu": 20,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "PROGRAMA MADRUGADORES (CEIP La Charca)",
+      "descripcion": "Información oficial de CEIP La Charca · Curso 2026/2027.",
+      "enlace": "https://ceiplacharca.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=30&wid_item=135",
+      "fuente": "CEIP La Charca",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_lacharca",
+      "orden_edu": 30,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "PLAN DE ACCION TUTORIAL (CEIP La Charca)",
+      "descripcion": "Información oficial de CEIP La Charca · Curso 2026/2027.",
+      "enlace": "https://ceiplacharca.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=30&wid_item=146",
+      "fuente": "CEIP La Charca",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_lacharca",
+      "orden_edu": 20,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "PLAN FUNCIONAMIENTO COMEDOR (CEIP La Charca)",
+      "descripcion": "Información oficial de CEIP La Charca · Curso 2026/2027.",
+      "enlace": "https://ceiplacharca.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=30&wid_item=153",
+      "fuente": "CEIP La Charca",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_lacharca",
+      "orden_edu": 30,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "CALENDARIO ESCOLAR (CEIP La Charca)",
+      "descripcion": "Información oficial de CEIP La Charca · Curso 2026/2027.",
+      "enlace": "https://ceiplacharca.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=3&wid_item=139",
+      "fuente": "CEIP La Charca",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_lacharca",
+      "orden_edu": 20,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "LIBROS DE TEXTO 2026 / 2027 (CEIP La Charca)",
+      "descripcion": "Información oficial de CEIP La Charca · Curso 2026/2027.",
+      "enlace": "https://ceiplacharca.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=23&wid_item=83",
+      "fuente": "CEIP La Charca",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_lacharca",
+      "orden_edu": 40,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "PLAN FUNCIONAMIENTO COMEDOR ESCOLAR (CEIP La Charca)",
+      "descripcion": "Información oficial de CEIP La Charca · Curso 2026/2027.",
+      "enlace": "https://ceiplacharca.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=34&wid_item=114",
+      "fuente": "CEIP La Charca",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_lacharca",
+      "orden_edu": 30,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Becas Ayuntamiento (CEIP La Charca)",
+      "descripcion": "Información oficial de CEIP La Charca · Curso 2026/2027.",
+      "enlace": "https://ceiplacharca.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=45&wid_item=155",
+      "fuente": "CEIP La Charca",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_lacharca",
+      "orden_edu": 40,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Horario del centro (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=4&wid_item=51",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 20,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Horario de secretaría (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=4&wid_item=53",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 20,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Calendario escolar (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=4&wid_item=54",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 20,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Horario de las Sesiones (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=4&wid_item=189",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 20,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Libros de Texto Curso 2026 / 2027 (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=8&wid_item=178",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 40,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Escolarización Extraordinaria (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=37&wid_item=196",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 50,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Admisión 2026/2027 (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=18&wid_item=176",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 50,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Calendario de admisión (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=18&wid_item=186",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 50,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Baremo (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=18&wid_item=187",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 20,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Tutorial Admisión (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=18&wid_item=191",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 50,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Comedor escolar (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=7&wid_item=67",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 30,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Madrugadores (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=7&wid_item=130",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 30,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Ayudas de Comedor (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=27&wid_item=132",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 40,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Ayudas de libros y material educación infantil (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=27&wid_item=181",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 40,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Horarios y grupos (EOI Miranda)",
+      "descripcion": "Información oficial de EOI Miranda · Curso 2026/2027.",
+      "enlace": "https://eoimirandadeebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=1&wid_item=5",
+      "fuente": "EOI Miranda",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "eoi_miranda",
+      "orden_edu": 20,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Horario de atención al alumnado 2026/27 (EOI Miranda)",
+      "descripcion": "Información oficial de EOI Miranda · Curso 2026/2027.",
+      "enlace": "https://eoimirandadeebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=1&wid_item=268",
+      "fuente": "EOI Miranda",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "eoi_miranda",
+      "orden_edu": 20,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Calendario escolar 2026/27 (EOI Miranda)",
+      "descripcion": "Información oficial de EOI Miranda · Curso 2026/2027.",
+      "enlace": "https://eoimirandadeebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=1&wid_item=282",
+      "fuente": "EOI Miranda",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "eoi_miranda",
+      "orden_edu": 20,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Horario (EOI Miranda)",
+      "descripcion": "Información oficial de EOI Miranda · Curso 2026/2027.",
+      "enlace": "https://eoimirandadeebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=3&wid_item=15",
+      "fuente": "EOI Miranda",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "eoi_miranda",
+      "orden_edu": 20,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "ADMISIÓN de alumnado oficial - Curso 2026/27 (EOI Miranda)",
+      "descripcion": "Información oficial de EOI Miranda · Curso 2026/2027.",
+      "enlace": "https://eoimirandadeebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=3&wid_item=325",
+      "fuente": "EOI Miranda",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "eoi_miranda",
+      "orden_edu": 50,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Matrícula Oficial - Curso 2026/27 (EOI Miranda)",
+      "descripcion": "Información oficial de EOI Miranda · Curso 2026/2027.",
+      "enlace": "https://eoimirandadeebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=3&wid_item=330",
+      "fuente": "EOI Miranda",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "eoi_miranda",
+      "orden_edu": 50,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Becas (EOI Miranda)",
+      "descripcion": "Información oficial de EOI Miranda · Curso 2026/2027.",
+      "enlace": "https://eoimirandadeebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=3&wid_item=433",
+      "fuente": "EOI Miranda",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "eoi_miranda",
+      "orden_edu": 40,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "LIBROS DE TEXTO (EOI Miranda)",
+      "descripcion": "Información oficial de EOI Miranda · Curso 2026/2027.",
+      "enlace": "https://eoimirandadeebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=2&wid_item=286",
+      "fuente": "EOI Miranda",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "eoi_miranda",
+      "orden_edu": 40,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Horario de servicio administrativo (EOI Miranda)",
+      "descripcion": "Información oficial de EOI Miranda · Curso 2026/2027.",
+      "enlace": "https://eoimirandadeebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=5&wid_item=199",
+      "fuente": "EOI Miranda",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "eoi_miranda",
+      "orden_edu": 20,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Matrícula TE Curso 2026/27 (EOI Miranda)",
+      "descripcion": "Información oficial de EOI Miranda · Curso 2026/2027.",
+      "enlace": "https://eoimirandadeebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=5&wid_item=21",
+      "fuente": "EOI Miranda",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "eoi_miranda",
+      "orden_edu": 50,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Calendario de tutorías That´s English! - 2026/27 (EOI Miranda)",
+      "descripcion": "Información oficial de EOI Miranda · Curso 2026/2027.",
+      "enlace": "https://eoimirandadeebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=5&wid_item=403",
+      "fuente": "EOI Miranda",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "eoi_miranda",
+      "orden_edu": 20,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Ausencias del profesorado - Curso 2026/27 (EOI Miranda)",
+      "descripcion": "Información oficial de EOI Miranda · Curso 2026/2027.",
+      "enlace": "https://eoimirandadeebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=22&wid_item=310",
+      "fuente": "EOI Miranda",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "eoi_miranda",
+      "orden_edu": 20,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Tutorias Curso 2026/27 (EOI Miranda)",
+      "descripcion": "Información oficial de EOI Miranda · Curso 2026/2027.",
+      "enlace": "https://eoimirandadeebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=39&wid_item=522",
+      "fuente": "EOI Miranda",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "eoi_miranda",
+      "orden_edu": 20,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "CALENDARIO ESCOLAR CON VIERNES LECTIVOS CURSO 2026/27.&#160;&#160; (EOI Miranda)",
+      "descripcion": "Información oficial de EOI Miranda · Curso 2026/2027.",
+      "enlace": "https://eoimirandadeebro.centros.educa.jcyl.es/sitio/index.cgi?wid_item=282&wid_seccion=1",
+      "fuente": "EOI Miranda",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "eoi_miranda",
+      "orden_edu": 20,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "HORARIO DE SECRETAR&#205;A (EOI Miranda)",
+      "descripcion": "Información oficial de EOI Miranda · Curso 2026/2027.",
+      "enlace": "https://eoimirandadeebro.centros.educa.jcyl.es/sitio/index.cgi?wid_item=15&wid_seccion=3",
+      "fuente": "EOI Miranda",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "eoi_miranda",
+      "orden_edu": 20,
+      "fecha": "2026-12-24"
     },
     {
       "tipo": "ayuda",
@@ -1620,600 +4392,6 @@
       "enlace": "https://www.incibe.es/ciudadania/avisos/un-anuncio-malicioso-en-instagram-puede-comprometer-un-iphone-sin-actualizar",
       "ambito": "Nacional",
       "fecha": "2026-12-22"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Ayudas a la suscripción de pólizas de seguros agrarios incluidos en los Planes Anuales de Seguros Agrarios Combinados (2026)",
-      "descripcion": "⏳ Plazo hasta 01/06/2027 · Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285644012206/Propuesta",
-      "ambito": "Castilla y León",
-      "subcategorias": [
-        "empleo"
-      ],
-      "subcategoria": "empleo",
-      "fecha": "2026-12-22",
-      "auditado_web": true
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Ayudas a la vacunación frente a salmonela en avicultura de puesta (2027)",
-      "descripcion": "⏳ Plazo hasta 10/02/2027 · Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705453642/Propuesta",
-      "ambito": "Castilla y León",
-      "subcategorias": [
-        "empleo"
-      ],
-      "subcategoria": "empleo",
-      "fecha": "2026-12-22",
-      "auditado_web": true
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones para la financiación del programa específico de itinerarios personalizados de inserción sociolaboral para personas con discapacidad (Años 2025 y 2026)",
-      "descripcion": "Convocar para los años 2025 y 2026, en régimen de concesión directa, subvenciones destinadas a la financiación de los gastos derivados del desarrollo del programa de itinerarios personalizados de inclusión sociolabora...",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285530038525/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-22",
-      "auditado_web": true,
-      "subcategorias": [
-        "todo_el_ano",
-        "empleo"
-      ],
-      "subcategoria": "todo_el_ano"
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "Recomendaciones de ciberseguridad ante ciberincidentes",
-      "descripcion": "Cualquier persona que reciba una comunicación sobre un supuesto incidente, especialmente si utiliza los servicios de la entidad suplantada o si esta le ha informado de que sus datos han quedado expuestos.",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.incibe.es/ciudadania/avisos/recomendaciones-de-ciberseguridad-ante-ciberincidentes",
-      "ambito": "Nacional",
-      "fecha": "2026-12-22"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Ayuda económica a las mujeres víctimas de violencia de género",
-      "descripcion": "Ayuda económica de pago único dirigida a mujeres víctimas de violencia de género que residan en la Comunidad de Castilla y León, carezcan de recursos económicos suficientes y tengan especiales dificultades para obtene...",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1217924366309/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-22",
-      "auditado_web": true,
-      "subcategorias": [
-        "todo_el_ano",
-        "familia"
-      ],
-      "subcategoria": "todo_el_ano"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Ayuda económica y acceso gratuito a estudios universitarios para huérfanos y huérfanas de víctimas de violencia de género",
-      "descripcion": "Regular los requisitos, condiciones y el procedimiento aplicable para la concesión de una ayuda económica a los hijos e hijas menores de edad de las mujeres víctimas mortales por violencia de género.",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284814848738/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-22",
-      "auditado_web": true,
-      "subcategorias": [
-        "todo_el_ano",
-        "familia",
-        "becas"
-      ],
-      "subcategoria": "todo_el_ano"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Ayudas a los fondos y programas operativos de las organizaciones de productores de frutas y hortalizas",
-      "descripcion": "Tramitación de las solicitudes de las organizaciones de productores de frutas y hortalizas y de sus asociaciones para la aprobación de los programas operativos y sus modificaciones, del importe de los fondos operativo...",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284880072494/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-22",
-      "auditado_web": true,
-      "subcategorias": [
-        "todo_el_ano"
-      ],
-      "subcategoria": "todo_el_ano"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Ayudas por desplazamiento, manutención y alojamiento derivados de asistencia sanitaria",
-      "descripcion": "Regulación de las ayudas para el desplazamiento con fines asistenciales, así como el alojamiento y la manutención a los pacientes y, en su caso, a sus acompañantes, cuando se trasladen para recibir asistencia sanitari...",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1270037568449/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-22",
-      "auditado_web": true,
-      "subcategorias": [
-        "todo_el_ano"
-      ],
-      "subcategoria": "todo_el_ano"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Bono alquiler joven en la Comunidad de Castilla y León",
-      "descripcion": "⏳ Plazo hasta 20/01/2027 · Convocar el Bono Alquiler Joven para facilitar el acceso y disfrute de una vivienda o habitación en régimen de alquiler o cesión de uso a personas jóvenes con escasos recursos económicos residentes en Castilla y León,...",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285193085226/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-22",
-      "auditado_web": true,
-      "subcategorias": [
-        "vivienda"
-      ],
-      "subcategoria": "vivienda"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Incentivos regionales",
-      "descripcion": "Fomentar la actividad empresarial y orientar su localización hacia zonas previamente determinadas, al objeto de reducir las diferencias de situación económica en el territorio nacional, repartir más equilibradamente l...",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1237191611421/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-22",
-      "auditado_web": true,
-      "subcategorias": [
-        "todo_el_ano",
-        "empleo"
-      ],
-      "subcategoria": "todo_el_ano"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Pagos compensatorios derivados de los daños producidos por el lobo en las explotaciones ganaderas en Castilla y León",
-      "descripcion": "Regular el régimen de los pagos compensatorios derivados de los daños ocasionados por el lobo en el territorio de la comunidad de Castilla y León, tanto a las explotaciones ganaderas de la Comunidad de Castilla y León...",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285268706462/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-22",
-      "auditado_web": true,
-      "subcategorias": [
-        "todo_el_ano"
-      ],
-      "subcategoria": "todo_el_ano"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Pagos derivados de los daños a la agricultura y ganadería ocasionados por las especies cazables dentro de los terrenos cinegéticos",
-      "descripcion": "Regular el régimen de los pagos derivados de los daños y perjuicios ocasionados por las especies cazables dentro de los terrenos cinegéticos cuya titularidad corresponde a la Comunidad de Castilla y León, así como el ...",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284723802487/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-22",
-      "auditado_web": true,
-      "subcategorias": [
-        "todo_el_ano"
-      ],
-      "subcategoria": "todo_el_ano"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones destinadas a favorecer la digitalización básica en las microempresas de Castilla y León",
-      "descripcion": "⏳ Plazo hasta 15/02/2027 · Concesión de subvenciones, en régimen de concurrencia no competitiva atendiendo a su orden de presentación, destinadas a financiar los proyectos de digitalización básica en las microempresas de Castilla y León.",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285693554264/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-22",
-      "auditado_web": true,
-      "subcategorias": [
-        "empleo"
-      ],
-      "subcategoria": "empleo"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones destinadas a financiar proyectos de expansión internacional de las PYMES de Castilla y León (2026)",
-      "descripcion": "⏳ Plazo hasta 28/02/2027 · Convocatoria, en régimen de concurrencia no competitiva, para la concesión de subvenciones destinadas a financiar los proyectos de expansión internacional de las pymes de Castilla y León con el fin de mejorar su compe...",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285663561098/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-22",
-      "auditado_web": true,
-      "subcategorias": [
-        "empleo"
-      ],
-      "subcategoria": "empleo"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones destinadas a la financiación del programa específico de formación y acciones de apoyo al empleo de personas con discapacidad",
-      "descripcion": "Convocatoria de subvenciones, en régimen de concesión directa, y cofinanciadas por el Fondo Social Europeo (Programa Operativo 2014/2020), para la financiación de los gastos generados a las entidades sin ánimo de lucr...",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285062935344/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-22",
-      "auditado_web": true,
-      "subcategorias": [
-        "todo_el_ano",
-        "empleo"
-      ],
-      "subcategoria": "todo_el_ano"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones para facilitar la obtención del permiso de conducción de la clase B a las personas jóvenes de Castilla y León",
-      "descripcion": "⏳ Plazo hasta 15/01/2027 · Convocar, en régimen de concurrencia competitiva, la concesión de subvenciones para facilitar la obtención del permiso de conducción de la clase B a las personas jóvenes de Castilla y León, con la finalidad de fomenta...",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285684640457/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-22",
-      "auditado_web": true,
-      "subcategorias": [
-        "familia"
-      ],
-      "subcategoria": "familia"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones para la financiación de actividades de participación educativa llevadas a cabo por las asociaciones de madres y padres de alumnos de enseñanza no universitaria de la Comunidad de Castilla y León (Curso 2026-2027)",
-      "descripcion": "⏳ Plazo hasta 05/02/2027 · Convocar subvenciones, en régimen de concurrencia competitiva, destinadas a la financiación de las actividades de participación educativa llevadas a cabo por asociaciones de madres y padres de alumnos de enseñanza no ...",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705338589/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-22",
-      "auditado_web": true,
-      "subcategorias": [
-        "becas"
-      ],
-      "subcategoria": "becas"
-    },
-    {
-      "tipo": "noticia",
-      "categoria": "Miranda",
-      "titulo": "⚽ CD Mirandés: El primer equipo regresa a los entrenamientos el 28 de diciembre",
-      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
-      "accion": "Ver noticia oficial ↗",
-      "enlace": "https://cdmirandes.com/noticias/el-primer-equipo-regresa-a-los-entrenamientos-el-28-de-diciembre",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-22",
-      "subcategoria": "mirandes",
-      "subcategorias": [
-        "mirandes"
-      ]
-    },
-    {
-      "tipo": "noticia",
-      "categoria": "Miranda",
-      "titulo": "⚽ CD Mirandés: JUNTA GENERAL ORDINARIA",
-      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
-      "accion": "Ver noticia oficial ↗",
-      "enlace": "https://cdmirandes.com/noticias/junta-general-ordinaria_2026",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-22",
-      "subcategoria": "mirandes",
-      "subcategorias": [
-        "mirandes"
-      ]
-    },
-    {
-      "tipo": "noticia",
-      "categoria": "Miranda",
-      "titulo": "⚽ CD Mirandés: Los empresarios de Miranda de Ebro brindan por el centenario del Club Deportivo Mirandés",
-      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
-      "accion": "Ver noticia oficial ↗",
-      "enlace": "https://cdmirandes.com/noticias/los-empresarios-de-miranda-brindan-por-el-centenario-del-club-deportivo-mirandes",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-22",
-      "subcategoria": "mirandes",
-      "subcategorias": [
-        "mirandes"
-      ]
-    },
-    {
-      "tipo": "noticia",
-      "categoria": "Miranda",
-      "titulo": "⚽ CD Mirandés: El CD Mirandés presenta la camiseta del Centenario: 100 años de historia, un sentimiento eterno",
-      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
-      "accion": "Ver noticia oficial ↗",
-      "enlace": "https://cdmirandes.com/noticias/el-cd-mirandes-presenta-la-camiseta-del-centenario-100-anos-de-historia-un-sentimiento-eterno",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-22",
-      "subcategoria": "mirandes",
-      "subcategorias": [
-        "mirandes"
-      ]
-    },
-    {
-      "tipo": "noticia",
-      "categoria": "Miranda",
-      "titulo": "⚽ CD Mirandés: Cinco victorias en este fin de semana de cantera Nuestra cantera sumó cinco victorias en los ocho partidos disputados este fin de semana, en una jornada marcada por las suspensiones por la climatología. Destacaron la primera victoria de la temporada de nuestro filial, la quinta consecutiva del Juvenil 1ª Regional y la goleada del Benjamín 1ª Provincial a domicilio.",
-      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
-      "accion": "Ver noticia oficial ↗",
-      "enlace": "https://cdmirandes.com/noticias/cinco-victorias-en-este-fin-de-semana-de-cantera",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-22",
-      "subcategoria": "mirandes",
-      "subcategorias": [
-        "mirandes"
-      ]
-    },
-    {
-      "tipo": "noticia",
-      "categoria": "Miranda",
-      "titulo": "⚽ CD Mirandés: Fin de semana completo para nuestra cantera",
-      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
-      "accion": "Ver noticia oficial ↗",
-      "enlace": "https://cdmirandes.com/noticias/fin-de-semana-completo-para-nuestra-cantera",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-22",
-      "subcategoria": "mirandes",
-      "subcategorias": [
-        "mirandes"
-      ]
-    },
-    {
-      "tipo": "noticia",
-      "categoria": "Miranda",
-      "titulo": "🏛️ Memoria Histórica: Centro de Interpretación Campo de Concentración",
-      "descripcion": "C.C. Raimundo Porres (C/ República Argentina, 93). Visitas guiadas y exposición permanente. Tel: 647 791 400.",
-      "accion": "Ver horarios y visitas ↗",
-      "enlace": "https://mirandamemoria.es/centro-de-interpretacion/",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-22",
-      "auditado_web": true,
-      "subcategoria": "cultura",
-      "subcategorias": [
-        "cultura"
-      ]
-    },
-    {
-      "tipo": "noticia",
-      "categoria": "Miranda",
-      "titulo": "⚽ CD Mirandés: COMUNICADO OFICIAL, CLUB DEPORTIVO MIRANDÉS S.A.D.",
-      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
-      "accion": "Ver noticia oficial ↗",
-      "enlace": "https://cdmirandes.com/noticias/comunicado-oficial-club-deportivo-mirandes-sad-1612",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-22",
-      "subcategoria": "mirandes",
-      "subcategorias": [
-        "mirandes"
-      ]
-    },
-    {
-      "tipo": "noticia",
-      "categoria": "Miranda",
-      "titulo": "⚽ CD Mirandés: Entradas a la venta para el Pontevedra CF - CD Mirandés",
-      "descripcion": "Actualidad oficial del Club Deportivo Mirandés en Anduva y Primera Federación.",
-      "accion": "Ver noticia oficial ↗",
-      "enlace": "https://cdmirandes.com/noticias/entradas-a-la-venta-para-el-pontevedra-cf-cd-mirandes",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-22",
-      "subcategoria": "mirandes",
-      "subcategorias": [
-        "mirandes"
-      ]
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones del programa de formación a la carta en empresas con carácter dual (FORCAREM II)",
-      "descripcion": "⏳ Plazo hasta 31/03/2027 · Convocar para el año 2026, en régimen de concesión directa, las subvenciones del Programa de formación a la carta en empresas con carácter dual (FORCAREM II) que tienen por objeto promover la formalización de contrato...",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285632140652/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-22",
-      "auditado_web": true,
-      "subcategorias": [
-        "empleo"
-      ],
-      "subcategoria": "empleo"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones del Programa de formación de trabajadores ocupados en empresas que desarrollen proyectos o actividades con efecto incentivador (FORTRA) período 2026-2027",
-      "descripcion": "⏳ Plazo hasta 31/05/2027 · Convocar, para los años 2026 y 2027, subvenciones del Programa de formación de personas trabajadoras ocupadas, con la finalidad de financiar acciones de formación profesional para el empleo organizadas por empresas qu...",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638706518/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-22",
-      "auditado_web": true,
-      "subcategorias": [
-        "empleo"
-      ],
-      "subcategoria": "empleo"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Miranda",
-      "titulo": "Miranda de Ebro arranca 2027 con una completa programación cultural para todos los públicos",
-      "descripcion": "Buscar Trámites Inicio Noticias Miranda de Ebro arranca 2027 con una completa programación cultural para todos los públicos Miranda de Ebro arranca 2027 con una completa programación cultural para todos los públicos 2...",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.mirandadeebro.es/miranda-de-ebro-arranca-2027-con-una-completa-programacion-cultural-para-todos-los-publicos/",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-22",
-      "auditado_web": true,
-      "subcategoria": "cultura",
-      "subcategorias": [
-        "cultura"
-      ]
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Miranda",
-      "titulo": "Miranda de Ebro, protagonista en los premios a la transformación empresarial del año 2026, al recibir dos premios a nivel estatal",
-      "descripcion": "Buscar Trámites Inicio Noticias Miranda de Ebro, protagonista en los premios a la transformación empresarial del año 2026, al recibir dos premios a nivel estatal Miranda de Ebro, protagonista en los premios a la trans...",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.mirandadeebro.es/miranda-de-ebro-protagonista-en-los-premios-a-la-transformacion-empresarial-del-ano-2026-al-recibir-dos-premios-a-nivel-estatal/",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-22",
-      "auditado_web": true,
-      "subcategoria": "ayudas",
-      "subcategorias": [
-        "ayudas"
-      ]
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones para la financiación de costes salariales de trabajadores con discapacidad en centros especiales de empleo (2027)",
-      "descripcion": "⏳ Plazo hasta 31/12/2026 · Convocatoria de subvenciones dirigidas a la financiación de los costes salariales de los trabajadores con discapacidad en los centros especiales de empleo para el año 2027. Serán subvencionables los costes salariales ...",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285695518131/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-22",
-      "auditado_web": true,
-      "subcategorias": [
-        "empleo"
-      ],
-      "subcategoria": "empleo"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Ayudas a inversiones materiales e inmateriales en instalaciones de transformación y en infraestructuras vitivinícolas así como en estructuras e instrumentos de comercialización (Línea V13)",
-      "descripcion": "⏳ Plazo hasta 31/03/2027 · Prestar apoyo financiero a las inversiones materiales e inmateriales en instalaciones de transformación e infraestructuras vinícolas, así como en estructuras e instrumentos de comercialización, incluso con el fin de m...",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285692494937/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-22",
-      "auditado_web": true,
-      "subcategorias": [
-        "empleo"
-      ],
-      "subcategoria": "empleo"
-    },
-    {
-      "titulo": "13ª edición del Concurso de Investigación Química VICENTE GARRIDO CAPA",
-      "descripcion": "⏳ Plazo hasta 07/01/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
-      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/13-edicion-concurso-investigacion-quimica-vicente-garrido-c",
-      "fuente": "Educacyl · Junta CyL",
-      "categoria": "Ayudas",
-      "subcategoria": "todo_el_ano",
-      "fecha": "2026-12-21",
-      "auditado_web": true,
-      "subcategorias": [
-        "todo_el_ano"
-      ]
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
-      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "empleo",
-        "becas"
-      ],
-      "subcategoria": "empleo",
-      "auditado_web": true
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Becas y Ayudas para trabajadores desempleados que participen en formación de oferta (oferta formativa prevista en la Orden EFP/942/2022) (2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593702730/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "todo_el_ano",
-        "empleo",
-        "familia"
-      ],
-      "subcategoria": "todo_el_ano",
-      "auditado_web": true
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Declaración responsable para agricultores y ganaderos a efectos de valorar los daños en relación con las ayudas establecidas en el punto 10 del Acuerdo 135/2026, de actuaciones para la recuperación de  zonas afectadas por incendios forestales verano ...",
-      "descripcion": "⏳ Plazo hasta 29/12/2026 · Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285680309258/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "empleo"
-      ],
-      "subcategoria": "empleo",
-      "auditado_web": true
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones destinadas a financiar proyectos de creación de empresas (2026)",
-      "descripcion": "⏳ Plazo hasta 31/12/2026 · Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638707227/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "empleo"
-      ],
-      "subcategoria": "empleo",
-      "auditado_web": true
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones para complementar los costes salariales de trabajadores con discapacidad con especiales dificultades de empleabilidad, en Centros Especiales de Empleo (Octubre, Noviembre y Diciembre de 2026)",
-      "descripcion": "⏳ Plazo hasta 31/01/2027 · Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285702479010/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "empleo"
-      ],
-      "subcategoria": "empleo",
-      "auditado_web": true
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones para financiar actividades de las federaciones y confederaciones de asociaciones de madres y padres de alumnos de enseñanza no universitaria (Curso Escolar 2026-2027)",
-      "descripcion": "⏳ Plazo hasta 05/02/2027 · Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705434434/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "becas"
-      ],
-      "subcategoria": "becas",
-      "auditado_web": true
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones para financiar proyectos empresariales de inversión (2026)",
-      "descripcion": "⏳ Plazo hasta 30/12/2026 · Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285619475146/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "empleo"
-      ],
-      "subcategoria": "empleo",
-      "auditado_web": true
     },
     {
       "tipo": "ayuda",
@@ -2276,32 +4454,6 @@
       "auditado_web": true
     },
     {
-      "titulo": "Concurso Escolar de Educación Financiera 2026-2027",
-      "descripcion": "⏳ Plazo hasta 30/06/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
-      "enlace": "https://www.educa.jcyl.es/es/temas/calidad-evaluacion/competencia-financiera-emprendimiento/concurso-escolar-educacion-financiera-2026-2027",
-      "fuente": "Educacyl · Junta CyL",
-      "categoria": "Ayudas",
-      "subcategoria": "becas",
-      "fecha": "2026-12-15",
-      "auditado_web": true,
-      "subcategorias": [
-        "becas"
-      ]
-    },
-    {
-      "titulo": "Concurso escolar para la realización de trabajos relacionados con la prevención de riesgos laborales 2026",
-      "descripcion": "⏳ Plazo hasta 04/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
-      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/concurso-escolar-realizacion-trabajos-relacionados-prevenci",
-      "fuente": "Educacyl · Junta CyL",
-      "categoria": "Ayudas",
-      "subcategoria": "becas",
-      "fecha": "2026-12-14",
-      "auditado_web": true,
-      "subcategorias": [
-        "becas"
-      ]
-    },
-    {
       "tipo": "ayuda",
       "categoria": "Miranda",
       "titulo": "`Una Navidad de cine´ofrece tres películas a 1 euros en el Cine Novedades",
@@ -2319,36 +4471,6 @@
     {
       "tipo": "ayuda",
       "categoria": "Miranda",
-      "titulo": "Bases que han de regir la constitucion de una bolsa de empleo de tecnico a en cultura del ayuntamiento de miranda de ebro (Empleo Público · Miranda)",
-      "descripcion": "Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
-      "fecha": "2026-12-10",
-      "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
-      "enlace": "https://www.mirandadeebro.es/documentacion/bases-que-han-de-regir-la-constitucion-de-una-bolsa-de-empleo-de-tecnico-a-en-cultura-del-ayuntamiento-de-miranda-de-ebro/",
-      "ambito": "Miranda de Ebro",
-      "auditado_web": true,
-      "subcategoria": "ayudas",
-      "subcategorias": [
-        "ayudas"
-      ]
-    },
-    {
-      "tipo": "noticia",
-      "categoria": "Miranda",
-      "titulo": "Agenda Miranda: Taller fotografia digital enero marzo 2027",
-      "descripcion": "Actividad o taller municipal publicado en la agenda oficial de eventos de Miranda de Ebro.",
-      "fecha": "2026-12-09",
-      "accion": "Consultar horarios e inscripción",
-      "enlace": "https://www.mirandadeebro.es/evento/taller-fotografia-digital-enero-marzo-2027/",
-      "ambito": "Miranda de Ebro",
-      "auditado_web": true,
-      "subcategoria": "cultura",
-      "subcategorias": [
-        "cultura"
-      ]
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Miranda",
       "titulo": "Segundo trimestre curso de fotografía digital",
       "descripcion": "Publicado el Wed, 09 Dec 2026",
       "accion": "Ver en fuente oficial ↗",
@@ -2360,19 +4482,6 @@
         "cultura"
       ],
       "auditado_web": true
-    },
-    {
-      "titulo": "3.ª edición del Concurso de Carteles de la V Miniolimpiada de Química de Castilla y León.",
-      "descripcion": "⏳ Plazo hasta 22/01/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
-      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/3-edicion-concurso-carteles-v-miniolimpiada-quimica-castill",
-      "fuente": "Educacyl · Junta CyL",
-      "categoria": "Ayudas",
-      "subcategoria": "todo_el_ano",
-      "fecha": "2026-12-04",
-      "auditado_web": true,
-      "subcategorias": [
-        "todo_el_ano"
-      ]
     },
     {
       "tipo": "ayuda",
@@ -2405,45 +4514,6 @@
       "auditado_web": true
     },
     {
-      "titulo": "Programa de gratuidad de libros de texto RELEO PLUS 2026/2027. Ayudas dinerarias. Resolución definitiva",
-      "descripcion": "⏳ Plazo hasta 11/01/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
-      "enlace": "https://www.educa.jcyl.es/es/becas_alumnado/programa-gratuidad-libros-texto-releo-plus/programa-gratuidad-libros-texto-releo-plus-2026-2027/programa-gratuidad-libros-texto-releo-plus-2026-2027-ayudas",
-      "fuente": "Educacyl · Junta CyL",
-      "categoria": "Ayudas",
-      "subcategoria": "becas",
-      "fecha": "2026-11-27",
-      "auditado_web": true,
-      "subcategorias": [
-        "becas"
-      ]
-    },
-    {
-      "titulo": "5.ª edición del concurso escolar 2040 - Si nada cambia",
-      "descripcion": "⏳ Plazo hasta 28/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
-      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/5-edicion-concurso-escolar-2040-cambia",
-      "fuente": "Educacyl · Junta CyL",
-      "categoria": "Ayudas",
-      "subcategoria": "becas",
-      "fecha": "2026-11-19",
-      "auditado_web": true,
-      "subcategorias": [
-        "becas"
-      ]
-    },
-    {
-      "titulo": "XXIII edición del Concurso de Cuentos Solidarios",
-      "descripcion": "Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
-      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/xxiii-edicion-concurso-cuentos-solidarios",
-      "fuente": "Educacyl · Junta CyL",
-      "categoria": "Ayudas",
-      "subcategoria": "todo_el_ano",
-      "fecha": "2026-11-19",
-      "auditado_web": true,
-      "subcategorias": [
-        "todo_el_ano"
-      ]
-    },
-    {
       "tipo": "ayuda",
       "categoria": "Miranda",
       "titulo": "Rotonda José Luis Solana Sojo",
@@ -2460,24 +4530,6 @@
     },
     {
       "tipo": "ayuda",
-      "categoria": "Miranda",
-      "titulo": "BECAS CONSERVATORIO 2026-2027 (Subvención Municipal · Miranda)",
-      "descripcion": "Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Subvención Municipal · Miranda).",
-      "fecha": "2026-11-13",
-      "accion": "Consultar bases en el Ayuntamiento de Miranda",
-      "enlace": "https://www.mirandadeebro.es/documentacion/becas-conservatorio-2026-2027/",
-      "ambito": "Miranda de Ebro",
-      "auditado_web": true,
-      "subcategoria": "ayudas",
-      "subcategorias": [
-        "ayudas"
-      ]
-    },
-    {
-      "titulo": "X Premios al Mérito y Liderazgo",
-      "descripcion": "⏳ Plazo hasta 15/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
-      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/x-premios-merito-liderazgo",
-      "fuente": "Educacyl · Junta CyL",
       "categoria": "Ayudas",
       "subcategoria": "todo_el_ano",
       "fecha": "2026-11-11",
