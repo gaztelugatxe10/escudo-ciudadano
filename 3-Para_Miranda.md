@@ -98,3 +98,14 @@ description: Habilidad oficial, reglas de datos y mandatos de Miranda al Día (S
   3. Globitos individuales por centro educativo en `Miranda -> 🎓 Educación` con descontado automático al abrir la ficha de cada centro.
   4. Icono vectorial SVG limpio `Arriba` + botón flotante inteligente situado a `bottom: 108px; right: 14px` (margen cómodo sobre la barra inferior).
 - **Reglas a Fuego incorporadas:** Prohibido inventar teorías o culpar al hardware ante fallos técnicos; idioma español 100 % obligatorio en toda la respuesta sin excepción.
+
+## Punto de Reanudación Certificado — v160 (2026-12-24 19:25 CET)
+- **Versión en producción (`sw.js`, `index.html`, `centros_educacion.js`):** `v160`.
+- **Todo lo completado y verificado hoy en dispositivos reales (Xiaomi, Motorola y Ubuntu 26.04):**
+  1. Globitos rojos flotantes en esquina superior derecha de todos los botones de subfiltro (cero desbordes en vista Media y Grande).
+  2. Contador exacto de novedades en el icono del escritorio de Android (`Set` de títulos únicos + notificaciones silenciosas agrupadas con pausa de `80 ms` + sincronización en segundo plano `periodicsync`).
+  3. Globitos individuales por centro educativo en `Miranda -> 🎓 Educación` con descontado automático al abrir la ficha de cada centro.
+  4. Píldora flotante inteligente `Arriba` con icono vectorial SVG (`bottom: 108px; right: 14px`) y eliminados todos los botones fijos redundantes al pie de página.
+- **Pendiente para mañana:**
+  1. Hacer el simulacro controlado del Centinela de Salud (`centinela_check.py`) para verificar la alerta ante caída simulada de fuente.
+  2. Compactar el historial `.git` cuando supere los `50 MB` acumulados por las actualizaciones automáticas.
