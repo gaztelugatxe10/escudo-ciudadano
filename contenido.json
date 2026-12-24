@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "24-12-26 19:46",
+  "ultima_actualizacion": "24-12-26 20:02",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1339,7 +1339,7 @@
       "tipo": "alerta",
       "categoria": "Alertas",
       "titulo": "🚨 DGT A-1: 4 tramos afectados",
-      "descripcion": "Incidencias activas en A-1: Meteorología adversa en Rubena, Burgos km 252.0 · Meteorología adversa en Fuentespina, Burgos km 153.0 · Meteorología adversa en Fontioso, Burgos km 187.0 · Vehículo detenido / averiado en Fontioso, Burgos km 185.663.",
+      "descripcion": "Incidencias activas en A-1: Meteorología adversa en Rubena, Burgos km 252.0 · Meteorología adversa en Fuentespina, Burgos km 153.0 · Meteorología adversa en Fontioso, Burgos km 187.0 · Vehículo detenido / averiado en Gumiel de Izán, Burgos km 168.122.",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.378532,-3.5912225&z=13",
       "ambito": "Burgos",
