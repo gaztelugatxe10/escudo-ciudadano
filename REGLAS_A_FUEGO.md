@@ -25,3 +25,24 @@
   1. **Inspección de contenido real antes de decidir:** No juzgar URLs de portales públicos solo por el título o `lastmod`; leer su texto real para detectar folletos antiguos o convocatorias cerradas.
   2. **Contrato completo de tarjeta en JS:** Toda tarjeta generada dinámicamente en JavaScript debe incluir `titulo`, `descripcion`, `enlace`, `fuente`, `categoria` y `accion`.
   3. **Ritmo estricto:** Cero bloques de código mientras debatimos; un único bloque pendiente por turno y máxima brevedad.
+
+====================================================================
+REGLA ULTRA A FUEGO #0 Y REGLAS DE ARQUITECTURA (2026-12-24 · v143)
+====================================================================
+0. [ULTRA A FUEGO - MAXIMA PRIORIDAD] PROHIBIDO ABRIR ARCHIVOS EN MODO ESCRITURA ('w') ANTES DE LEERLOS Y RESPALDARLOS:
+   - Jamas encadenar open(p,'w').write(open(p).read()...) porque trunca el archivo a 0 bytes antes de leerlo.
+   - Todo cambio sobre un archivo existente debe: (1) leerlo entero en variable (t = open(p).read()), (2) validar longitud minima (assert len(t) > 100), (3) guardar copia previa en /tmp/, y (4) escribir desde la variable ya verificada.
+1. LECTURAS COMPLETAS Y CRIBA POR CADUCIDAD REAL:
+   - Leer por completo cada pagina/mensaje antes de integrar o descartar, eliminando convocatorias pasadas (cursos anteriores, plazos cerrados) y conservando servicios continuos del curso vigente.
+2. DIRECCIONES WEB INMUNES A RECORTES:
+   - Construir toda URL larga por union de segmentos ('/'.join(...)) para evitar cortes en chat o terminal.
+3. DEDUPLICACION TRANSVERSAL SEMANTICA GLOBAL:
+   - Cruzar URL y huella normalizada (encabezado + cuerpo limpio) entre Alertas, Ayudas, Miranda y Educacion en todas las secciones y botones.
+4. CHIVATO PREVENTIVO EN FUENTES CRITICAS (DGT):
+   - Si el feed XML responde sin error pero devuelve 0 incidencias en Burgos, registrar aviso preventivo para verificar que no sea un fallo silencioso.
+
+## Punto de Reanudación Certificado — v145 (2026-12-24 13:00 CET)
+- **Versión en producción (`sw.js` e `index.html`):** `v145` (commit `fe4914f`).
+- **Botón `🎓 Becas` + `👨‍👩‍👧 Familia` + `⚡ Energía`:** Sustituido el botón inactivo `👵 Mayores` (`'mayores'`) por `🎓 Becas` (`'becas'`); `👨‍👩‍👧 Familia` absorbe familia y mayores; `⚡ Energía` mantiene activo el Bono Social Eléctrico y Térmico continuo.
+- **Motor Único Transversal (`actualizar_datos.py`):** Multi-etiqueta transversal en todas las pestañas y botones, proyección automática de becas y ayudas educativas hacia los centros educativos afectados en `Miranda -> 🎓 Educación`, deduplicación semántica global y monitorización ampliada en `estado_robot.json`.
+- **Estado de datos:** `267` elementos activos (`Alertas: 11`, `Ayudas: 37`, `Miranda: 28`, `Educación/Mi Ciudad: 191`), `17/19` webs educativas completas con `https://` y `0` enlaces caídos.
