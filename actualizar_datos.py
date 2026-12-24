@@ -297,80 +297,80 @@ def obtener_alertas_dgt():
                     time.sleep(3)
         if raw is None:
             raise ult_e
-            if r.info().get('Content-Encoding') == 'gzip':
-                raw = gzip.decompress(raw)
-            root = ET.fromstring(raw)
-            hoy_str = datetime.now(ZoneInfo("Europe/Madrid")).strftime('%Y-%m-%d')
-            for rec in root.iter():
-                if not rec.tag.endswith('situationRecord'):
-                    continue
-                prov = next((el.text.strip() for el in rec.iter() if el.tag.endswith('province') and el.text), '')
-                road = next((el.text.strip() for el in rec.iter() if (el.tag.endswith('roadName') or el.tag.endswith('roadNumber')) and el.text), '')
-                muni = next((el.text.strip() for el in rec.iter() if el.tag.endswith('municipality') and el.text), '')
-                es_burgos = (prov.upper() == 'BURGOS')
-                es_via_miranda = (road.upper() in ['AP-1', 'N-1', 'N-I'] and prov.upper() in ['BURGOS', 'ÁLAVA', 'ARABA/ÁLAVA', 'LA RIOJA'])
-                if not (es_burgos or es_via_miranda):
-                    continue
-                causa_raw = next((el.text.strip() for el in rec.iter() if (
-                    el.tag.endswith('weatherRelatedRoadConditionType') or
-                    el.tag.endswith('accidentType') or
-                    el.tag.endswith('constructionWorkType') or
-                    el.tag.endswith('obstructionType') or
-                    el.tag.endswith('causeType')
-                ) and el.text), 'Incidencia vial')
-                trad_extra = {'environmentalObstruction': 'Obstáculo en calzada', 'animalPresenceOnTheRoad': 'Animales en la calzada', 'vehicleObstruction': 'Vehículo averiado en calzada'}; causa = traducciones.get(causa_raw, trad_extra.get(causa_raw, causa_raw))
-                km = next((el.text.strip() for el in rec.iter() if el.tag.endswith('kilometerPoint') and el.text), '')
-                lat = next((el.text.strip() for el in rec.iter() if el.tag.endswith('latitude') and el.text), '')
-                lon = next((el.text.strip() for el in rec.iter() if el.tag.endswith('longitude') and el.text), '')
-                sev = next((el.text.strip().lower() for el in rec.iter() if el.tag.endswith('severity') and el.text), '')
-                dir_raw = next((el.text.strip() for el in rec.iter() if (el.tag.endswith('directionBound') or el.tag.endswith('directionRelative')) and el.text), '')
-                dir_map = {'northBound': 'sentido norte', 'southBound': 'sentido sur', 'eastBound': 'sentido este', 'westBound': 'sentido oeste', 'bothWays': 'ambos sentidos'}
-                dir_txt = f", {dir_map.get(dir_raw, 'sentido ' + dir_raw)}" if dir_raw and dir_raw not in ('unknown', 'aligned', 'opposite') else ""
-                es_urg = sev in ('high', 'highest') or any(k in causa.lower() for k in ('accidente', 'nieve', 'hielo', 'niebla', 'obstáculo', 'retención', 'averiado', 'animales'))
-                es_mir = 'MIRANDA' in muni.upper() or road.upper() in ('AP-1', 'N-1', 'N-I', 'N-124', 'BU-730', 'BU-740')
-                prio = 0 if es_urg else (1 if es_mir else 2)
-                via_key = road.upper() if road else f"VÍA LOCAL ({muni or prov})"
-                lugar_txt = f"{muni}, {prov}" if muni else prov
-                km_txt = f" km {km}" if km else ""
-                tramo_txt = f"{causa} en {lugar_txt}{km_txt}{dir_txt}"
-                if via_key not in por_via:
-                    por_via[via_key] = {'via': road or 'Carretera local', 'tramos': [], 'lat': lat, 'lon': lon, 'prio': prio, 'urg': es_urg}
-                else:
-                    por_via[via_key]['prio'] = min(por_via[via_key]['prio'], prio)
-                    por_via[via_key]['urg'] = por_via[via_key]['urg'] or es_urg
-                if tramo_txt not in por_via[via_key]['tramos']:
-                    por_via[via_key]['tramos'].append(tramo_txt)
-                if not por_via[via_key]['lat'] and lat:
-                    por_via[via_key]['lat'] = lat
-                    por_via[via_key]['lon'] = lon
+        if raw[:2] == b'\x1f\x8b':
+            raw = gzip.decompress(raw)
+        root = ET.fromstring(raw)
+        hoy_str = datetime.now(ZoneInfo("Europe/Madrid")).strftime('%Y-%m-%d')
+        for rec in root.iter():
+            if not rec.tag.endswith('situationRecord'):
+                continue
+            prov = next((el.text.strip() for el in rec.iter() if el.tag.endswith('province') and el.text), '')
+            road = next((el.text.strip() for el in rec.iter() if (el.tag.endswith('roadName') or el.tag.endswith('roadNumber')) and el.text), '')
+            muni = next((el.text.strip() for el in rec.iter() if el.tag.endswith('municipality') and el.text), '')
+            es_burgos = (prov.upper() == 'BURGOS')
+            es_via_miranda = (road.upper() in ['AP-1', 'N-1', 'N-I'] and prov.upper() in ['BURGOS', 'ÁLAVA', 'ARABA/ÁLAVA', 'LA RIOJA'])
+            if not (es_burgos or es_via_miranda):
+                continue
+            causa_raw = next((el.text.strip() for el in rec.iter() if (
+                el.tag.endswith('weatherRelatedRoadConditionType') or
+                el.tag.endswith('accidentType') or
+                el.tag.endswith('constructionWorkType') or
+                el.tag.endswith('obstructionType') or
+                el.tag.endswith('causeType')
+            ) and el.text), 'Incidencia vial')
+            trad_extra = {'environmentalObstruction': 'Obstáculo en calzada', 'animalPresenceOnTheRoad': 'Animales en la calzada', 'vehicleObstruction': 'Vehículo averiado en calzada'}; causa = traducciones.get(causa_raw, trad_extra.get(causa_raw, causa_raw))
+            km = next((el.text.strip() for el in rec.iter() if el.tag.endswith('kilometerPoint') and el.text), '')
+            lat = next((el.text.strip() for el in rec.iter() if el.tag.endswith('latitude') and el.text), '')
+            lon = next((el.text.strip() for el in rec.iter() if el.tag.endswith('longitude') and el.text), '')
+            sev = next((el.text.strip().lower() for el in rec.iter() if el.tag.endswith('severity') and el.text), '')
+            dir_raw = next((el.text.strip() for el in rec.iter() if (el.tag.endswith('directionBound') or el.tag.endswith('directionRelative')) and el.text), '')
+            dir_map = {'northBound': 'sentido norte', 'southBound': 'sentido sur', 'eastBound': 'sentido este', 'westBound': 'sentido oeste', 'bothWays': 'ambos sentidos'}
+            dir_txt = f", {dir_map.get(dir_raw, 'sentido ' + dir_raw)}" if dir_raw and dir_raw not in ('unknown', 'aligned', 'opposite') else ""
+            es_urg = sev in ('high', 'highest') or any(k in causa.lower() for k in ('accidente', 'nieve', 'hielo', 'niebla', 'obstáculo', 'retención', 'averiado', 'animales'))
+            es_mir = 'MIRANDA' in muni.upper() or road.upper() in ('AP-1', 'N-1', 'N-I', 'N-124', 'BU-730', 'BU-740')
+            prio = 0 if es_urg else (1 if es_mir else 2)
+            via_key = road.upper() if road else f"VÍA LOCAL ({muni or prov})"
+            lugar_txt = f"{muni}, {prov}" if muni else prov
+            km_txt = f" km {km}" if km else ""
+            tramo_txt = f"{causa} en {lugar_txt}{km_txt}{dir_txt}"
+            if via_key not in por_via:
+                por_via[via_key] = {'via': road or 'Carretera local', 'tramos': [], 'lat': lat, 'lon': lon, 'prio': prio, 'urg': es_urg}
+            else:
+                por_via[via_key]['prio'] = min(por_via[via_key]['prio'], prio)
+                por_via[via_key]['urg'] = por_via[via_key]['urg'] or es_urg
+            if tramo_txt not in por_via[via_key]['tramos']:
+                por_via[via_key]['tramos'].append(tramo_txt)
+            if not por_via[via_key]['lat'] and lat:
+                por_via[via_key]['lat'] = lat
+                por_via[via_key]['lon'] = lon
 
-            vias_ord = sorted(por_via.items(), key=lambda x: x[1]['prio'])[:8]
-            for via_key, info in vias_ord:
-                ico_dgt = "🚨" if info['urg'] else "🚧"
-                n_tramos = len(info['tramos'])
-                if n_tramos == 1:
-                    titulo_dgt = f"{ico_dgt} DGT {info['via']}: {info['tramos'][0]}"
-                    desc_dgt = f"Incidencia activa en {info['via']}: {info['tramos'][0]}."
-                else:
-                    titulo_dgt = f"{ico_dgt} DGT {info['via']}: {n_tramos} tramos afectados"
-                    resumen_tramos = " · ".join(info['tramos'][:4])
-                    if len(info['tramos']) > 4:
-                        resumen_tramos += f" (+{len(info['tramos']) - 4} más)"
-                    desc_dgt = f"Incidencias activas en {info['via']}: {resumen_tramos}."
-                zoom = "13" if n_tramos > 1 else "15"
-                enlace_dgt = f"{proto}{dom_maps}{info['lat']},{info['lon']}&z={zoom}" if (info['lat'] and info['lon']) else (proto + "infocar.dgt" + ".es/etraffic/")
-                accion_dgt = "Ver tramo en mapa ↗" if (info['lat'] and info['lon']) else "Ver mapa tráfico DGT ↗"
-                alertas.append({
-                    "tipo": "alerta",
-                    "categoria": "Alertas",
-                    "titulo": titulo_dgt,
-                    "descripcion": desc_dgt,
-                    "accion": accion_dgt,
-                    "enlace": enlace_dgt,
-                    "ambito": "Burgos",
-                    "fecha": datetime.now(ZoneInfo("Europe/Madrid")).strftime("%Y-%m-%d %H:%M"),
-                    "tiempo_real": True
-                })
+        vias_ord = sorted(por_via.items(), key=lambda x: x[1]['prio'])[:8]
+        for via_key, info in vias_ord:
+            ico_dgt = "🚨" if info['urg'] else "🚧"
+            n_tramos = len(info['tramos'])
+            if n_tramos == 1:
+                titulo_dgt = f"{ico_dgt} DGT {info['via']}: {info['tramos'][0]}"
+                desc_dgt = f"Incidencia activa en {info['via']}: {info['tramos'][0]}."
+            else:
+                titulo_dgt = f"{ico_dgt} DGT {info['via']}: {n_tramos} tramos afectados"
+                resumen_tramos = " · ".join(info['tramos'][:4])
+                if len(info['tramos']) > 4:
+                    resumen_tramos += f" (+{len(info['tramos']) - 4} más)"
+                desc_dgt = f"Incidencias activas en {info['via']}: {resumen_tramos}."
+            zoom = "13" if n_tramos > 1 else "15"
+            enlace_dgt = f"{proto}{dom_maps}{info['lat']},{info['lon']}&z={zoom}" if (info['lat'] and info['lon']) else (proto + "infocar.dgt" + ".es/etraffic/")
+            accion_dgt = "Ver tramo en mapa ↗" if (info['lat'] and info['lon']) else "Ver mapa tráfico DGT ↗"
+            alertas.append({
+                "tipo": "alerta",
+                "categoria": "Alertas",
+                "titulo": titulo_dgt,
+                "descripcion": desc_dgt,
+                "accion": accion_dgt,
+                "enlace": enlace_dgt,
+                "ambito": "Burgos",
+                "fecha": datetime.now(ZoneInfo("Europe/Madrid")).strftime("%Y-%m-%d %H:%M"),
+                "tiempo_real": True
+            })
     except Exception as e:
         print(f"⚠️ Error obteniendo DGT (se conservan últimas activas): {e}"); registrar_fallo_fuente("DGT Tráfico Burgos", "obtener_alertas_dgt", str(e))
         try:
@@ -545,6 +545,8 @@ def obtener_datos():
         alertas_dgt = obtener_alertas_dgt()
     except Exception as e:
         print('⚠️ Caja estanca DGT:', e); registrar_fallo_fuente('DGT Tráfico Burgos', 'obtener_alertas_dgt', str(e)); alertas_dgt = []
+    if not alertas_dgt:
+        registrar_fallo_fuente('DGT Tráfico Burgos', 'obtener_alertas_dgt', 'Aviso preventivo: 0 incidencias devueltas en Burgos (verificar si es calma real o cambio XML)')
     print(f"🌦️ Alertas AEMET activas (Burgos): {len(alertas_aemet)} | 🚗 DGT activas: {len(alertas_dgt)}")
     datos.extend(alertas_aemet)
     datos.extend(alertas_dgt)
