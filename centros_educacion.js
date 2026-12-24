@@ -102,7 +102,7 @@ window.renderSeccionEducacionMiranda = function(listaItems) {
 
       out += `<div style="display:flex;gap:8px;margin-top:10px;">
         <button onclick="abrirCentroMiranda(null)" style="flex:1;min-height:42px;background:#2563eb;color:#fff;border:none;border-radius:10px;font-weight:800;font-size:0.86rem;cursor:pointer;">✕ Cerrar ficha</button>
-        <button onclick="window.scrollTo({top:0,behavior:'smooth'})" style="flex:1;min-height:42px;background:#eff6ff;color:#1d4ed8;border:1.5px solid #93c5fd;border-radius:10px;font-weight:800;font-size:0.86rem;cursor:pointer;">⬆️ Subir arriba</button>
+        <button onclick="window.scrollTo({top:0,behavior:'smooth'})" style="flex:1;min-height:42px;background:#eff6ff;color:#1d4ed8;border:1.5px solid #93c5fd;border-radius:10px;font-weight:800;font-size:0.86rem;cursor:pointer;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:4px;" aria-hidden="true"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>Arriba</button>
       </div></div>`;
       return out;
     }
@@ -129,6 +129,6 @@ window.renderSeccionEducacionMiranda = function(listaItems) {
       <span class="fila-rapida-ico" aria-hidden="true">↗</span>
     </button>`;
   });
-  html += `<button onclick="window.scrollTo({top:0,behavior:'smooth'})" style="width:100%;min-height:42px;margin-top:12px;background:#eff6ff;color:#1d4ed8;border:1.5px solid #93c5fd;border-radius:10px;font-weight:800;font-size:0.86rem;cursor:pointer;">⬆️ Subir arriba</button></div>`;
+  html += `<button onclick="window.scrollTo({top:0,behavior:'smooth'})" style="width:100%;min-height:42px;margin-top:12px;background:#eff6ff;color:#1d4ed8;border:1.5px solid #93c5fd;border-radius:10px;font-weight:800;font-size:0.86rem;cursor:pointer;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:4px;" aria-hidden="true"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>Arriba</button></div>`;
   return html;
 };
