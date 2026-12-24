@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "24-12-26 16:17",
+  "ultima_actualizacion": "24-12-26 16:32",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1590,6 +1590,17 @@
       "tiempo_real": true
     },
     {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT BU-30: 2 tramos afectados",
+      "descripcion": "Incidencias activas en BU-30: Meteorología adversa en Burgos, Burgos km 25.0 · Vehículo detenido / averiado en Burgos, Burgos km 25.194.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.373184,-3.6433656&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
+    },
+    {
       "titulo": "Conservatorio Profesional de Música Dionisio Díez (Información y Tasas)",
       "descripcion": "C/ Entrehuertas, 10 · L–V 15:00–22:00 · Tel: 947 33 58 44 / 670 50 62 06 · secretaria.conservatorio@mirandadeebro.es.",
       "enlace": "https://www.mirandadeebro.es/",
@@ -1690,10 +1701,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT CL-127: Vehículo detenido / averiado en Condado de Treviño, Burgos km 7.446",
-      "descripcion": "Incidencia activa en CL-127: Vehículo detenido / averiado en Condado de Treviño, Burgos km 7.446.",
+      "titulo": "🚨 DGT CL-127: Vehículo detenido / averiado en Condado de Treviño, Burgos km 5.244",
+      "descripcion": "Incidencia activa en CL-127: Vehículo detenido / averiado en Condado de Treviño, Burgos km 5.244.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.73136,-2.76282&z=15",
+      "enlace": "https://www.google.com/maps?q=42.73581,-2.78255&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-24",
       "tiempo_real": true
@@ -1843,17 +1854,6 @@
       "permanente": true,
       "orden_edu": 36,
       "fecha": "2026-12-24"
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT N-120: Vehículo detenido / averiado en Arlanzón, Burgos km 93.415",
-      "descripcion": "Incidencia activa en N-120: Vehículo detenido / averiado en Arlanzón, Burgos km 93.415.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.34845,-3.47791&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
     },
     {
       "titulo": "Libros de Texto 2026/2027 (CEIP Cervantes)",
