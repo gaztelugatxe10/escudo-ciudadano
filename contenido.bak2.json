@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "24-12-26 14:32",
+  "ultima_actualizacion": "24-12-26 14:46",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1325,6 +1325,17 @@
       "orden_edu": 47
     },
     {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT AP-1: 4 tramos afectados",
+      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0 · Daños en infraestructura en Pancorbo, Burgos km 59.0 · Meteorología adversa en Rubena, Burgos km 10.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
+    },
+    {
       "tipo": "ayuda",
       "categoria": "Ayudas",
       "titulo": "Subvenciones para la financiación del programa específico de itinerarios personalizados de inserción sociolaboral para personas con discapacidad (Años 2025 y 2026)",
@@ -1570,6 +1581,17 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
+      "titulo": "🚨 DGT N-122: 2 tramos afectados",
+      "descripcion": "Incidencias activas en N-122: Vehículo detenido / averiado en La Vid y Barrios, Burgos km 249.0 · Vehículo detenido / averiado en Aranda de Duero, Burgos km 271.616.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=41.62585,-3.457162&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
       "titulo": "🌫️ AEMET: Nivel amarillo por Nieblas en Meseta de Burgos",
       "descripcion": "Visibilidad: 100 m. Pueden ser engelantes. Empieza hoy jueves a las 22:00 y acaba a las mañana viernes a las 11:59. Zonas: Meseta de Burgos.",
       "accion": "Ver mapa AEMET (Nieblas) ↗",
@@ -1665,17 +1687,6 @@
       "fecha": "2026-12-24"
     },
     {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT CL-629: Vehículo detenido / averiado en Merindad de Montija, Burgos km 84.093",
-      "descripcion": "Incidencia activa en CL-629: Vehículo detenido / averiado en Merindad de Montija, Burgos km 84.093.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=43.087517,-3.444476&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
-    },
-    {
       "titulo": "Admisiones y Solicitud de Entrevista Familias (Sagrados Corazones)",
       "descripcion": "Presentación de proyectos educativos por etapa y solicitud de entrevista en C/ San Francisco, 15.",
       "enlace": "https://www.ssccmiranda.com/admisiones/",
@@ -1699,6 +1710,17 @@
       "fecha": "2026-12-24"
     },
     {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT BU-V-5541: Vehículo detenido / averiado en Valle de Mena, Burgos km 3.283",
+      "descripcion": "Incidencia activa en BU-V-5541: Vehículo detenido / averiado en Valle de Mena, Burgos km 3.283.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=43.079514,-3.1969638&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
+    },
+    {
       "titulo": "Oferta Formativa 2026/2027 Adultos (CEPA Real Aquende)",
       "descripcion": "ESPA (Secundaria), Español para extranjeros, Inglés, Informática, Fontanería y Pruebas Libres.",
       "enlace": "https://ceparealaquende.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=26&wid_item=73",
@@ -1708,17 +1730,6 @@
       "centro_id": "cepa_aquende",
       "orden_edu": 48,
       "fecha": "2026-12-24"
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT N-122: Vehículo detenido / averiado en La Vid y Barrios, Burgos km 249.0",
-      "descripcion": "Incidencia activa en N-122: Vehículo detenido / averiado en La Vid y Barrios, Burgos km 249.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.62585,-3.457162&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
     },
     {
       "titulo": "Comedor Escolar y Programa Activa-Madrugadores (Sagrada Familia)",
@@ -1743,6 +1754,17 @@
       "permanente": true,
       "orden_edu": 33,
       "fecha": "2026-12-24"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3",
+      "descripcion": "Incidencia activa en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
     },
     {
       "titulo": "Libros de Texto 2026/2027 y Guía Compra Educamos (Sagrada Familia)",
@@ -1809,17 +1831,6 @@
       "permanente": true,
       "orden_edu": 37,
       "fecha": "2026-12-24"
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT VS-A-1-C: Vehículo detenido / averiado en Lerma, Burgos km 203.215",
-      "descripcion": "Incidencia activa en VS-A-1-C: Vehículo detenido / averiado en Lerma, Burgos km 203.215.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.03765,-3.75462&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
     },
     {
       "titulo": "Programa Madrugadores 07:45–09:15 y 08:45–09:15 (Sagrados Corazones)",
