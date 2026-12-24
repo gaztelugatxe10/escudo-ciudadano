@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "24-12-26 09:04",
+  "ultima_actualizacion": "24-12-26 09:16",
   "contenido": [
     {
       "tipo": "alerta",
@@ -70,32 +70,32 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
+      "titulo": "🚨 DGT VS-A-1-D: Vehículo detenido / averiado en Villagonzalo Pedernales, Burgos km 234.349",
+      "descripcion": "Incidencia activa en VS-A-1-D: Vehículo detenido / averiado en Villagonzalo Pedernales, Burgos km 234.349.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.30542,-3.70298&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT CL-629: Vehículo detenido / averiado en Merindad de Valdivielso, Burgos km 43.257",
+      "descripcion": "Incidencia activa en CL-629: Vehículo detenido / averiado en Merindad de Valdivielso, Burgos km 43.257.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.805794,-3.615973&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
       "titulo": "🚧 DGT AP-1: 4 tramos afectados",
       "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0 · Daños en infraestructura en Pancorbo, Burgos km 59.0 · Meteorología adversa en Miranda de Ebro, Burgos km 76.0.",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT N-1: Meteorología adversa en Bugedo, Burgos km 312.0",
-      "descripcion": "Incidencia activa en N-1: Meteorología adversa en Bugedo, Burgos km 312.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.66473,-3.0217497&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3",
-      "descripcion": "Incidencia activa en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-24",
       "tiempo_real": true
