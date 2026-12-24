@@ -1,11 +1,11 @@
 {
-  "ultima_actualizacion": "24-12-26 08:49",
+  "ultima_actualizacion": "24-12-26 09:04",
   "contenido": [
     {
       "tipo": "alerta",
       "categoria": "Alertas",
       "titulo": "🌫️ AEMET: Nivel amarillo por Nieblas en Meseta de Burgos",
-      "descripcion": "Visibilidad: 100 m. Pueden ser engelantes. Empieza el miércoles 23 a las 22:00 y acaba a las hoy jueves a las 11:59. Zonas: Meseta de Burgos.",
+      "descripcion": "Visibilidad: 100 m. Pueden ser engelantes. Empieza hoy jueves a las 22:00 y acaba a las 23:59. Zonas: Meseta de Burgos.",
       "accion": "Ver mapa AEMET (Nieblas) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#nieblas",
       "ambito": "Burgos",
@@ -59,6 +59,17 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
+      "titulo": "🚨 DGT CL-117: 2 tramos afectados",
+      "descripcion": "Incidencias activas en CL-117: Vehículo detenido / averiado en Salas de los Infantes, Burgos km 0.809 · Vehículo detenido / averiado en Salas de los Infantes, Burgos km 1.007.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.020164,-3.2792153&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
       "titulo": "🚧 DGT AP-1: 4 tramos afectados",
       "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0 · Daños en infraestructura en Pancorbo, Burgos km 59.0 · Meteorología adversa en Miranda de Ebro, Burgos km 76.0.",
       "accion": "Ver tramo en mapa ↗",
@@ -85,28 +96,6 @@
       "descripcion": "Incidencia activa en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3.",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT BU-30: Meteorología adversa en Burgos, Burgos km 25.0",
-      "descripcion": "Incidencia activa en BU-30: Meteorología adversa en Burgos, Burgos km 25.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.373184,-3.6433656&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT A-1: Meteorología adversa en Rubena, Burgos km 252.0",
-      "descripcion": "Incidencia activa en A-1: Meteorología adversa en Rubena, Burgos km 252.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.378532,-3.5912225&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-24",
       "tiempo_real": true
@@ -1143,6 +1132,72 @@
       "subcategoria": "educacion",
       "centro_id": "cepa_aquende",
       "orden_edu": 31,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Admisión y Matrícula FP 2026/2027 · Vacantes (CIFP Río Ebro)",
+      "descripcion": "Calendario oficial de admisión, fase de resultas, matrícula y vacantes en Miranda.",
+      "enlace": "https://cifprioebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=13&wid_item=250",
+      "fuente": "CIFP Río Ebro",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "cifp_rioebro",
+      "orden_edu": 48,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "FP Grado Básico: Peluquería, Electricidad e Informática (CIFP Río Ebro)",
+      "descripcion": "Especialidades y requisitos de acceso a Formación Profesional Básica en Miranda.",
+      "enlace": "https://cifprioebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=8&wid_item=57",
+      "fuente": "CIFP Río Ebro",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "cifp_rioebro",
+      "orden_edu": 45,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "FP Grado Medio: Sanidad, Vehículos, Ferroviario, Electricidad e Informática",
+      "descripcion": "Ciclos formativos de Técnico en el CIFP Río Ebro de Miranda de Ebro.",
+      "enlace": "https://cifprioebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=8&wid_item=56",
+      "fuente": "CIFP Río Ebro",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "cifp_rioebro",
+      "orden_edu": 44,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "FP Grado Superior: Laboratorio Clínico, Anatomía, Robótica y Estética",
+      "descripcion": "Ciclos formativos de Técnico Superior en el CIFP Río Ebro de Miranda.",
+      "enlace": "https://cifprioebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=8&wid_item=55",
+      "fuente": "CIFP Río Ebro",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "cifp_rioebro",
+      "orden_edu": 43,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Impresos Secretaría FP: Títulos, Convalidaciones y Exención FCT",
+      "descripcion": "14 formularios oficiales descargables (Títulos Técnico/Superior, módulos y FCT).",
+      "enlace": "https://cifprioebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=13&wid_item=272",
+      "fuente": "CIFP Río Ebro",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "cifp_rioebro",
+      "orden_edu": 40,
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Bolsa de Empleo FP Alumnos y Empresas (bolsaempleo@rioebrofp.es)",
+      "descripcion": "Intermediación laboral FPempresa (Sanidad, Industria, Informática, Vehículos). Tel: 947 102 821.",
+      "enlace": "https://cifprioebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=25",
+      "fuente": "CIFP Río Ebro",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "cifp_rioebro",
+      "orden_edu": 39,
       "fecha": "2026-12-24"
     },
     {
@@ -2327,8 +2382,8 @@
   ],
   "farmacia_guardia": {
     "fecha_texto": "Jueves 24/12/2026",
-    "nombre": "Lda.T. Prior de Castro",
-    "direccion": "Estación, 32",
+    "nombre": "Lda. M. Garcia Puelles",
+    "direccion": "Concepción Arenal, 3",
     "horario": "De 9:30h a 9:30h del día siguiente"
   }
 }
