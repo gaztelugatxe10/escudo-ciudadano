@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "24-12-26 18:16",
+  "ultima_actualizacion": "24-12-26 18:32",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1585,17 +1585,6 @@
       "descripcion": "Visibilidad: 100 m. Pueden ser engelantes. Empieza hoy jueves a las 22:00 y acaba a las mañana viernes a las 11:59. Zonas: Meseta de Burgos.",
       "accion": "Ver mapa AEMET (Nieblas) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#nieblas",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT A-1: 2 tramos afectados",
-      "descripcion": "Incidencias activas en A-1: Meteorología adversa en Burgos, Burgos km 244.0 · Vehículo detenido / averiado en Pardilla, Burgos km 144.284.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.339184,-3.6307464&z=13",
       "ambito": "Burgos",
       "fecha": "2026-12-24",
       "tiempo_real": true
