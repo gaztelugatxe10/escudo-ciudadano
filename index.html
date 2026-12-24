@@ -563,7 +563,7 @@ function _mostrarErrorPantalla(msg) {
     box.style.cssText = 'position:fixed;top:10px;left:10px;right:10px;z-index:99999;background:#fef2f2;border:2px solid #dc2626;color:#991b1b;border-radius:12px;padding:12px;font-size:0.82rem;box-shadow:0 8px 24px rgba(0,0,0,0.25);';
     (document.body || document.documentElement).appendChild(box);
   }
-  const txt = '🚨 FALLO EN APP (v156):\n' + window._erroresApp.join('\n---\n');
+  const txt = '🚨 FALLO EN APP (v157):\n' + window._erroresApp.join('\n---\n');
   box.innerHTML = '<div style="font-weight:800;margin-bottom:6px;">⚠️ Se ha detectado un fallo técnico en la app</div>' +
     '<pre style="white-space:pre-wrap;word-break:break-word;background:#fff;padding:6px;border-radius:6px;max-height:140px;overflow:auto;margin-bottom:8px;">' + txt.replace(/</g,'&lt;') + '</pre>' +
     '<button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(window._erroresApp.join(\'\\n\')).then(()=>alert(\'✅ Error copiado. Pégalo en el chat.\'))" style="background:#dc2626;color:#fff;border:none;border-radius:8px;padding:6px 10px;font-weight:700;margin-right:6px;">📋 Copiar error</button>' +
@@ -612,7 +612,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
     </div>
     
         <button class="btn-guardar-perfil" onclick="guardarPerfil()">✅ Guardar y cerrar</button>
-    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:8px;padding:9px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-size:0.8rem;font-weight:700;cursor:pointer;">🔄 Buscar última versión (v156)</button>
+    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:8px;padding:9px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-size:0.8rem;font-weight:700;cursor:pointer;">🔄 Buscar última versión (v157)</button>
   </div>
 
 
@@ -1284,6 +1284,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
       let vistos = {};
       try { vistos = JSON.parse(localStorage.getItem('escudo_vistos') || '{}'); } catch (e) { vistos = {}; }
       const setUnicosApp = new Set();
+      let totalAppNuevos = 0;
       ['Alertas', 'Ayudas', 'Miranda'].forEach(cat => {
         const b = document.getElementById('badge-' + cat);
         const items = datos.filter(i => esItemDeCatBadge(i, cat));
@@ -1303,10 +1304,10 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
           sb.classList.toggle('visible', cnt > 0);
         });
       });
+      totalAppNuevos = setUnicosApp.size;
       if ('Notification' in window && Notification.permission === 'default' && !window._permBadgePedido) {
         window._permBadgePedido = true;
         document.addEventListener('click', () => { Notification.requestPermission().then(() => actualizarBadges()).catch(() => {}); }, { once: true });
-      const totalAppNuevos = setUnicosApp.size;
       }
       window._totalAppNuevos = totalAppNuevos;
       if ('setAppBadge' in navigator) {
