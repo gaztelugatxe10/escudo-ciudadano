@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "24-12-26 17:32",
+  "ultima_actualizacion": "24-12-26 18:01",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1570,6 +1570,17 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
+      "titulo": "🚨 DGT N-627: 2 tramos afectados",
+      "descripcion": "Incidencias activas en N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2 · Vehículo detenido / averiado en Merindad de Río Ubierna, Burgos km 10.37.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
       "titulo": "🌫️ AEMET: Nivel amarillo por Nieblas en Meseta de Burgos",
       "descripcion": "Visibilidad: 100 m. Pueden ser engelantes. Empieza hoy jueves a las 22:00 y acaba a las mañana viernes a las 11:59. Zonas: Meseta de Burgos.",
       "accion": "Ver mapa AEMET (Nieblas) ↗",
@@ -1676,17 +1687,6 @@
       "fecha": "2026-12-24"
     },
     {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-V-6281: Vehículo detenido / averiado en Quintanilla Vivar, Burgos km 0.462",
-      "descripcion": "Incidencia activa en BU-V-6281: Vehículo detenido / averiado en Quintanilla Vivar, Burgos km 0.462.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.412754,-3.6862912&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
-    },
-    {
       "titulo": "Admisiones y Solicitud de Entrevista Familias (Sagrados Corazones)",
       "descripcion": "Presentación de proyectos educativos por etapa y solicitud de entrevista en C/ San Francisco, 15.",
       "enlace": "https://www.ssccmiranda.com/admisiones/",
@@ -1710,6 +1710,17 @@
       "fecha": "2026-12-24"
     },
     {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT N-122a: Vehículo detenido / averiado en Aranda de Duero, Burgos km 270.577",
+      "descripcion": "Incidencia activa en N-122a: Vehículo detenido / averiado en Aranda de Duero, Burgos km 270.577.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=41.67263,-3.6955&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
+    },
+    {
       "titulo": "Oferta Formativa 2026/2027 Adultos (CEPA Real Aquende)",
       "descripcion": "ESPA (Secundaria), Español para extranjeros, Inglés, Informática, Fontanería y Pruebas Libres.",
       "enlace": "https://ceparealaquende.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=26&wid_item=73",
@@ -1727,6 +1738,17 @@
       "descripcion": "Incidencia activa en N-122: Vehículo detenido / averiado en La Vid y Barrios, Burgos km 249.0.",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=41.62585,-3.457162&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT CL-629: Vehículo detenido / averiado en Valle de Mena, Burgos km 102.702",
+      "descripcion": "Incidencia activa en CL-629: Vehículo detenido / averiado en Valle de Mena, Burgos km 102.702.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=43.122547,-3.2614453&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-24",
       "tiempo_real": true
@@ -1888,17 +1910,6 @@
       "centro_id": "ceip_angeles",
       "orden_edu": 35,
       "fecha": "2026-12-24"
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2",
-      "descripcion": "Incidencia activa en N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
     },
     {
       "titulo": "Comedor Escolar: Normas y Solicitud de Plaza (CEIP Cervantes)",
@@ -2493,17 +2504,6 @@
       "subcategorias": [
         "todo_el_ano"
       ]
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT BU-30: Meteorología adversa en Burgos, Burgos km 25.0",
-      "descripcion": "Incidencia activa en BU-30: Meteorología adversa en Burgos, Burgos km 25.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.373184,-3.6433656&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
     },
     {
       "titulo": "Madrugadores: Cuota 16 €/mes y Solicitud (CEIP Cervantes)",
