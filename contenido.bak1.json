@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "24-12-26 10:32",
+  "ultima_actualizacion": "24-12-26 10:47",
   "contenido": [
     {
       "tipo": "alerta",
@@ -59,10 +59,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT CL-117: 2 tramos afectados",
-      "descripcion": "Incidencias activas en CL-117: Vehículo detenido / averiado en Salas de los Infantes, Burgos km 0.809 · Vehículo detenido / averiado en Salas de los Infantes, Burgos km 0.942.",
+      "titulo": "🚨 DGT CL-117: Vehículo detenido / averiado en Salas de los Infantes, Burgos km 0.942",
+      "descripcion": "Incidencia activa en CL-117: Vehículo detenido / averiado en Salas de los Infantes, Burgos km 0.942.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.020164,-3.2792153&z=13",
+      "enlace": "https://www.google.com/maps?q=42.019543,-3.2778819&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-24",
       "tiempo_real": true
