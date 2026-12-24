@@ -757,6 +757,9 @@ def auditar_enlaces_y_guardar_salud(datos, ahora_es):
         "fuentes": {
             "AEMET": {"ok": True, "items": n_aemet},
             "DGT": {"ok": True, "items": n_dgt},
+            "Ayudas": {"ok": sum(1 for i in datos if i.get('categoria') == 'Ayudas') > 0, "items": sum(1 for i in datos if i.get('categoria') == 'Ayudas')},
+            "Miranda": {"ok": sum(1 for i in datos if i.get('categoria') == 'Miranda') > 0, "items": sum(1 for i in datos if i.get('categoria') == 'Miranda')},
+            "Educacion": {"ok": sum(1 for i in datos if i.get('categoria') == 'Mi Ciudad') > 0, "items": sum(1 for i in datos if i.get('categoria') == 'Mi Ciudad')},
             "Enlaces_Web": {"ok": len(enlaces_caidos) == 0, "caidos": len(enlaces_caidos)}
         },
         "enlaces_caidos": enlaces_caidos
@@ -1092,8 +1095,8 @@ def clasificar_y_etiquetar_todo(items):
     r_mba = re.compile(r"aviso|bando|recogida de basuras|rotonda|pleno|ordenanza|calendario fiscal|padr[oó]n|cita previa")
     bloques = {
         'vivienda': (2, re.compile(r"vivienda|alquiler|arrendamiento|inquilin|rehabilitaci[oó]n de edifici|hipoteca|habitabilidad|accesibilidad|amianto|cubierta")),
-        'familia': (2, re.compile(r"familia|natalidad|conciliaci|ingreso m[ií]nimo|menor|infancia|hijo|maternidad|paternidad|guarder|comedor escolar|transporte escolar|vulnerab|renta garantizada|familia numerosa|juventud|juvenil|igualdad|violencia de g[eé]nero|hu[eé]rfan|permiso de conducci|ampas|madres y padres|pasaporte de vuelta")),
-        'mayores': (2, re.compile(r"^(?!.*expedientes de regulaci).*(dependencia|envejecimiento|residencia.*mayor|residencia.*ancian|residencia.*tercera|teleasistencia|tercera edad|cuidador|autonom[ií]a personal|sociosanitari|pensi[oó]n|personas mayores|productos farmac[eé]uticos|asistencia sanitaria)")),
+        'familia': (2, re.compile(r"familia|natalidad|conciliaci|ingreso m[ií]nimo|menor|infancia|hijo|maternidad|paternidad|guarder|vulnerab|renta garantizada|familia numerosa|juventud|juvenil|igualdad|violencia de g[eé]nero|hu[eé]rfan|permiso de conducci|pasaporte de vuelta|dependencia|envejecimiento|residencia.*mayor|residencia.*ancian|residencia.*tercera|teleasistencia|tercera edad|cuidador|autonom[ií]a personal|sociosanitari|pensi[oó]n|personas mayores")),
+        'becas': (2, re.compile(r"beca|estudio|universidad|universitari|escolar|libros de texto|releo|comedor escolar|transporte escolar|formaci[oó]n profesional|bachillerato|infantil|primaria|secundaria|idioma|conservatorio|centro educativo|ampas|madres y padres")),
         'energia': (2, re.compile(r"bono social|factura de la luz|energ[ií]a|el[eé]ctric|t[eé]rmic|fotovoltaic|calefacci|gas|combustible|biomasa|autoconsumo|caldera|aislamiento|movilidad el[eé]ctrica")),
         'empleo': (2, re.compile(r"empleo|autoempleo|aut[oó]nomo|empresa|pyme|contrataci|contrato|emprend|comercio|comercial|mercado|industria|trabajador|desempleo|inserci[oó]n laboral|itinerarios personalizad|cooperativa|turismo|hosteler|kit digital|modernizaci[oó]n|ciberseguridad|maquinaria|artesana|formaci[oó]n|incentivos regionales|predoctoral"))
     }
@@ -1114,12 +1117,13 @@ def clasificar_y_etiquetar_todo(items):
             res[f"Miranda -> {sub}"] = res.get(f"Miranda -> {sub}", 0) + 1
         elif cat == 'Ayudas':
             es_perm = it.pop('_es_permanente', '⏳ Plazo hasta' not in it.get('descripcion', ''))
+            es_campo = bool(re.search(r"agricult|agr[ií]col|agrari|ganad|avicult|ap[ií]col|viñed|vitivin|forestal|feader|pac\b|sigpac|silvopastor|razas aut[oó]ctonas|razas puras|frutas y hortalizas|lobo|oso pardo|caza|cineg[eé]tic", tit))
+            puntos = {k: len(rx.findall(tit))*3 + len(rx.findall(t_full)) for k, (u, rx) in bloques.items() if not (es_campo and k in ('familia','energia','becas')) and (len(rx.findall(tit))*3 + len(rx.findall(t_full))) >= u}
+            temas = [k for k, _ in sorted(puntos.items(), key=lambda x: x[1], reverse=True)[:2]]
             if es_perm:
-                subs = ['todo_el_ano']
+                subs = ['todo_el_ano'] + [t for t in temas if t != 'todo_el_ano']
             else:
-                es_campo = bool(re.search(r"agricult|agr[ií]col|agrari|ganad|avicult|ap[ií]col|viñed|vitivin|forestal|feader|pac\b|sigpac|silvopastor|razas aut[oó]ctonas|razas puras|frutas y hortalizas|lobo|oso pardo|caza|cineg[eé]tic", tit))
-                puntos = {k: len(rx.findall(tit))*3 + len(rx.findall(t_full)) for k, (u, rx) in bloques.items() if not (es_campo and k in ('familia','energia')) and (len(rx.findall(tit))*3 + len(rx.findall(t_full))) >= u}
-                subs = [k for k, _ in sorted(puntos.items(), key=lambda x: x[1], reverse=True)[:2]] or (['empleo'] if es_campo else ['todo_el_ano'])
+                subs = temas or (['empleo'] if es_campo else ['todo_el_ano'])
             it['subcategorias'], it['subcategoria'] = subs, subs[0]
             for s in subs: res[f"Ayudas -> {s}"] = res.get(f"Ayudas -> {s}", 0) + 1
         f = str(it.get('fecha') or it.get('fecha_scraping') or '')[:10]
@@ -1127,7 +1131,39 @@ def clasificar_y_etiquetar_todo(items):
         it['fecha'] = f
         it.pop('_cuerpo_ok', None)
     items.sort(key=lambda x: str(x.get('fecha', '0000-00-00')), reverse=True)
-    print(f"🧭 Desglose v102: {res}")
+    u_bono = "/".join(["https:/", "www.bonosocial.gob" + ".es", ""])
+    if not any(u_bono in x.get('enlace', '') for x in items):
+        items.append({"titulo": "Bono Social Eléctrico y Térmico (Descuento Factura Luz y Calefacción)", "descripcion": "Ayuda continua del Ministerio para consumidores vulnerables y familias numerosas.", "enlace": u_bono, "fuente": "Ministerio Transición Ecológica", "categoria": "Ayudas", "subcategoria": "todo_el_ano", "subcategorias": ["todo_el_ano", "energia"], "permanente": True, "fecha": hoy_iso})
+        res["Ayudas -> energia"] = res.get("Ayudas -> energia", 0) + 1
+
+    proyectados = []
+    for it in list(items):
+        if it.get('categoria') == 'Ayudas' and 'becas' in (it.get('subcategorias') or []):
+            tf = (it.get('titulo', '') + ' ' + it.get('descripcion', '')).lower()
+            if re.search(r"formaci[oó]n profesional|\bfp\b|grado medio|grado superior", tf):
+                dests = ["cifp_rioebro", "itm_miranda"]
+            elif "idioma" in tf or "eoi" in tf:
+                dests = ["eoi_miranda"]
+            elif "conservatorio" in tf or "música" in tf:
+                dests = ["cons_miranda"]
+            elif "adulto" in tf:
+                dests = ["cepa_aquende"]
+            elif "universidad" in tf or "universitari" in tf or "bachillerato" in tf:
+                dests = ["ies_urbina", "ies_obarenes", "col_sscc"]
+            else:
+                dests = ["ceip_anduva", "ceip_cervantes", "ceip_lacharca", "ceip_matillas", "ceip_angeles", "ceip_principe", "ceip_altamira", "col_safam", "col_sscc", "ies_urbina", "ies_obarenes"]
+            for cid_d in dests:
+                cp = dict(it)
+                cp['categoria'] = 'Mi Ciudad'
+                cp['subcategoria'] = 'educacion'
+                cp['subcategorias'] = ['educacion']
+                cp['centro_id'] = cid_d
+                cp['orden_edu'] = 47
+                proyectados.append(cp)
+    if proyectados:
+        items.extend(proyectados)
+        print(f"🔀 Proyección transversal: {len(proyectados)} copias educativas enviadas a centros de Miranda.")
+    print(f"🧭 Desglose v144: {res}")
 
 
 def obtener_educacion_miranda(items_previos):
