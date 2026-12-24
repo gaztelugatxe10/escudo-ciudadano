@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "24-12-26 18:04",
+  "ultima_actualizacion": "24-12-26 18:32",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1590,17 +1590,6 @@
       "tiempo_real": true
     },
     {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT A-1: 2 tramos afectados",
-      "descripcion": "Incidencias activas en A-1: Meteorología adversa en Burgos, Burgos km 244.0 · Vehículo detenido / averiado en Pardilla, Burgos km 144.284.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.339184,-3.6307464&z=13",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
-    },
-    {
       "titulo": "Conservatorio Profesional de Música Dionisio Díez (Información y Tasas)",
       "descripcion": "C/ Entrehuertas, 10 · L–V 15:00–22:00 · Tel: 947 33 58 44 / 670 50 62 06 · secretaria.conservatorio@mirandadeebro.es.",
       "enlace": "https://www.mirandadeebro.es/",
@@ -1738,17 +1727,6 @@
       "descripcion": "Incidencia activa en N-122: Vehículo detenido / averiado en La Vid y Barrios, Burgos km 249.0.",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=41.62585,-3.457162&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT CL-629: Vehículo detenido / averiado en Valle de Mena, Burgos km 102.702",
-      "descripcion": "Incidencia activa en CL-629: Vehículo detenido / averiado en Valle de Mena, Burgos km 102.702.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=43.122547,-3.2614453&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-24",
       "tiempo_real": true
@@ -2504,6 +2482,17 @@
       "subcategorias": [
         "todo_el_ano"
       ]
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT BU-30: Meteorología adversa en Burgos, Burgos km 25.0",
+      "descripcion": "Incidencia activa en BU-30: Meteorología adversa en Burgos, Burgos km 25.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.373184,-3.6433656&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
     },
     {
       "titulo": "Madrugadores: Cuota 16 €/mes y Solicitud (CEIP Cervantes)",
