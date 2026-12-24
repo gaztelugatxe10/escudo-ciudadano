@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "24-12-26 09:16",
+  "ultima_actualizacion": "24-12-26 09:32",
   "contenido": [
     {
       "tipo": "alerta",
@@ -8,6 +8,17 @@
       "descripcion": "Visibilidad: 100 m. Pueden ser engelantes. Empieza hoy jueves a las 22:00 y acaba a las 23:59. Zonas: Meseta de Burgos.",
       "accion": "Ver mapa AEMET (Nieblas) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#nieblas",
+      "ambito": "Burgos",
+      "fecha": "2026-12-24",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT AP-1: 5 tramos afectados",
+      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0 · Daños en infraestructura en Pancorbo, Burgos km 59.0 · Meteorología adversa en Miranda de Ebro, Burgos km 76.0 (+1 más).",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
       "ambito": "Burgos",
       "fecha": "2026-12-24",
       "tiempo_real": true
@@ -81,21 +92,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT CL-629: Vehículo detenido / averiado en Merindad de Valdivielso, Burgos km 43.257",
-      "descripcion": "Incidencia activa en CL-629: Vehículo detenido / averiado en Merindad de Valdivielso, Burgos km 43.257.",
+      "titulo": "🚨 DGT BU-P-1001: 2 tramos afectados",
+      "descripcion": "Incidencias activas en BU-P-1001: Vehículo detenido / averiado en Burgos, Burgos km 0.325 · Vehículo detenido / averiado en Villagonzalo Pedernales, Burgos km 4.581.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.805794,-3.615973&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT AP-1: 4 tramos afectados",
-      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0 · Daños en infraestructura en Pancorbo, Burgos km 59.0 · Meteorología adversa en Miranda de Ebro, Burgos km 76.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
+      "enlace": "https://www.google.com/maps?q=42.33263,-3.70374&z=13",
       "ambito": "Burgos",
       "fecha": "2026-12-24",
       "tiempo_real": true
