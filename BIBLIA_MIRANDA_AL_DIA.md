@@ -1,6 +1,6 @@
 # BIBLIA TÉCNICA Y DE PRODUCTO — MIRANDA AL DÍA (NIVEL x5.000)
 **Repositorio:** `gaztelugatxe10/escudo-ciudadano` (`main`) | **Ruta:** `/home/aita/proyecto-app-ayuda`
-**Versión en producción:** `v160` (2026-12-25)
+**Versión en producción:** `v162` (2026-12-25)
 
 ## 1. Mandatos Inamovibles de Producto, Escudo del Vecino y Diseño (x5.000)
 1. **Inclusión total:** Jamás excluir a ningún colectivo (vecinos, familias, mayores, jóvenes,
@@ -17,7 +17,7 @@
 4. **Estética blanco + azul congelada:** Prohibido el color negro (`#000`, `#0f172a`, `#1e293b`)
    en iconos y emblemas SVG; ventanas emergentes blancas con borde azul `#2563eb` y botón
    `Cerrar ventana` azul con texto blanco.
-5. **Estructura Exacta de Botones Actual (`v160`: 6 botones en `2x3` por pestaña — GRABADO A FUEGO):**
+5. **Estructura Exacta de Botones Actual (`v162`: 6 botones en `2x3` por pestaña — GRABADO A FUEGO):**
    - **En `Ayudas` (`2 filas x 3 columnas = 6 botones`):** Fila 1: `Continuas` (`todo_el_ano`),
      `Vivienda` (`vivienda`), `Familia` (`familia` — *absorbe Mayores sin botón separado*).
      Fila 2: `Becas` (`becas` — *absorbe Educación sin botón separado*), `Empleo` (`empleo`),
@@ -28,7 +28,7 @@
    - **Evolución `v161+`:** Al quitar los emojis de los botones para dar seriedad institucional,
      pasamos de `2x3` (6 botones) a **`2 filas x 4 columnas = 8 botones`** en `Ayudas` y
      `Miranda` (ayudas a vehículos, convenios colectivos de Burgos/sindicatos y sugerencias).
-6. **Navegación limpia, globitos flotantes y píldora `Arriba` (`v160`):** Globitos rojos flotantes
+6. **Navegación limpia, globitos flotantes y píldora `Arriba` (`v162`):** Globitos rojos flotantes
    (`top: -7px; right: -5px`), globitos individuales por centro educativo (se descuentan al abrir
    su ficha), píldora flotante SVG `Arriba` (`bottom: 108px; right: 14px`) invisible hasta bajar
    `> 350 px` sin botones fijos al pie, y contador único (`Set`) en icono Android.
@@ -41,7 +41,7 @@
   en Ayudas)* · **`Local`** = `'info_local'` *(incluye Obras)* · **`Energía`** = `'energia'` ·
   **`Mirandés`** = `'mirandes'`.
 
-## 3. Centinela Forense x1.000, Protocolo Admin y Hoja de Ruta (`v160` -> `v161+`)
+## 3. Centinela Forense x1.000, Protocolo Admin y Hoja de Ruta (`v162` -> `v161+`)
 - **Centinela (`centinela_check.py`) + Admin:** Auto-cuarentena ante caídas; botón
   **`📦 Copiar informe completo para IA`** en Zona Admin (5 toques Puente Carlos III) con
   diagnóstico + mapa de código + botones `2x3` + diccionario `Miranda = 'Mi Ciudad'`.
