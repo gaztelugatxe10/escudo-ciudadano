@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "25-12-26 18:09",
+  "ultima_actualizacion": "25-12-26 18:16",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1570,6 +1570,17 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
+      "titulo": "🚨 DGT N-623: 2 tramos afectados",
+      "descripcion": "Incidencias activas en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3 · Vehículo detenido / averiado en Burgos, Burgos km 0.488.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-25",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
       "titulo": "🥶 AEMET: Nivel amarillo por Temperaturas mínimas en Ibérica de Burgos",
       "descripcion": "Temperatura mínima: -6 ºC. Empieza mañana sábado a las 00:00 de la madrugada y acaba a las 08:59. Zonas: Ibérica de Burgos.",
       "accion": "Ver mapa AEMET (Temperaturas mínimas) ↗",
@@ -1636,6 +1647,17 @@
       ],
       "centro_id": "cons_miranda",
       "orden_edu": 47
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT BU-V-7200: Vehículo detenido / averiado en Quintanilla San García, Burgos km 13.888",
+      "descripcion": "Incidencia activa en BU-V-7200: Vehículo detenido / averiado en Quintanilla San García, Burgos km 13.888.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.545525,-3.166917&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-25",
+      "tiempo_real": true
     },
     {
       "tipo": "ayuda",
@@ -1734,17 +1756,6 @@
       "fecha": "2026-12-25"
     },
     {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3",
-      "descripcion": "Incidencia activa en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-25",
-      "tiempo_real": true
-    },
-    {
       "titulo": "Libros de Texto 2026/2027 y Guía Compra Educamos (Sagrada Familia)",
       "descripcion": "Compra por lotes en Educamos (pago antes del 3 sept). Dudas: libros@sfm.fundacioneducere.es.",
       "enlace": "https://safamiranda.blogspot.com/p/libros-de-texto.html",
@@ -1799,17 +1810,6 @@
       ]
     },
     {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT A-1: Vehículo detenido / averiado en Villalmanzo, Burgos km 203.498",
-      "descripcion": "Incidencia activa en A-1: Vehículo detenido / averiado en Villalmanzo, Burgos km 203.498.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.04113,-3.7521043&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-25",
-      "tiempo_real": true
-    },
-    {
       "titulo": "Transporte Escolar Urbano Infantil y Primaria (Sagrados Corazones)",
       "descripcion": "Modalidad ordinaria de 4 viajes diarios (entradas y salidas) o modalidad de 2 servicios.",
       "enlace": "https://www.ssccmiranda.com/transporte-escolar/",
@@ -1855,6 +1855,17 @@
       "permanente": true,
       "orden_edu": 45,
       "fecha": "2026-12-25"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT A-1: Vehículo detenido / averiado en Fontioso, Burgos km 191.758",
+      "descripcion": "Incidencia activa en A-1: Vehículo detenido / averiado en Fontioso, Burgos km 191.758.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=41.946644,-3.7646384&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-25",
+      "tiempo_real": true
     },
     {
       "titulo": "Libros de Texto 2026/2027 (CEIP Los Ángeles)",
