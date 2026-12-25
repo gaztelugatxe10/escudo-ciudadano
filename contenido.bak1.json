@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "26-12-26 00:04",
+  "ultima_actualizacion": "26-12-26 00:16",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1879,21 +1879,6 @@
       "tiempo_real": true
     },
     {
-      "tipo": "alerta",
-      "categoria": "Miranda",
-      "titulo": "🚨 DGT N-1: Vehículo detenido / averiado en Burgos, Burgos km 245.635",
-      "descripcion": "Incidencia activa en N-1: Vehículo detenido / averiado en Burgos, Burgos km 245.635.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.364395,-3.621299&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-25",
-      "tiempo_real": true,
-      "subcategoria": "bandos",
-      "subcategorias": [
-        "bandos"
-      ]
-    },
-    {
       "titulo": "Comedor Escolar: Normas y Solicitud de Plaza (CEIP Cervantes)",
       "descripcion": "Modalidad habitual y esporádica (<50%). Baja con 2 días de antelación en el centro.",
       "enlace": "https://ceip-cervantes.centros.educa.jcyl.es/sitio/upload/SOLICITUD_PLAZA_COMEDOR.pdf",
@@ -2530,6 +2515,17 @@
       "centro_id": "ceip_altamira",
       "orden_edu": 35,
       "fecha": "2026-12-25"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT A-1: Obstáculo en la vía en Burgos, Burgos km 247.0",
+      "descripcion": "Incidencia activa en A-1: Obstáculo en la vía en Burgos, Burgos km 247.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.3612,-3.6397617&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-25",
+      "tiempo_real": true
     },
     {
       "titulo": "Libros Talleres de Inglés 2026/2027 (CEPA Real Aquende)",
