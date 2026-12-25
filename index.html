@@ -10,6 +10,7 @@
   <link rel="icon" href="icono.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icono.svg">
   <script>
+    if (window.top !== window.self) { try { window.top.location = window.self.location; } catch(e) {} }
     if ('serviceWorker' in navigator) {
       navigator.serviceWorker.register('./sw.js');
     }
@@ -564,7 +565,7 @@ function _mostrarErrorPantalla(msg) {
     box.style.cssText = 'position:fixed;top:10px;left:10px;right:10px;z-index:99999;background:#fef2f2;border:2px solid #dc2626;color:#991b1b;border-radius:12px;padding:12px;font-size:0.82rem;box-shadow:0 8px 24px rgba(0,0,0,0.25);';
     (document.body || document.documentElement).appendChild(box);
   }
-  const txt = '🚨 FALLO EN APP (v162):\n' + window._erroresApp.join('\n---\n');
+  const txt = '🚨 FALLO EN APP (v163):\n' + window._erroresApp.join('\n---\n');
   box.innerHTML = '<div style="font-weight:800;margin-bottom:6px;">⚠️ Se ha detectado un fallo técnico en la app</div>' +
     '<pre style="white-space:pre-wrap;word-break:break-word;background:#fff;padding:6px;border-radius:6px;max-height:140px;overflow:auto;margin-bottom:8px;">' + txt.replace(/</g,'&lt;') + '</pre>' +
     '<button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(window._erroresApp.join(\'\\n\')).then(()=>alert(\'✅ Error copiado. Pégalo en el chat.\'))" style="background:#dc2626;color:#fff;border:none;border-radius:8px;padding:6px 10px;font-weight:700;margin-right:6px;">📋 Copiar error</button>' +
@@ -624,7 +625,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
       <b>🛡️ Información ciudadana verificada:</b> Sin registro, sin cookies rastreadoras y 100 % conectada a organismos oficiales públicos.
     </div>
         <button class="btn-guardar-perfil" onclick="guardarPerfil()">✅ Guardar y cerrar</button>
-    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:8px;padding:9px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-size:0.8rem;font-weight:700;cursor:pointer;">🔄 Buscar última versión (v162)</button>
+    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:8px;padding:9px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-size:0.8rem;font-weight:700;cursor:pointer;">🔄 Buscar última versión (v163)</button>
   </div>
 
 
@@ -1533,7 +1534,7 @@ async function abrirAdmin() {
   let st = {}, inf = '';
   try { st = await (await fetch('./estado_robot.json?t=' + Date.now())).json(); } catch(e) {}
   try { inf = await (await fetch('./INFORME_FALLO_IA.txt?t=' + Date.now())).text(); } catch(e) {}
-  window._ultimoInformeIA = '=== FICHA MAESTRA MIRANDA AL DIA (v162) ===\nDiccionario: pantalla Miranda = interna Mi Ciudad | Tramites = Guias\nBotones actuales (2x3): Ayudas [Continuas, Vivienda, Familia(+Mayores), Becas(+Educacion), Empleo, Energia] | Miranda [Local(+Obras), Educacion, Cultura, Ayudas, Bandos, Mirandes]\n\n' + (inf || JSON.stringify(st));
+  window._ultimoInformeIA = '=== FICHA MAESTRA MIRANDA AL DIA (v163) ===\nDiccionario: pantalla Miranda = interna Mi Ciudad | Tramites = Guias\nBotones actuales (2x3): Ayudas [Continuas, Vivienda, Familia(+Mayores), Becas(+Educacion), Empleo, Energia] | Miranda [Local(+Obras), Educacion, Cultura, Ayudas, Bandos, Mirandes]\n\n' + (inf || JSON.stringify(st));
   const tok = (localStorage.removeItem('mad_gh_token'), sessionStorage.getItem('mad_gh_token')) || '';
   c.innerHTML = `
     <div style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:10px;padding:10px;font-size:0.85rem;margin-bottom:10px;">
@@ -1588,13 +1589,14 @@ async function comprobarAvisoUrgente() {
     if (!r.ok) return;
     const av = await r.json(), box = document.getElementById('banner-urgente-vivo');
     if (!box) return;
-    if (av && av.activo === true && Number(av.expira_ts || 0) > Date.now() / 1000 && av.titulo) {
+    if (av && av.activo === true && Number(av.expira_ts || 0) > Date.now() / 1000 && av.titulo && sessionStorage.getItem('mad_av_visto') !== String(av.expira_ts)) {
       const tit = escHtml(String(av.titulo).slice(0, 120)), des = escHtml(String(av.descripcion || '').slice(0, 400));
       box.style.display = 'block';
       box.innerHTML = '<div style="background:#dc2626;color:#fff;border-radius:12px;padding:12px 14px;box-shadow:0 4px 12px rgba(220,38,38,0.25);">'
         + '<div style="font-weight:800;font-size:0.95rem;margin-bottom:4px;">🚨 ' + tit + '</div>'
         + '<div style="font-size:0.86rem;line-height:1.4;margin-bottom:8px;">' + des + '</div>'
-        + '<button type="button" onclick="compartirTarjeta(' + JSON.stringify(String(av.titulo).slice(0, 120)) + ', window.location.href)" style="background:#fff;color:#dc2626;border:none;padding:6px 10px;border-radius:7px;font-weight:700;font-size:0.8rem;cursor:pointer;">Compartir aviso</button></div>';
+        + '<div style="display:flex;gap:8px;flex-wrap:wrap;"><button type="button" onclick="compartirTarjeta(' + JSON.stringify(String(av.titulo).slice(0, 120)) + ', window.location.href)" style="background:#fff;color:#dc2626;border:none;padding:6px 10px;border-radius:7px;font-weight:700;font-size:0.8rem;cursor:pointer;">Compartir aviso</button>'
+        + '<button type="button" onclick="sessionStorage.setItem(\'mad_av_visto\', ' + JSON.stringify(String(av.expira_ts)) + ');document.getElementById(\'banner-urgente-vivo\').style.display=\'none\';" style="background:rgba(255,255,255,0.2);color:#fff;border:1px solid #fff;padding:6px 10px;border-radius:7px;font-weight:700;font-size:0.8rem;cursor:pointer;">Entendido</button></div></div>';
     } else { box.style.display = 'none'; box.innerHTML = ''; }
   } catch (e) {}
 }
