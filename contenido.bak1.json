@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "25-12-26 21:16",
+  "ultima_actualizacion": "25-12-26 21:31",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1712,10 +1712,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT CL-633: Vehículo detenido / averiado en Poza de la Sal, Burgos km 29.681",
-      "descripcion": "Incidencia activa en CL-633: Vehículo detenido / averiado en Poza de la Sal, Burgos km 29.681.",
+      "titulo": "🚨 DGT CL-633: Vehículo detenido / averiado en Poza de la Sal, Burgos km 26.316",
+      "descripcion": "Incidencia activa en CL-633: Vehículo detenido / averiado en Poza de la Sal, Burgos km 26.316.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.668163,-3.5039566&z=15",
+      "enlace": "https://www.google.com/maps?q=42.67469,-3.52625&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-25",
       "tiempo_real": true
