@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "25-12-26 19:02",
+  "ultima_actualizacion": "25-12-26 19:16",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1697,17 +1697,6 @@
       "centro_id": "cifp_rioebro",
       "orden_edu": 39,
       "fecha": "2026-12-25"
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT N-120: Vehículo detenido / averiado en Ibeas de Juarros, Burgos km 98.443",
-      "descripcion": "Incidencia activa en N-120: Vehículo detenido / averiado en Ibeas de Juarros, Burgos km 98.443.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.33162,-3.53278&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-25",
-      "tiempo_real": true
     },
     {
       "titulo": "Oferta Formativa 2026/2027 Adultos (CEPA Real Aquende)",
