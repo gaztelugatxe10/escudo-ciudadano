@@ -16,3 +16,7 @@
 ## 3. Próximos Pasos (Reanudación desde `v163`)
 1. Probar en móvil real `v163` (interruptores en `Mi Perfil`, Aviso Urgente en Vivo y Zona Admin).
 2. Estudiar fuentes oficiales gratuitas verificadas antes de ampliar botones (`2x4` sin emojis) y activar *Secret Scanning / Push Protection* en GitHub web.
+## 4. Comprobaciones Pendientes antes de Ampliar Botones (Cierre 2026-12-25)
+- **Móvil real (`sw.js v163`):** Probar los 12 interruptores en `Mi Perfil`, publicar y retirar un Aviso Urgente en Vivo desde Zona Admin, probar `📋 Copiar informe completo IA`, Compartir y Buzón.
+- **GitHub Web:** Verificar en `Actions` la ejecución verde de `actualizar_datos.py -> escudo_seguridad.py -> centinela_check.py` y activar *Secret scanning + Push protection* en `Settings -> Code security`.
+- **Siguiente paso técnico (`v164`):** Investigar fuentes oficiales gratuitas verificadas (vehículos/MOVES, convenios colectivos de Burgos/sindicatos, transporte Miranda y peticiones vecinales) antes de pasar la cuadrícula de `2x3` con emojis a `2x4` sin emojis.
