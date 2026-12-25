@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "26-12-26 00:32",
+  "ultima_actualizacion": "26-12-26 00:46",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1663,17 +1663,6 @@
       "permanente": true,
       "orden_edu": 38,
       "fecha": "2026-12-25"
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-V-8002: Vehículo detenido / averiado en Ibeas de Juarros, Burgos km 27.037",
-      "descripcion": "Incidencia activa en BU-V-8002: Vehículo detenido / averiado en Ibeas de Juarros, Burgos km 27.037.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.32487,-3.54968&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-25",
-      "tiempo_real": true
     },
     {
       "titulo": "Admisiones y Solicitud de Entrevista Familias (Sagrados Corazones)",
