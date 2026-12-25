@@ -65,7 +65,7 @@ window.renderSeccionEducacionMiranda = function(listaItems) {
       const noticias = window.obtenerItemsCentroMiranda(c, listaItems);
 
       let out = `<div style="padding:4px 0 12px;">
-        <button onclick="abrirCentroMiranda(null)" style="display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:8px 18px;margin-bottom:12px;background:#2563eb;color:#ffffff;border:none;border-radius:999px;font-weight:800;font-size:0.88rem;cursor:pointer;box-shadow:0 3px 10px rgba(37,99,235,0.28);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px;margin-right:6px;"><polyline points="15 18 9 12 15 6"></polyline></svg>Atrás · Listado de centros</button>
+        <button onclick="abrirCentroMiranda(null)" style="display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:6px 14px;margin-bottom:10px;background:#2563eb;color:#ffffff;border:none;border-radius:999px;font-weight:700;font-size:0.78rem;cursor:pointer;box-shadow:0 3px 10px rgba(37,99,235,0.28);"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px;margin-right:6px;"><polyline points="15 18 9 12 15 6"></polyline></svg>Atrás · Listado de centros</button>
         <div class="tarjeta" style="border-left:4px solid #2563eb;background:#ffffff;">
           <div style="font-size:0.76rem;font-weight:800;color:#1d4ed8;text-transform:uppercase;margin-bottom:4px;">${escHtml(c.etapa)}</div>
           <h2 style="margin:0 0 4px;">${escHtml(c.nombre)}</h2>
@@ -120,7 +120,7 @@ window.renderSeccionEducacionMiranda = function(listaItems) {
     }
     const esP = /p[uú]blic/i.test(c.tipo || ''), esC = /concertad/i.test(c.tipo || '');
     const etq = esP ? 'Público' : (esC ? 'Concertado' : 'Privado');
-    const st = esP ? 'background:#eff6ff;color:#1d4ed8;border:1px solid #bfdbfe;' : (esC ? 'background:#fffbeb;color:#b45309;border:1px solid #fde68a;' : 'background:#f5f3ff;color:#6d28d9;border:1px solid #ddd6fe;');
+    const st = 'background:transparent;color:#1d4ed8;border:none;padding:0;font-weight:700;';
     html += `<button onclick="abrirCentroMiranda('${c.id}')" class="fila-rapida" style="width:100%;text-align:left;background:#ffffff;border:1px solid #cbd5e1;border-left:4px solid #2563eb;border-radius:10px;padding:11px 12px;margin-bottom:7px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:8px;box-shadow:0 1px 2px rgba(0,0,0,0.04);">
       <div style="font-weight:800;font-size:0.94rem;color:#1e293b;flex:1;">${escHtml(c.nombre)}</div>
       ${nNuevasC > 0 ? `<span style="background:#dc2626;color:#fff;font-size:0.74rem;font-weight:800;padding:2px 7px;border-radius:999px;white-space:nowrap;">${nNuevasC}</span>` : ''}

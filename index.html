@@ -565,7 +565,7 @@ function _mostrarErrorPantalla(msg) {
     box.style.cssText = 'position:fixed;top:10px;left:10px;right:10px;z-index:99999;background:#fef2f2;border:2px solid #dc2626;color:#991b1b;border-radius:12px;padding:12px;font-size:0.82rem;box-shadow:0 8px 24px rgba(0,0,0,0.25);';
     (document.body || document.documentElement).appendChild(box);
   }
-  const txt = '🚨 FALLO EN APP (v165):\n' + window._erroresApp.join('\n---\n');
+  const txt = '🚨 FALLO EN APP (v166):\n' + window._erroresApp.join('\n---\n');
   box.innerHTML = '<div style="font-weight:800;margin-bottom:6px;">⚠️ Se ha detectado un fallo técnico en la app</div>' +
     '<pre style="white-space:pre-wrap;word-break:break-word;background:#fff;padding:6px;border-radius:6px;max-height:140px;overflow:auto;margin-bottom:8px;">' + txt.replace(/</g,'&lt;') + '</pre>' +
     '<button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(window._erroresApp.join(\'\\n\')).then(()=>alert(\'✅ Error copiado. Pégalo en el chat.\'))" style="background:#dc2626;color:#fff;border:none;border-radius:8px;padding:6px 10px;font-weight:700;margin-right:6px;">📋 Copiar error</button>' +
@@ -625,7 +625,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
       <b>🛡️ Información ciudadana verificada:</b> Sin registro, sin cookies rastreadoras y 100 % conectada a organismos oficiales públicos.
     </div>
         <button class="btn-guardar-perfil" onclick="guardarPerfil()">✅ Guardar y cerrar</button>
-    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:8px;padding:9px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-size:0.8rem;font-weight:700;cursor:pointer;">Buscar última versión (v165)</button>
+    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:8px;padding:9px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-size:0.8rem;font-weight:700;cursor:pointer;">Buscar última versión (v166)</button>
   </div>
 
 
@@ -662,7 +662,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
   </div>
   <main id="contenedor-tarjetas"></main>
   <div id="sello-global-pie" style="max-width:700px;margin:-54px auto 62px;padding:0 16px;position:relative;z-index:1;"><div style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:9px 11px;font-size:0.78rem;color:#1e3a8a;margin:12px 0 6px;text-align:left;"><b>🛡️ Información ciudadana verificada:</b> Sin registro, sin cookies rastreadoras y 100 % conectada a organismos oficiales públicos.</div></div>
-  <footer id="pie-actualizacion" style="text-align:center; font-size:0.85rem; font-weight:700; color:#334155; position:relative; z-index:1; margin-top:-62px; padding:0 16px 85px;">Última revisión: cargando...</footer>
+  <footer id="pie-actualizacion" style="text-align:center; font-size:clamp(0.72rem, 3.1vw, 0.84rem); font-weight:700; color:#334155; position:relative; z-index:1; margin-top:-44px; padding:6px 12px 86px; white-space:nowrap;">Última revisión: cargando...</footer>
 
   <!-- ===== NAV INFERIOR ===== -->
   <nav>
@@ -846,7 +846,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
         datos = json.contenido || [];
         farmaciaGuardia = json.farmacia_guardia || null;
         const pie = document.getElementById('pie-actualizacion');
-        window._ultimaFechaDatos = json.ultima_actualizacion || 'Recién actualizado'; if (pie) pie.innerHTML = 'Versión v165 · Datos actualizados: ' + escHtml(window._ultimaFechaDatos);
+        window._ultimaFechaDatos = json.ultima_actualizacion || 'Recién actualizado'; if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#16a34a;margin-right:6px;vertical-align:middle;"></span>Versión v166 · Datos: ' + escHtml(window._ultimaFechaDatos);
       } catch (e) {
         console.error("Error al cargar datos:", e);
         if (window._erroresApp) window._erroresApp.push('CargaDatos: ' + (e.message || e));
@@ -1141,48 +1141,22 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
     }
 
     function obtenerEmblemaTarjeta(item) {
-      const t = ((item.titulo || '') + ' ' + (item.descripcion || '')).toUpperCase();
-      const s = 'width="28" height="28" viewBox="0 0 36 36" aria-hidden="true"';
-      let svg = `<svg ${s}><polygon points="18,5 32,29 4,29" fill="#1d4ed8" stroke="#1e40af" stroke-width="1.8" stroke-linejoin="round"/><rect x="16.6" y="13" width="2.8" height="8" rx="1.2" fill="#ffffff"/><circle cx="18" cy="24.5" r="1.7" fill="#ffffff"/></svg>`;
-      if (item.categoria === 'Ayudas') {
-        svg = `<svg ${s}><circle cx="18" cy="18" r="14" fill="#1d4ed8"/><circle cx="18" cy="18" r="11" fill="none" stroke="#dbeafe" stroke-width="1.5"/><text x="18" y="23.5" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="800" font-family="sans-serif">€</text></svg>`;
-      } else if (item.categoria === 'Miranda') {
-        svg = `<svg ${s}><polygon points="18,5 31,13 5,13" fill="#1d4ed8"/><rect x="8" y="15" width="3.5" height="11" fill="#2563eb"/><rect x="16.2" y="15" width="3.5" height="11" fill="#2563eb"/><rect x="24.5" y="15" width="3.5" height="11" fill="#2563eb"/><rect x="5" y="27" width="26" height="3.2" rx="1" fill="#1d4ed8"/></svg>`;
-      } else if (t.includes('NIEVE') || t.includes('NEVADA') || t.includes('HIELO')) {
-        svg = `<svg ${s}><path d="M18 5 V31 M7 11.5 L29 24.5 M29 11.5 L7 24.5" stroke="#1d4ed8" stroke-width="2.6" stroke-linecap="round"/><circle cx="18" cy="18" r="3" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/></svg>`;
-      } else if (t.includes('OBRAS') || t.includes('MANTENIMIENTO') || t.includes('CORTAD') || t.includes('CIERRE') || t.includes('OBSTÁCULO')) {
-        svg = `<svg ${s}><polygon points="18,6 26,27 10,27" fill="#1d4ed8"/><rect x="13.5" y="16" width="9" height="3.2" fill="#ffffff"/><rect x="7" y="27" width="22" height="3" rx="1.4" fill="#1e40af"/></svg>`;
-      } else if (t.includes('DGT') || t.includes('RETENCIÓN') || t.includes('TRÁFICO') || t.includes('ACCIDENTE') || t.includes('AVERIADO') || t.includes('DETENIDO')) {
-        svg = `<svg ${s}><path d="M9.5 16 L12 10.2 C12.4 9.4 13.1 9 14 9 H22 C22.9 9 23.6 9.4 24 10.2 L26.5 16 Z" fill="#2563eb"/><path d="M11.6 15.2 L13.3 11.2 H22.7 L24.4 15.2 Z" fill="#dbeafe"/><rect x="6.5" y="15.2" width="23" height="8.5" rx="2.8" fill="#1d4ed8"/><circle cx="11" cy="19.5" r="1.8" fill="#ffffff"/><circle cx="25" cy="19.5" r="1.8" fill="#ffffff"/><rect x="14.5" y="18.7" width="7" height="1.6" rx="0.8" fill="#93c5fd"/><rect x="8.5" y="23.2" width="4.2" height="3.6" rx="1.2" fill="#1e40af"/><rect x="23.3" y="23.2" width="4.2" height="3.6" rx="1.2" fill="#1e40af"/></svg>`;
-      } else if (t.includes('VIENTO')) {
-        svg = `<svg ${s}><path d="M5 13 H23 A3.5 3.5 0 1 0 20 8 M5 19 H28 A3.5 3.5 0 1 1 25 24 M7 25 H18" fill="none" stroke="#1d4ed8" stroke-width="2.6" stroke-linecap="round"/></svg>`;
-      } else if (t.includes('LLUVIA') || t.includes('TORMENTA')) {
-        svg = `<svg ${s}><path d="M10 21 H26 A5 5 0 0 0 25 11.2 A7 7 0 0 0 11.5 12.5 A4.5 4.5 0 0 0 10 21 Z" fill="#1d4ed8"/><path d="M13 24 L11.5 29 M19 24 L17.5 29 M25 24 L23.5 29" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/></svg>`;
-      } else if (t.includes('INCIBE') || t.includes('ESTAFA') || t.includes('FRAUDE') || t.includes('CIBER')) {
-        svg = `<svg ${s}><path d="M18 5 L29 9.5 V18 C29 24.5 24.2 29.2 18 31 C11.8 29.2 7 24.5 7 18 V9.5 Z" fill="#1d4ed8"/><path d="M13.5 18.2 L16.8 21.5 L23 14.8" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+      if (item.categoria === 'Ayudas' || item.categoria === 'Miranda') return '';
+      const t = ((item.titulo || '') + ' ' + (item.descripcion || '') + ' ' + (item.fuente || '')).toUpperCase();
+      const punto = (col, tit) => `<span title="${tit}" aria-label="${tit}" style="display:inline-block;width:14px;height:14px;border-radius:999px;background:${col};box-shadow:0 0 0 2px #fff,0 1px 3px rgba(0,0,0,0.22);"></span>`;
+      if (t.includes('AEMET') || t.includes('METEO') || t.includes('AVISO')) {
+        if (t.includes('ROJO') || t.includes('ROJA') || t.includes('EXTREMO')) return punto('#dc2626', 'Alerta roja AEMET');
+        if (t.includes('NARANJA') || t.includes('IMPORTANTE')) return punto('#ea580c', 'Alerta naranja AEMET');
+        if (t.includes('AMARILLO') || t.includes('AMARILLA')) return punto('#eab308', 'Alerta amarilla AEMET');
+        return '';
       }
-      return `<span aria-hidden="true" style="flex-shrink:0; width:46px; height:46px; border-radius:12px; background:#f1f5f9; border:1.5px solid #cbd5e1; display:inline-flex; align-items:center; justify-content:center;">${svg}</span>`;
-    }
-
-    function escHtml(s) {
-      return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
-    }
-    function urlSegura(u) {
-      const s = String(u || '').trim();
-      return /^https?:\/\//i.test(s) ? escHtml(s) : '#';
-    }
-    function etiquetaOrigenTarjeta(item) {
-      const u = (item.enlace || '').toLowerCase();
-      let org = item.ambito || '';
-      if (u.includes('cdmirandes.com')) org = 'CD Mirandés';
-      else if (u.includes('mirandamemoria.es')) org = 'Memoria Histórica';
-      else if (u.includes('mirandadeebro.es') || item.categoria === 'Miranda') org = 'Ayto. Miranda';
-      else if (u.includes('jcyl.es') || org === 'Castilla y León') org = 'Junta CyL';
-      else if (u.includes('burgos.es')) org = 'Diputación Burgos';
-      else if (u.includes('aemet.es')) org = 'AEMET';
-      else if (u.includes('dgt.es')) org = 'DGT';
-      else if (u.includes('.gob.es') || org === 'Nacional') org = 'Estatal';
-      return org ? '<span style="font-size:0.74rem; color:#475569; background:#f1f5f9; padding:2px 7px; border-radius:6px; font-weight:600;">' + escHtml(org) + '</span>' : '';
+      if (t.includes('CORTAD') || t.includes('NIVEL ROJO') || t.includes('NIVEL NEGRO') || t.includes('CADENAS') || t.includes('INTRASITABLE') || t.includes('INTRANSITABLE') || t.includes('CERRAD')) {
+        return punto('#dc2626', 'Corte o nivel rojo DGT');
+      }
+      if (t.includes('DGT') || t.includes('RETENCIÓN') || t.includes('ACCIDENTE') || t.includes('OBRAS') || t.includes('NIEVE') || t.includes('HIELO') || t.includes('NIEBLA') || t.includes('VIENTO') || t.includes('PRECAUCIÓN') || t.includes('ESTRECHAMIENTO')) {
+        return punto('#eab308', 'Precaución DGT');
+      }
+      return '';
     }
     function renderTarjeta(item) {
       const catClass = escHtml(item.categoria.toLowerCase().replace(' ', '-').replace('í', 'i'));
@@ -1228,8 +1202,16 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
       window.open('https://api.whatsapp' + '.com/send?text=' + encodeURIComponent(lineas.join('\n')), '_blank', 'noopener');
     }
     const _BTN_WA_FICHA = `<div style="margin-top:10px;padding-top:8px;border-top:1px solid #f1f5f9;"><button type="button" onclick="btnWhatsAppFicha(this)" style="background:transparent;border:none;padding:2px 0;color:#1e293b;font-size:0.83rem;font-weight:700;display:inline-flex;align-items:center;gap:6px;cursor:pointer;">${_ICO_WA_SVG}<span>Compartir por WhatsApp</span></button></div>`;
+    function _accionTel(e, tel) {
+      const esMovil = ('ontouchstart' in window || navigator.maxTouchPoints > 0) && window.innerWidth < 900;
+      if (!esMovil) {
+        e.preventDefault();
+        if (navigator.clipboard) navigator.clipboard.writeText(tel).catch(() => {});
+        alert('📞 Teléfono para marcar desde tu móvil: ' + tel + ' (copiado al portapapeles)');
+      }
+    }
     function filaTel(tit, sub, tel) {
-      return `<a href="tel:${tel}" class="fila-rapida"><div><div style="font-weight:700;font-size:0.9rem;color:#1e293b;">${tit}</div>${sub ? `<div style="font-size:0.78rem;color:#64748b;margin-top:2px;">${sub}</div>` : ''}</div><span class="fila-rapida-ico" aria-hidden="true">📞</span></a>`;
+      return `<a href="tel:${tel}" onclick="_accionTel(event, '${tel}')" class="fila-rapida"><div><div style="font-weight:700;font-size:0.9rem;color:#1e293b;">${tit}</div>${sub ? `<div style="font-size:0.78rem;color:#64748b;margin-top:2px;">${sub}</div>` : ''}</div><span class="fila-rapida-ico" aria-hidden="true">📞</span></a>`;
     }
     function filaLink(tit, sub, url) {
       return `<a href="${url}" target="_blank" rel="noopener" class="fila-rapida"><div><div style="font-weight:700;font-size:0.9rem;color:#1e293b;">${tit}</div>${sub ? `<div style="font-size:0.78rem;color:#64748b;margin-top:2px;">${sub}</div>` : ''}</div><span class="fila-rapida-ico" aria-hidden="true">↗</span></a>`;
@@ -1253,7 +1235,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
     }
     function renderTarjetaInfoLocalMiranda() {
       return `
-        <div class="tarjeta" style="border-left:4px solid #2563eb;background:#ffffff;"><span class="etiqueta" style="background:#eff6ff;color:#1d4ed8;">Empleo y Prestaciones</span><h2>Paro: SEPE y ECYL</h2><div style="margin-top:6px;">${filaLink('Sede Electrónica SEPE', 'Prestaciones y subsidios por desempleo', 'https://sepe.gob.es')}${filaLink('Portal Empleo ECYL', 'Sellar demanda · Oficina C/ Ronda del Ferrocarril, 31', 'https://jcyl.es')}${filaTel('Información Empleo CyL (012)', 'Atención telefónica autonómica', '012')}</div>${_BTN_WA_FICHA}</div>
+        <div class="tarjeta" style="border-left:4px solid #2563eb;background:#ffffff;"><span class="etiqueta" style="background:#eff6ff;color:#1d4ed8;">Empleo y Prestaciones</span><h2>Paro: SEPE y ECYL</h2><div style="margin-top:6px;">${filaLink('Sede Electrónica SEPE', 'Prestaciones y subsidios por desempleo', 'https://sepe.es')}${filaLink('Portal Empleo ECYL', 'Sellar demanda · Oficina C/ Ronda del Ferrocarril, 31', 'https://jcyl.es')}${filaTel('Información Empleo CyL (012)', 'Atención telefónica autonómica', '012')}</div>${_BTN_WA_FICHA}</div>
         <div class="tarjeta" style="background:#ffffff;border-left:4px solid #2563eb;">
           <span class="etiqueta" style="background:#eff6ff;color:#1d4ed8;">Ayuntamiento · Miranda de Ebro</span>
           <h2>Atención Ciudadana y Trámites</h2>
@@ -1311,9 +1293,9 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
         const r = await fetch('./sw.js?t=' + Date.now(), { cache: 'no-store' });
         if (!r.ok) return;
         const txt = await r.text(), m = txt.match(/escudo-ciudadano-(v\d+)/);
-        if (m && m[1] && m[1] !== 'v165') {
+        if (m && m[1] && m[1] !== 'v166') {
           const pie = document.getElementById('pie-actualizacion');
-          if (pie) pie.innerHTML = 'Versión actual v165 · ' + escHtml(window._ultimaFechaDatos || '') + '<br><span style="color:#1d4ed8;">Nueva versión (' + escHtml(m[1]) + ') disponible</span><br><button type="button" onclick="forzarActualizacionApp()" style="margin-top:6px;background:#2563eb;color:#fff;border:none;padding:8px 16px;border-radius:999px;font-weight:800;font-size:0.82rem;cursor:pointer;box-shadow:0 2px 6px rgba(37,99,235,0.28);">Actualizar ahora</button>';
+          if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#eab308;margin-right:6px;vertical-align:middle;"></span>Versión v166 · Actualización (' + escHtml(m[1]) + ') disponible<br><button type="button" onclick="forzarActualizacionApp()" style="margin-top:6px;background:#2563eb;color:#fff;border:none;padding:8px 16px;border-radius:999px;font-weight:800;font-size:0.82rem;cursor:pointer;box-shadow:0 2px 6px rgba(37,99,235,0.28);">Actualizar ahora</button>';
         }
       } catch (e) {}
     }
@@ -1548,7 +1530,7 @@ async function abrirAdmin() {
   let st = {}, inf = '';
   try { st = await (await fetch('./estado_robot.json?t=' + Date.now())).json(); } catch(e) {}
   try { inf = await (await fetch('./INFORME_FALLO_IA.txt?t=' + Date.now())).text(); } catch(e) {}
-  window._ultimoInformeIA = '=== FICHA MAESTRA MIRANDA AL DIA (v165) ===\nDiccionario: pantalla Miranda = interna Mi Ciudad | Tramites = Guias\nBotones actuales (2x3): Ayudas [Continuas, Vivienda, Familia(+Mayores), Becas(+Educacion), Empleo, Energia] | Miranda [Local(+Obras), Educacion, Cultura, Ayudas, Bandos, Mirandes]\n\n' + (inf || JSON.stringify(st));
+  window._ultimoInformeIA = '=== FICHA MAESTRA MIRANDA AL DIA (v166) ===\nDiccionario: pantalla Miranda = interna Mi Ciudad | Tramites = Guias\nBotones actuales (2x3): Ayudas [Continuas, Vivienda, Familia(+Mayores), Becas(+Educacion), Empleo, Energia] | Miranda [Local(+Obras), Educacion, Cultura, Ayudas, Bandos, Mirandes]\n\n' + (inf || JSON.stringify(st));
   const tok = (localStorage.removeItem('mad_gh_token'), sessionStorage.getItem('mad_gh_token')) || '';
   c.innerHTML = `
     <div style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:10px;padding:10px;font-size:0.85rem;margin-bottom:10px;">
