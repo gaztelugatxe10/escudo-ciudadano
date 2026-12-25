@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "25-12-26 08:02",
+  "ultima_actualizacion": "25-12-26 08:16",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1935,6 +1935,17 @@
       "tiempo_real": true
     },
     {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT A-1: Meteorología adversa en Aranda de Duero, Burgos km 162.0",
+      "descripcion": "Incidencia activa en A-1: Meteorología adversa en Aranda de Duero, Burgos km 162.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=41.70223,-3.701957&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-25",
+      "tiempo_real": true
+    },
+    {
       "titulo": "Actividades Extraescolares 2026/2027 · 16:00 a 17:00 (CEIP Altamira)",
       "descripcion": "De lunes a jueves (promovidas por el centro y la AMPA). Inscripción vía enlace/QR.",
       "enlace": "https://ceipaltamira.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=24&wid_item=92",
@@ -1966,17 +1977,6 @@
       "centro_id": "cifp_rioebro",
       "orden_edu": 48,
       "fecha": "2026-12-25"
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT A-1: Meteorología adversa en Gumiel de Izán, Burgos km 168.0",
-      "descripcion": "Incidencia activa en A-1: Meteorología adversa en Gumiel de Izán, Burgos km 168.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.75311,-3.6890678&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-25",
-      "tiempo_real": true
     },
     {
       "titulo": "Transporte Escolar Gratuito Rural (CEIP Los Ángeles)",
