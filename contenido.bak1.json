@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "25-12-26 09:32",
+  "ultima_actualizacion": "25-12-26 17:31",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1570,10 +1570,21 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🌫️ AEMET: Nivel amarillo por Nieblas en Meseta de Burgos",
-      "descripcion": "Visibilidad: 100 m. Pueden ser engelantes. Empieza el jueves 24 a las 22:00 y acaba a las hoy viernes a las 11:59. Zonas: Meseta de Burgos.",
-      "accion": "Ver mapa AEMET (Nieblas) ↗",
-      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#nieblas",
+      "titulo": "🚨 DGT N-623: 2 tramos afectados",
+      "descripcion": "Incidencias activas en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3 · Vehículo detenido / averiado en Tubilla del Agua, Burgos km 50.327.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-25",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🥶 AEMET: Nivel amarillo por Temperaturas mínimas en Ibérica de Burgos",
+      "descripcion": "Temperatura mínima: -6 ºC. Empieza mañana sábado a las 00:00 de la madrugada y acaba a las 08:59. Zonas: Ibérica de Burgos.",
+      "accion": "Ver mapa AEMET (Temperaturas mínimas) ↗",
+      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=mna&p=6709#temperaturas-m-nimas",
       "ambito": "Burgos",
       "fecha": "2026-12-25",
       "tiempo_real": true
@@ -1734,17 +1745,6 @@
       "fecha": "2026-12-25"
     },
     {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3",
-      "descripcion": "Incidencia activa en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-25",
-      "tiempo_real": true
-    },
-    {
       "titulo": "Libros de Texto 2026/2027 y Guía Compra Educamos (Sagrada Familia)",
       "descripcion": "Compra por lotes en Educamos (pago antes del 3 sept). Dudas: libros@sfm.fundacioneducere.es.",
       "enlace": "https://safamiranda.blogspot.com/p/libros-de-texto.html",
@@ -1755,17 +1755,6 @@
       "permanente": true,
       "orden_edu": 46,
       "fecha": "2026-12-25"
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT A-231: Meteorología adversa en Villalbilla de Burgos, Burgos km 157.0",
-      "descripcion": "Incidencia activa en A-231: Meteorología adversa en Villalbilla de Burgos, Burgos km 157.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.34826,-3.79394&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-25",
-      "tiempo_real": true
     },
     {
       "titulo": "Portal Oficial EEI Nuestra Señora de Altamira (0–3 años)",
@@ -1930,17 +1919,6 @@
       "descripcion": "Incidencia activa en BU-550: Obstáculo en calzada en Valle de Mena, Burgos km 34.0.",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=43.033558,-3.1903322&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-25",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT A-1: Meteorología adversa en Aranda de Duero, Burgos km 162.0",
-      "descripcion": "Incidencia activa en A-1: Meteorología adversa en Aranda de Duero, Burgos km 162.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.70223,-3.701957&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-25",
       "tiempo_real": true
@@ -2425,6 +2403,17 @@
       "permanente": true,
       "orden_edu": 27,
       "fecha": "2026-12-25"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT A-231: Meteorología adversa en Sasamón, Burgos km 139.0",
+      "descripcion": "Incidencia activa en A-231: Meteorología adversa en Sasamón, Burgos km 139.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.390915,-3.9935787&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-25",
+      "tiempo_real": true
     },
     {
       "titulo": "Información y Plazos de Matrícula Miranda 2026/2027 (CEPA Real Aquende)",
