@@ -4,13 +4,15 @@ on:
     - cron: '*/30 * * * *'
   workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 concurrency:
   group: actualizar-datos-escudo
   cancel-in-progress: false
 jobs:
   actualizar:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
@@ -20,6 +22,10 @@ jobs:
         with:
           python-version: '3.12'
       - run: python3 actualizar_datos.py
+      - name: Escudo de Seguridad Forense
+        run: python3 escudo_seguridad.py
+      - name: Juez Final y Promoción Atómica
+        run: python3 centinela_check.py
       - name: Test de humo de integridad antes de publicar
         run: python3 -c "import json, os; assert os.path.getsize('contenido.json') > 10000; d = json.load(open('contenido.json', encoding='utf-8')); assert len(d.get('contenido', [])) >= 15"
       - run: |

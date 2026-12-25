@@ -563,7 +563,7 @@ function _mostrarErrorPantalla(msg) {
     box.style.cssText = 'position:fixed;top:10px;left:10px;right:10px;z-index:99999;background:#fef2f2;border:2px solid #dc2626;color:#991b1b;border-radius:12px;padding:12px;font-size:0.82rem;box-shadow:0 8px 24px rgba(0,0,0,0.25);';
     (document.body || document.documentElement).appendChild(box);
   }
-  const txt = '🚨 FALLO EN APP (v160):\n' + window._erroresApp.join('\n---\n');
+  const txt = '🚨 FALLO EN APP (v161):\n' + window._erroresApp.join('\n---\n');
   box.innerHTML = '<div style="font-weight:800;margin-bottom:6px;">⚠️ Se ha detectado un fallo técnico en la app</div>' +
     '<pre style="white-space:pre-wrap;word-break:break-word;background:#fff;padding:6px;border-radius:6px;max-height:140px;overflow:auto;margin-bottom:8px;">' + txt.replace(/</g,'&lt;') + '</pre>' +
     '<button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(window._erroresApp.join(\'\\n\')).then(()=>alert(\'✅ Error copiado. Pégalo en el chat.\'))" style="background:#dc2626;color:#fff;border:none;border-radius:8px;padding:6px 10px;font-weight:700;margin-right:6px;">📋 Copiar error</button>' +
@@ -612,7 +612,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
     </div>
     
         <button class="btn-guardar-perfil" onclick="guardarPerfil()">✅ Guardar y cerrar</button>
-    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:8px;padding:9px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-size:0.8rem;font-weight:700;cursor:pointer;">🔄 Buscar última versión (v160)</button>
+    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:8px;padding:9px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-size:0.8rem;font-weight:700;cursor:pointer;">🔄 Buscar última versión (v161)</button>
   </div>
 
 
@@ -1000,7 +1000,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
           const rBuz = await fetch('https://formsubmit.co/ajax/a78b2502ec257c7c8af1f62655814cf6', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-            body: JSON.stringify({ _subject: '[ESCUDO CIUDADANO] ' + tipoBuzon, tipo: tipoBuzon, email_contacto: (document.getElementById('email-buzon')?.value || 'No facilitado').trim(), mensaje: msg, palabras: toks.join(', ') })
+            body: JSON.stringify({ _subject: ('[ESCUDO CIUDADANO] ' + tipoBuzon).replace(/[\r\n]+/g, ' ').slice(0, 120), tipo: String(tipoBuzon || '').replace(/[\r\n]+/g, ' ').slice(0, 40), email_contacto: (document.getElementById('email-buzon')?.value || 'No facilitado').replace(/[\r\n]+/g, ' ').trim().slice(0, 120), mensaje: msg.replace(/[<>]/g, '').slice(0, 1000), palabras: toks.join(', ').slice(0, 120) })
           });
           if (!rBuz.ok) throw new Error('HTTP ' + rBuz.status);
           localStorage.setItem('escudo_buzon_ts', String(Date.now()));
@@ -1328,9 +1328,11 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
     }
 
     function compartirTarjeta(t, u) {
-      const s = 'Miranda al Día: ' + t + '\n' + u;
-      if (navigator.share) { navigator.share({ title: t, text: t, url: u }).catch(() => {}); }
-      else { window.open('https://api.whatsapp' + '.com/send?text=' + encodeURIComponent(s), '_blank', 'noopener'); }
+      const titLimpio = String(t || '').replace(/[\r\n\t]+/g, ' ').replace(/https?:\/\/\S+/gi, '').trim().slice(0, 140);
+      const urlOk = (typeof u === 'string' && u.startsWith('https://')) ? u : window.location.origin + window.location.pathname;
+      const s = 'Miranda al Día: ' + titLimpio + '\n' + urlOk;
+      if (navigator.share) { navigator.share({ title: titLimpio, text: s, url: urlOk }).catch(() => {}); }
+      else { window.open('https://api.whatsapp' + '.com/send?text=' + encodeURIComponent(s), '_blank', 'noopener,noreferrer'); }
     }
     function filtrar(cat) {
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -1484,7 +1486,7 @@ async function abrirAdmin() {
   let st = {}, inf = '';
   try { st = await (await fetch('./estado_robot.json?t=' + Date.now())).json(); } catch(e) {}
   try { inf = await (await fetch('./INFORME_FALLO_IA.txt?t=' + Date.now())).text(); } catch(e) {}
-  window._ultimoInformeIA = inf || JSON.stringify(st);
+  window._ultimoInformeIA = '=== FICHA MAESTRA MIRANDA AL DIA (v161) ===\nDiccionario: pantalla Miranda = interna Mi Ciudad | Tramites = Guias\nBotones actuales (2x3): Ayudas [Continuas, Vivienda, Familia(+Mayores), Becas(+Educacion), Empleo, Energia] | Miranda [Local(+Obras), Educacion, Cultura, Ayudas, Bandos, Mirandes]\n\n' + (inf || JSON.stringify(st));
   const tok = (localStorage.removeItem('mad_gh_token'), sessionStorage.getItem('mad_gh_token')) || '';
   c.innerHTML = `
     <div style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:10px;padding:10px;font-size:0.85rem;margin-bottom:10px;">
@@ -1499,7 +1501,9 @@ async function abrirAdmin() {
       <button type="button" onclick="forzarRobotRemoto()" style="width:100%;background:#0f766e;color:#fff;border:none;padding:9px;border-radius:8px;font-weight:700;margin-bottom:8px;cursor:pointer;">🔄 Forzar ejecución del robot ahora</button>
       <input id="adm-av-tit" type="text" placeholder="Título aviso urgente en Miranda" style="width:100%;padding:8px;border:1px solid #cbd5e1;border-radius:8px;margin-bottom:6px;">
       <textarea id="adm-av-des" rows="2" placeholder="Detalle breve del aviso" style="width:100%;padding:8px;border:1px solid #cbd5e1;border-radius:8px;margin-bottom:6px;"></textarea>
-      <button type="button" onclick="publicarAvisoUrgente()" style="width:100%;background:#dc2626;color:#fff;border:none;padding:9px;border-radius:8px;font-weight:700;cursor:pointer;">🚨 Publicar aviso urgente en Miranda</button>
+      <select id="adm-av-horas" style="width:100%;padding:8px;border:1px solid #cbd5e1;border-radius:8px;margin-bottom:6px;background:#fff;"><option value="6">Caducidad: 6 horas</option><option value="24" selected>Caducidad: 24 horas</option><option value="48">Caducidad: 48 horas</option></select>
+      <button type="button" onclick="publicarAvisoUrgente()" style="width:100%;background:#dc2626;color:#fff;border:none;padding:9px;border-radius:8px;font-weight:700;margin-bottom:6px;cursor:pointer;">🚨 Publicar aviso urgente en vivo</button>
+      <button type="button" onclick="publicarAvisoUrgente(true)" style="width:100%;background:#475569;color:#fff;border:none;padding:7px;border-radius:8px;font-weight:700;cursor:pointer;">🗑️ Retirar aviso urgente activo</button>
     </details>
   `;
 }
@@ -1516,34 +1520,61 @@ async function crearPassAdmin() {
   _adminOk = true; abrirAdmin();
 }
 async function validarPassAdmin() {
+  const bloq = Number(localStorage.getItem('mad_bloqueo_ts') || 0);
+  if (Date.now() < bloq) { alert('⏳ Acceso bloqueado 15 min por seguridad tras 3 intentos fallidos.'); return; }
   const pass = document.getElementById('adm-pass').value;
-  const sal = localStorage.getItem('mad_admin_salt');
-  const guardado = localStorage.getItem('mad_admin_hash');
-  if (sal) {
-    if ((await _sha256(sal + ':' + pass)) === guardado) { _adminOk = true; abrirAdmin(); return; }
-  } else if ((await _sha256(pass)) === guardado) {
-    const nuevaSal = _genSalt();
-    localStorage.setItem('mad_admin_salt', nuevaSal);
-    localStorage.setItem('mad_admin_hash', await _sha256(nuevaSal + ':' + pass));
-    _adminOk = true; abrirAdmin(); return;
+  const sal = localStorage.getItem('mad_admin_salt'), guardado = localStorage.getItem('mad_admin_hash');
+  const ok = sal ? ((await _sha256(sal + ':' + pass)) === guardado) : ((await _sha256(pass)) === guardado);
+  if (ok) {
+    localStorage.removeItem('mad_intentos_fallidos');
+    if (!sal) { const s = _genSalt(); localStorage.setItem('mad_admin_salt', s); localStorage.setItem('mad_admin_hash', await _sha256(s + ':' + pass)); }
+    sessionStorage.setItem('mad_token_ts', String(Date.now())); _adminOk = true; abrirAdmin(); return;
   }
-  alert('❌ Contraseña incorrecta.');
+  const n = Number(localStorage.getItem('mad_intentos_fallidos') || 0) + 1;
+  localStorage.setItem('mad_intentos_fallidos', String(n));
+  if (n >= 3) { localStorage.setItem('mad_bloqueo_ts', String(Date.now() + 900000)); localStorage.removeItem('mad_intentos_fallidos'); }
+  alert('❌ Contraseña incorrecta (' + n + '/3).');
 }
+async function comprobarAvisoUrgente() {
+  try {
+    const r = await fetch('./aviso_urgente.json?t=' + Date.now(), { cache: 'no-store' });
+    if (!r.ok) return;
+    const av = await r.json(), box = document.getElementById('banner-urgente-vivo');
+    if (!box) return;
+    if (av && av.activo === true && Number(av.expira_ts || 0) > Date.now() / 1000 && av.titulo) {
+      const tit = escHtml(String(av.titulo).slice(0, 120)), des = escHtml(String(av.descripcion || '').slice(0, 400));
+      box.style.display = 'block';
+      box.innerHTML = '<div style="background:#dc2626;color:#fff;border-radius:12px;padding:12px 14px;box-shadow:0 4px 12px rgba(220,38,38,0.25);">'
+        + '<div style="font-weight:800;font-size:0.95rem;margin-bottom:4px;">🚨 ' + tit + '</div>'
+        + '<div style="font-size:0.86rem;line-height:1.4;margin-bottom:8px;">' + des + '</div>'
+        + '<button type="button" onclick="compartirTarjeta(' + JSON.stringify(String(av.titulo).slice(0, 120)) + ', window.location.href)" style="background:#fff;color:#dc2626;border:none;padding:6px 10px;border-radius:7px;font-weight:700;font-size:0.8rem;cursor:pointer;">Compartir aviso</button></div>';
+    } else { box.style.display = 'none'; box.innerHTML = ''; }
+  } catch (e) {}
+}
+document.addEventListener('visibilitychange', () => { if (!document.hidden) comprobarAvisoUrgente(); });
+setTimeout(comprobarAvisoUrgente, 400);
 async function forzarRobotRemoto() {
   const t = (localStorage.removeItem('mad_gh_token'), sessionStorage.getItem('mad_gh_token')); if (!t) return alert('⚠️ Guarda primero tu clave de GitHub.');
   const u = ['https:/', 'api.github' + '.com', 'repos', 'gaztelugatxe10', 'escudo-ciudadano', 'actions', 'workflows', 'actualizar.yml', 'dispatches'].join('/');
   const r = await fetch(u, { method: 'POST', headers: { 'Authorization': 'Bearer ' + t, 'Accept': 'application/vnd.github+json' }, body: JSON.stringify({ ref: 'main' }) });
   alert(r.ok ? '✅ Robot lanzado. En ~40s tendrás los datos frescos.' : '❌ Error (' + r.status + '). Revisa tu clave.');
 }
-async function publicarAvisoUrgente() {
-  const t = (localStorage.removeItem('mad_gh_token'), sessionStorage.getItem('mad_gh_token')), tit = document.getElementById('adm-av-tit').value.trim(), des = document.getElementById('adm-av-des').value.trim();
-  if (!t || !tit || !des) return alert('⚠️ Rellena clave, título y detalle.');
-  const u = ['https:/', 'api.github' + '.com', 'repos', 'gaztelugatxe10', 'escudo-ciudadano', 'contents', 'contenido.json'].join('/');
-  const g = await (await fetch(u, { headers: { 'Authorization': 'Bearer ' + t } })).json();
-  const raw = JSON.parse(decodeURIComponent(escape(atob(g.content.replace(/\n/g, '')))));
-  raw.contenido.unshift({ tipo: 'alerta', categoria: 'Alertas', titulo: '🚨 AVISO MIRANDA: ' + tit, descripcion: des, fecha: new Date().toISOString().slice(0,10), accion: 'Aviso oficial local', enlace: 'https://mirandadeebro.es', ambito: 'Miranda de Ebro', urgente: true });
-  const b64 = btoa(unescape(encodeURIComponent(JSON.stringify(raw, null, 2))));
-  const p = await fetch(u, { method: 'PUT', headers: { 'Authorization': 'Bearer ' + t, 'Content-Type': 'application/json' }, body: JSON.stringify({ message: 'Aviso urgente Miranda', content: b64, sha: g.sha }) });
+async function publicarAvisoUrgente(retirar = false) {
+  const tsTok = Number(sessionStorage.getItem('mad_token_ts') || 0);
+  if (tsTok && Date.now() - tsTok > 900000) { sessionStorage.removeItem('mad_gh_token'); return alert('⏳ Sesión caducada (15 min). Vuelve a guardar tu clave.'); }
+  const t = (localStorage.removeItem('mad_gh_token'), sessionStorage.getItem('mad_gh_token'));
+  const tit = document.getElementById('adm-av-tit').value.replace(/[<>\r\n]+/g, ' ').trim().slice(0, 120);
+  const des = document.getElementById('adm-av-des').value.replace(/[<>]/g, '').trim().slice(0, 400);
+  const hrs = Number(document.getElementById('adm-av-horas')?.value || 24);
+  if (!t || (!retirar && (!tit || !des))) return alert('⚠️ Rellena clave, título y detalle.');
+  const u = ['https:/', 'api.github' + '.com', 'repos', 'gaztelugatxe10', 'escudo-ciudadano', 'contents', 'aviso_urgente.json'].join('/');
+  const gr = await fetch(u, { headers: { 'Authorization': 'Bearer ' + t } });
+  const g = gr.ok ? await gr.json() : {};
+  const payload = retirar ? { activo: false, expira_ts: 0 } : { activo: true, titulo: tit, descripcion: des, expira_ts: Math.floor(Date.now() / 1000) + hrs * 3600 };
+  const b64 = btoa(unescape(encodeURIComponent(JSON.stringify(payload, null, 2))));
+  const body = { message: retirar ? 'Retirar aviso urgente' : 'Aviso urgente en vivo', content: b64 };
+  if (g.sha) body.sha = g.sha;
+  const p = await fetch(u, { method: 'PUT', headers: { 'Authorization': 'Bearer ' + t, 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
   alert(p.ok ? '✅ Aviso urgente publicado en Miranda.' : '❌ Error al publicar (' + p.status + ').');
 }
 if (location.search.includes('admin=1')) setTimeout(abrirAdmin, 400);

@@ -874,10 +874,10 @@ def guardar_datos(datos):
         shutil.copy2('contenido.bak1.json', 'contenido.bak2.json')
     if os.path.exists(CONTENIDO_FILE):
         shutil.copy2(CONTENIDO_FILE, 'contenido.bak1.json')
-    tmp_file = CONTENIDO_FILE + '.tmp'
+    tmp_file = 'contenido_candidato.json'
     with open(tmp_file, 'w', encoding='utf-8') as f:
         json.dump(datos, f, ensure_ascii=False, indent=2)
-    os.replace(tmp_file, CONTENIDO_FILE)
+    print('📦 Candidato generado: contenido_candidato.json')
 
 def obtener_documentacion_oculta_miranda(existentes):
     nuevos = []
@@ -1424,7 +1424,7 @@ if __name__ == '__main__':
     st = json.load(open("estado_robot.json", encoding="utf-8")) if os.path.exists("estado_robot.json") else {}
     caidos_txt = "\n".join([f"- {c['titulo']} -> {c['error']}" for c in st.get("enlaces_caidos", [])]) or "Ninguno (0 caídos)"
     inf = (
-        f"INFORME MIRANDA AL DIA | SW v98 | Revision: {st.get('ultima_revision','?')} | Items: {total}\n"
+        f"INFORME MIRANDA AL DIA | SW v161 | Miranda='Mi Ciudad' | Botones: 2x3 (6 Ayudas, 6 Miranda) | Revision: {st.get('ultima_revision','?')} | Items: {total}\n"
         f"Repo: gaztelugatxe10/escudo-ciudadano | Despertador: cron-job.org -> workflow_dispatch (actualizar.yml)\n"
         f"Fallos seguidos: {st.get('fallos_seguidos',0)} | Enlaces caidos:\n{caidos_txt}\n"
     )
