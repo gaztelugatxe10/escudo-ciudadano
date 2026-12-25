@@ -1,52 +1,18 @@
-# BIBLIA TÉCNICA Y DE PRODUCTO — MIRANDA AL DÍA (NIVEL x5.000)
-**Repositorio:** `gaztelugatxe10/escudo-ciudadano` (`main`) | **Ruta:** `/home/aita/proyecto-app-ayuda`
-**Versión en producción:** `v162` (2026-12-25)
+# BIBLIA MIRANDA AL DÍA — PUNTO CERTIFICADO v163
+**Repo:** `gaztelugatxe10/escudo-ciudadano` (`main`) | **Ruta:** `/home/aita/proyecto-app-ayuda` | **Versión:** `v163`
 
-## 1. Mandatos Inamovibles de Producto, Escudo del Vecino y Diseño (x5.000)
-1. **Inclusión total:** Jamás excluir a ningún colectivo (vecinos, familias, mayores, jóvenes,
-   autónomos, comercios, pymes, empresas ni asociaciones).
-2. **Escudo Total del Vecino y Comunicaciones Blindadas:** Cero registro ni cookies; veracidad
-   oficial gratuita (*Paywall-Free*, prohibida prensa privada de pago); teléfonos críticos
-   (`016`, `112`, `061`, `091`, `092`, `062` y 19 centros) blindados en local (`tel:`); Compartir
-   y Buzón blindados contra enlaces trampa, inyección de cabeceras (`
-`, `Bcc:`), exposición
-   del correo privado del admin y spam automatizado.
-3. **Patrimonio local intocable:** Los 5 emblemas históricos blancos (`#ffffff`) de la cabecera
-   (Ermita San Juan del Monte, Castillo, Puente de Carlos III centrado, Ferrocarril Histórico y
-   Escudo triangular CD Mirandés), los **19 centros educativos reales** y el **`016` primero**.
-4. **Estética blanco + azul congelada:** Prohibido el color negro (`#000`, `#0f172a`, `#1e293b`)
-   en iconos y emblemas SVG; ventanas emergentes blancas con borde azul `#2563eb` y botón
-   `Cerrar ventana` azul con texto blanco.
-5. **Estructura Exacta de Botones Actual (`v162`: 6 botones en `2x3` por pestaña — GRABADO A FUEGO):**
-   - **En `Ayudas` (`2 filas x 3 columnas = 6 botones`):** Fila 1: `Continuas` (`todo_el_ano`),
-     `Vivienda` (`vivienda`), `Familia` (`familia` — *absorbe Mayores sin botón separado*).
-     Fila 2: `Becas` (`becas` — *absorbe Educación sin botón separado*), `Empleo` (`empleo`),
-     `Energía` (`energia`).
-   - **En `Miranda` / `'Mi Ciudad'` (`2 filas x 3 columnas = 6 botones`):** Fila 1: `Local`
-     (`info_local` — *absorbe Obras sin botón separado*), `Educación` (`educacion`), `Cultura`
-     (`cultura`). Fila 2: `Ayudas` (`ayudas`), `Bandos` (`bandos`), `Mirandés` (`mirandes`).
-   - **Evolución `v161+`:** Al quitar los emojis de los botones para dar seriedad institucional,
-     pasamos de `2x3` (6 botones) a **`2 filas x 4 columnas = 8 botones`** en `Ayudas` y
-     `Miranda` (ayudas a vehículos, convenios colectivos de Burgos/sindicatos y sugerencias).
-6. **Navegación limpia, globitos flotantes y píldora `Arriba` (`v162`):** Globitos rojos flotantes
-   (`top: -7px; right: -5px`), globitos individuales por centro educativo (se descuentan al abrir
-   su ficha), píldora flotante SVG `Arriba` (`bottom: 108px; right: 14px`) invisible hasta bajar
-   `> 350 px` sin botones fijos al pie, y contador único (`Set`) en icono Android.
+## 1. Identidad, Diseño y Diccionario Interno (INTOCABLES)
+- **Inclusión total y veracidad gratuita:** Cero exclusión de colectivos y cero prensa privada con muro de pago (*Paywall-Free*).
+- **Estética blanco + azul congelada:** Prohibido el color negro (`#000`, `#0f172a`, `#1e293b`) en iconos y emblemas SVG; 5 emblemas blancos en cabecera (Puente de Carlos III centrado), 19 centros educativos reales y `016` primero en Urgencias.
+- **Diccionario obligatorio:** **`Miranda`** *(pantalla)* = **`'Mi Ciudad'`** *(interno)* · **`Trámites`** = **`'Guías'`**.
+- **Botones actuales (`2x3` por pestaña):**
+  - `Ayudas`: `Continuas` (`todo_el_ano`), `Vivienda` (`vivienda`), `Familia` (`familia`, incluye Mayores), `Becas` (`becas`, incluye Educación), `Empleo` (`empleo`), `Energía` (`energia`).
+  - `Miranda` (`'Mi Ciudad'`): `Local` (`info_local`, incluye Obras), `Educación` (`educacion`), `Cultura` (`cultura`), `Ayudas` (`ayudas`), `Bandos` (`bandos`), `Mirandés` (`mirandes`).
 
-## 2. Diccionario Oficial de Equivalencias Internas (OBLIGATORIO EN INFORME IA)
-- **`Miranda`** *(pantalla)* = **`'Mi Ciudad'`** *(nombre real interno en `contenido.json`,
-  `index.html` y `actualizar_datos.py`)*.
-- **`Trámites`** *(pantalla)* = **`'Guías'`** *(código interno y preferencias)*.
-- **`Familia`** = `'familia'` *(incluye Mayores)* · **`Becas`** = `'becas'` *(incluye Educación
-  en Ayudas)* · **`Local`** = `'info_local'` *(incluye Obras)* · **`Energía`** = `'energia'` ·
-  **`Mirandés`** = `'mirandes'`.
+## 2. Arquitectura Blindada Activa (`v163`)
+- **Cadena de 3 Robots (`actualizar.yml`):** `actualizar_datos.py` (`contenido_candidato.json`) -> `escudo_seguridad.py` (anti-XSS, entidades HTML, *Prompt Injection*, URLs `https://` limpias, `aviso_urgente.json` y teléfonos `016`/`112`/`061`) -> `centinela_check.py` (Juez con promoción atómica `os.replace` y doble búfer `bak1`/`bak2`).
+- **Cliente y Admin (`index.html` + `sw.js`):** Anti-clickjacking, `CSP` con `form-action`, `meta referrer="no-referrer"`, Compartir y Buzón saneados, Zona Admin (5 toques Puente Carlos III, bloqueo 15 min tras 3 fallos, token en `sessionStorage` 15 min, `📋 Informe completo IA`), **Aviso Urgente en Vivo (`aviso_urgente.json` con caducidad 6/24/48h + botón `Entendido`)** y **12 interruptores de avisos por botón en `Mi Perfil`**.
 
-## 3. Centinela Forense x1.000, Protocolo Admin y Hoja de Ruta (`v162` -> `v161+`)
-- **Centinela (`centinela_check.py`) + Admin:** Auto-cuarentena ante caídas; botón
-  **`📦 Copiar informe completo para IA`** en Zona Admin (5 toques Puente Carlos III) con
-  diagnóstico + mapa de código + botones `2x3` + diccionario `Miranda = 'Mi Ciudad'`.
-- **Pendiente `v161+`:** (1) Blindaje x5.000 Compartir y Buzón + botón `📦 Informe Completo IA`;
-  (2) Aviso Urgente en Vivo (`aviso_urgente.json` con caducidad automática y banner inmediato
-  `no-store`); (3) Libertad del Vecino en `Mi Perfil` (interruptores por botón sin frenar
-  descarga/consulta) + botones sobrios sin emojis ampliados a **`2x4 = 8 botones`** en `Ayudas`
-  y `Miranda`; (4) Simulacro Centinela y compactación `.git` > `50 MB`.
+## 3. Próximos Pasos (Reanudación desde `v163`)
+1. Probar en móvil real `v163` (interruptores en `Mi Perfil`, Aviso Urgente en Vivo y Zona Admin).
+2. Estudiar fuentes oficiales gratuitas verificadas antes de ampliar botones (`2x4` sin emojis) y activar *Secret Scanning / Push Protection* en GitHub web.
