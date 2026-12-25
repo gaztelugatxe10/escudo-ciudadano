@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Miranda al Día · Alertas y Servicios</title>
-  <meta name="referrer" content="no-referrer">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://formsubmit.co https://api.github.com; img-src 'self' data:; object-src 'none'; base-uri 'self';">
   <link rel="manifest" href="manifest.json">
   <link rel="icon" href="icono.svg" type="image/svg+xml">
@@ -560,19 +560,23 @@ window.etiquetaOrigenTarjeta = function(item) {
   const f = String((item && (item.fuente || item.ambito)) || 'Oficial').trim();
   return '<span style="font-size:0.75rem;font-weight:700;color:#475569;">' + escHtml(f) + '</span>';
 };
+window.urlSegura = function(u) {
+  const s = String(u || '').trim();
+  return /^https:\/\//i.test(s) ? escHtml(s) : '#';
+};
 window.escHtml = function(s) {
   return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
 };
 window._erroresApp = [];
 function _notificarFalloAdmin(msg) {
   try {
-    const clave = 'mad_err_env_' + String(msg || '').slice(0, 60);
+    const clave = 'mad_err169_' + String(msg || '').slice(0, 60);
     if (Date.now() - Number(localStorage.getItem(clave) || 0) < 86400000) return;
     localStorage.setItem(clave, String(Date.now()));
     fetch(['https:/', 'formsubmit' + '.co', 'ajax', 'a78b2502ec257c7c8af1f62655814cf6'].join('/'), {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-      body: JSON.stringify({ _subject: '[ALERTA TECNICA APP v168] ' + String(msg).slice(0, 80), fallo: String(msg).slice(0, 600), pantalla: window.innerWidth + 'x' + window.innerHeight })
+      body: JSON.stringify({ _subject: '[ALERTA TECNICA APP v169] ' + String(msg).slice(0, 80), fallo: String(msg).slice(0, 600), pantalla: window.innerWidth + 'x' + window.innerHeight })
     }).catch(() => {});
   } catch (e) {}
 }
@@ -586,7 +590,7 @@ function _mostrarErrorPantalla(msg) {
     box.style.cssText = 'position:fixed;top:10px;left:10px;right:10px;z-index:99999;background:#fef2f2;border:2px solid #dc2626;color:#991b1b;border-radius:12px;padding:12px;font-size:0.82rem;box-shadow:0 8px 24px rgba(0,0,0,0.25);';
     (document.body || document.documentElement).appendChild(box);
   }
-  const txt = '🚨 FALLO EN APP (v168):\n' + window._erroresApp.join('\n---\n');
+  const txt = '🚨 FALLO EN APP (v169):\n' + window._erroresApp.join('\n---\n');
   box.innerHTML = '<div style="font-weight:800;margin-bottom:6px;">⚠️ Se ha detectado un fallo técnico en la app</div>' +
     '<pre style="white-space:pre-wrap;word-break:break-word;background:#fff;padding:6px;border-radius:6px;max-height:140px;overflow:auto;margin-bottom:8px;">' + txt.replace(/</g,'&lt;') + '</pre>' +
     '<button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(window._erroresApp.join(\'\\n\')).then(()=>alert(\'✅ Error copiado. Pégalo en el chat.\'))" style="background:#dc2626;color:#fff;border:none;border-radius:8px;padding:6px 10px;font-weight:700;margin-right:6px;">📋 Copiar error</button>' +
@@ -646,7 +650,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
       <b>🛡️ Información ciudadana verificada:</b> Sin registro, sin cookies rastreadoras y 100 % conectada a organismos oficiales públicos.
     </div>
         <button class="btn-guardar-perfil" onclick="guardarPerfil()">✅ Guardar y cerrar</button>
-    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:8px;padding:9px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-size:0.8rem;font-weight:700;cursor:pointer;">Buscar última versión (v168)</button>
+    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:8px;padding:9px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-size:0.8rem;font-weight:700;cursor:pointer;">Buscar última versión (v169)</button>
   </div>
 
 
@@ -867,7 +871,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
         datos = json.contenido || [];
         farmaciaGuardia = json.farmacia_guardia || null;
         const pie = document.getElementById('pie-actualizacion');
-        window._ultimaFechaDatos = json.ultima_actualizacion || 'Recién actualizado'; if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#16a34a;margin-right:6px;vertical-align:middle;"></span>Versión v168 · Datos: ' + escHtml(window._ultimaFechaDatos);
+        window._ultimaFechaDatos = json.ultima_actualizacion || 'Recién actualizado'; if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#16a34a;margin-right:6px;vertical-align:middle;"></span>Versión v169 · Datos: ' + escHtml(window._ultimaFechaDatos);
       } catch (e) {
         console.error("Error al cargar datos:", e);
         if (window._erroresApp) window._erroresApp.push('CargaDatos: ' + (e.message || e));
@@ -1314,9 +1318,9 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
         const r = await fetch('./sw.js?t=' + Date.now(), { cache: 'no-store' });
         if (!r.ok) return;
         const txt = await r.text(), m = txt.match(/escudo-ciudadano-(v\d+)/);
-        if (m && m[1] && m[1] !== 'v168') {
+        if (m && m[1] && m[1] !== 'v169') {
           const pie = document.getElementById('pie-actualizacion');
-          if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#eab308;margin-right:6px;vertical-align:middle;"></span>Versión v168 · Actualización (' + escHtml(m[1]) + ') disponible<br><button type="button" onclick="forzarActualizacionApp()" style="margin-top:6px;background:#2563eb;color:#fff;border:none;padding:8px 16px;border-radius:999px;font-weight:800;font-size:0.82rem;cursor:pointer;box-shadow:0 2px 6px rgba(37,99,235,0.28);">Actualizar ahora</button>';
+          if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#eab308;margin-right:6px;vertical-align:middle;"></span>Versión v169 · Actualización (' + escHtml(m[1]) + ') disponible<br><button type="button" onclick="forzarActualizacionApp()" style="margin-top:6px;background:#2563eb;color:#fff;border:none;padding:8px 16px;border-radius:999px;font-weight:800;font-size:0.82rem;cursor:pointer;box-shadow:0 2px 6px rgba(37,99,235,0.28);">Actualizar ahora</button>';
         }
       } catch (e) {}
     }
@@ -1551,7 +1555,7 @@ async function abrirAdmin() {
   let st = {}, inf = '';
   try { st = await (await fetch('./estado_robot.json?t=' + Date.now())).json(); } catch(e) {}
   try { inf = await (await fetch('./INFORME_FALLO_IA.txt?t=' + Date.now())).text(); } catch(e) {}
-  window._ultimoInformeIA = '=== FICHA MAESTRA MIRANDA AL DIA (v168) ===\nDiccionario: pantalla Miranda = interna Mi Ciudad | Tramites = Guias\nBotones actuales (2x3): Ayudas [Continuas, Vivienda, Familia(+Mayores), Becas(+Educacion), Empleo, Energia] | Miranda [Local(+Obras), Educacion, Cultura, Ayudas, Bandos, Mirandes]\n\n' + (inf || JSON.stringify(st));
+  window._ultimoInformeIA = '=== FICHA MAESTRA MIRANDA AL DIA (v169) ===\nDiccionario: pantalla Miranda = interna Mi Ciudad | Tramites = Guias\nBotones actuales (2x3): Ayudas [Continuas, Vivienda, Familia(+Mayores), Becas(+Educacion), Empleo, Energia] | Miranda [Local(+Obras), Educacion, Cultura, Ayudas, Bandos, Mirandes]\n\n' + (inf || JSON.stringify(st));
   const tok = (localStorage.removeItem('mad_gh_token'), sessionStorage.getItem('mad_gh_token')) || '';
   c.innerHTML = `
     <div style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:10px;padding:10px;font-size:0.85rem;margin-bottom:10px;">
