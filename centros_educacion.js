@@ -65,7 +65,7 @@ window.renderSeccionEducacionMiranda = function(listaItems) {
       const noticias = window.obtenerItemsCentroMiranda(c, listaItems);
 
       let out = `<div style="padding:4px 0 12px;">
-        <button onclick="abrirCentroMiranda(null)" style="width:100%;min-height:42px;margin-bottom:10px;background:#eff6ff;color:#1d4ed8;border:1.5px solid #93c5fd;border-radius:10px;font-weight:800;font-size:0.88rem;cursor:pointer;">← Volver al listado de centros</button>
+        <button onclick="abrirCentroMiranda(null)" style="display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:8px 18px;margin-bottom:12px;background:#2563eb;color:#ffffff;border:none;border-radius:999px;font-weight:800;font-size:0.88rem;cursor:pointer;box-shadow:0 3px 10px rgba(37,99,235,0.28);"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px;margin-right:6px;"><polyline points="15 18 9 12 15 6"></polyline></svg>Atrás · Listado de centros</button>
         <div class="tarjeta" style="border-left:4px solid #2563eb;background:#ffffff;">
           <div style="font-size:0.76rem;font-weight:800;color:#1d4ed8;text-transform:uppercase;margin-bottom:4px;">${escHtml(c.etapa)}</div>
           <h2 style="margin:0 0 4px;">${escHtml(c.nombre)}</h2>
