@@ -36,7 +36,7 @@ if os.path.exists("aviso_urgente.json"):
 
 if os.path.exists("index.html"):
     idx = open("index.html", encoding="utf-8").read()
-    for tel in ("tel:016", "tel:112", "tel:061"):
+    for tel in ("'016'", "'112'", "'061'"):
         if tel not in idx: print(f"🚨 ESCUDO BLOQUEO: Falta {tel}"); sys.exit(1)
 
 print(f"✅ ESCUDO x10.000 OK: {len(limpios)} tarjetas limpias ({filtrados} descartadas en cuarentena).")
