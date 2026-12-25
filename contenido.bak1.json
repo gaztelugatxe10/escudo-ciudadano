@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "25-12-26 19:46",
+  "ultima_actualizacion": "25-12-26 20:02",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1651,6 +1651,17 @@
       "subcategorias": [
         "ayudas"
       ]
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT BU-820: Vehículo detenido / averiado en Villasur de Herreros, Burgos km 25.574",
+      "descripcion": "Incidencia activa en BU-820: Vehículo detenido / averiado en Villasur de Herreros, Burgos km 25.574.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.26789,-3.33797&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-25",
+      "tiempo_real": true
     },
     {
       "titulo": "Comedor Escolar con Cocina Propia (Colegio Sagrados Corazones)",
