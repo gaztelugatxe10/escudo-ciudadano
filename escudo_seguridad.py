@@ -12,14 +12,22 @@ if not isinstance(items, list) or len(items) < 15:
 pat_xss = re.compile(r"(<script|<iframe|<svg[^>]+on\w+=|javascript:|data:text/html|on(error|load|click)=)", re.I)
 pat_pi = re.compile(r"(ignore previous instructions|ignora las instrucciones anteriores|system prompt)", re.I)
 
+limpios, filtrados = [], 0
 for it in items:
     raw = f"{it.get('titulo','')} {it.get('descripcion','')}"
     txt = html.unescape(html.unescape(raw))
     enl = str(it.get('enlace', '')).strip()
     if pat_xss.search(txt) or pat_pi.search(txt):
-        print(f"🚨 ESCUDO BLOQUEO (XSS/PromptInjection): {it.get('titulo','')[:60]}"); sys.exit(1)
+        filtrados += 1; continue
     if enl and (not enl.startswith("https://") or "@" in enl.split("/")[2]):
-        print(f"🚨 ESCUDO BLOQUEO (URL sospechosa): {enl[:70]}"); sys.exit(1)
+        filtrados += 1; continue
+    limpios.append(it)
+
+if len(limpios) < 15:
+    print(f"🚨 ESCUDO BLOQUEO: Demasiadas tarjetas inválidas ({len(limpios)} válidas)"); sys.exit(1)
+
+d["contenido"] = limpios
+json.dump(d, open(CAND, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 
 if os.path.exists("aviso_urgente.json"):
     av = json.load(open("aviso_urgente.json", encoding="utf-8"))
@@ -31,4 +39,4 @@ if os.path.exists("index.html"):
     for tel in ("tel:016", "tel:112", "tel:061"):
         if tel not in idx: print(f"🚨 ESCUDO BLOQUEO: Falta {tel}"); sys.exit(1)
 
-print(f"✅ ESCUDO x10.000 OK: {len(items)} tarjetas auditadas limpias y teléfonos críticos intactos.")
+print(f"✅ ESCUDO x10.000 OK: {len(limpios)} tarjetas limpias ({filtrados} descartadas en cuarentena).")
