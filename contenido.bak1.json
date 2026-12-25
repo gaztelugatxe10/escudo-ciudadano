@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "25-12-26 17:31",
+  "ultima_actualizacion": "25-12-26 18:16",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1325,6 +1325,17 @@
       "orden_edu": 47
     },
     {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT AP-1: 4 tramos afectados",
+      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0 · Daños en infraestructura en Pancorbo, Burgos km 59.0 · Vehículo detenido / averiado en Santa María Rivarredonda, Burgos km 52.398.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-25",
+      "tiempo_real": true
+    },
+    {
       "tipo": "ayuda",
       "categoria": "Ayudas",
       "titulo": "Subvenciones para la financiación del programa específico de itinerarios personalizados de inserción sociolaboral para personas con discapacidad (Años 2025 y 2026)",
@@ -1559,19 +1570,8 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚧 DGT AP-1: 3 tramos afectados",
-      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0 · Daños en infraestructura en Pancorbo, Burgos km 59.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
-      "ambito": "Burgos",
-      "fecha": "2026-12-25",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
       "titulo": "🚨 DGT N-623: 2 tramos afectados",
-      "descripcion": "Incidencias activas en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3 · Vehículo detenido / averiado en Tubilla del Agua, Burgos km 50.327.",
+      "descripcion": "Incidencias activas en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3 · Vehículo detenido / averiado en Burgos, Burgos km 0.488.",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=13",
       "ambito": "Burgos",
@@ -1647,6 +1647,17 @@
       ],
       "centro_id": "cons_miranda",
       "orden_edu": 47
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT BU-V-7200: Vehículo detenido / averiado en Quintanilla San García, Burgos km 13.888",
+      "descripcion": "Incidencia activa en BU-V-7200: Vehículo detenido / averiado en Quintanilla San García, Burgos km 13.888.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.545525,-3.166917&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-25",
+      "tiempo_real": true
     },
     {
       "tipo": "ayuda",
@@ -1844,6 +1855,17 @@
       "permanente": true,
       "orden_edu": 45,
       "fecha": "2026-12-25"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT A-1: Vehículo detenido / averiado en Fontioso, Burgos km 191.758",
+      "descripcion": "Incidencia activa en A-1: Vehículo detenido / averiado en Fontioso, Burgos km 191.758.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=41.946644,-3.7646384&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-25",
+      "tiempo_real": true
     },
     {
       "titulo": "Libros de Texto 2026/2027 (CEIP Los Ángeles)",
