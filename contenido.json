@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "25-12-26 03:46",
+  "ultima_actualizacion": "25-12-26 04:02",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1570,10 +1570,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT A-1: 3 tramos afectados",
-      "descripcion": "Incidencias activas en A-1: Meteorología adversa en Villariezo, Burgos km 232.0 · Meteorología adversa en Gumiel de Izán, Burgos km 168.0 · Obstáculo en la vía en Burgos, Burgos km 247.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.283466,-3.7058675&z=13",
+      "titulo": "🌫️ AEMET: Nivel amarillo por Nieblas en Meseta de Burgos",
+      "descripcion": "Visibilidad: 100 m. Pueden ser engelantes. Empieza el jueves 24 a las 22:00 y acaba a las hoy viernes a las 11:59. Zonas: Meseta de Burgos.",
+      "accion": "Ver mapa AEMET (Nieblas) ↗",
+      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#nieblas",
       "ambito": "Burgos",
       "fecha": "2026-12-25",
       "tiempo_real": true
@@ -1581,10 +1581,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🌫️ AEMET: Nivel amarillo por Nieblas en Meseta de Burgos",
-      "descripcion": "Visibilidad: 100 m. Pueden ser engelantes. Empieza el jueves 24 a las 22:00 y acaba a las hoy viernes a las 11:59. Zonas: Meseta de Burgos.",
-      "accion": "Ver mapa AEMET (Nieblas) ↗",
-      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#nieblas",
+      "titulo": "🚨 DGT A-1: 2 tramos afectados",
+      "descripcion": "Incidencias activas en A-1: Meteorología adversa en Gumiel de Izán, Burgos km 168.0 · Obstáculo en la vía en Burgos, Burgos km 247.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=41.75311,-3.6890678&z=13",
       "ambito": "Burgos",
       "fecha": "2026-12-25",
       "tiempo_real": true
