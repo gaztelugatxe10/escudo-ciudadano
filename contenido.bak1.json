@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "24-12-26 19:02",
+  "ultima_actualizacion": "25-12-26 06:16",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1328,11 +1328,11 @@
       "tipo": "alerta",
       "categoria": "Alertas",
       "titulo": "🚧 DGT AP-1: 4 tramos afectados",
-      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0 · Daños en infraestructura en Pancorbo, Burgos km 59.0 · Meteorología adversa en Rubena, Burgos km 10.0.",
+      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0 · Daños en infraestructura en Pancorbo, Burgos km 59.0 · Meteorología adversa en Monasterio de Rodilla, Burgos km 20.0.",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
       "ambito": "Burgos",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-25",
       "tiempo_real": true
     },
     {
@@ -1570,34 +1570,23 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚧 DGT A-1: 3 tramos afectados",
-      "descripcion": "Incidencias activas en A-1: Meteorología adversa en Rubena, Burgos km 252.0 · Meteorología adversa en Fuentespina, Burgos km 153.0 · Meteorología adversa en Fontioso, Burgos km 187.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.378532,-3.5912225&z=13",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT N-627: 2 tramos afectados",
-      "descripcion": "Incidencias activas en N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2 · Vehículo detenido / averiado en Merindad de Río Ubierna, Burgos km 10.37.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=13",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
       "titulo": "🌫️ AEMET: Nivel amarillo por Nieblas en Meseta de Burgos",
-      "descripcion": "Visibilidad: 100 m. Pueden ser engelantes. Empieza hoy jueves a las 22:00 y acaba a las mañana viernes a las 11:59. Zonas: Meseta de Burgos.",
+      "descripcion": "Visibilidad: 100 m. Pueden ser engelantes. Empieza el jueves 24 a las 22:00 y acaba a las hoy viernes a las 11:59. Zonas: Meseta de Burgos.",
       "accion": "Ver mapa AEMET (Nieblas) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#nieblas",
       "ambito": "Burgos",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-25",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT A-1: 2 tramos afectados",
+      "descripcion": "Incidencias activas en A-1: Meteorología adversa en Gumiel de Izán, Burgos km 168.0 · Obstáculo en la vía en Burgos, Burgos km 247.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=41.75311,-3.6890678&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-25",
       "tiempo_real": true
     },
     {
@@ -1610,7 +1599,7 @@
       "centro_id": "cons_miranda",
       "permanente": true,
       "orden_edu": 42,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "tipo": "noticia",
@@ -1684,7 +1673,7 @@
       "centro_id": "col_sscc",
       "permanente": true,
       "orden_edu": 38,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Admisiones y Solicitud de Entrevista Familias (Sagrados Corazones)",
@@ -1696,7 +1685,7 @@
       "centro_id": "col_sscc",
       "permanente": true,
       "orden_edu": 44,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Bolsa de Empleo FP Alumnos y Empresas (bolsaempleo@rioebrofp.es)",
@@ -1707,18 +1696,7 @@
       "subcategoria": "educacion",
       "centro_id": "cifp_rioebro",
       "orden_edu": 39,
-      "fecha": "2026-12-24"
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT CL-619: Vehículo detenido / averiado en Aranda de Duero, Burgos km 75.056",
-      "descripcion": "Incidencia activa en CL-619: Vehículo detenido / averiado en Aranda de Duero, Burgos km 75.056.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.67593,-3.69836&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-24",
-      "tiempo_real": true
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Oferta Formativa 2026/2027 Adultos (CEPA Real Aquende)",
@@ -1729,7 +1707,7 @@
       "subcategoria": "educacion",
       "centro_id": "cepa_aquende",
       "orden_edu": 48,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "tipo": "alerta",
@@ -1739,7 +1717,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=41.62585,-3.457162&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-25",
       "tiempo_real": true
     },
     {
@@ -1752,7 +1730,7 @@
       "centro_id": "col_safam",
       "permanente": true,
       "orden_edu": 38,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Calendario Escolar 2026/2027 y Horarios (Sagrada Familia)",
@@ -1764,7 +1742,7 @@
       "centro_id": "col_safam",
       "permanente": true,
       "orden_edu": 33,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "tipo": "alerta",
@@ -1774,7 +1752,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-25",
       "tiempo_real": true
     },
     {
@@ -1787,7 +1765,18 @@
       "centro_id": "col_safam",
       "permanente": true,
       "orden_edu": 46,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT A-231: Meteorología adversa en Villalbilla de Burgos, Burgos km 157.0",
+      "descripcion": "Incidencia activa en A-231: Meteorología adversa en Villalbilla de Burgos, Burgos km 157.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.34826,-3.79394&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-25",
+      "tiempo_real": true
     },
     {
       "titulo": "Portal Oficial EEI Nuestra Señora de Altamira (0–3 años)",
@@ -1799,7 +1788,7 @@
       "centro_id": "eei_altamira",
       "permanente": true,
       "orden_edu": 45,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "tipo": "noticia",
@@ -1841,7 +1830,7 @@
       "centro_id": "col_sscc",
       "permanente": true,
       "orden_edu": 37,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Programa Madrugadores 07:45–09:15 y 08:45–09:15 (Sagrados Corazones)",
@@ -1853,7 +1842,7 @@
       "centro_id": "col_sscc",
       "permanente": true,
       "orden_edu": 36,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Libros de Texto 2026/2027 (CEIP Cervantes)",
@@ -1864,7 +1853,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_cervantes",
       "orden_edu": 46,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Oferta Educativa, Carta de Servicios y Libros de Texto (SS.CC.)",
@@ -1876,7 +1865,7 @@
       "centro_id": "col_sscc",
       "permanente": true,
       "orden_edu": 45,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Libros de Texto 2026/2027 (CEIP Los Ángeles)",
@@ -1887,7 +1876,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_angeles",
       "orden_edu": 46,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Madrugadores: Horario 08:30 y Cuotas 16 €/mes o 3 €/día (CEIP Los Ángeles)",
@@ -1898,7 +1887,18 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_angeles",
       "orden_edu": 35,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2",
+      "descripcion": "Incidencia activa en N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-25",
+      "tiempo_real": true
     },
     {
       "titulo": "Comedor Escolar: Normas y Solicitud de Plaza (CEIP Cervantes)",
@@ -1909,7 +1909,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_cervantes",
       "orden_edu": 35,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Impreso Matrícula Talleres (Inglés, Informática, Fontanería) 2026/2027",
@@ -1920,7 +1920,7 @@
       "subcategoria": "educacion",
       "centro_id": "cepa_aquende",
       "orden_edu": 45,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Impreso Alta/Renovación Educamos y Comedor (Sagrada Familia)",
@@ -1932,7 +1932,7 @@
       "centro_id": "col_safam",
       "permanente": true,
       "orden_edu": 42,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "tipo": "alerta",
@@ -1942,7 +1942,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=43.033558,-3.1903322&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-25",
       "tiempo_real": true
     },
     {
@@ -1954,7 +1954,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_altamira",
       "orden_edu": 34,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Impreso Matrícula Secundaria Adultos ESPA 2026/2027 (CEPA Real Aquende)",
@@ -1965,7 +1965,7 @@
       "subcategoria": "educacion",
       "centro_id": "cepa_aquende",
       "orden_edu": 46,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Admisión y Matrícula FP 2026/2027 · Vacantes (CIFP Río Ebro)",
@@ -1976,7 +1976,7 @@
       "subcategoria": "educacion",
       "centro_id": "cifp_rioebro",
       "orden_edu": 48,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Transporte Escolar Gratuito Rural (CEIP Los Ángeles)",
@@ -1987,7 +1987,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_angeles",
       "orden_edu": 36,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Aula Mentor: Cursos Online Oficiales y Matrícula (CEPA Real Aquende)",
@@ -1998,7 +1998,7 @@
       "subcategoria": "educacion",
       "centro_id": "cepa_aquende",
       "orden_edu": 40,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "FP Grado Básico: Peluquería, Electricidad e Informática (CIFP Río Ebro)",
@@ -2009,7 +2009,7 @@
       "subcategoria": "educacion",
       "centro_id": "cifp_rioebro",
       "orden_edu": 45,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Impresos Secretaría FP: Títulos, Convalidaciones y Exención FCT",
@@ -2020,7 +2020,7 @@
       "subcategoria": "educacion",
       "centro_id": "cifp_rioebro",
       "orden_edu": 40,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Material Escolar 2026/2027 (CEIP Los Ángeles)",
@@ -2031,7 +2031,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_angeles",
       "orden_edu": 45,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Impresos Comedor y Madrugadores 2026/2027 (CEIP Los Ángeles)",
@@ -2042,7 +2042,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_angeles",
       "orden_edu": 34,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "tipo": "noticia",
@@ -2208,7 +2208,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 45,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Bolsa de Empleo Alumnos ITM (Ofertas activas en Miranda)",
@@ -2220,7 +2220,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 44,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Agencia de Colocación ITM (Intermediación laboral gratuita)",
@@ -2232,7 +2232,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 43,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Cursos gratuitos para Desempleados y Trabajadores (ITM)",
@@ -2244,7 +2244,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 42,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Formación para Trabajadores en activo (ITM)",
@@ -2256,7 +2256,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 41,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Catálogo de Cursos Online y Presenciales (Excel, Word, Carretilla, Grúa...)",
@@ -2268,7 +2268,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 40,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Curso Básico de Protección Radiológica (CSN — Online y Presencial)",
@@ -2280,7 +2280,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 39,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "FP Dual (Formación compartida centro y empresa — ITM)",
@@ -2292,7 +2292,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 38,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "FP Comercio, Marketing y Administración (Grado Medio y Superior)",
@@ -2304,7 +2304,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 37,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "FP Fabricación Mecánica (Mecanizado, Diseño y Programación)",
@@ -2316,7 +2316,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 36,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "FP Instalación y Mantenimiento (Electromecánica y Mecatrónica)",
@@ -2328,7 +2328,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 35,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "FP Hostelería y Turismo (Cocina, Gastronomía y Dirección)",
@@ -2340,7 +2340,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 34,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Servicio de Orientación Académica y Profesional (Alumnado y Familias)",
@@ -2352,7 +2352,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 33,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Prácticas en Empresa (FFE) y Régimen Intensivo (ITM)",
@@ -2364,7 +2364,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 32,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Trabaja con nosotros (Envío de CV al ITM Miranda)",
@@ -2376,7 +2376,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 31,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Quejas y Sugerencias (Atención al usuario — ITM)",
@@ -2388,7 +2388,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 30,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Servicio de Catering (ITM Miranda)",
@@ -2400,7 +2400,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 29,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Servicio de Restaurante (ITM Miranda)",
@@ -2412,7 +2412,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 28,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Otros Servicios y Alquiler de Espacios para Reuniones/Charlas (ITM)",
@@ -2424,7 +2424,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 27,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Información y Plazos de Matrícula Miranda 2026/2027 (CEPA Real Aquende)",
@@ -2435,7 +2435,7 @@
       "subcategoria": "educacion",
       "centro_id": "cepa_aquende",
       "orden_edu": 47,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Calendario Escolar 2026/2027 (CEIP Los Ángeles)",
@@ -2446,7 +2446,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_angeles",
       "orden_edu": 30,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Libros de Texto 2026/2027 Infantil y Primaria (CEIP Altamira)",
@@ -2457,7 +2457,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_altamira",
       "orden_edu": 46,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Material Escolar 2026/2027 por cursos (CEIP Altamira)",
@@ -2468,7 +2468,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_altamira",
       "orden_edu": 45,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Calendario Escolar 2026/2027 (CEIP Altamira)",
@@ -2479,7 +2479,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_altamira",
       "orden_edu": 30,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "XXIII edición del Concurso de Cuentos Solidarios",
@@ -2502,7 +2502,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.373184,-3.6433656&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-25",
       "tiempo_real": true
     },
     {
@@ -2514,7 +2514,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_cervantes",
       "orden_edu": 34,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Libros de Texto Secundaria ESPA 2026/2027 (CEPA Real Aquende)",
@@ -2525,7 +2525,7 @@
       "subcategoria": "educacion",
       "centro_id": "cepa_aquende",
       "orden_edu": 32,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Madrugadores: Entrada flexible 07:45 a 09:00 (CEIP Altamira)",
@@ -2536,7 +2536,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_altamira",
       "orden_edu": 35,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Libros Talleres de Inglés 2026/2027 (CEPA Real Aquende)",
@@ -2547,7 +2547,7 @@
       "subcategoria": "educacion",
       "centro_id": "cepa_aquende",
       "orden_edu": 31,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "FP Grado Superior: Laboratorio Clínico, Anatomía, Robótica y Estética",
@@ -2558,7 +2558,7 @@
       "subcategoria": "educacion",
       "centro_id": "cifp_rioebro",
       "orden_edu": 43,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "FP Grado Medio: Sanidad, Vehículos, Ferroviario, Electricidad e Informática",
@@ -2569,7 +2569,7 @@
       "subcategoria": "educacion",
       "centro_id": "cifp_rioebro",
       "orden_edu": 44,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Horario (IES Fray Pedro de Urbina)",
@@ -2580,7 +2580,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 20,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Admisión curso 2026/2027 (IES Fray Pedro de Urbina)",
@@ -2591,7 +2591,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 50,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Libros curso 2026/2027 (IES Fray Pedro de Urbina)",
@@ -2602,7 +2602,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 40,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Atención a familias 2026/2027 (IES Fray Pedro de Urbina)",
@@ -2613,7 +2613,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 20,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Justificante de faltas (IES Fray Pedro de Urbina)",
@@ -2624,7 +2624,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 20,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Títulos (IES Fray Pedro de Urbina)",
@@ -2635,7 +2635,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 20,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "RELEO PLUS (IES Fray Pedro de Urbina)",
@@ -2646,7 +2646,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 40,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Formación Profesional (IES Fray Pedro de Urbina)",
@@ -2657,7 +2657,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 20,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Bachillerato a distancia (IES Fray Pedro de Urbina)",
@@ -2668,7 +2668,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 20,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Día del Libro (IES Fray Pedro de Urbina)",
@@ -2679,7 +2679,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 40,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Stilus familias (IES Fray Pedro de Urbina)",
@@ -2690,7 +2690,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 20,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "listado de libros del curso 2026/2027. (IES Fray Pedro de Urbina)",
@@ -2701,7 +2701,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 40,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Madrugadores (CEIP Príncipe de España)",
@@ -2712,7 +2712,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_principe",
       "orden_edu": 30,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Comedor escolar (CEIP Príncipe de España)",
@@ -2723,7 +2723,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_principe",
       "orden_edu": 30,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Puertas Abiertas (CEIP Príncipe de España)",
@@ -2734,7 +2734,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_principe",
       "orden_edu": 50,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Libros de Texto 2025-2026 (CEIP Príncipe de España)",
@@ -2745,7 +2745,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_principe",
       "orden_edu": 40,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Transporte escolar (IES Montes Obarenes)",
@@ -2756,7 +2756,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
       "orden_edu": 30,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Horario del centro (IES Montes Obarenes)",
@@ -2767,7 +2767,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
       "orden_edu": 20,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Horario de interacción digital (IES Montes Obarenes)",
@@ -2778,7 +2778,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
       "orden_edu": 20,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Tutorías (IES Montes Obarenes)",
@@ -2789,7 +2789,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
       "orden_edu": 20,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Admisión y matrícula curso 26-27 (IES Montes Obarenes)",
@@ -2800,7 +2800,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
       "orden_edu": 50,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Libros de Texto (IES Montes Obarenes)",
@@ -2811,7 +2811,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
       "orden_edu": 40,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "RELEO+ (IES Montes Obarenes)",
@@ -2822,7 +2822,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
       "orden_edu": 40,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Becas y ayudas (IES Montes Obarenes)",
@@ -2833,7 +2833,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
       "orden_edu": 40,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Materias e itinerarios (IES Montes Obarenes)",
@@ -2844,7 +2844,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
       "orden_edu": 20,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Calendario (IES Montes Obarenes)",
@@ -2855,7 +2855,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
       "orden_edu": 20,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "STILUS Familias (IES Montes Obarenes)",
@@ -2866,7 +2866,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
       "orden_edu": 20,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Libros de texto (CEIP Las Matillas)",
@@ -2877,7 +2877,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_matillas",
       "orden_edu": 40,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Horario del centro (CEIP Las Matillas)",
@@ -2888,7 +2888,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_matillas",
       "orden_edu": 20,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Atención a padres (CEIP Las Matillas)",
@@ -2899,7 +2899,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_matillas",
       "orden_edu": 20,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Calendario Escolar. (CEIP Las Matillas)",
@@ -2910,7 +2910,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_matillas",
       "orden_edu": 20,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "MADRUGADORES (CEIP Las Matillas)",
@@ -2921,7 +2921,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_matillas",
       "orden_edu": 30,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "COMEDOR ESCOLAR (CEIP Las Matillas)",
@@ -2932,7 +2932,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_matillas",
       "orden_edu": 30,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Justificante de faltas de asistencia (CEIP Las Matillas)",
@@ -2943,7 +2943,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_matillas",
       "orden_edu": 20,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "PROGRAMA MADRUGADORES (CEIP La Charca)",
@@ -2954,7 +2954,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_lacharca",
       "orden_edu": 30,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "PLAN DE ACCION TUTORIAL (CEIP La Charca)",
@@ -2965,7 +2965,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_lacharca",
       "orden_edu": 20,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "PLAN FUNCIONAMIENTO COMEDOR (CEIP La Charca)",
@@ -2976,7 +2976,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_lacharca",
       "orden_edu": 30,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "CALENDARIO ESCOLAR (CEIP La Charca)",
@@ -2987,7 +2987,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_lacharca",
       "orden_edu": 20,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "LIBROS DE TEXTO 2026 / 2027 (CEIP La Charca)",
@@ -2998,7 +2998,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_lacharca",
       "orden_edu": 40,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "PLAN FUNCIONAMIENTO COMEDOR ESCOLAR (CEIP La Charca)",
@@ -3009,7 +3009,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_lacharca",
       "orden_edu": 30,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Becas Ayuntamiento (CEIP La Charca)",
@@ -3020,7 +3020,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_lacharca",
       "orden_edu": 40,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Horario del centro (CEIP Anduva)",
@@ -3031,7 +3031,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 20,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Horario de secretaría (CEIP Anduva)",
@@ -3042,7 +3042,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 20,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Calendario escolar (CEIP Anduva)",
@@ -3053,7 +3053,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 20,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Horario de las Sesiones (CEIP Anduva)",
@@ -3064,7 +3064,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 20,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Libros de Texto Curso 2026 / 2027 (CEIP Anduva)",
@@ -3075,7 +3075,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 40,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Escolarización Extraordinaria (CEIP Anduva)",
@@ -3086,7 +3086,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 50,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Admisión 2026/2027 (CEIP Anduva)",
@@ -3097,7 +3097,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 50,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Calendario de admisión (CEIP Anduva)",
@@ -3108,7 +3108,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 50,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Baremo (CEIP Anduva)",
@@ -3119,7 +3119,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 20,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Tutorial Admisión (CEIP Anduva)",
@@ -3130,7 +3130,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 50,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Comedor escolar (CEIP Anduva)",
@@ -3141,7 +3141,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 30,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Madrugadores (CEIP Anduva)",
@@ -3152,7 +3152,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 30,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Ayudas de Comedor (CEIP Anduva)",
@@ -3163,7 +3163,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 40,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Ayudas de libros y material educación infantil (CEIP Anduva)",
@@ -3174,7 +3174,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 40,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Horarios y grupos (EOI Miranda)",
@@ -3185,7 +3185,7 @@
       "subcategoria": "educacion",
       "centro_id": "eoi_miranda",
       "orden_edu": 20,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Horario de atención al alumnado 2026/27 (EOI Miranda)",
@@ -3196,7 +3196,7 @@
       "subcategoria": "educacion",
       "centro_id": "eoi_miranda",
       "orden_edu": 20,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Calendario escolar 2026/27 (EOI Miranda)",
@@ -3207,7 +3207,7 @@
       "subcategoria": "educacion",
       "centro_id": "eoi_miranda",
       "orden_edu": 20,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Horario (EOI Miranda)",
@@ -3218,7 +3218,7 @@
       "subcategoria": "educacion",
       "centro_id": "eoi_miranda",
       "orden_edu": 20,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "ADMISIÓN de alumnado oficial - Curso 2026/27 (EOI Miranda)",
@@ -3229,7 +3229,7 @@
       "subcategoria": "educacion",
       "centro_id": "eoi_miranda",
       "orden_edu": 50,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Matrícula Oficial - Curso 2026/27 (EOI Miranda)",
@@ -3240,7 +3240,7 @@
       "subcategoria": "educacion",
       "centro_id": "eoi_miranda",
       "orden_edu": 50,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Becas (EOI Miranda)",
@@ -3251,7 +3251,7 @@
       "subcategoria": "educacion",
       "centro_id": "eoi_miranda",
       "orden_edu": 40,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "LIBROS DE TEXTO (EOI Miranda)",
@@ -3262,7 +3262,7 @@
       "subcategoria": "educacion",
       "centro_id": "eoi_miranda",
       "orden_edu": 40,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Horario de servicio administrativo (EOI Miranda)",
@@ -3273,7 +3273,7 @@
       "subcategoria": "educacion",
       "centro_id": "eoi_miranda",
       "orden_edu": 20,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Matrícula TE Curso 2026/27 (EOI Miranda)",
@@ -3284,7 +3284,7 @@
       "subcategoria": "educacion",
       "centro_id": "eoi_miranda",
       "orden_edu": 50,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Calendario de tutorías That´s English! - 2026/27 (EOI Miranda)",
@@ -3295,7 +3295,7 @@
       "subcategoria": "educacion",
       "centro_id": "eoi_miranda",
       "orden_edu": 20,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Ausencias del profesorado - Curso 2026/27 (EOI Miranda)",
@@ -3306,7 +3306,7 @@
       "subcategoria": "educacion",
       "centro_id": "eoi_miranda",
       "orden_edu": 20,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "Tutorias Curso 2026/27 (EOI Miranda)",
@@ -3317,7 +3317,7 @@
       "subcategoria": "educacion",
       "centro_id": "eoi_miranda",
       "orden_edu": 20,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "CALENDARIO ESCOLAR CON VIERNES LECTIVOS CURSO 2026/27.&#160;&#160; (EOI Miranda)",
@@ -3328,7 +3328,7 @@
       "subcategoria": "educacion",
       "centro_id": "eoi_miranda",
       "orden_edu": 20,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "titulo": "HORARIO DE SECRETAR&#205;A (EOI Miranda)",
@@ -3339,7 +3339,7 @@
       "subcategoria": "educacion",
       "centro_id": "eoi_miranda",
       "orden_edu": 20,
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "tipo": "ayuda",
@@ -3520,7 +3520,7 @@
     }
   ],
   "farmacia_guardia": {
-    "fecha_texto": "Jueves 24/12/2026",
+    "fecha_texto": "Viernes 25/12/2026",
     "nombre": "Lda. M. Garcia Puelles",
     "direccion": "Concepción Arenal, 3",
     "horario": "De 9:30h a 9:30h del día siguiente"
