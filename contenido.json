@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "25-12-26 15:17",
+  "ultima_actualizacion": "25-12-26 15:31",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -2418,10 +2418,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚧 DGT A-231: Meteorología adversa en Sasamón, Burgos km 137.0",
-      "descripcion": "Incidencia activa en A-231: Meteorología adversa en Sasamón, Burgos km 137.0.",
+      "titulo": "🚧 DGT A-231: Meteorología adversa en Sasamón, Burgos km 139.0",
+      "descripcion": "Incidencia activa en A-231: Meteorología adversa en Sasamón, Burgos km 139.0.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.39427,-4.016803&z=15",
+      "enlace": "https://www.google.com/maps?q=42.390915,-3.9935787&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-25",
       "tiempo_real": true
