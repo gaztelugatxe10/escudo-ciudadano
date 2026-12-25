@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "25-12-26 02:46",
+  "ultima_actualizacion": "25-12-26 03:02",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1336,17 +1336,6 @@
       "tiempo_real": true
     },
     {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT A-1: 4 tramos afectados",
-      "descripcion": "Incidencias activas en A-1: Meteorología adversa en Rubena, Burgos km 252.0 · Meteorología adversa en Fuentespina, Burgos km 153.0 · Meteorología adversa en Fontioso, Burgos km 187.0 · Obstáculo en la vía en Burgos, Burgos km 247.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.378532,-3.5912225&z=13",
-      "ambito": "Burgos",
-      "fecha": "2026-12-25",
-      "tiempo_real": true
-    },
-    {
       "tipo": "ayuda",
       "categoria": "Ayudas",
       "titulo": "Subvenciones para la financiación del programa específico de itinerarios personalizados de inserción sociolaboral para personas con discapacidad (Años 2025 y 2026)",
@@ -1581,6 +1570,17 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
+      "titulo": "🚨 DGT A-1: 3 tramos afectados",
+      "descripcion": "Incidencias activas en A-1: Meteorología adversa en Villariezo, Burgos km 232.0 · Meteorología adversa en Gumiel de Izán, Burgos km 168.0 · Obstáculo en la vía en Burgos, Burgos km 247.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.283466,-3.7058675&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-25",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
       "titulo": "🌫️ AEMET: Nivel amarillo por Nieblas en Meseta de Burgos",
       "descripcion": "Visibilidad: 100 m. Pueden ser engelantes. Empieza el jueves 24 a las 22:00 y acaba a las hoy viernes a las 11:59. Zonas: Meseta de Burgos.",
       "accion": "Ver mapa AEMET (Nieblas) ↗",
@@ -1647,17 +1647,6 @@
       ],
       "centro_id": "cons_miranda",
       "orden_edu": 47
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT VS-AP-1-D: Vehículo detenido / averiado en Santa Olalla de Bureba, Burgos km 24.172",
-      "descripcion": "Incidencia activa en VS-AP-1-D: Vehículo detenido / averiado en Santa Olalla de Bureba, Burgos km 24.172.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.471516,-3.444532&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-25",
-      "tiempo_real": true
     },
     {
       "tipo": "ayuda",
@@ -1777,6 +1766,17 @@
       "permanente": true,
       "orden_edu": 46,
       "fecha": "2026-12-25"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT A-231: Meteorología adversa en Villalbilla de Burgos, Burgos km 157.0",
+      "descripcion": "Incidencia activa en A-231: Meteorología adversa en Villalbilla de Burgos, Burgos km 157.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.34826,-3.79394&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-25",
+      "tiempo_real": true
     },
     {
       "titulo": "Portal Oficial EEI Nuestra Señora de Altamira (0–3 años)",
