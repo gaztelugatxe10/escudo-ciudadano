@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "25-12-26 23:46",
+  "ultima_actualizacion": "26-12-26 00:04",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1571,9 +1571,9 @@
       "tipo": "alerta",
       "categoria": "Alertas",
       "titulo": "🥶 AEMET: Nivel amarillo por Temperaturas mínimas en Ibérica de Burgos",
-      "descripcion": "Temperatura mínima: -6 ºC. Empieza mañana sábado a las 00:00 de la madrugada y acaba a las 08:59. Zonas: Ibérica de Burgos.",
+      "descripcion": "Temperatura mínima: -6 ºC. Empieza hoy sábado a las 00:00 de la madrugada y acaba a las 08:59. Zonas: Ibérica de Burgos.",
       "accion": "Ver mapa AEMET (Temperaturas mínimas) ↗",
-      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=mna&p=6709#temperaturas-m-nimas",
+      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#temperaturas-m-nimas",
       "ambito": "Burgos",
       "fecha": "2026-12-25",
       "tiempo_real": true
@@ -1877,6 +1877,21 @@
       "ambito": "Burgos",
       "fecha": "2026-12-25",
       "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Miranda",
+      "titulo": "🚨 DGT N-1: Vehículo detenido / averiado en Burgos, Burgos km 245.635",
+      "descripcion": "Incidencia activa en N-1: Vehículo detenido / averiado en Burgos, Burgos km 245.635.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.364395,-3.621299&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-25",
+      "tiempo_real": true,
+      "subcategoria": "bandos",
+      "subcategorias": [
+        "bandos"
+      ]
     },
     {
       "titulo": "Comedor Escolar: Normas y Solicitud de Plaza (CEIP Cervantes)",
