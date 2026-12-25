@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "25-12-26 06:32",
+  "ultima_actualizacion": "25-12-26 09:17",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1325,17 +1325,6 @@
       "orden_edu": 47
     },
     {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT AP-1: 4 tramos afectados",
-      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0 · Daños en infraestructura en Pancorbo, Burgos km 59.0 · Meteorología adversa en Monasterio de Rodilla, Burgos km 20.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
-      "ambito": "Burgos",
-      "fecha": "2026-12-25",
-      "tiempo_real": true
-    },
-    {
       "tipo": "ayuda",
       "categoria": "Ayudas",
       "titulo": "Subvenciones para la financiación del programa específico de itinerarios personalizados de inserción sociolaboral para personas con discapacidad (Años 2025 y 2026)",
@@ -1570,10 +1559,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🌫️ AEMET: Nivel amarillo por Nieblas en Meseta de Burgos",
-      "descripcion": "Visibilidad: 100 m. Pueden ser engelantes. Empieza el jueves 24 a las 22:00 y acaba a las hoy viernes a las 11:59. Zonas: Meseta de Burgos.",
-      "accion": "Ver mapa AEMET (Nieblas) ↗",
-      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#nieblas",
+      "titulo": "🚧 DGT AP-1: 3 tramos afectados",
+      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0 · Daños en infraestructura en Pancorbo, Burgos km 59.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
       "ambito": "Burgos",
       "fecha": "2026-12-25",
       "tiempo_real": true
@@ -1581,10 +1570,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT A-1: 2 tramos afectados",
-      "descripcion": "Incidencias activas en A-1: Meteorología adversa en Gumiel de Izán, Burgos km 168.0 · Obstáculo en la vía en Burgos, Burgos km 247.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.75311,-3.6890678&z=13",
+      "titulo": "🌫️ AEMET: Nivel amarillo por Nieblas en Meseta de Burgos",
+      "descripcion": "Visibilidad: 100 m. Pueden ser engelantes. Empieza el jueves 24 a las 22:00 y acaba a las hoy viernes a las 11:59. Zonas: Meseta de Burgos.",
+      "accion": "Ver mapa AEMET (Nieblas) ↗",
+      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#nieblas",
       "ambito": "Burgos",
       "fecha": "2026-12-25",
       "tiempo_real": true
@@ -1941,6 +1930,17 @@
       "descripcion": "Incidencia activa en BU-550: Obstáculo en calzada en Valle de Mena, Burgos km 34.0.",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=43.033558,-3.1903322&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-25",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT A-1: Meteorología adversa en Aranda de Duero, Burgos km 162.0",
+      "descripcion": "Incidencia activa en A-1: Meteorología adversa en Aranda de Duero, Burgos km 162.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=41.70223,-3.701957&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-25",
       "tiempo_real": true
@@ -2493,17 +2493,6 @@
       "subcategorias": [
         "todo_el_ano"
       ]
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT BU-30: Meteorología adversa en Burgos, Burgos km 25.0",
-      "descripcion": "Incidencia activa en BU-30: Meteorología adversa en Burgos, Burgos km 25.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.373184,-3.6433656&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-25",
-      "tiempo_real": true
     },
     {
       "titulo": "Madrugadores: Cuota 16 €/mes y Solicitud (CEIP Cervantes)",
@@ -3521,8 +3510,8 @@
   ],
   "farmacia_guardia": {
     "fecha_texto": "Viernes 25/12/2026",
-    "nombre": "Lda. M. Garcia Puelles",
-    "direccion": "Concepción Arenal, 3",
+    "nombre": "Lda. L. Yarritu Martinez",
+    "direccion": "Concepción Arenal, 36",
     "horario": "De 9:30h a 9:30h del día siguiente"
   }
 }
