@@ -543,7 +543,7 @@
     html[data-vista="media"] nav button, html[data-vista="grande"] nav button { font-size: clamp(11.5px, 3.5vw, 13.5px) !important; }
     #panel-perfil { max-height: 88vh; overflow-y: auto; }
     .vista-pills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-    .vista-pill { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 10px; padding: 7px 4px; text-align: center; cursor: pointer; font-family: inherit; color: #1e3a8a; transition: all 0.15s; }
+    .vista-pill { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 10px; padding: 6px 4px; text-align: center; cursor: pointer; font-family: inherit; color: #1e3a8a; transition: all 0.15s; }
     .cat-top-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 8px; }
     .cat-mini-box { border-left: 4px solid #1d4ed8 !important; display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: 7px 10px; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 10px; color: #1e3a8a; font-size: 0.88rem; font-weight: 700; cursor: pointer; }
     .cat-mini-box label, .cat-big-head label { margin: 0 !important; }
@@ -630,16 +630,16 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
   <!-- ===== PANEL PERFIL ===== -->
   <div id="panel-perfil" role="dialog" aria-modal="true" aria-labelledby="panel-titulo">
     <h2 id="panel-titulo" style="background:#1d4ed8;color:#ffffff;padding:10px;border-radius:10px;margin:-4px -4px 12px;">Perfil</h2>
-    <div class="perfil-grupo">
-      <label style="font-size:1.12rem;font-weight:700;display:block;margin-bottom:10px;">Tamaño de letra y pantalla</label>
+    <div class="perfil-grupo" style="margin-bottom:8px;">
+      <label style="font-size:1.12rem;font-weight:700;display:block;margin-bottom:6px;">Tamaño de letra y pantalla</label>
       <div class="vista-pills">
-        <button type="button" class="vista-pill" data-v="normal" onclick="cambiarVistaDirecto('normal')"><span class="vp-t">Normal</span><span class="vp-d">Estándar</span></button>
-        <button type="button" class="vista-pill" data-v="media" onclick="cambiarVistaDirecto('media')"><span class="vp-t">Media</span><span class="vp-d">Cómoda</span></button>
-        <button type="button" class="vista-pill" data-v="grande" onclick="cambiarVistaDirecto('grande')"><span class="vp-t">Grande</span><span class="vp-d">Lectura fácil</span></button>
+        <button type="button" class="vista-pill" data-v="normal" onclick="cambiarVistaDirecto('normal')"><span class="vp-t">Normal</span></button>
+        <button type="button" class="vista-pill" data-v="media" onclick="cambiarVistaDirecto('media')"><span class="vp-t">Media</span></button>
+        <button type="button" class="vista-pill" data-v="grande" onclick="cambiarVistaDirecto('grande')"><span class="vp-t">Grande</span></button>
       </div>
     </div>
-    <div class="perfil-grupo">
-      <label style="font-size:1.12rem;font-weight:700;display:block;margin-bottom:10px;">Categorías activas</label>
+    <div class="perfil-grupo" style="margin-bottom:8px;">
+      <label style="font-size:1.12rem;font-weight:700;display:block;margin-bottom:6px;">Categorías activas</label>
       <div class="cat-top-2">
         <div class="cat-mini-box" onclick="avisarCatProtegida()"><span>Urgencias</span><label class="toggle-switch" style="pointer-events:none;"><input type="checkbox" checked disabled><span class="toggle-slider"></span></label></div>
         <div class="cat-mini-box" onclick="avisarCatProtegida()"><span>Alertas</span><label class="toggle-switch" style="pointer-events:none;"><input type="checkbox" checked disabled><span class="toggle-slider"></span></label></div>
