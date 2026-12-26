@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "26-12-26 14:16",
+  "ultima_actualizacion": "26-12-26 14:31",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1327,8 +1327,8 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT A-1: 3 tramos afectados",
-      "descripcion": "Incidencias activas en A-1: Vehículo detenido / averiado en Oquillas, Burgos km 178.342 · Vehículo detenido / averiado en Gumiel de Izán, Burgos km 172.144 · Vehículo detenido / averiado en Gumiel de Izán, Burgos km 173.616.",
+      "titulo": "🚨 DGT A-1: 5 tramos afectados",
+      "descripcion": "Incidencias activas en A-1: Vehículo detenido / averiado en Oquillas, Burgos km 178.342 · Vehículo detenido / averiado en Gumiel de Izán, Burgos km 172.144 · Vehículo detenido / averiado en Oquillas, Burgos km 176.264 · Vehículo detenido / averiado en Gumiel de Izán, Burgos km 168.015 (+1 más).",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=41.840927,-3.713164&z=13",
       "ambito": "Burgos",
@@ -1638,17 +1638,6 @@
       "orden_edu": 47
     },
     {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT N-234a: Vehículo detenido / averiado en Salas de los Infantes, Burgos km 438.254",
-      "descripcion": "Incidencia activa en N-234a: Vehículo detenido / averiado en Salas de los Infantes, Burgos km 438.254.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.021614,-3.288508&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
-    },
-    {
       "tipo": "ayuda",
       "categoria": "Miranda",
       "titulo": "Bases que han de regir la constitucion de una bolsa de empleo de tecnico a en cultura del ayuntamiento de miranda de ebro (Empleo Público · Miranda)",
@@ -1822,17 +1811,6 @@
       "fecha": "2026-12-26"
     },
     {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-V-5021: Vehículo detenido / averiado en Hurones, Burgos km 6.73",
-      "descripcion": "Incidencia activa en BU-V-5021: Vehículo detenido / averiado en Hurones, Burgos km 6.73.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.41101,-3.604416&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
-    },
-    {
       "titulo": "Programa Madrugadores 07:45–09:15 y 08:45–09:15 (Sagrados Corazones)",
       "descripcion": "Servicio continuo de septiembre a junio con dos franjas horarias y dinamización lúdica.",
       "enlace": "https://www.ssccmiranda.com/madrugadores/",
@@ -1899,6 +1877,21 @@
       "ambito": "Burgos",
       "fecha": "2026-12-26",
       "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Miranda",
+      "titulo": "🚨 DGT N-1: Vehículo detenido / averiado en Burgos, Burgos km 245.327",
+      "descripcion": "Incidencia activa en N-1: Vehículo detenido / averiado en Burgos, Burgos km 245.327.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.364105,-3.6251276&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true,
+      "subcategoria": "bandos",
+      "subcategorias": [
+        "bandos"
+      ]
     },
     {
       "titulo": "Comedor Escolar: Normas y Solicitud de Plaza (CEIP Cervantes)",
@@ -2425,6 +2418,17 @@
       "permanente": true,
       "orden_edu": 27,
       "fecha": "2026-12-26"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT A-231: Meteorología adversa en Sasamón, Burgos km 137.0",
+      "descripcion": "Incidencia activa en A-231: Meteorología adversa en Sasamón, Burgos km 137.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.39427,-4.016803&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
     },
     {
       "titulo": "Información y Plazos de Matrícula Miranda 2026/2027 (CEPA Real Aquende)",
