@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "26-12-26 17:02",
+  "ultima_actualizacion": "26-12-26 17:17",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1570,10 +1570,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT N-627: 2 tramos afectados",
-      "descripcion": "Incidencias activas en N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2 · Vehículo detenido / averiado en Merindad de Río Ubierna, Burgos km 10.377.",
+      "titulo": "🚨 DGT BU-550: 2 tramos afectados",
+      "descripcion": "Incidencias activas en BU-550: Obstáculo en calzada en Valle de Mena, Burgos km 34.0 · Vehículo detenido / averiado en Valle de Losa, Burgos km 25.356.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=13",
+      "enlace": "https://www.google.com/maps?q=43.033558,-3.1903322&z=13",
       "ambito": "Burgos",
       "fecha": "2026-12-26",
       "tiempo_real": true
@@ -1636,17 +1636,6 @@
       ],
       "centro_id": "cons_miranda",
       "orden_edu": 47
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-V-9013: Vehículo detenido / averiado en Villamayor de los Montes, Burgos km 2.9",
-      "descripcion": "Incidencia activa en BU-V-9013: Vehículo detenido / averiado en Villamayor de los Montes, Burgos km 2.9.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.092438,-3.7264426&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
     },
     {
       "tipo": "ayuda",
@@ -1754,6 +1743,17 @@
       "permanente": true,
       "orden_edu": 33,
       "fecha": "2026-12-26"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3",
+      "descripcion": "Incidencia activa en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
     },
     {
       "titulo": "Libros de Texto 2026/2027 y Guía Compra Educamos (Sagrada Familia)",
@@ -1880,6 +1880,17 @@
     },
     {
       "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2",
+      "descripcion": "Incidencia activa en N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
       "categoria": "Miranda",
       "titulo": "🚨 DGT N-1: Vehículo detenido / averiado en Burgos, Burgos km 245.247",
       "descripcion": "Incidencia activa en N-1: Vehículo detenido / averiado en Burgos, Burgos km 245.247.",
@@ -1926,17 +1937,6 @@
       "permanente": true,
       "orden_edu": 42,
       "fecha": "2026-12-26"
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-550: Obstáculo en calzada en Valle de Mena, Burgos km 34.0",
-      "descripcion": "Incidencia activa en BU-550: Obstáculo en calzada en Valle de Mena, Burgos km 34.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=43.033558,-3.1903322&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
     },
     {
       "titulo": "Actividades Extraescolares 2026/2027 · 16:00 a 17:00 (CEIP Altamira)",
