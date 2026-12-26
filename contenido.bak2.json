@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "26-12-26 11:32",
+  "ultima_actualizacion": "26-12-26 11:46",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1481,17 +1481,6 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT A-231: 3 tramos afectados",
-      "descripcion": "Incidencias activas en A-231: Meteorología adversa en Padilla de Abajo, Burgos km 125.0 · Meteorología adversa en Tardajos, Burgos km 156.0 · Vehículo detenido / averiado en Las Quintanillas, Burgos km 152.017.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.40018,-4.1567307&z=13",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
       "titulo": "Recomendaciones de ciberseguridad ante ciberincidentes",
       "descripcion": "Cualquier persona que reciba una comunicación sobre un supuesto incidente, especialmente si utiliza los servicios de la entidad suplantada o si esta le ha informado de que sus datos han quedado expuestos.",
       "accion": "Ver en fuente oficial ↗",
@@ -1644,6 +1633,17 @@
       "descripcion": "Incidencia activa en CL-629: Vehículo detenido / averiado en Merindad de Valdivielso, Burgos km 50.488.",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.84013,-3.609554&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT BU-30: Vehículo detenido / averiado en Alfoz de Quintanadueñas, Burgos km 15.904",
+      "descripcion": "Incidencia activa en BU-30: Vehículo detenido / averiado en Alfoz de Quintanadueñas, Burgos km 15.904.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.377167,-3.7489092&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-26",
       "tiempo_real": true
