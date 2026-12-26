@@ -989,9 +989,9 @@
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705453642/Propuesta",
       "ambito": "Castilla y León",
       "subcategorias": [
-        "empleo"
+        "salud"
       ],
-      "subcategoria": "empleo",
+      "subcategoria": "salud",
       "fecha": "2026-12-22",
       "auditado_web": true
     },
@@ -1382,7 +1382,8 @@
       "fecha": "2026-12-22",
       "auditado_web": true,
       "subcategorias": [
-        "todo_el_ano"
+        "todo_el_ano",
+        "salud"
       ],
       "subcategoria": "todo_el_ano"
     },
@@ -1487,6 +1488,19 @@
       "enlace": "https://www.incibe.es/ciudadania/avisos/recomendaciones-de-ciberseguridad-ante-ciberincidentes",
       "ambito": "Nacional",
       "fecha": "2026-12-22"
+    },
+    {
+      "titulo": "💳 Calendario Fiscal Recibos 2026–2027, Pago Tarjeta/Bizum y Volante Padrón",
+      "descripcion": "Agua/Basuras 4T (1 ene–5 mar), Vados (1 mar–5 may), Vehículos (1 abr–5 jun), IBI (4 may–6 jul y 1 oct–7 dic). Tel. Recaudación: 947 34 91 12 · Hacienda Miranda (C/ Concepción Arenal, 46): 947 347 042.",
+      "enlace": "https://mirandadeebro.es",
+      "fuente": "Ayuntamiento de Miranda de Ebro",
+      "categoria": "Miranda",
+      "subcategoria": "tramites",
+      "subcategorias": [
+        "tramites"
+      ],
+      "permanente": true,
+      "fecha": "2026-12-26"
     },
     {
       "tipo": "ayuda",
@@ -2937,6 +2951,22 @@
       "centro_id": "ceip_matillas",
       "orden_edu": 20,
       "fecha": "2026-12-26"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Miranda",
+      "subcategoria": "ayudas",
+      "subcategorias": [
+        "ayudas"
+      ],
+      "titulo": "🏛️ Subvención Miranda: SUBVENCIONES 2026 A CLUBES Y ASOCIACIONES DE CUALQUIER TIPO",
+      "descripcion": "Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
+      "accion": "Ver convocatoria ↗",
+      "enlace": "https://www.mirandadeebro.es/documentacion/subvenciones-a-clubes-y-asociaciones-de-cualquier-tipo-2026/",
+      "ambito": "Miranda de Ebro",
+      "permanente": true,
+      "fecha": "2026-12-26",
+      "auditado_web": true
     },
     {
       "titulo": "PROGRAMA MADRUGADORES (CEIP La Charca)",

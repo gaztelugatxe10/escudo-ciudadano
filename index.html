@@ -678,21 +678,25 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
   </div>
 
   <!-- ===== CONTENIDO PRINCIPAL ===== -->
-  <div id="subfiltros-ayudas" style="display:none; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:8px; padding:10px 14px 6px;">
+  <div id="subfiltros-ayudas" style="display:none; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:5px; padding:10px 8px 6px;">
     <button type="button" class="sub-pill" onclick="filtrarSubAyuda('todo_el_ano', this)" style="border-color:#1d4ed8; background:#1d4ed8; color:#fff;">Continuas<span class="sub-badge" id="sbadge-Ayudas-todo_el_ano"></span></button>
     <button type="button" class="sub-pill" onclick="filtrarSubAyuda('vivienda', this)">Vivienda<span class="sub-badge" id="sbadge-Ayudas-vivienda"></span></button>
     <button type="button" class="sub-pill" onclick="filtrarSubAyuda('familia', this)">Familia<span class="sub-badge" id="sbadge-Ayudas-familia"></span></button>
     <button type="button" class="sub-pill" onclick="filtrarSubAyuda('becas', this)">Becas<span class="sub-badge" id="sbadge-Ayudas-becas"></span></button>
     <button type="button" class="sub-pill" onclick="filtrarSubAyuda('empleo', this)">Empleo<span class="sub-badge" id="sbadge-Ayudas-empleo"></span></button>
     <button type="button" class="sub-pill" onclick="filtrarSubAyuda('energia', this)">Energía<span class="sub-badge" id="sbadge-Ayudas-energia"></span></button>
+    <button type="button" class="sub-pill" onclick="filtrarSubAyuda('mayores', this)">Mayores<span class="sub-badge" id="sbadge-Ayudas-mayores"></span></button>
+    <button type="button" class="sub-pill" onclick="filtrarSubAyuda('salud', this)">Salud<span class="sub-badge" id="sbadge-Ayudas-salud"></span></button>
   </div>
-  <div id="subfiltros-miranda" style="display:none; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:8px; padding:10px 14px 6px;">
+  <div id="subfiltros-miranda" style="display:none; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:5px; padding:10px 8px 6px;">
     <button class="sub-pill-m" onclick="filtrarSubMiranda('info_local', this)" style="min-height:44px; border-radius:10px; padding:8px 6px; font-size:0.84rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #1d4ed8; background:#1d4ed8; color:#fff;">Local<span class="sub-badge" id="sbadge-Miranda-info_local"></span></button>
     <button class="sub-pill-m" onclick="filtrarSubMiranda('educacion', this)" style="min-height:44px; border-radius:10px; padding:8px 6px; font-size:0.84rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">Educación<span class="sub-badge" id="sbadge-Miranda-educacion"></span></button>
     <button class="sub-pill-m" onclick="filtrarSubMiranda('cultura', this)" style="min-height:44px; border-radius:10px; padding:8px 6px; font-size:0.84rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">Cultura<span class="sub-badge" id="sbadge-Miranda-cultura"></span></button>
     <button class="sub-pill-m" onclick="filtrarSubMiranda('ayudas', this)" style="min-height:44px; border-radius:10px; padding:8px 6px; font-size:0.84rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">Ayudas<span class="sub-badge" id="sbadge-Miranda-ayudas"></span></button>
     <button class="sub-pill-m" onclick="filtrarSubMiranda('bandos', this)" style="min-height:44px; border-radius:10px; padding:8px 6px; font-size:0.84rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">Bandos<span class="sub-badge" id="sbadge-Miranda-bandos"></span></button>
     <button class="sub-pill-m" onclick="filtrarSubMiranda('mirandes', this)" style="min-height:44px; border-radius:10px; padding:8px 6px; font-size:0.84rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">Mirandés<span class="sub-badge" id="sbadge-Miranda-mirandes"></span></button>
+    <button class="sub-pill-m" onclick="filtrarSubMiranda('tramites', this)" style="min-height:44px; border-radius:10px; padding:8px 3px; font-size:clamp(0.70rem, 2.7vw, 0.82rem); font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:2px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">Trámites<span class="sub-badge" id="sbadge-Miranda-tramites"></span></button>
+    <button class="sub-pill-m" onclick="filtrarSubMiranda('empresas', this)" style="min-height:44px; border-radius:10px; padding:8px 3px; font-size:clamp(0.70rem, 2.7vw, 0.82rem); font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:2px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">Empresas<span class="sub-badge" id="sbadge-Miranda-empresas"></span></button>
   </div>
   <main id="contenedor-tarjetas"></main>
   <div id="sello-global-pie" style="max-width:600px;margin:0 auto 48px;padding:0 16px;position:relative;z-index:1;"><div style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:9px 11px;font-size:0.78rem;color:#1e3a8a;margin:12px 0 6px;text-align:left;"><b>🛡️ Información ciudadana verificada:</b> Sin registro, sin cookies rastreadoras y 100 % conectada a organismos oficiales públicos.</div></div>
@@ -1121,7 +1125,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
         html += '<div class="vacio">No hay elementos en esta categoría</div>';
       }
 
-      const ordenados = [...items].sort((a, b) => (extraerFechaItem(b)?.getTime() || 0) - (extraerFechaItem(a)?.getTime() || 0));
+      const _fijo = x => Boolean(x.permanente) || /⏳\s*plazo hasta|📌\s*bases publicadas/i.test((x.titulo||'')+(x.descripcion||'')); let _p = items; if (sinBusq) { const d3 = items.filter(x => _fijo(x) || (Date.now() - (extraerFechaItem(x)?.getTime() || Date.now())) <= 3*86400000); _p = d3.length ? d3 : items.filter(x => _fijo(x) || (Date.now() - (extraerFechaItem(x)?.getTime() || Date.now())) <= 5*86400000); if (!_p.length) _p = items; } const ordenados = [..._p].sort((a, b) => ((a.permanente?1:0) - (b.permanente?1:0)) || ((extraerFechaItem(b)?.getTime() || 0) - (extraerFechaItem(a)?.getTime() || 0)));
       const LIMITE_VISTA = 10;
       const maxDisponible = ordenados.length;
       const topeMostrar = Math.min(maxDisponible, LIMITE_VISTA + (window._extraVisibles || 0));
@@ -1280,8 +1284,8 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
       return i.categoria === cat;
     }
         const _MAP_NOTIF = {
-      Ayudas: [['todo_el_ano','Continuas'],['vivienda','Vivienda'],['familia','Familia'],['becas','Becas'],['empleo','Empleo'],['energia','Energía']],
-      Miranda: [['info_local','Local'],['educacion','Educación'],['cultura','Cultura'],['ayudas','Ayudas'],['bandos','Bandos'],['mirandes','Mirandés']]
+      Ayudas: [['todo_el_ano','Continuas'],['vivienda','Vivienda'],['familia','Familia'],['becas','Becas'],['empleo','Empleo'],['energia','Energía'],['mayores','Mayores'],['salud','Salud']],
+      Miranda: [['info_local','Local'],['educacion','Educación'],['cultura','Cultura'],['ayudas','Ayudas'],['bandos','Bandos'],['mirandes','Mirandés'],['tramites','Trámites'],['empresas','Empresas']]
     };
     function _getNotifOff() { try { return JSON.parse(localStorage.getItem('mad_notif_off') || '{}'); } catch (e) { return {}; } }
     function mostrarAvisoPerfil(msg) {
@@ -1354,7 +1358,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
           b.classList.toggle('visible', nuevosAvisables.length > 0);
         }
         nuevosAvisables.forEach(x => { if (x.titulo) setUnicosApp.add(x.titulo); });
-        const subs = cat === 'Ayudas' ? ['todo_el_ano','vivienda','familia','becas','empleo','energia'] : (cat === 'Miranda' ? ['info_local','educacion','cultura','ayudas','bandos','mirandes'] : []);
+        const subs = cat === 'Ayudas' ? ['todo_el_ano','vivienda','familia','becas','empleo','energia','mayores','salud'] : (cat === 'Miranda' ? ['info_local','educacion','cultura','ayudas','bandos','mirandes','tramites','empresas'] : []);
         subs.forEach(s => {
           const sb = document.getElementById('sbadge-' + cat + '-' + s);
           if (!sb) return;
@@ -1376,7 +1380,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
       }
       if ('serviceWorker' in navigator) {
         navigator.serviceWorker.ready.then(reg => {
-          if (reg.active) reg.active.postMessage({ type: 'SYNC_BADGE', total: setUnicosApp.size, titulos: Array.from(setUnicosApp), vistos });
+          if (reg.active) reg.active.postMessage({ type: 'SYNC_BADGE', total: setUnicosApp.size, titulos: (document.visibilityState === 'hidden' ? Array.from(setUnicosApp) : []), vistos });
           if ('periodicSync' in reg) reg.periodicSync.register('check-novedades', { minInterval: 15 * 60 * 1000 }).catch(() => {});
         }).catch(() => {});
       }

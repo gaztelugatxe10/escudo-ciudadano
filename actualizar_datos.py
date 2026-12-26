@@ -476,6 +476,64 @@ def obtener_locales_extra_miranda(enlaces_vistos, titulos_vistos):
             "ambito": "Miranda de Ebro",
             "fecha": hoy_str
         })
+
+    # 3. Empleo y Subvenciones Municipales de Miranda (lectura profunda)
+    u_ayto = "https://www.mirandadeebro" + ".es"
+    hoy_dt = datetime.now(ZoneInfo("Europe/Madrid")).date()
+    for pg, pref, es_emp in (
+        ("/tipo-documentacion/ofertas-de-empleo/", "💼 Empleo Ayto. Miranda: ", True),
+        ("/tipo-documentacion/ofertas-de-empleo/page/2/", "💼 Empleo Ayto. Miranda: ", True),
+        ("/tipo-documentacion/ayudas-y-subvenciones/", "🏛️ Subvención Miranda: ", False),
+        ("/tipo-documentacion/subvenciones/", "🏛️ Subvención Miranda: ", False),
+    ):
+        try:
+            rh = urllib.request.urlopen(urllib.request.Request(u_ayto + pg, headers=headers), context=ctx, timeout=10).read(1024*1024).decode('utf-8', errors='ignore')
+            for href, body in re.findall(r'<a[^>]+href=["\'](https://www\.mirandadeebro\.es/documentacion/[^"\']+)["\'][^>]*>(.*?)</a>', rh, flags=re.S|re.I):
+                tit = re.sub(r'\s+', ' ', _html.unescape(re.sub(r'<[^>]+>', ' ', body))).strip()
+                tl = tit.lower()
+                if len(tit) < 15 or href in enlaces_vistos or any(k in tl for k in ('leer más', 'ver más', 'descargar', 'ejecución de sentencia', 'promoción interna', 'promocion interna', 'jefatura', 'cabo', 'listado definitivo', 'nombramiento')):
+                    continue
+                rf = urllib.request.urlopen(urllib.request.Request(href, headers=headers), context=ctx, timeout=9).read(1024*1024).decode('utf-8', errors='ignore')
+                cl = re.sub(r'\s+', ' ', _html.unescape(re.sub(r'<[^>]+>', ' ', re.sub(r'<(header|nav|footer|script|style).*?</\1>', ' ', rf, flags=re.S|re.I)))).lower()
+                if any(k in cl for k in ('ejecución de sentencia', 'promoción interna', 'promocion interna', 'listado definitivo', 'nombramiento')):
+                    continue
+                m_r = re.search(r'(?:del|hasta el)\s+(\d{2}/\d{2}/202\d)(?:\s+al\s+(\d{2}/\d{2}/202\d))?', cl)
+                etiq = ""
+                if m_r:
+                    f_ref = m_r.group(2) or m_r.group(1)
+                    try:
+                        if datetime.strptime(f_ref, '%d/%m/%Y').date() < hoy_dt:
+                            continue
+                        etiq = f"⏳ Plazo hasta {f_ref} · "
+                    except Exception:
+                        pass
+                elif es_emp and ('no abierto plazo' in cl or 'pendiente' in cl) and ('2026' in tl or '2026' in cl or '2027' in tl):
+                    etiq = "📌 Bases publicadas · Pendiente apertura plazo BOE · "
+                elif '2026' not in tl and '2027' not in tl:
+                    continue
+                enlaces_vistos.add(href)
+                extras.append({"tipo": "ayuda", "categoria": "Miranda", "subcategoria": "ayudas", "subcategorias": ["ayudas"], "titulo": pref + tit, "descripcion": etiq + "Convocatoria oficial del Ayuntamiento de Miranda de Ebro.", "accion": "Ver convocatoria ↗", "enlace": href, "ambito": "Miranda de Ebro", "permanente": True, "fecha": hoy_str})
+        except Exception:
+            pass
+
+
+    # 4. Actividades y Talleres vigentes (/evento-sitemap.xml)
+    try:
+        rs = urllib.request.urlopen(urllib.request.Request(u_ayto + "/evento-sitemap.xml", headers=headers), context=ctx, timeout=10).read(1024*1024).decode('utf-8', errors='ignore')
+        for u_ev in re.findall(r'<loc>(https://www\.mirandadeebro\.es/evento/[^<]+)</loc>', rs)[-18:]:
+            if u_ev in enlaces_vistos:
+                continue
+            rf = urllib.request.urlopen(urllib.request.Request(u_ev, headers=headers), context=ctx, timeout=9).read(1024*1024).decode('utf-8', errors='ignore')
+            cuerpo = re.sub(r'\s+', ' ', _html.unescape(re.sub(r'<[^>]+>', ' ', rf)))
+            m_ev = re.search(r'(\d{2}/\d{2}/202\d)\s*-\s*(\d{2}/\d{2}/202\d)', cuerpo)
+            if not m_ev or datetime.strptime(m_ev.group(2), '%d/%m/%Y').date() < hoy_dt:
+                continue
+            slug = u_ev.rstrip('/').split('/')[-1].replace('-', ' ').capitalize()
+            enlaces_vistos.add(u_ev)
+            extras.append({"tipo": "noticia", "categoria": "Miranda", "subcategoria": "cultura", "subcategorias": ["cultura"], "titulo": f"🎭 Actividad Miranda ({m_ev.group(1)}–{m_ev.group(2)}): {slug}", "descripcion": "Actividad o taller municipal vigente en Miranda de Ebro.", "accion": "Ver actividad ↗", "enlace": u_ev, "ambito": "Miranda de Ebro", "fecha": hoy_str})
+    except Exception:
+        pass
+
     return extras
 
 def extraer_fecha_web(url):
@@ -1091,7 +1149,7 @@ def _guardar_cache_descartados(cache):
 def clasificar_y_etiquetar_todo(items):
     cache_desc = _cargar_cache_descartados()
     hoy_s = datetime.now().strftime("%Y-%m-%d")
-    rx_no = re.compile(r"^(assistance for|financial assistance|grants for|language study|study grants|supplementary grants|convocatorias de ayudas)|\ba \d+\s+(agricultor|ganader|apicultor|titular|beneficiari)|por orden agr/\d+/2026 a los|ejecuci[oó]n de sentencia|oposici[oó]n|concurso-oposici[oó]n|plaza vacante|plazas vacantes|jefaturas de negociado|^(ayudas a los municipios|ayudas a municipios|ayudas de la cooperaci[oó]n|ayudas directas de cooperaci[oó]n|fondo de cohesi[oó]n|fondo de impuestos propios|subvenciones a entidades locales|subvenciones destinadas a financiar proyectos de dinamizaci[oó]n|selecci[oó]n de proyectos de investigaci[oó]n biosanitaria|subvenciones directas / aportaci[oó]n|subvenciones directas de la direcci[oó]n|subvenciones nominativas|subvenciones a titulares de inmuebles)|centros tecnol[oó]gicos de castilla|agrupaciones empresariales innovadoras|coto de caza", re.I)
+    rx_no = re.compile(r"^(assistance for|financial assistance|grants for|language study|study grants|supplementary grants|convocatorias de ayudas)|\ba \d+\s+(agricultor|ganader|apicultor|titular|beneficiari)|por orden agr/\d+/2026 a los|ejecuci[oó]n de sentencia|oposici[oó]n|concurso-oposici[oó]n|plaza vacante|plazas vacantes|jefaturas de negociado|^(ayudas a los municipios|ayudas a municipios|ayudas de la cooperaci[oó]n|ayudas directas de cooperaci[oó]n|fondo de cohesi[oó]n|fondo de impuestos propios|subvenciones a entidades locales|subvenciones destinadas a financiar proyectos de dinamizaci[oó]n|selecci[oó]n de proyectos de investigaci[oó]n biosanitaria|subvenciones directas / aportaci[oó]n|subvenciones directas de la direcci[oó]n|subvenciones nominativas|subvenciones a titulares de inmuebles)|centros tecnol[oó]gicos de castilla|agrupaciones empresariales innovadoras|coto de caza|extrav[ií]o de certificado|nombra funcionari|nombra profesor|nombra catedr[aá]tic|libre designaci[oó]n|emplaza a los interesados|recurso contencioso|concentraci[oó]n parcelaria|ayuntamiento de (?!miranda)", re.I)
     items[:] = [x for x in items if x.get("enlace") not in cache_desc and not rx_no.search(x.get("titulo", ""))]
     from concurrent.futures import ThreadPoolExecutor
     def _auditar_con_cache(it):
@@ -1111,7 +1169,9 @@ def clasificar_y_etiquetar_todo(items):
     r_mba = re.compile(r"aviso|bando|recogida de basuras|rotonda|pleno|ordenanza|calendario fiscal|padr[oó]n|cita previa")
     bloques = {
         'vivienda': (2, re.compile(r"vivienda|alquiler|arrendamiento|inquilin|rehabilitaci[oó]n de edifici|hipoteca|habitabilidad|accesibilidad|amianto|cubierta")),
-        'familia': (2, re.compile(r"familia|natalidad|conciliaci|ingreso m[ií]nimo|menor|infancia|hijo|maternidad|paternidad|guarder|vulnerab|renta garantizada|familia numerosa|juventud|juvenil|igualdad|violencia de g[eé]nero|hu[eé]rfan|permiso de conducci|pasaporte de vuelta|dependencia|envejecimiento|residencia.*mayor|residencia.*ancian|residencia.*tercera|teleasistencia|tercera edad|cuidador|autonom[ií]a personal|sociosanitari|pensi[oó]n|personas mayores")),
+        'familia': (2, re.compile(r"familia|natalidad|conciliaci|ingreso m[ií]nimo|menor|infancia|hijo|maternidad|paternidad|guarder|vulnerab|renta garantizada|familia numerosa|juventud|juvenil|igualdad|violencia de g[eé]nero|hu[eé]rfan|permiso de conducci|pasaporte de vuelta")),
+        'mayores': (2, re.compile(r"dependencia|envejecimiento|residencia.*mayor|residencia.*ancian|residencia.*tercera|teleasistencia|tercera edad|cuidador|autonom[ií]a personal|sociosanitari|pensi[oó]n|jubilaci|personas mayores|club de los 60|imserso")),
+        'salud': (2, re.compile(r"salud|sanitari|sacyl|centro de salud|vacuna|farmac[eé]utic|medicamento|hospital|paciente|desplazamiento.*asistencial|m[eé]dic")),
         'becas': (2, re.compile(r"beca|estudio|universidad|universitari|escolar|libros de texto|releo|comedor escolar|transporte escolar|formaci[oó]n profesional|bachillerato|infantil|primaria|secundaria|idioma|conservatorio|centro educativo|ampas|madres y padres")),
         'energia': (2, re.compile(r"bono social|factura de la luz|energ[ií]a|el[eé]ctric|t[eé]rmic|fotovoltaic|calefacci|gas|combustible|biomasa|autoconsumo|caldera|aislamiento|movilidad el[eé]ctrica")),
         'empleo': (2, re.compile(r"empleo|autoempleo|aut[oó]nomo|empresa|pyme|contrataci|contrato|emprend|comercio|comercial|mercado|industria|trabajador|desempleo|inserci[oó]n laboral|itinerarios personalizad|cooperativa|turismo|hosteler|kit digital|modernizaci[oó]n|ciberseguridad|maquinaria|artesana|formaci[oó]n|incentivos regionales|predoctoral"))
@@ -1151,6 +1211,23 @@ def clasificar_y_etiquetar_todo(items):
     if not any(u_bono in x.get('enlace', '') for x in items):
         items.append({"titulo": "Bono Social Eléctrico y Térmico (Descuento Factura Luz y Calefacción)", "descripcion": "Ayuda continua del Ministerio para consumidores vulnerables y familias numerosas.", "enlace": u_bono, "fuente": "Ministerio Transición Ecológica", "categoria": "Ayudas", "subcategoria": "todo_el_ano", "subcategorias": ["todo_el_ano", "energia"], "permanente": True, "fecha": hoy_iso})
         res["Ayudas -> energia"] = res.get("Ayudas -> energia", 0) + 1
+
+    recursos_auditados = [
+        {"titulo": "📋 Impresos Oficiales y Trámites SAC Miranda (Empadronamiento, IBI, Policía Local, Obras)", "descripcion": "Descarga oficial agrupada: Empadronamiento, Bonificación IBI Familia Numerosa, Pliego Descargo Policía Local, Obras/Vallas, Quema Huerta e Instancia General. Tel. SAC: 947 497 497.", "enlace": "https://mirandadeebro.es", "fuente": "Ayuntamiento de Miranda de Ebro", "categoria": "Miranda", "subcategoria": "tramites", "subcategorias": ["tramites"], "permanente": True, "fecha": hoy_iso},
+        {"titulo": "💳 Calendario Fiscal Recibos 2026–2027, Pago Tarjeta/Bizum y Volante Padrón", "descripcion": "Agua/Basuras 4T (1 ene–5 mar), Vados (1 mar–5 may), Vehículos (1 abr–5 jun), IBI (4 may–6 jul y 1 oct–7 dic). Tel. Recaudación: 947 34 91 12 · Hacienda Miranda (C/ Concepción Arenal, 46): 947 347 042.", "enlace": "https://mirandadeebro.es", "fuente": "Ayuntamiento de Miranda de Ebro", "categoria": "Miranda", "subcategoria": "tramites", "subcategorias": ["tramites"], "permanente": True, "fecha": hoy_iso},
+        {"titulo": "🏭 Miranda Empresas, Vivero de Empresas y Suelo Industrial", "descripcion": "Oficina municipal de promoción económica, asesoramiento a emprendedores, vivero de empresas y suelo industrial en Miranda de Ebro.", "enlace": "https://mirandaempresas.com", "fuente": "Miranda Empresas", "categoria": "Miranda", "subcategoria": "empresas", "subcategorias": ["empresas"], "permanente": True, "fecha": hoy_iso},
+        {"titulo": "🏥 Sacyl: Cita Previa Centro de Salud (Miranda Este / Oeste) y Vacunación", "descripcion": "Pide cita médica o de enfermería online en tu centro de salud de Miranda de Ebro y consulta campañas activas de vacunación.", "enlace": "https://saludcastillayleon.es", "fuente": "Sacyl — Junta de Castilla y León", "categoria": "Ayudas", "subcategoria": "salud", "subcategorias": ["salud", "todo_el_ano"], "permanente": True, "fecha": hoy_iso},
+        {"titulo": "👵 Reconocimiento de Dependencia, Ayuda a Domicilio y Descanso del Cuidador", "descripcion": "Trámite continuo Junta CyL (IAPA 1454): valoración de grado, teleasistencia, ayuda a domicilio y prestación cuidador familiar. Tels: 983 415 194 / 983 412 251 / 012 y CEAS Miranda.", "enlace": "https://jcyl.es", "fuente": "Servicios Sociales CyL", "categoria": "Ayudas", "subcategoria": "mayores", "subcategorias": ["mayores", "todo_el_ano"], "permanente": True, "fecha": hoy_iso},
+        {"titulo": "🧓 Club de los 60, Envejecimiento Activo y Renta Garantizada de Ciudadanía", "descripcion": "Programas de viajes y actividades para mayores de 60 años y prestación económica periódica continua para familias vulnerables en Castilla y León.", "enlace": "https://jcyl.es", "fuente": "Servicios Sociales CyL", "categoria": "Ayudas", "subcategoria": "mayores", "subcategorias": ["mayores", "familia", "todo_el_ano"], "permanente": True, "fecha": hoy_iso},
+        {"titulo": "💼 Oficina Electrónica de Empleo ECYL (Ofertas y Cursos Gratuitos)", "descripcion": "Consulta ofertas de empleo y formación en Miranda/Burgos (para inscribirte en ofertas del paro necesitas estar dado de alta como demandante ECYL y entrar con Cl@ve, certificado o usuario).", "enlace": "https://jcyl.es", "fuente": "ECYL — Junta de Castilla y León", "categoria": "Ayudas", "subcategoria": "empleo", "subcategorias": ["empleo", "todo_el_ano"], "permanente": True, "fecha": hoy_iso},
+        {"titulo": "🏦 Banco de España: Atención Gratuita (900 545 454), Simuladores Hipoteca y Reclamaciones", "descripcion": "Simulador de deudores hipotecarios (Código Buenas Prácticas), cálculo de cuota/TAE, reclamación contra bancos y guía de herencias.", "enlace": "https://bde.es", "fuente": "Banco de España", "categoria": "Guías", "subcategoria": "dinero", "subcategorias": ["dinero"], "permanente": True, "fecha": hoy_iso},
+        {"titulo": "🚗 DGT: Puntos del Carné, Multas, Cambio de Domicilio Vehículo y Cita Burgos", "descripcion": "Consulta tu saldo de puntos, paga o recurre multas, cambia el domicilio fiscal al empadronarte en Miranda o tramita transferencias.", "enlace": "https://dgt.gob.es", "fuente": "Dirección General de Tráfico", "categoria": "Guías", "subcategoria": "trafico", "subcategorias": ["trafico"], "permanente": True, "fecha": hoy_iso},
+        {"titulo": "🛡️ Seguridad Social (Importass): Vida Laboral, Jubilación y Complemento Infancia IMV", "descripcion": "Descarga tu vida laboral al instante, simula tu jubilación o consulta el Ingreso Mínimo Vital y complemento a la infancia.", "enlace": "https://seg-social.gob.es", "fuente": "Seguridad Social", "categoria": "Guías", "subcategoria": "dinero", "subcategorias": ["dinero"], "permanente": True, "fecha": hoy_iso},
+        {"titulo": "⚖️ Consumo Castilla y León: Reclamaciones, Arbitraje Gratuito y Bono Social", "descripcion": "Presenta consultas o solicitudes de arbitraje gratuito de consumo y revisa alertas de productos en Castilla y León.", "enlace": "https://jcyl.es", "fuente": "Consumo — Junta de Castilla y León", "categoria": "Guías", "subcategoria": "consumo", "subcategorias": ["consumo"], "permanente": True, "fecha": hoy_iso}
+    ]
+    for rf in recursos_auditados:
+        if not any(rf['titulo'][:28] in x.get('titulo', '') for x in items):
+            items.append(rf)
 
     proyectados = []
     rx_urg = re.compile(r"corte de agua|corte de tr[aá]fico|calle cortada|emergencia|alerta|aviso urgente|desv[ií]o|inundaci|nevada|hielo", re.I)
