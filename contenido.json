@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "26-12-26 08:17",
+  "ultima_actualizacion": "26-12-26 08:32",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1570,6 +1570,28 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
+      "titulo": "🚧 DGT A-1: 2 tramos afectados",
+      "descripcion": "Incidencias activas en A-1: Meteorología adversa en Villagonzalo Pedernales, Burgos km 234.0 · Meteorología adversa en Gumiel de Izán, Burgos km 170.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.301163,-3.703032&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT A-231: 2 tramos afectados",
+      "descripcion": "Incidencias activas en A-231: Meteorología adversa en Sasamón, Burgos km 137.0 · Meteorología adversa en Tardajos, Burgos km 156.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.39427,-4.016803&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
       "titulo": "🥶 AEMET: Nivel amarillo por Temperaturas mínimas en Ibérica de Burgos",
       "descripcion": "Temperatura mínima: -6 ºC. Empieza hoy sábado a las 00:00 de la madrugada y acaba a las 08:59. Zonas: Ibérica de Burgos.",
       "accion": "Ver mapa AEMET (Temperaturas mínimas) ↗",
@@ -1966,17 +1988,6 @@
       "centro_id": "cifp_rioebro",
       "orden_edu": 48,
       "fecha": "2026-12-26"
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT A-1: Meteorología adversa en Gumiel de Izán, Burgos km 170.0",
-      "descripcion": "Incidencia activa en A-1: Meteorología adversa en Gumiel de Izán, Burgos km 170.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.769054,-3.6966512&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
     },
     {
       "titulo": "Transporte Escolar Gratuito Rural (CEIP Los Ángeles)",
@@ -2425,17 +2436,6 @@
       "permanente": true,
       "orden_edu": 27,
       "fecha": "2026-12-26"
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT A-231: Meteorología adversa en Sasamón, Burgos km 137.0",
-      "descripcion": "Incidencia activa en A-231: Meteorología adversa en Sasamón, Burgos km 137.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.39427,-4.016803&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
     },
     {
       "titulo": "Información y Plazos de Matrícula Miranda 2026/2027 (CEPA Real Aquende)",
