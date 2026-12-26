@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "26-12-26 02:47",
+  "ultima_actualizacion": "26-12-26 03:02",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -135,7 +135,6 @@
         "educacion"
       ],
       "subcategoria": "educacion",
-      "link_caido": true,
       "centro_id": "ies_urbina",
       "orden_edu": 47
     },
@@ -153,7 +152,6 @@
         "educacion"
       ],
       "subcategoria": "educacion",
-      "link_caido": true,
       "centro_id": "ies_obarenes",
       "orden_edu": 47
     },
@@ -171,7 +169,6 @@
         "educacion"
       ],
       "subcategoria": "educacion",
-      "link_caido": true,
       "centro_id": "col_sscc",
       "orden_edu": 47
     },
