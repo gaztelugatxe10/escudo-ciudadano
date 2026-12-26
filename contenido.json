@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "26-12-26 20:46",
+  "ultima_actualizacion": "26-12-26 20:58",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1586,28 +1586,6 @@
       "orden_edu": 47
     },
     {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT AP-1: 3 tramos afectados",
-      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0 · Daños en infraestructura en Pancorbo, Burgos km 59.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT N-1: 2 tramos afectados",
-      "descripcion": "Incidencias activas en N-1: Vehículo detenido / averiado en Miranda de Ebro, Burgos km 319.093 · Vehículo detenido / averiado en Ameyugo, Burgos km 309.966.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.69098,-2.94669&z=13",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
-    },
-    {
       "titulo": "🚗 DGT: Puntos del Carné, Multas, Cambio de Domicilio Vehículo y Cita Burgos",
       "descripcion": "Consulta tu saldo de puntos, paga o recurre multas, cambia el domicilio fiscal al empadronarte en Miranda o tramita transferencias.",
       "enlace": "https://dgt.gob.es",
@@ -1732,6 +1710,17 @@
       ],
       "centro_id": "cons_miranda",
       "orden_edu": 47
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT N-120: Vehículo detenido / averiado en Melgar de Fernamental, Burgos km 162.347",
+      "descripcion": "Incidencia activa en N-120: Vehículo detenido / averiado en Melgar de Fernamental, Burgos km 162.347.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.40266,-4.234882&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
     },
     {
       "tipo": "ayuda",
@@ -1992,6 +1981,17 @@
       "descripcion": "Incidencia activa en A-1: Vehículo detenido / averiado en Cogollos, Burgos km 221.64.",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.194813,-3.6970584&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT N-1: Vehículo detenido / averiado en Ameyugo, Burgos km 309.966",
+      "descripcion": "Incidencia activa en N-1: Vehículo detenido / averiado en Ameyugo, Burgos km 309.966.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.66103,-3.045488&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-26",
       "tiempo_real": true

@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "26-12-26 20:32",
+  "ultima_actualizacion": "26-12-26 20:46",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1600,20 +1600,9 @@
       "tipo": "alerta",
       "categoria": "Alertas",
       "titulo": "🚨 DGT N-1: 2 tramos afectados",
-      "descripcion": "Incidencias activas en N-1: Vehículo detenido / averiado en Miranda de Ebro, Burgos km 321.032 · Vehículo detenido / averiado en Miranda de Ebro, Burgos km 319.093.",
+      "descripcion": "Incidencias activas en N-1: Vehículo detenido / averiado en Miranda de Ebro, Burgos km 319.093 · Vehículo detenido / averiado en Ameyugo, Burgos km 309.966.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.6987,-2.92635&z=13",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT A-231: 2 tramos afectados",
-      "descripcion": "Incidencias activas en A-231: Meteorología adversa en Sasamón, Burgos km 137.0 · Vehículo detenido / averiado en Melgar de Fernamental, Burgos km 111.999.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.39427,-4.016803&z=13",
+      "enlace": "https://www.google.com/maps?q=42.69098,-2.94669&z=13",
       "ambito": "Burgos",
       "fecha": "2026-12-26",
       "tiempo_real": true
@@ -1992,6 +1981,17 @@
       "descripcion": "Incidencia activa en N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2.",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT A-1: Vehículo detenido / averiado en Cogollos, Burgos km 221.64",
+      "descripcion": "Incidencia activa en A-1: Vehículo detenido / averiado en Cogollos, Burgos km 221.64.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.194813,-3.6970584&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-26",
       "tiempo_real": true
@@ -3627,7 +3627,7 @@
     "horario": "De 9:30h a 9:30h del día siguiente"
   },
   "tiempo_miranda": {
-    "code": 2,
+    "code": 3,
     "tmax": 12,
     "tmin": 1
   }
