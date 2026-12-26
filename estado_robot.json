@@ -1,5 +1,5 @@
 {
-  "ultima_revision": "26-12-26 18:47",
+  "ultima_revision": "26-12-26 19:02",
   "total_items": 275,
   "fuentes": {
     "AEMET": {
@@ -12,7 +12,7 @@
     },
     "Ayudas": {
       "ok": true,
-      "items": 46
+      "items": 47
     },
     "Miranda": {
       "ok": true,
@@ -262,6 +262,7 @@
     "https://www.educa.jcyl.es/es/resumenbocyl/orden-edu-1366-2026-4-diciembre-efectua-nombramiento-vicepr": "2026-12-23",
     "https://www.educa.jcyl.es/es/resumenbocyl/correccion-errores-orden-edu-478-2026-25-mayo-aprueba-calen": "2026-12-23",
     "https://www.educa.jcyl.es/es/resumenbocyl/orden-edu-1439-2026-17-diciembre-establece-servicio-atencio": "2026-12-23",
-    "https://www.educa.jcyl.es/es/resumenbocyl/orden-edu-1440-2026-17-diciembre-modifican-centros-publicos": "2026-12-23"
+    "https://www.educa.jcyl.es/es/resumenbocyl/orden-edu-1440-2026-17-diciembre-modifican-centros-publicos": "2026-12-23",
+    "https://saludcastillayleon.es": "2026-12-26"
   }
 }

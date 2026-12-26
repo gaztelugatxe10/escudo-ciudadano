@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "26-12-26 18:32",
+  "ultima_actualizacion": "26-12-26 18:47",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1495,12 +1495,13 @@
       "enlace": "https://mirandadeebro.es",
       "fuente": "Ayuntamiento de Miranda de Ebro",
       "categoria": "Miranda",
-      "subcategoria": "tramites",
+      "subcategoria": "bandos",
       "subcategorias": [
-        "tramites"
+        "bandos"
       ],
       "permanente": true,
-      "fecha": "2026-12-26"
+      "fecha": "2026-12-22",
+      "auditado_web": true
     },
     {
       "tipo": "ayuda",
@@ -1580,6 +1581,86 @@
       "ambito": "Burgos",
       "fecha": "2026-12-26",
       "tiempo_real": true
+    },
+    {
+      "titulo": "💼 Oficina Electrónica de Empleo ECYL (Ofertas y Cursos Gratuitos)",
+      "descripcion": "Consulta ofertas de empleo y formación en Miranda/Burgos (para inscribirte en ofertas del paro necesitas estar dado de alta como demandante ECYL y entrar con Cl@ve, certificado o usuario).",
+      "enlace": "https://jcyl.es",
+      "fuente": "ECYL — Junta de Castilla y León",
+      "categoria": "Ayudas",
+      "subcategoria": "empleo",
+      "subcategorias": [
+        "empleo",
+        "todo_el_ano"
+      ],
+      "permanente": true,
+      "fecha": "2026-12-26"
+    },
+    {
+      "titulo": "🚗 DGT: Puntos del Carné, Multas, Cambio de Domicilio Vehículo y Cita Burgos",
+      "descripcion": "Consulta tu saldo de puntos, paga o recurre multas, cambia el domicilio fiscal al empadronarte en Miranda o tramita transferencias.",
+      "enlace": "https://dgt.gob.es",
+      "fuente": "Dirección General de Tráfico",
+      "categoria": "Guías",
+      "subcategoria": "trafico",
+      "subcategorias": [
+        "trafico"
+      ],
+      "permanente": true,
+      "fecha": "2026-12-26"
+    },
+    {
+      "titulo": "🏭 Miranda Empresas, Vivero de Empresas y Suelo Industrial",
+      "descripcion": "Oficina municipal de promoción económica, asesoramiento a emprendedores, vivero de empresas y suelo industrial en Miranda de Ebro.",
+      "enlace": "https://mirandaempresas.com",
+      "fuente": "Miranda Empresas",
+      "categoria": "Miranda",
+      "subcategoria": "empresas",
+      "subcategorias": [
+        "empresas"
+      ],
+      "permanente": true,
+      "fecha": "2026-12-26"
+    },
+    {
+      "titulo": "🏦 Banco de España: Atención Gratuita (900 545 454), Simuladores Hipoteca y Reclamaciones",
+      "descripcion": "Simulador de deudores hipotecarios (Código Buenas Prácticas), cálculo de cuota/TAE, reclamación contra bancos y guía de herencias.",
+      "enlace": "https://bde.es",
+      "fuente": "Banco de España",
+      "categoria": "Guías",
+      "subcategoria": "dinero",
+      "subcategorias": [
+        "dinero"
+      ],
+      "permanente": true,
+      "fecha": "2026-12-26"
+    },
+    {
+      "titulo": "🏥 Sacyl: Cita Previa Centro de Salud (Miranda Este / Oeste) y Vacunación",
+      "descripcion": "Pide cita médica o de enfermería online en tu centro de salud de Miranda de Ebro y consulta campañas activas de vacunación.",
+      "enlace": "https://saludcastillayleon.es",
+      "fuente": "Sacyl — Junta de Castilla y León",
+      "categoria": "Ayudas",
+      "subcategoria": "salud",
+      "subcategorias": [
+        "salud",
+        "todo_el_ano"
+      ],
+      "permanente": true,
+      "fecha": "2026-12-26"
+    },
+    {
+      "titulo": "🛡️ Seguridad Social (Importass): Vida Laboral, Jubilación y Complemento Infancia IMV",
+      "descripcion": "Descarga tu vida laboral al instante, simula tu jubilación o consulta el Ingreso Mínimo Vital y complemento a la infancia.",
+      "enlace": "https://seg-social.gob.es",
+      "fuente": "Seguridad Social",
+      "categoria": "Guías",
+      "subcategoria": "dinero",
+      "subcategorias": [
+        "dinero"
+      ],
+      "permanente": true,
+      "fecha": "2026-12-26"
     },
     {
       "titulo": "Conservatorio Profesional de Música Dionisio Díez (Información y Tasas)",
@@ -2965,7 +3046,7 @@
       "enlace": "https://www.mirandadeebro.es/documentacion/subvenciones-a-clubes-y-asociaciones-de-cualquier-tipo-2026/",
       "ambito": "Miranda de Ebro",
       "permanente": true,
-      "fecha": "2026-12-26",
+      "fecha": "2026-05-28",
       "auditado_web": true
     },
     {

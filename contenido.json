@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "26-12-26 18:47",
+  "ultima_actualizacion": "26-12-26 19:02",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -186,6 +186,20 @@
         "empleo"
       ],
       "subcategoria": "empleo"
+    },
+    {
+      "titulo": "💼 Oficina Electrónica de Empleo ECYL (Ofertas y Cursos Gratuitos)",
+      "descripcion": "⏳ Plazo hasta 26/12/2026 · Consulta ofertas de empleo y formación en Miranda/Burgos (para inscribirte en ofertas del paro necesitas estar dado de alta como demandante ECYL y entrar con Cl@ve, certificado o usuario).",
+      "enlace": "https://jcyl.es",
+      "fuente": "ECYL — Junta de Castilla y León",
+      "categoria": "Ayudas",
+      "subcategoria": "empleo",
+      "subcategorias": [
+        "empleo"
+      ],
+      "permanente": true,
+      "fecha": "2026-12-26",
+      "auditado_web": true
     },
     {
       "titulo": "Bono Social Eléctrico y Térmico (Descuento Factura Luz y Calefacción)",
@@ -1583,18 +1597,15 @@
       "tiempo_real": true
     },
     {
-      "titulo": "💼 Oficina Electrónica de Empleo ECYL (Ofertas y Cursos Gratuitos)",
-      "descripcion": "Consulta ofertas de empleo y formación en Miranda/Burgos (para inscribirte en ofertas del paro necesitas estar dado de alta como demandante ECYL y entrar con Cl@ve, certificado o usuario).",
-      "enlace": "https://jcyl.es",
-      "fuente": "ECYL — Junta de Castilla y León",
-      "categoria": "Ayudas",
-      "subcategoria": "empleo",
-      "subcategorias": [
-        "empleo",
-        "todo_el_ano"
-      ],
-      "permanente": true,
-      "fecha": "2026-12-26"
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT N-122: 2 tramos afectados",
+      "descripcion": "Incidencias activas en N-122: Vehículo detenido / averiado en La Vid y Barrios, Burgos km 249.0 · Vehículo detenido / averiado en Aranda de Duero, Burgos km 270.929.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=41.62585,-3.457162&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
     },
     {
       "titulo": "🚗 DGT: Puntos del Carné, Multas, Cambio de Domicilio Vehículo y Cita Burgos",
@@ -1615,12 +1626,13 @@
       "enlace": "https://mirandaempresas.com",
       "fuente": "Miranda Empresas",
       "categoria": "Miranda",
-      "subcategoria": "empresas",
+      "subcategoria": "ayudas",
       "subcategorias": [
-        "empresas"
+        "ayudas"
       ],
       "permanente": true,
-      "fecha": "2026-12-26"
+      "fecha": "2026-12-26",
+      "auditado_web": true
     },
     {
       "titulo": "🏦 Banco de España: Atención Gratuita (900 545 454), Simuladores Hipoteca y Reclamaciones",
@@ -1794,17 +1806,6 @@
       "fecha": "2026-12-26"
     },
     {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT N-122: Vehículo detenido / averiado en La Vid y Barrios, Burgos km 249.0",
-      "descripcion": "Incidencia activa en N-122: Vehículo detenido / averiado en La Vid y Barrios, Burgos km 249.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.62585,-3.457162&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
-    },
-    {
       "titulo": "Comedor Escolar y Programa Activa-Madrugadores (Sagrada Familia)",
       "descripcion": "Madrugadores 07:45–09:30, Comedor (Gastronomía Cantábrica) 12:30–15:00 y Extraescolares AMPA.",
       "enlace": "https://safamiranda.blogspot.com/p/servicios.html",
@@ -1827,6 +1828,17 @@
       "permanente": true,
       "orden_edu": 33,
       "fecha": "2026-12-26"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT N-1: Vehículo detenido / averiado en Aranda de Duero, Burgos km 158.859",
+      "descripcion": "Incidencia activa en N-1: Vehículo detenido / averiado en Aranda de Duero, Burgos km 158.859.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=41.67475,-3.69549&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
     },
     {
       "tipo": "alerta",
@@ -1972,21 +1984,6 @@
       "ambito": "Burgos",
       "fecha": "2026-12-26",
       "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Miranda",
-      "titulo": "🚨 DGT N-1: Vehículo detenido / averiado en Burgos, Burgos km 245.327",
-      "descripcion": "Incidencia activa en N-1: Vehículo detenido / averiado en Burgos, Burgos km 245.327.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.363995,-3.6251073&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true,
-      "subcategoria": "bandos",
-      "subcategorias": [
-        "bandos"
-      ]
     },
     {
       "titulo": "Comedor Escolar: Normas y Solicitud de Plaza (CEIP Cervantes)",
