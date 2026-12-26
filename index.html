@@ -542,8 +542,16 @@
     html[data-vista="grande"] .header-title-row svg { transform: scale(1.12); }
     html[data-vista="media"] nav button, html[data-vista="grande"] nav button { font-size: clamp(11.5px, 3.5vw, 13.5px) !important; }
     #panel-perfil { max-height: 88vh; overflow-y: auto; }
-    .vista-pills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
-    .vista-pill { background: #f8fafc; border: 1.5px solid #e2e8f0; border-radius: 10px; padding: 10px 4px; text-align: center; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    .vista-pills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .vista-pill { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 10px; padding: 7px 4px; text-align: center; cursor: pointer; font-family: inherit; color: #1e3a8a; transition: all 0.15s; }
+    .cat-top-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 8px; }
+    .cat-mini-box { display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: 7px 10px; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 10px; color: #1e3a8a; font-size: 0.88rem; font-weight: 700; cursor: pointer; }
+    .cat-big-box { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 10px; padding: 9px 10px; margin-bottom: 8px; color: #1e3a8a; }
+    .cat-big-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; font-size: 0.96rem; font-weight: 800; }
+    .cat-mini-box .toggle-switch, .cat-big-head .toggle-switch { width: 38px; height: 20px; }
+    .cat-mini-box .toggle-slider::before, .cat-big-head .toggle-slider::before { width: 16px; height: 16px; }
+    .cat-mini-box .toggle-switch input:checked + .toggle-slider::before, .cat-big-head .toggle-switch input:checked + .toggle-slider::before { transform: translateX(18px); }
+    .aviso-cat-fija { display: none; background: #1e3a8a; color: #ffffff; font-size: 0.8rem; font-weight: 600; padding: 8px 10px; border-radius: 8px; margin-bottom: 8px; text-align: center; }
     .vista-pill .vp-t { display: block; font-size: 14px; font-weight: 700; color: #1e293b; white-space: nowrap; }
     .vista-pill .vp-d { display: block; font-size: 11px; color: #64748b; margin-top: 2px; }
     .vista-pill.activa { background: #eff6ff; border-color: #1d4ed8; box-shadow: 0 0 0 1px #1d4ed8; }
@@ -608,7 +616,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
         <h1 style="line-height:1.15;margin:12px 0 2px 0;letter-spacing:-0.2px;">Miranda al Día</h1>
       </div>
     </div>
-    <div class="ubicacion-franja" id="ubicacion-franja" style="background:transparent !important;border:none !important;border-radius:0;display:flex;align-items:center;position:relative;height:32px;padding:0 !important;margin-top:0;">
+    <div class="ubicacion-franja" id="ubicacion-franja" style="background:transparent !important;border:none !important;border-radius:0;display:flex;align-items:center;position:relative;min-height:38px;overflow:visible !important;padding:0 !important;margin-top:0;">
       <button type="button" class="hdr-pill-btn" onclick="filtrar('Buzón')" aria-label="Buzón Ciudadano" style="position:absolute;left:15.5%;transform:translateX(-50%);display:inline-flex;align-items:center;justify-content:center;gap:5px;min-width:94px;min-height:31px;padding:4px 11px;border-radius:10px;background:rgba(255,255,255,0.16);border:1.5px solid rgba(255,255,255,0.38);color:#ffffff;font-weight:700;cursor:pointer;white-space:nowrap;font-family:inherit;box-shadow:0 2px 6px rgba(15,23,42,0.12);"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg><span>Buzón</span></button>
       <button type="button" class="hdr-pill-btn" onclick="togglePerfil()" aria-label="Perfil" style="position:absolute;right:15.5%;transform:translateX(50%);display:inline-flex;align-items:center;justify-content:center;gap:5px;min-width:94px;min-height:31px;padding:4px 11px;border-radius:10px;background:rgba(255,255,255,0.16);border:1.5px solid rgba(255,255,255,0.38);color:#ffffff;font-weight:700;cursor:pointer;white-space:nowrap;font-family:inherit;box-shadow:0 2px 6px rgba(15,23,42,0.12);"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.8-3.6 5-5.5 8-5.5s6.2 1.9 8 5.5"/></svg><span>Perfil</span></button>
     </div>
@@ -619,36 +627,35 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
 
   <!-- ===== PANEL PERFIL ===== -->
   <div id="panel-perfil" role="dialog" aria-modal="true" aria-labelledby="panel-titulo">
-    <h2 id="panel-titulo">⚙️ Perfil</h2>
-    
+    <h2 id="panel-titulo">Perfil</h2>
     <div class="perfil-grupo">
-      <label style="font-size:1.12rem;font-weight:700;display:flex;align-items:center;gap:8px;margin-bottom:10px;"><span style="font-size:1.45rem;line-height:1;">👁️</span><span>Tamaño de letra y pantalla</span></label>
+      <label style="font-size:1.12rem;font-weight:700;display:block;margin-bottom:10px;">Tamaño de letra y pantalla</label>
       <div class="vista-pills">
         <button type="button" class="vista-pill" data-v="normal" onclick="cambiarVistaDirecto('normal')"><span class="vp-t">Normal</span><span class="vp-d">Estándar</span></button>
         <button type="button" class="vista-pill" data-v="media" onclick="cambiarVistaDirecto('media')"><span class="vp-t">Media</span><span class="vp-d">Cómoda</span></button>
         <button type="button" class="vista-pill" data-v="grande" onclick="cambiarVistaDirecto('grande')"><span class="vp-t">Grande</span><span class="vp-d">Lectura fácil</span></button>
       </div>
     </div>
-
     <div class="perfil-grupo">
-      <label>📋 Categorías activas</label>
-      <div class="toggle-grid" id="toggles-categorias">
-        <!-- Se llena dinámicamente -->
+      <label style="font-size:1.12rem;font-weight:700;display:block;margin-bottom:10px;">Categorías activas</label>
+      <div class="cat-top-2">
+        <div class="cat-mini-box" onclick="avisarCatProtegida()"><span>Urgencias</span><label class="toggle-switch" style="pointer-events:none;"><input type="checkbox" checked disabled><span class="toggle-slider"></span></label></div>
+        <div class="cat-mini-box" onclick="avisarCatProtegida()"><span>Alertas</span><label class="toggle-switch" style="pointer-events:none;"><input type="checkbox" checked disabled><span class="toggle-slider"></span></label></div>
+      </div>
+      <div id="aviso-cat-fija" class="aviso-cat-fija" role="status">Por su seguridad, esta categoría no se puede apagar.</div>
+      <div class="cat-big-box">
+        <div class="cat-big-head"><span>Ayudas</span><label class="toggle-switch"><input type="checkbox" id="sw-cat-Ayudas" onchange="toggleCatNotif('Ayudas', this.checked)"><span class="toggle-slider"></span></label></div>
+        <div id="grid-notif-ayudas" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;"></div>
+      </div>
+      <div class="cat-big-box">
+        <div class="cat-big-head"><span>Miranda</span><label class="toggle-switch"><input type="checkbox" id="sw-cat-Miranda" onchange="toggleCatNotif('Miranda', this.checked)"><span class="toggle-slider"></span></label></div>
+        <div id="grid-notif-miranda" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;"></div>
       </div>
     </div>
-    
-            <div class="perfil-grupo" id="grupo-notif-botones">
-      <label style="font-size:1.05rem;font-weight:700;display:block;margin-bottom:4px;">🔔 Avisos que quiero recibir</label>
-      <p style="font-size:0.8rem;color:#475569;margin:0 0 8px;">Urgencias y Alertas están siempre activas. Aquí eliges qué botones muestran globito de novedad (siempre podrás entrar a verlos):</p>
-      <div style="font-size:0.78rem;font-weight:700;color:#1d4ed8;margin:6px 0 4px;">Ayudas</div>
-      <div id="grid-notif-ayudas" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-bottom:8px;"></div>
-      <div style="font-size:0.78rem;font-weight:700;color:#1d4ed8;margin:6px 0 4px;">Miranda</div>
-      <div id="grid-notif-miranda" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;"></div>
-    </div>
     <div style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:9px 11px;font-size:0.78rem;color:#1e3a8a;margin-bottom:10px;">
-      <b>🛡️ Información ciudadana verificada:</b> Sin registro, sin cookies rastreadoras y 100 % conectada a organismos oficiales públicos.
+      <b>Información ciudadana verificada:</b> Sin registro, sin cookies rastreadoras y 100 % conectada a organismos oficiales públicos.
     </div>
-        <button class="btn-guardar-perfil" onclick="guardarPerfil()">✅ Guardar y cerrar</button>
+    <button class="btn-guardar-perfil" onclick="cerrarPerfil()">Guardar</button>
     <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:8px;padding:9px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-weight:700;cursor:pointer;">Buscar última versión (v170)</button>
   </div>
 
@@ -740,7 +747,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
       cargarPerfil();
       await cargarDatos();
       actualizarUbicacionFranja();
-      renderizarToggles();
+      pintarInterruptoresNotif();
       marcarVisto(filtroActual);
       renderizar(datos);
       setupBuscador();
@@ -815,7 +822,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
         overlay.classList.add('activo');
         document.body.style.overflow = 'hidden';
         // Actualizar toggles por si cambió perfil
-        renderizarToggles();
+        pintarInterruptoresNotif();
         panel.scrollTop = 0;
       }
     }
@@ -1274,6 +1281,17 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
       Miranda: [['info_local','Local'],['educacion','Educación'],['cultura','Cultura'],['ayudas','Ayudas'],['bandos','Bandos'],['mirandes','Mirandés']]
     };
     function _getNotifOff() { try { return JSON.parse(localStorage.getItem('mad_notif_off') || '{}'); } catch (e) { return {}; } }
+    function avisarCatProtegida() {
+      const el = document.getElementById('aviso-cat-fija'); if (!el) return;
+      el.style.display = 'block'; clearTimeout(window._tCatFija);
+      window._tCatFija = setTimeout(() => { el.style.display = 'none'; }, 2800);
+    }
+    function toggleCatNotif(cat, activar) {
+      const off = _getNotifOff();
+      _MAP_NOTIF[cat].forEach(([k]) => { if (activar) delete off[cat + ':' + k]; else off[cat + ':' + k] = true; });
+      try { localStorage.setItem('mad_notif_off', JSON.stringify(off)); } catch (e) {}
+      pintarInterruptoresNotif(); actualizarBadges();
+    }
     function toggleNotifBoton(cat, sub) {
       const off = _getNotifOff(), k = cat + ':' + sub;
       if (off[k]) delete off[k]; else off[k] = true;
@@ -1284,11 +1302,12 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
       const off = _getNotifOff();
       ['Ayudas', 'Miranda'].forEach(cat => {
         const el = document.getElementById(cat === 'Ayudas' ? 'grid-notif-ayudas' : 'grid-notif-miranda');
-        if (!el) return;
+        if (!el) return; let algunoOn = false;
         el.innerHTML = _MAP_NOTIF[cat].map(([k, nom]) => {
-          const on = !off[cat + ':' + k];
-          return '<button type="button" onclick="toggleNotifBoton(\'' + cat + '\',\'' + k + '\')" style="padding:7px 4px;border-radius:8px;font-size:0.78rem;font-weight:700;cursor:pointer;border:1.5px solid ' + (on ? '#2563eb' : '#cbd5e1') + ';background:' + (on ? '#eff6ff' : '#f8fafc') + ';color:' + (on ? '#1d4ed8' : '#64748b') + ';">' + nom + '</button>';
+          const on = !off[cat + ':' + k]; if (on) algunoOn = true;
+          return '<button type="button" onclick="toggleNotifBoton(\'' + cat + '\',\'' + k + '\')" style="padding:7px 4px;border-radius:8px;font-size:0.78rem;font-weight:700;cursor:pointer;border:1.5px solid ' + (on ? '#2563eb' : '#cbd5e1') + ';background:' + (on ? '#ffffff' : '#f8fafc') + ';color:' + (on ? '#1d4ed8' : '#64748b') + ';opacity:' + (on ? '1' : '0.72') + ';">' + nom + '</button>';
         }).join('');
+        const sw = document.getElementById('sw-cat-' + cat); if (sw) sw.checked = algunoOn;
       });
     }
     setTimeout(pintarInterruptoresNotif, 150);
