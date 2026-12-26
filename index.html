@@ -531,16 +531,15 @@
     .btn-perfil { font-size: 1rem !important; padding: 8px 14px !important; font-weight: 700 !important; }
     html[data-vista="media"] { font-size: 18.5px; }
     html[data-vista="grande"] { font-size: 21px; }
-    html[data-vista="media"] .hdr-pill-btn { font-size: 1.05rem !important; padding: 9px 16px !important; white-space: nowrap; }
-    html[data-vista="grande"] .hdr-pill-btn { font-size: 1.1rem !important; padding: 10px 18px !important; white-space: nowrap; }
-    @media (max-width: 600px) {
-      .header-top { align-items: center !important; gap: 8px !important; }
-      html[data-vista="media"] h1 { font-size: 27px !important; }
-      html[data-vista="grande"] h1 { font-size: 30px !important; }
-      html[data-vista="media"] .hdr-pill-btn { font-size: 15px !important; padding: 5px 12px !important; }
-      html[data-vista="grande"] .hdr-pill-btn { font-size: 17px !important; padding: 5px 13px !important; }
-      html[data-vista="media"] #ubicacion-texto, html[data-vista="grande"] #ubicacion-texto { font-size: clamp(0.75rem, 3.3vw, 0.92rem) !important; }
-    }
+    .hdr-pill-btn { font-size: 13.5px !important; padding: 4px 11px !important; }
+    html[data-vista="media"] h1 { font-size: 27px !important; }
+    html[data-vista="grande"] h1 { font-size: 30px !important; }
+    html[data-vista="media"] .hdr-pill-btn { font-size: 15.5px !important; padding: 6px 14px !important; }
+    html[data-vista="grande"] .hdr-pill-btn { font-size: 17.5px !important; padding: 7px 16px !important; }
+    html[data-vista="media"] .hdr-pill-btn svg { width: 16px; height: 16px; }
+    html[data-vista="grande"] .hdr-pill-btn svg { width: 18px; height: 18px; }
+    html[data-vista="media"] .header-title-row svg { transform: scale(1.06); }
+    html[data-vista="grande"] .header-title-row svg { transform: scale(1.12); }
     html[data-vista="media"] nav button, html[data-vista="grande"] nav button { font-size: clamp(11.5px, 3.5vw, 13.5px) !important; }
     #panel-perfil { max-height: 88vh; overflow-y: auto; }
     .vista-pills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
