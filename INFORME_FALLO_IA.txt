@@ -1,4 +1,16 @@
-INFORME MIRANDA AL DIA | SW v161 | Miranda='Mi Ciudad' | Botones: 2x3 (6 Ayudas, 6 Miranda) | Revision: 26-12-26 02:17 | Items: 267
+INFORME MIRANDA AL DIA | SW v161 | Miranda='Mi Ciudad' | Botones: 2x3 (6 Ayudas, 6 Miranda) | Revision: 26-12-26 02:31 | Items: 267
 Repo: gaztelugatxe10/escudo-ciudadano | Despertador: cron-job.org -> workflow_dispatch (actualizar.yml)
-Fallos seguidos: 0 | Enlaces caidos:
-Ninguno (0 caídos)
+Fallos seguidos: 1 | Enlaces caidos:
+- Bono alquiler joven en la Comunidad de Castilla y León -> HTTP 503
+- Subvenciones destinadas a financiar proyectos de expansión internacion -> HTTP 503
+- Subvenciones para facilitar la obtención del permiso de conducción de  -> HTTP 503
+- Subvenciones para la financiación de actividades de participación educ -> HTTP 503
+- Subvenciones del programa de formación a la carta en empresas con cará -> HTTP 503
+- Subvenciones del Programa de formación de trabajadores ocupados en emp -> HTTP 503
+- Subvenciones para la financiación de costes salariales de trabajadores -> HTTP 503
+- Ayudas a inversiones materiales e inmateriales en instalaciones de tra -> HTTP 503
+- Subvenciones destinadas a favorecer la digitalización básica en las mi -> HTTP 503
+- Ayudas a la suscripción de pólizas de seguros agrarios incluidos en lo -> HTTP 503
+- Ayudas a la vacunación frente a salmonela en avicultura de puesta (202 -> HTTP 503
+- Subvenciones para la financiación del programa específico de itinerari -> HTTP 503
+- Ayuda económica a las mujeres víctimas de violencia de género -> HTTP 503
