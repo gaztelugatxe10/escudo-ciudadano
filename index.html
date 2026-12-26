@@ -585,7 +585,7 @@ function _notificarFalloAdmin(msg) {
     fetch(['https:/', 'formsubmit' + '.co', 'ajax', 'a78b2502ec257c7c8af1f62655814cf6'].join('/'), {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-      body: JSON.stringify({ _subject: '[ALERTA TECNICA APP v171] ' + String(msg).slice(0, 80), fallo: String(msg).slice(0, 600), pantalla: window.innerWidth + 'x' + window.innerHeight })
+      body: JSON.stringify({ _subject: '[ALERTA TECNICA APP v172] ' + String(msg).slice(0, 80), fallo: String(msg).slice(0, 600), pantalla: window.innerWidth + 'x' + window.innerHeight })
     }).catch(() => {});
   } catch (e) {}
 }
@@ -599,7 +599,7 @@ function _mostrarErrorPantalla(msg) {
     box.style.cssText = 'position:fixed;top:10px;left:10px;right:10px;z-index:99999;background:#fef2f2;border:2px solid #dc2626;color:#991b1b;border-radius:12px;padding:12px;font-size:0.82rem;box-shadow:0 8px 24px rgba(0,0,0,0.25);';
     (document.body || document.documentElement).appendChild(box);
   }
-  const txt = '🚨 FALLO EN APP (v171):\n' + window._erroresApp.join('\n---\n');
+  const txt = '🚨 FALLO EN APP (v172):\n' + window._erroresApp.join('\n---\n');
   box.innerHTML = '<div style="font-weight:800;margin-bottom:6px;">⚠️ Se ha detectado un fallo técnico en la app</div>' +
     '<pre style="white-space:pre-wrap;word-break:break-word;background:#fff;padding:6px;border-radius:6px;max-height:140px;overflow:auto;margin-bottom:8px;">' + txt.replace(/</g,'&lt;') + '</pre>' +
     '<button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(window._erroresApp.join(\'\\n\')).then(()=>alert(\'✅ Error copiado. Pégalo en el chat.\'))" style="background:#dc2626;color:#fff;border:none;border-radius:8px;padding:6px 10px;font-weight:700;margin-right:6px;">📋 Copiar error</button>' +
@@ -615,7 +615,21 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
     <div class="header-top" style="justify-content:center;padding:0;">
       <div class="header-title-row" style="display:flex;flex-direction:column;align-items:center;text-align:center;width:100%;gap:3px;">
     <div style="display:flex;align-items:center;justify-content:space-between;width:100%;padding:5px 2px 0;margin-bottom:0;" aria-hidden="true"><svg width="38" height="38" viewBox="0 0 38 38" fill="none"><path d="M19 3.5V8M17 5.5H21" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/><path fill-rule="evenodd" clip-rule="evenodd" d="M15.5 8H22.5V11.5L29 16.5H9L15.5 11.5V8ZM19 9.2C18.1 9.2 17.5 9.8 17.5 10.6V11.5H20.5V10.6C20.5 9.8 19.9 9.2 19 9.2Z" fill="#ffffff"/><path fill-rule="evenodd" clip-rule="evenodd" d="M10.5 16.5H27.5V26.5H21.8V21C21.8 19.2 16.2 19.2 16.2 21V26.5H10.5V16.5ZM12.8 19H14.8V21.5H12.8V19ZM23.2 19H25.2V21.5H23.2V19Z" fill="#ffffff"/><path d="M4 31Q19 26.5 34 31L36 34H2L4 31Z" fill="#ffffff"/></svg><svg width="36" height="36" viewBox="0 0 36 36" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M5 12V8H8.5V10.5H11.5V8H15V12H16.5V9H19.5V11H21V9H24V12H25.5V8H29V10.5H31.5V8H33V12L31 15V29H20.5V22.5C20.5 20.5 15.5 20.5 15.5 22.5V29H7V15L5 12ZM10.5 16H13V20H10.5V16ZM23 16H25.5V20H23V16Z" fill="#ffffff"/></svg><span class="logo" onclick="toquePuenteAdmin()" style="display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;cursor:pointer;"><svg width="52" height="42" viewBox="0 0 44 36" fill="none"><path d="M4 13 H40 V16.5 H4 Z" fill="#ffffff"/><path d="M5 11.2 H39" stroke="#bae6fd" stroke-width="1.6" stroke-linecap="round"/><path d="M6 16.5 H38 V25 H33.5 V21.5 C33.5 18.8 29.5 18.8 29.5 21.5 V25 H24 V21.2 C24 18.2 20 18.2 20 21.2 V25 H14.5 V21.5 C14.5 18.8 10.5 18.8 10.5 21.5 V25 H6 Z" fill="#ffffff"/><polygon points="14.5,17 16.2,25 12.8,25" fill="#bae6fd"/><polygon points="29.5,17 31.2,25 27.8,25" fill="#bae6fd"/><path d="M4 28.2 Q10 26.4 16 28.2 T28 28.2 T40 28.2" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round"/><path d="M8 32.2 Q13.5 30.8 19 32.2 T30 32.2 T38 32.2" stroke="#bae6fd" stroke-width="1.8" stroke-linecap="round"/></svg></span><svg width="36" height="36" viewBox="0 0 36 36" fill="none"><rect x="14" y="5" width="8" height="2.2" rx="1.1" fill="#ffffff"/><path fill-rule="evenodd" clip-rule="evenodd" d="M12 8H24C26.2 8 28 9.8 28 12V21C28 23.2 26.2 25 24 25H12C9.8 25 8 23.2 8 21V12C8 9.8 9.8 8 12 8ZM11.5 11.2C11.2 11.2 11 11.4 11 11.7V16.5C11 16.8 11.2 17 11.5 17H24.5C24.8 17 25 16.8 25 16.5V11.7C25 11.4 24.8 11.2 24.5 11.2H11.5ZM12.5 22.6C13.4 22.6 14.1 21.9 14.1 21C14.1 20.1 13.4 19.4 12.5 19.4C11.6 19.4 10.9 20.1 10.9 21C10.9 21.9 11.6 22.6 12.5 22.6ZM23.5 22.6C24.4 22.6 25.1 21.9 25.1 21C25.1 20.1 24.4 19.4 23.5 19.4C22.6 19.4 21.9 20.1 21.9 21C21.9 21.9 22.6 22.6 23.5 22.6Z" fill="#ffffff"/><path d="M11 25.5L8 31M25 25.5L28 31M10 28.5H26" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round"/></svg><svg width="38" height="38" viewBox="0 0 38 38" fill="none"><path d="M9 9.5L7 5.5L12.5 7.5L16 4.5L19 7.5L22 4.5L25.5 7.5L31 5.5L29 9.5H9Z" fill="#ffffff"/><path fill-rule="evenodd" clip-rule="evenodd" d="M7.5 11H30.5L19 35L7.5 11ZM12.8 14H25.2L19 27.2L12.8 14Z" fill="#ffffff"/><path d="M14.5 20.5H23.5V22.8H21.8V21.5C21.8 20.8 20.4 20.8 20.4 21.5V22.8H17.6V21.5C17.6 20.8 16.2 20.8 16.2 21.5V22.8H14.5V20.5Z" fill="#ffffff"/><path d="M14 16.2L19 18.2L24 16.2L21.5 19.2H16.5L14 16.2Z" fill="#ffffff"/><text x="9.6" y="14.6" fill="#1e40af" font-size="3.6" font-weight="900" font-family="sans-serif">C</text><text x="26.1" y="14.6" fill="#1e40af" font-size="3.6" font-weight="900" font-family="sans-serif">D</text><text x="17.5" y="31.5" fill="#1e40af" font-size="3.6" font-weight="900" font-family="sans-serif">M</text></svg></div>
-        <h1 style="line-height:1.15;margin:12px 0 2px 0;letter-spacing:-0.2px;">Miranda al Día</h1>
+        <div style="display:grid;grid-template-columns:1fr auto 1fr;align-items:center;width:100%;gap:6px;margin:10px 0 2px 0;">
+          <div style="display:flex;justify-content:flex-start;">
+            <button type="button" onclick="abrirGuiaApp()" aria-label="Guía de uso de la aplicación" style="display:inline-flex;align-items:center;justify-content:center;gap:4px;min-width:74px;max-width:86px;min-height:30px;padding:3px 7px;border-radius:10px;background:rgba(255,255,255,0.16);border:1.5px solid rgba(255,255,255,0.38);color:#ffffff;font-size:0.72rem;font-weight:800;text-decoration:none;white-space:nowrap;box-shadow:0 2px 6px rgba(15,23,42,0.12);cursor:pointer;font-family:inherit;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+              <span>Guía</span>
+            </button>
+          </div>
+          <h1 style="line-height:1.15;margin:0;letter-spacing:-0.2px;text-align:center;">Miranda al Día</h1>
+          <div style="display:flex;justify-content:flex-end;">
+            <a id="widget-tiempo-miranda" href="https://www.aemet.es/es/eltiempo/prediccion/municipios/miranda-de-ebro-id09219" target="_blank" rel="noopener noreferrer" aria-label="El tiempo en Miranda de Ebro en AEMET" title="Ver previsión de más días en AEMET Miranda de Ebro" style="display:inline-flex;align-items:center;justify-content:center;gap:4px;min-width:74px;max-width:86px;min-height:30px;padding:3px 7px;border-radius:10px;background:rgba(255,255,255,0.16);border:1.5px solid rgba(255,255,255,0.38);color:#ffffff;font-size:0.72rem;font-weight:800;text-decoration:none;white-space:nowrap;box-shadow:0 2px 6px rgba(15,23,42,0.12);">
+              <span id="tiempo-ico" style="display:inline-flex;align-items:center;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></span>
+              <span id="tiempo-temp">--°/--°</span>
+            </a>
+          </div>
+        </div>
       </div>
     </div>
     <div class="ubicacion-franja" id="ubicacion-franja" style="background:transparent !important;border:none !important;border-radius:0;display:flex;align-items:center;position:relative;min-height:38px;overflow:visible !important;padding:0 !important;margin-top:0;">
@@ -648,18 +662,18 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
       <p style="font-size:0.8rem;color:#1e3a8a;margin:0 0 8px;">Pulse sobre el botón del que no quiera recibir notificaciones.</p>
       <div class="cat-big-box">
         <div class="cat-big-head"><span>Ayudas</span><label class="toggle-switch"><input type="checkbox" id="sw-cat-Ayudas" onchange="toggleCatNotif('Ayudas', this.checked)"><span class="toggle-slider"></span></label></div>
-        <div id="grid-notif-ayudas" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:32px 32px !important;gap:6px;"></div>
+        <div id="grid-notif-ayudas" style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:32px 32px !important;gap:6px;"></div>
       </div>
       <div class="cat-big-box">
         <div class="cat-big-head"><span>Miranda</span><label class="toggle-switch"><input type="checkbox" id="sw-cat-Miranda" onchange="toggleCatNotif('Miranda', this.checked)"><span class="toggle-slider"></span></label></div>
-        <div id="grid-notif-miranda" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:32px 32px !important;gap:6px;"></div>
+        <div id="grid-notif-miranda" style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:32px 32px !important;gap:6px;"></div>
       </div>
     </div>
     <div style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:7px 10px;font-size:0.75rem;color:#1e3a8a;margin-bottom:8px;">
       <b>Información ciudadana verificada:</b> Sin registro, sin cookies rastreadoras y 100 % conectada a organismos oficiales públicos.
     </div>
     <button class="btn-guardar-perfil" style="padding:10px;" onclick="cerrarPerfil()">Guardar</button>
-    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:6px;padding:7px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-weight:700;cursor:pointer;">Buscar última versión (v171)</button>
+    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:6px;padding:7px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-weight:700;cursor:pointer;">Buscar última versión (v172)</button>
   </div>
 
 
@@ -885,7 +899,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
         datos = json.contenido || [];
         farmaciaGuardia = json.farmacia_guardia || null;
         const pie = document.getElementById('pie-actualizacion');
-        window._ultimaFechaDatos = json.ultima_actualizacion || 'Recién actualizado'; if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#16a34a;margin-right:6px;vertical-align:middle;"></span>Versión v171 · Datos: ' + escHtml(window._ultimaFechaDatos);
+        window._ultimaFechaDatos = json.ultima_actualizacion || 'Recién actualizado'; if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#16a34a;margin-right:6px;vertical-align:middle;"></span>Versión v172 · Datos: ' + escHtml(window._ultimaFechaDatos);
       } catch (e) {
         console.error("Error al cargar datos:", e);
         if (window._erroresApp) window._erroresApp.push('CargaDatos: ' + (e.message || e));
@@ -1324,9 +1338,9 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
         const r = await fetch('./sw.js?t=' + Date.now(), { cache: 'no-store' });
         if (!r.ok) return;
         const txt = await r.text(), m = txt.match(/escudo-ciudadano-(v\d+)/);
-        if (m && m[1] && m[1] !== 'v171') {
+        if (m && m[1] && m[1] !== 'v172') {
           const pie = document.getElementById('pie-actualizacion');
-          if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#eab308;margin-right:6px;vertical-align:middle;"></span>Versión v171 · Actualización (' + escHtml(m[1]) + ') disponible<br><button type="button" onclick="forzarActualizacionApp()" style="margin-top:6px;background:#2563eb;color:#fff;border:none;padding:8px 16px;border-radius:999px;font-weight:800;font-size:0.82rem;cursor:pointer;box-shadow:0 2px 6px rgba(37,99,235,0.28);">Actualizar ahora</button>';
+          if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#eab308;margin-right:6px;vertical-align:middle;"></span>Versión v172 · Actualización (' + escHtml(m[1]) + ') disponible<br><button type="button" onclick="forzarActualizacionApp()" style="margin-top:6px;background:#2563eb;color:#fff;border:none;padding:8px 16px;border-radius:999px;font-weight:800;font-size:0.82rem;cursor:pointer;box-shadow:0 2px 6px rgba(37,99,235,0.28);">Actualizar ahora</button>';
         }
       } catch (e) {}
     }
@@ -1513,10 +1527,57 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
       if (e.key === 'Escape') { cerrarModalVista(); cerrarPerfil(); }
     });
 
+    
+    // ===== TIEMPO REAL MIRANDA DE EBRO (REFRESCO CADA 30 MIN + ENLACE AEMET) =====
+    function iconoBlancoTiempo(code) {
+      const s = 'width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"';
+      if (code === 0 || code === 1) return `<svg ${s}><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>`;
+      if (code === 2) return `<svg ${s}><path d="M12 2v2M4.93 4.93l1.41 1.41M20 12h2M17.47 17.47l1.41 1.41M2 12h2"/><path d="M17.5 19H9a5 5 0 1 1 1.2-9.85 6 6 0 0 1 11.3 2.85A4 4 0 0 1 17.5 19Z"/></svg>`;
+      if (code === 3) return `<svg ${s}><path d="M17.5 19H9a5 5 0 1 1 .9-9.92 6.5 6.5 0 0 1 12.1 2.42A4 4 0 0 1 17.5 19Z"/></svg>`;
+      if (code === 45 || code === 48) return `<svg ${s}><path d="M4 10h16M3 14h18M5 18h14"/><path d="M7 7a5 5 0 0 1 10 0"/></svg>`;
+      if ((code >= 71 && code <= 77) || code === 85 || code === 86) return `<svg ${s}><path d="M17.5 16H9a5 5 0 1 1 .9-9.92 6.5 6.5 0 0 1 12.1 2.42A4 4 0 0 1 17.5 16Z"/><path d="M8 20h.01M12 21h.01M16 20h.01"/></svg>`;
+      if (code >= 95) return `<svg ${s}><path d="M17.5 16H9a5 5 0 1 1 .9-9.92 6.5 6.5 0 0 1 12.1 2.42A4 4 0 0 1 17.5 16Z"/><polyline points="13 12 10 17 14 17 11 22"/></svg>`;
+      return `<svg ${s}><path d="M17.5 16H9a5 5 0 1 1 .9-9.92 6.5 6.5 0 0 1 12.1 2.42A4 4 0 0 1 17.5 16Z"/><path d="M8 19v2M12 19v2M16 19v2"/></svg>`;
+    }
+    async function actualizarTiempoMiranda() {
+      try {
+        const u = 'https://api.open-meteo' + '.com/v1/forecast?latitude=42.6865&longitude=-2.9469&current=weather_code&daily=temperature_2m_max,temperature_2m_min&timezone=Europe%2FMadrid&forecast_days=1';
+        const r = await fetch(u, { cache: 'no-store' });
+        if (!r.ok) return;
+        const d = await r.json();
+        const code = d?.current?.weather_code ?? 0;
+        const tmax = Math.round(d?.daily?.temperature_2m_max?.[0]);
+        const tmin = Math.round(d?.daily?.temperature_2m_min?.[0]);
+        const elIco = document.getElementById('tiempo-ico');
+        const elTmp = document.getElementById('tiempo-temp');
+        if (elIco) elIco.innerHTML = iconoBlancoTiempo(code);
+        if (elTmp && !isNaN(tmax) && !isNaN(tmin)) elTmp.textContent = `${tmax}°/${tmin}°`;
+      } catch (e) {}
+    }
+    actualizarTiempoMiranda();
+    setInterval(actualizarTiempoMiranda, 30 * 60 * 1000);
+
     // ===== INICIO =====
     init();
   </script>
 <script>if('serviceWorker' in navigator){navigator.serviceWorker.register('./sw.js').then(r=>{r.update();});}</script>
+
+<div id="modal-guia-app" style="display:none;position:fixed;inset:0;background:rgba(15,23,42,0.58);z-index:9998;align-items:center;justify-content:center;padding:14px;">
+  <div style="background:#ffffff;border-top:5px solid #1d4ed8;border-radius:16px;max-width:520px;width:100%;padding:16px;box-shadow:0 14px 34px rgba(0,0,0,0.28);max-height:86vh;overflow-y:auto;text-align:left;color:#1e293b;line-height:1.45;">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;position:sticky;top:-16px;background:#ffffff;padding:6px 0;border-bottom:1px solid #e2e8f0;">
+      <strong style="font-size:1rem;color:#1e3a8a;">❓ Guía completa · Miranda al Día</strong>
+      <button type="button" onclick="document.getElementById('modal-guia-app').style.display='none'" style="background:#1d4ed8;color:#fff;border:none;border-radius:8px;padding:6px 12px;font-weight:700;cursor:pointer;">Cerrar</button>
+    </div>
+    <p style="font-size:0.86rem;margin-bottom:10px;"><b>¿Qué es esta app?</b> Una herramienta gratuita y sin registro que reúne en un solo sitio las alertas, ayudas, trámites y servicios oficiales de <b>Miranda de Ebro</b>.</p>
+    <p style="font-size:0.84rem;margin-bottom:8px;"><b>🔝 Cabecera superior:</b><br>• <b>❓ Guía (izquierda):</b> Abre esta ayuda.<br>• <b>☀️ Tiempo (derecha):</b> Temperatura máxima y mínima de hoy en Miranda (se actualiza cada 30 min) con enlace directo a AEMET.<br>• <b>Buzón y Perfil:</b> Envía sugerencias o elige letra <b>Normal, Media o Grande</b> y activa/apaga avisos.</p>
+    <p style="font-size:0.84rem;margin-bottom:8px;"><b>🚨 1. Urgencias:</b> Llamada directa al 112, Policía, Bomberos, Hospital, <b>Farmacia de Guardia de hoy</b>, Bus Urbano, Trenes Renfe y 016.</p>
+    <p style="font-size:0.84rem;margin-bottom:8px;"><b>⚠️ 2. Alertas:</b> Avisos activos de tiempo (AEMET), carreteras (DGT AP-1/N-I), cortes en Miranda y estafas (INCIBE 017).</p>
+    <p style="font-size:0.84rem;margin-bottom:8px;"><b>💶 3. Ayudas (8 apartados):</b><br>• <b>Continuas:</b> Ayudas abiertas todo el año.<br>• <b>Vivienda:</b> Alquiler, reformas y eficiencia.<br>• <b>Familia:</b> Natalidad, conciliación y juventud.<br>• <b>Mayores:</b> Dependencia (983 415 194 / 012), Club de los 60 y jubilación.<br>• <b>Becas:</b> Estudios, libros RELEO y transporte.<br>• <b>Empleo:</b> Oposiciones/bolsas Miranda y CyL, ECYL y autónomos.<br>• <b>Energía:</b> Bono Social Eléctrico y placas.<br>• <b>Salud:</b> Cita previa Sacyl Miranda Este/Oeste y vacunas.</p>
+    <p style="font-size:0.84rem;margin-bottom:8px;"><b>🏛️ 4. Miranda (8 apartados):</b><br>• <b>Local:</b> Noticias municipales, obras y transporte.<br>• <b>Educación:</b> Los 13 colegios, institutos y FP de Miranda.<br>• <b>Cultura:</b> Cine, teatro, biblioteca y talleres vigentes.<br>• <b>Ayudas:</b> Subvenciones y empleo del Ayuntamiento.<br>• <b>Bandos:</b> Bandos y avisos municipales.<br>• <b>Mirandés:</b> Noticias oficiales del CD Mirandés.<br>• <b>Trámites:</b> Impresos oficiales, calendario fiscal de recibos, pago online y Hacienda Miranda.<br>• <b>Empresas:</b> Miranda Empresas, vivero y suelo industrial.</p>
+    <p style="font-size:0.84rem;margin-bottom:0;"><b>🔍 Buscador y regla de 3 días:</b> En cada botón ves las novedades de los últimos <b>3 días</b> (rescatando hasta 5 días si hay pocas) y todas las ayudas con plazo abierto. Para buscar cosas anteriores (hasta 30 días), usa la barra superior <b>Buscar en toda la app</b>.</p>
+  </div>
+</div>
+<script>function abrirGuiaApp(){ const m=document.getElementById('modal-guia-app'); if(m) m.style.display='flex'; }</script>
 
 <div id="modal-admin" style="display:none;position:fixed;inset:0;background:rgba(15,23,42,0.55);z-index:9999;align-items:center;justify-content:center;padding:16px;">
   <div style="background:#ffffff;border-left:5px solid #2563eb;border-radius:14px;max-width:440px;width:100%;padding:18px;box-shadow:0 12px 30px rgba(0,0,0,0.25);max-height:88vh;overflow-y:auto;">
@@ -1561,7 +1622,7 @@ async function abrirAdmin() {
   let st = {}, inf = '';
   try { st = await (await fetch('./estado_robot.json?t=' + Date.now())).json(); } catch(e) {}
   try { inf = await (await fetch('./INFORME_FALLO_IA.txt?t=' + Date.now())).text(); } catch(e) {}
-  window._ultimoInformeIA = '=== FICHA MAESTRA MIRANDA AL DIA (v171) ===\nDiccionario: pantalla Miranda = interna Mi Ciudad | Tramites = Guias\nBotones actuales (2x3): Ayudas [Continuas, Vivienda, Familia(+Mayores), Becas(+Educacion), Empleo, Energia] | Miranda [Local(+Obras), Educacion, Cultura, Ayudas, Bandos, Mirandes]\n\n' + (inf || JSON.stringify(st));
+  window._ultimoInformeIA = '=== FICHA MAESTRA MIRANDA AL DIA (v172) ===\nDiccionario: pantalla Miranda = interna Mi Ciudad | Tramites = Guias\nBotones actuales (2x3): Ayudas [Continuas, Vivienda, Familia(+Mayores), Becas(+Educacion), Empleo, Energia] | Miranda [Local(+Obras), Educacion, Cultura, Ayudas, Bandos, Mirandes]\n\n' + (inf || JSON.stringify(st));
   const tok = (localStorage.removeItem('mad_gh_token'), sessionStorage.getItem('mad_gh_token')) || '';
   c.innerHTML = `
     <div style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:10px;padding:10px;font-size:0.85rem;margin-bottom:10px;">
