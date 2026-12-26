@@ -547,6 +547,7 @@
     .cat-top-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 8px; }
     .cat-mini-box { border-left: 4px solid #1d4ed8 !important; display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: 7px 10px; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 10px; color: #1e3a8a; font-size: 0.88rem; font-weight: 700; cursor: pointer; }
     .cat-mini-box label, .cat-big-head label { margin: 0 !important; }
+    .notif-chip-btn { box-sizing: border-box !important; height: 32px !important; min-height: 32px !important; max-height: 32px !important; line-height: 1 !important; padding: 0 4px !important; width: 100% !important; display: flex !important; align-items: center !important; justify-content: center !important; border-radius: 8px; font-size: 0.78rem; font-weight: 700; cursor: pointer; }
     .cat-big-box { border-left: 4px solid #1d4ed8 !important; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 10px; padding: 9px 10px; margin-bottom: 8px; color: #1e3a8a; }
     .cat-big-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; font-size: 0.96rem; font-weight: 800; }
     .cat-mini-box .toggle-switch, .cat-big-head .toggle-switch { width: 38px; height: 20px; }
@@ -1308,7 +1309,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
         if (!el) return; let algunoOn = false;
         el.innerHTML = _MAP_NOTIF[cat].map(([k, nom]) => {
           const on = !off[cat + ':' + k]; if (on) algunoOn = true;
-          return '<button type="button" onclick="toggleNotifBoton(\'' + cat + '\',\'' + k + '\')" style="height:32px;width:100%;display:flex;align-items:center;justify-content:center;padding:6px 4px;border-radius:8px;font-size:0.78rem;font-weight:700;cursor:pointer;border:1.5px solid ' + (on ? '#1d4ed8' : '#cbd5e1') + ';background:' + (on ? '#1d4ed8' : '#ffffff') + ';color:' + (on ? '#ffffff' : '#64748b') + ';opacity:' + (on ? '1' : '0.72') + ';">' + nom + '</button>';
+          return '<button type="button" class="notif-chip-btn" onclick="toggleNotifBoton(\'' + cat + '\',\'' + k + '\')" style="height:32px;width:100%;display:flex;align-items:center;justify-content:center;padding:6px 4px;border-radius:8px;font-size:0.78rem;font-weight:700;cursor:pointer;border:1.5px solid ' + (on ? '#1d4ed8' : '#cbd5e1') + ';background:' + (on ? '#1d4ed8' : '#ffffff') + ';color:' + (on ? '#ffffff' : '#64748b') + ';opacity:' + (on ? '1' : '0.72') + ';">' + nom + '</button>';
         }).join('');
         const sw = document.getElementById('sw-cat-' + cat); if (sw) sw.checked = algunoOn;
       });
