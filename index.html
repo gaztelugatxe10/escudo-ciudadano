@@ -545,7 +545,7 @@
     .vista-pills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
     .vista-pill { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 10px; padding: 7px 4px; text-align: center; cursor: pointer; font-family: inherit; color: #1e3a8a; transition: all 0.15s; }
     .cat-top-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 8px; }
-    .cat-mini-box { display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: 7px 10px; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 10px; color: #1e3a8a; font-size: 0.88rem; font-weight: 700; cursor: pointer; }
+    .cat-mini-box { border-left: 4px solid #1d4ed8 !important; display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: 7px 10px; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 10px; color: #1e3a8a; font-size: 0.88rem; font-weight: 700; cursor: pointer; }
     .cat-big-box { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 10px; padding: 9px 10px; margin-bottom: 8px; color: #1e3a8a; }
     .cat-big-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; font-size: 0.96rem; font-weight: 800; }
     .cat-mini-box .toggle-switch, .cat-big-head .toggle-switch { width: 38px; height: 20px; }
@@ -554,8 +554,8 @@
     .aviso-cat-fija { display: none; background: #1e3a8a; color: #ffffff; font-size: 0.8rem; font-weight: 600; padding: 8px 10px; border-radius: 8px; margin-bottom: 8px; text-align: center; }
     .vista-pill .vp-t { display: block; font-size: 14px; font-weight: 700; color: #1e293b; white-space: nowrap; }
     .vista-pill .vp-d { display: block; font-size: 11px; color: #64748b; margin-top: 2px; }
-    .vista-pill.activa { background: #eff6ff; border-color: #1d4ed8; box-shadow: 0 0 0 1px #1d4ed8; }
-    .vista-pill.activa .vp-t { color: #1d4ed8; }
+    .vista-pill.activa { background: #1d4ed8; border-color: #1d4ed8; }
+    .vista-pill.activa .vp-t, .vista-pill.activa .vp-d { color: #ffffff; }
     header { min-height: auto !important; padding: 1px 14px 12px 14px !important; display: flex; flex-direction: column; justify-content: space-between; }
     .header-top { padding-left: 0 !important; align-items: center !important; }
     .ubicacion-franja { background: transparent !important; border: none !important; padding: 4px 0 0 0 !important; margin-top: 24px !important; justify-content: space-between !important; }
@@ -627,7 +627,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
 
   <!-- ===== PANEL PERFIL ===== -->
   <div id="panel-perfil" role="dialog" aria-modal="true" aria-labelledby="panel-titulo">
-    <h2 id="panel-titulo">Perfil</h2>
+    <h2 id="panel-titulo" style="background:#1d4ed8;color:#ffffff;padding:10px;border-radius:10px;margin:-4px -4px 12px;">Perfil</h2>
     <div class="perfil-grupo">
       <label style="font-size:1.12rem;font-weight:700;display:block;margin-bottom:10px;">Tamaño de letra y pantalla</label>
       <div class="vista-pills">
@@ -1305,7 +1305,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
         if (!el) return; let algunoOn = false;
         el.innerHTML = _MAP_NOTIF[cat].map(([k, nom]) => {
           const on = !off[cat + ':' + k]; if (on) algunoOn = true;
-          return '<button type="button" onclick="toggleNotifBoton(\'' + cat + '\',\'' + k + '\')" style="padding:7px 4px;border-radius:8px;font-size:0.78rem;font-weight:700;cursor:pointer;border:1.5px solid ' + (on ? '#2563eb' : '#cbd5e1') + ';background:' + (on ? '#ffffff' : '#f8fafc') + ';color:' + (on ? '#1d4ed8' : '#64748b') + ';opacity:' + (on ? '1' : '0.72') + ';">' + nom + '</button>';
+          return '<button type="button" onclick="toggleNotifBoton(\'' + cat + '\',\'' + k + '\')" style="padding:7px 4px;border-radius:8px;font-size:0.78rem;font-weight:700;cursor:pointer;border:1.5px solid ' + (on ? '#1d4ed8' : '#cbd5e1') + ';background:' + (on ? '#1d4ed8' : '#ffffff') + ';color:' + (on ? '#ffffff' : '#64748b') + ';opacity:' + (on ? '1' : '0.72') + ';">' + nom + '</button>';
         }).join('');
         const sw = document.getElementById('sw-cat-' + cat); if (sw) sw.checked = algunoOn;
       });
