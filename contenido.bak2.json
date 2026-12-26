@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "26-12-26 16:02",
+  "ultima_actualizacion": "26-12-26 16:16",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1638,6 +1638,17 @@
       "orden_edu": 47
     },
     {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT BU-30: Vehículo detenido / averiado en Alfoz de Quintanadueñas, Burgos km 14.581",
+      "descripcion": "Incidencia activa en BU-30: Vehículo detenido / averiado en Alfoz de Quintanadueñas, Burgos km 14.581.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.37092,-3.76257&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
+    },
+    {
       "tipo": "ayuda",
       "categoria": "Miranda",
       "titulo": "Bases que han de regir la constitucion de una bolsa de empleo de tecnico a en cultura del ayuntamiento de miranda de ebro (Empleo Público · Miranda)",
@@ -1734,17 +1745,6 @@
       "fecha": "2026-12-26"
     },
     {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3",
-      "descripcion": "Incidencia activa en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
-    },
-    {
       "titulo": "Libros de Texto 2026/2027 y Guía Compra Educamos (Sagrada Familia)",
       "descripcion": "Compra por lotes en Educamos (pago antes del 3 sept). Dudas: libros@sfm.fundacioneducere.es.",
       "enlace": "https://safamiranda.blogspot.com/p/libros-de-texto.html",
@@ -1759,10 +1759,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-V-9012: Vehículo detenido / averiado en Valdorros, Burgos km 2.385",
-      "descripcion": "Incidencia activa en BU-V-9012: Vehículo detenido / averiado en Valdorros, Burgos km 2.385.",
+      "titulo": "🚨 DGT VS-A-1-D: Vehículo detenido / averiado en Milagros, Burgos km 149.009",
+      "descripcion": "Incidencia activa en VS-A-1-D: Vehículo detenido / averiado en Milagros, Burgos km 149.009.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.151375,-3.7010767&z=15",
+      "enlace": "https://www.google.com/maps?q=41.59401,-3.69678&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-26",
       "tiempo_real": true
