@@ -1481,6 +1481,17 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
+      "titulo": "🚨 DGT A-231: 3 tramos afectados",
+      "descripcion": "Incidencias activas en A-231: Meteorología adversa en Tardajos, Burgos km 156.0 · Meteorología adversa en Padilla de Abajo, Burgos km 125.0 · Vehículo detenido / averiado en Las Quintanillas, Burgos km 151.674.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.356266,-3.7997468&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
       "titulo": "Recomendaciones de ciberseguridad ante ciberincidentes",
       "descripcion": "Cualquier persona que reciba una comunicación sobre un supuesto incidente, especialmente si utiliza los servicios de la entidad suplantada o si esta le ha informado de que sus datos han quedado expuestos.",
       "accion": "Ver en fuente oficial ↗",
@@ -1563,6 +1574,28 @@
       "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0 · Daños en infraestructura en Pancorbo, Burgos km 59.0.",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT N-122: 2 tramos afectados",
+      "descripcion": "Incidencias activas en N-122: Vehículo detenido / averiado en La Vid y Barrios, Burgos km 249.0 · Vehículo detenido / averiado en Aranda de Duero, Burgos km 271.422.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=41.62585,-3.457162&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT VS-AP-1-D: 2 tramos afectados",
+      "descripcion": "Incidencias activas en VS-AP-1-D: Vehículo detenido / averiado en Quintanapalla, Burgos km 12.216 · Vehículo detenido / averiado en Quintanapalla, Burgos km 12.043.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.4049,-3.54886&z=13",
       "ambito": "Burgos",
       "fecha": "2026-12-26",
       "tiempo_real": true
@@ -1697,17 +1730,6 @@
       "centro_id": "cepa_aquende",
       "orden_edu": 48,
       "fecha": "2026-12-26"
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT N-122: Vehículo detenido / averiado en La Vid y Barrios, Burgos km 249.0",
-      "descripcion": "Incidencia activa en N-122: Vehículo detenido / averiado en La Vid y Barrios, Burgos km 249.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.62585,-3.457162&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
     },
     {
       "titulo": "Comedor Escolar y Programa Activa-Madrugadores (Sagrada Familia)",

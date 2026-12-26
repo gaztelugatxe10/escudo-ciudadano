@@ -1,0 +1,1672 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Miranda al Día · Alertas y Servicios</title>
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://formsubmit.co https://api.github.com; img-src 'self' data:; object-src 'none'; base-uri 'self';">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icono.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icono.svg">
+  <script>
+    if (window.top !== window.self) { try { window.top.location = window.self.location; } catch(e) {} }
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('./sw.js');
+    }
+  </script>
+  <style>
+    :root {
+      --fondo: #f4f6f9;
+      --blanco: #ffffff;
+      --texto: #1a202c;
+      --gris: #4a5568;
+      --gris-claro: #a0aec0;
+      --rojo: #c53030;
+      --rojo-suave: #fff5f5;
+      --verde: #2f855a;
+      --verde-suave: #f0fff4;
+      --azul: #2b6cb0;
+      --azul-suave: #ebf8ff;
+      --azul-oscuro: #1a4d8c;
+      --morado: #6b46c1;
+      --naranja: #ed8936;
+      --naranja-suave: #fffaf0;
+    }
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+    body { margin: 0; background: var(--fondo); color: var(--texto); padding-bottom: 90px; }
+    
+    /* ===== CABECERA COMPACTA ===== */
+    header {
+      background: linear-gradient(135deg, var(--azul) 0%, var(--azul-oscuro) 100%);
+      color: var(--blanco);
+      padding: 12px 16px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+    }
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      flex-wrap: nowrap; white-space: nowrap; overflow: hidden;
+    }
+    .header-left {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+    .header-title-row {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      flex-wrap: nowrap; white-space: nowrap; overflow: hidden;
+    }
+    .logo { font-size: 1.5rem; line-height: 1; flex-shrink: 0; }
+    h1 { margin: 0; font-size: 1.15rem; font-weight: 700; line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .subtitulo { margin: 2px 0 0; font-size: 13.5px !important; opacity: 0.95; color: #ffffff; font-weight: 400; white-space: nowrap; }
+    .btn-perfil {
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.3);
+      color: var(--blanco);
+      padding: 6px 12px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 0.8rem;
+      font-weight: 600;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: background 0.2s;
+    }
+    .btn-perfil:active { background: rgba(255,255,255,0.25); }
+    
+    /* Franja ubicación */
+    .ubicacion-franja {
+      margin-top: 10px;
+      padding: 8px 14px;
+      justify-content: flex-start;
+      text-align: left;
+      background: rgba(255,255,255,0.12);
+      border-radius: 8px;
+      font-size: 13.5px !important;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: nowrap;
+      white-space: nowrap;
+      overflow: hidden;
+      width: 100%;
+    }
+    .ubicacion-franja .icono { font-size: 0.9rem; }
+    .ubicacion-franja span { opacity: 0.95; }
+    
+    /* ===== BUSCADOR GLOBAL ===== */
+    .buscador-wrapper {
+      position: relative;
+      max-width: 600px;
+      margin: 12px auto 0;
+      padding: 0 16px;
+    }
+    .buscador-input {
+      width: 100%;
+      padding: 10px 44px 10px 14px;
+      border: none;
+      border-radius: 24px;
+      font-size: 0.95rem;
+      background: var(--blanco);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+      outline: none;
+      transition: box-shadow 0.2s;
+    }
+    .buscador-input:focus { box-shadow: 0 0 0 3px var(--azul-suave); }
+    .buscador-btn {
+      position: absolute;
+      right: 4px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: var(--azul);
+      color: var(--blanco);
+      border: none;
+      border-radius: 20px;
+      padding: 6px 14px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: none;
+    }
+    .buscador-btn.visible { display: inline-block; }
+    .buscador-clear {
+      position: absolute;
+      right: 84px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: none;
+      border: none;
+      color: var(--gris-claro);
+      font-size: 1.1rem;
+      cursor: pointer;
+      padding: 4px;
+      display: none;
+      line-height: 1;
+    }
+    .buscador-clear.visible { display: block; }
+    
+    main { max-width: 600px; margin: 0 auto; padding: 12px 16px 6px; }
+    
+    /* ===== TARJETAS ===== */
+    .tarjeta { 
+      background: var(--blanco); 
+      border-radius: 14px; 
+      padding: 16px; 
+      margin-bottom: 14px; 
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05); 
+      border-left: 5px solid var(--azul); 
+    }
+    .tarjeta.alerta { border-left-color: var(--rojo); background: var(--rojo-suave); }
+    .tarjeta.ayuda { border-left-color: var(--verde); background: var(--verde-suave); }
+    .tarjeta.guia { border-left-color: var(--azul); background: var(--azul-suave); }
+    .tarjeta.ciudad { border-left-color: var(--morado); background: #faf5ff; }
+    .tarjeta.buzon { border-left-color: var(--naranja); background: var(--naranja-suave); }
+    .tarjeta.urgencia { border-left-color: var(--rojo); background: #fff0f0; }
+    .tarjeta.farmacia { border-left-color: var(--verde); background: #f0fff8; }
+    
+    .etiqueta { 
+      display: inline-block; 
+      font-size: 0.7rem; 
+      font-weight: 700; 
+      text-transform: uppercase; 
+      padding: 3px 8px; 
+      border-radius: 12px; 
+      margin-bottom: 6px; 
+      letter-spacing: 0.3px;
+    }
+    .alerta .etiqueta, .tarjeta.alerta .etiqueta { background: var(--rojo); color: var(--blanco); }
+    .ayuda .etiqueta, .tarjeta.ayuda .etiqueta { background: var(--verde); color: var(--blanco); }
+    .guia .etiqueta, .tarjeta.guia .etiqueta { background: var(--azul); color: var(--blanco); }
+    .ciudad .etiqueta, .tarjeta.ciudad .etiqueta { background: var(--morado); color: var(--blanco); }
+    .buzon .etiqueta, .tarjeta.buzon .etiqueta { background: var(--naranja); color: var(--blanco); }
+    .urgencia .etiqueta, .tarjeta.urgencia .etiqueta { background: var(--rojo); color: var(--blanco); }
+    .farmacia .etiqueta, .tarjeta.farmacia .etiqueta { background: var(--verde); color: var(--blanco); }
+    
+    h2 { margin: 4px 0 8px; font-size: 1rem; line-height: 1.35; font-weight: 600; }
+    p { margin: 0 0 10px; font-size: 0.9rem; line-height: 1.5; color: var(--gris); }
+    .accion-link { 
+      display: inline-block; 
+      margin-top: 6px; 
+      color: var(--azul); 
+      font-weight: 600; 
+      font-size: 0.85rem; 
+      text-decoration: none; 
+    }
+    .accion-link:active { color: var(--azul-oscuro); }
+    
+    /* ===== TARJETAS URGENCIAS / FARMACIAS ===== */
+    .tarjeta-urgencias {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .btn-llamada {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      padding: 14px 10px;
+      border-radius: 12px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+      text-decoration: none;
+      text-align: center;
+      min-height: 72px;
+    }
+    .btn-112 { background: var(--rojo); color: var(--blanco); }
+    .btn-061 { background: var(--naranja); color: var(--blanco); }
+    .btn-llamada .num { font-size: 1.5rem; line-height: 1; }
+    .btn-llamada .label { font-size: 0.7rem; opacity: 0.9; text-transform: uppercase; letter-spacing: 0.5px; }
+    
+    .tarjeta-policia {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .policia-select-wrapper {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .policia-select-wrapper select {
+      flex: 1;
+      min-width: 140px;
+      padding: 12px;
+      font-size: 0.9rem;
+      border: 2px solid #cbd5e0;
+      border-radius: 10px;
+      background: var(--blanco);
+    }
+    .btn-policia-llamar {
+      flex: 1;
+      min-width: 100px;
+      padding: 12px;
+      background: var(--azul);
+      color: var(--blanco);
+      border: none;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    
+    .tarjeta-farmacias {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .farmacias-select-wrapper {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .farmacias-select-wrapper select {
+      flex: 1;
+      min-width: 140px;
+      padding: 12px;
+      font-size: 0.9rem;
+      border: 2px solid #cbd5e0;
+      border-radius: 10px;
+      background: var(--blanco);
+    }
+    .btn-farmacias {
+      flex: 1;
+      min-width: 100px;
+      padding: 12px;
+      background: var(--verde);
+      color: var(--blanco);
+      border: none;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    
+    /* Separador secciones */
+    .seccion-titulo {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--gris-claro);
+      margin: 8px 4px 12px;
+      padding-left: 4px;
+      border-left: 3px solid var(--azul);
+    }
+    .seccion-titulo.ciudad { border-left-color: var(--morado); }
+    
+    /* ===== NAV INFERIOR ===== */
+    nav { position: fixed; bottom: 0; left: 0; right: 0; background: linear-gradient(135deg, #1a56db, #1d4ed8); display: flex; border-top: 1px solid rgba(255,255,255,0.2); height: 74px; box-shadow: 0 -2px 10px rgba(0,0,0,0.12); z-index: 100; }
+    nav button { flex: 1; border: none; background: transparent; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 0.72rem; font-weight: 700; color: rgba(255,255,255,0.84); cursor: pointer; gap: 4px; padding: 6px 4px; min-height: 74px; transition: background 0.15s; }
+    nav button.activo { color: #ffffff; background: #3b82f6; }
+    nav span.icono { display: inline-flex; align-items: center; justify-content: center; height: 24px; line-height: 1; }
+    
+    /* ===== MODAL PERFIL ===== */
+    .modal-overlay {
+      position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.45);
+      z-index: 200;
+      display: none; opacity: 0;
+      transition: opacity 0.2s ease;
+    }
+    .modal-overlay.activo { display: block; opacity: 1; }
+    
+    #panel-perfil {
+      position: fixed;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%) scale(0.95);
+      background: white;
+      border-radius: 16px;
+      padding: 12px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+      z-index: 201;
+      display: none;
+      width: 92%;
+      max-width: 420px;
+      max-height: 85vh;
+      overflow-y: auto;
+      opacity: 0;
+      transition: all 0.25s ease;
+    }
+    #panel-perfil.activo { 
+      display: block; 
+      opacity: 1; 
+      transform: translate(-50%, -50%) scale(1); 
+    }
+    #panel-perfil h2 { 
+      margin: 0 0 14px; 
+      font-size: 1.1rem; 
+      color: var(--azul); 
+      text-align: center; 
+    }
+    .perfil-grupo { margin-bottom: 12px; }
+    .perfil-grupo label { 
+      display: block; 
+      font-size: 0.8rem; 
+      font-weight: 600; 
+      color: var(--texto); 
+      margin-bottom: 8px; 
+    }
+    .perfil-grupo select {
+      width: 100%;
+      padding: 10px;
+      font-size: 0.9rem;
+      border-radius: 8px;
+      border: 2px solid #cbd5e0;
+      background: var(--blanco);
+    }
+    .toggle-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+    .toggle-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 14px;
+      background: var(--fondo);
+      border-radius: 10px;
+      border: 2px solid transparent;
+      transition: all 0.2s;
+    }
+    .toggle-item:has(input:checked) {
+      border-color: var(--azul);
+      background: var(--azul-suave);
+    }
+    .toggle-info { display: flex; flex-direction: column; gap: 2px; }
+    .toggle-info .nombre { font-size: 0.9rem; font-weight: 600; color: var(--texto); }
+    .toggle-info .desc { font-size: 0.7rem; color: var(--gris-claro); text-transform: uppercase; letter-spacing: 0.3px; }
+    .toggle-switch {
+      position: relative;
+      width: 52px;
+      height: 28px;
+      flex-shrink: 0;
+    }
+    .toggle-switch input { opacity: 0; width: 0; height: 0; }
+    .toggle-slider {
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: #cbd5e0;
+      border-radius: 28px;
+      transition: background 0.25s;
+    }
+    .toggle-slider::before {
+      content: '';
+      position: absolute;
+      left: 2px; top: 2px;
+      width: 24px; height: 24px;
+      background: white;
+      border-radius: 50%;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+      transition: transform 0.25s;
+    }
+    .toggle-switch input:checked + .toggle-slider { background: var(--azul); }
+    .toggle-switch input:checked + .toggle-slider::before { transform: translateX(24px); }
+    
+    .btn-guardar-perfil {
+      width: 100%;
+      padding: 14px;
+      background: var(--azul);
+      color: var(--blanco);
+      border: none;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      cursor: pointer;
+      margin-top: 6px;
+    }
+    .btn-guardar-perfil:active { background: var(--azul-oscuro); }
+    
+    /* ===== ESTADOS VACÍOS ===== */
+    .vacio { text-align: center; padding: 40px 20px; color: var(--gris-claro); font-size: 0.9rem; }
+    
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 380px) {
+      h1 { font-size: 1rem; }
+      .subtitulo { font-size: 0.72rem; }
+      .btn-perfil { padding: 5px 10px; font-size: 0.75rem; }
+      .ubicacion-franja { font-size: 0.72rem; padding: 6px 10px; }
+      nav button { font-size: 0.65rem; }
+      nav span.icono { font-size: 1.2rem; }
+    }
+    nav button { position: relative; }
+    .badge-nav { position: absolute; top: 4px; right: 18%; background: #dc2626; color: #fff; font-size: 0.65rem; font-weight: 800; min-width: 17px; height: 17px; padding: 0 4px; border-radius: 999px; display: none; align-items: center; justify-content: center; border: 1.5px solid #fff; }
+    .badge-nav.visible { display: flex; }
+    .sub-pill, .sub-pill-m {
+      position: relative;
+      overflow: visible;
+      min-height: 42px;
+      border-radius: 10px;
+      padding: 6px 4px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      white-space: nowrap;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.06);
+      border: 1.5px solid #cbd5e1;
+      background: #ffffff;
+      color: #1e293b;
+      font-family: inherit;
+    }
+    .btn-r { background: #fff; border: 1.5px solid #cbd5e1; border-radius: 10px; padding: 9px 4px; font-size: 0.76rem; font-weight: 700; color: #1e293b; display: flex; flex-direction: column; align-items: center; gap: 3px; cursor: pointer; box-shadow: 0 1px 2px rgba(0,0,0,0.04); }
+    .fila-rapida { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 11px 4px; border-bottom: 1px solid #e2e8f0; text-decoration: none; color: #1e293b; background: transparent; border-top: none; border-left: none; border-right: none; width: 100%; text-align: left; cursor: pointer; font-family: inherit; }
+    .fila-rapida:last-child { border-bottom: none; padding-bottom: 2px; }
+    .fila-rapida-ico { width: 34px; height: 34px; border-radius: 50%; background: #f1f5f9; border: 1px solid #cbd5e1; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 0.95rem; color: #1e293b; }
+    .modal-r-bg { display: none; position: fixed; inset: 0; background: rgba(15,23,42,0.65); z-index: 1200; align-items: center; justify-content: center; padding: 16px; }
+    .modal-r-bg.activo { display: flex; }
+    .modal-r-box { background: #fff; border-radius: 14px; width: 100%; max-width: 440px; padding: 14px; position: relative; }
+    .modal-r-x { position: absolute; top: 10px; right: 10px; background: #f1f5f9; border: none; border-radius: 50%; width: 32px; height: 32px; font-weight: 700; cursor: pointer; }
+
+    /* ===== ASPECTO MOVIL CENTRADO EN PANTALLAS DE PC/TABLET ===== */
+    @media (min-width: 520px) {
+      html {
+        background: #cbd5e1;
+      }
+      body {
+        max-width: 430px;
+        min-height: 100vh;
+        margin: 0 auto;
+        background: #f1f5f9;
+        box-shadow: 0 0 32px rgba(15, 23, 42, 0.18);
+        position: relative;
+        overflow-x: hidden;
+      }
+      header, .buscador-wrapper, main, footer {
+        max-width: 430px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      nav {
+        max-width: 430px;
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%);
+        width: 100%;
+        border-left: 1px solid #e2e8f0;
+        border-right: 1px solid #e2e8f0;
+      }
+    }
+
+    /* ===== ASPECTO MOVIL A ALTO COMPLETO EN PANTALLAS DE PC ===== */
+    @media (min-width: 520px) {
+      html {
+        background: #cbd5e1;
+      }
+      body {
+        width: clamp(360px, 54vh, 520px);
+        max-width: 95vw;
+        min-height: 100vh;
+        margin: 0 auto;
+        background: #f1f5f9;
+        box-shadow: 0 0 36px rgba(15, 23, 42, 0.22);
+        position: relative;
+        overflow-x: hidden;
+      }
+      header, .buscador-wrapper, main, footer {
+        max-width: 100%;
+      }
+      nav {
+        width: clamp(360px, 54vh, 520px);
+        max-width: 95vw;
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%);
+        border-left: 1px solid #e2e8f0;
+        border-right: 1px solid #e2e8f0;
+      }
+    }
+    .btn-perfil { font-size: 1rem !important; padding: 8px 14px !important; font-weight: 700 !important; }
+    html[data-vista="media"] { font-size: 18.5px; }
+    html[data-vista="grande"] { font-size: 21px; }
+    .hdr-pill-btn { font-size: 13.5px !important; padding: 4px 11px !important; }
+    html[data-vista="media"] h1 { font-size: 27px !important; }
+    html[data-vista="grande"] h1 { font-size: 30px !important; }
+    html[data-vista="media"] .hdr-pill-btn { font-size: 15.5px !important; padding: 6px 14px !important; }
+    html[data-vista="grande"] .hdr-pill-btn { font-size: 17.5px !important; padding: 7px 16px !important; }
+    html[data-vista="media"] .hdr-pill-btn svg { width: 16px; height: 16px; }
+    html[data-vista="grande"] .hdr-pill-btn svg { width: 18px; height: 18px; }
+    html[data-vista="media"] .header-title-row svg { transform: scale(1.06); }
+    html[data-vista="grande"] .header-title-row svg { transform: scale(1.12); }
+    html[data-vista="media"] nav button, html[data-vista="grande"] nav button { font-size: clamp(11.5px, 3.5vw, 13.5px) !important; }
+    #panel-perfil { max-height: 88vh; overflow-y: auto; }
+    .vista-pills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .vista-pill { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 10px; padding: 6px 4px; text-align: center; cursor: pointer; font-family: inherit; color: #1e3a8a; transition: all 0.15s; }
+    .cat-top-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 8px; }
+    .cat-mini-box { border-left: 4px solid #1d4ed8 !important; display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: 7px 10px; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 10px; color: #1e3a8a; font-size: 0.88rem; font-weight: 700; cursor: pointer; }
+    .cat-mini-box label, .cat-big-head label { margin: 0 !important; }
+    .notif-chip-btn { box-sizing: border-box !important; height: 100% !important; min-height: 100% !important; max-height: 100% !important; line-height: 1 !important; padding: 0 4px !important; width: 100% !important; display: flex !important; align-items: center !important; justify-content: center !important; border-radius: 8px; font-size: 13.5px !important; font-weight: 700; cursor: pointer; }
+    .cat-big-box { border-left: 4px solid #1d4ed8 !important; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 10px; padding: 9px 10px; margin-bottom: 8px; color: #1e3a8a; }
+    .cat-big-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; font-size: 0.96rem; font-weight: 800; }
+    .cat-mini-box .toggle-switch, .cat-big-head .toggle-switch { width: 38px; height: 20px; }
+    .cat-mini-box .toggle-slider::before, .cat-big-head .toggle-slider::before { width: 16px; height: 16px; }
+    .cat-mini-box .toggle-switch input:checked + .toggle-slider::before, .cat-big-head .toggle-switch input:checked + .toggle-slider::before { transform: translateX(18px); }
+    .aviso-cat-fija { display: none; background: #1e3a8a; color: #ffffff; font-size: 0.8rem; font-weight: 600; padding: 8px 10px; border-radius: 8px; margin-bottom: 8px; text-align: center; }
+    .vista-pill .vp-t { display: block; font-size: 14px; font-weight: 700; color: #1e293b; white-space: nowrap; }
+    .vista-pill .vp-d { display: block; font-size: 11px; color: #64748b; margin-top: 2px; }
+    .vista-pill.activa { background: #1d4ed8; border-color: #1d4ed8; }
+    .vista-pill.activa .vp-t, .vista-pill.activa .vp-d { color: #ffffff; }
+    header { min-height: auto !important; padding: 1px 14px 12px 14px !important; display: flex; flex-direction: column; justify-content: space-between; }
+    .header-top { padding-left: 0 !important; align-items: center !important; }
+    .ubicacion-franja { background: transparent !important; border: none !important; padding: 4px 0 0 0 !important; margin-top: 24px !important; justify-content: space-between !important; }
+  .sub-badge{display:none;position:absolute;top:-5px;right:-4px;z-index:5;background:#dc2626;color:#fff;font-size:0.62rem;font-weight:800;padding:1px 5px;border-radius:999px;line-height:1.2;box-shadow:0 1px 2px rgba(0,0,0,0.22);}.sub-badge.visible{display:inline-block;}
+</style>
+<script>
+window.render = function(l) { if (typeof renderizar === 'function') return renderizar(l || datos); };
+window.etiquetaOrigenTarjeta = function(item) {
+  const f = String((item && (item.fuente || item.ambito)) || 'Oficial').trim();
+  return '<span style="font-size:0.75rem;font-weight:700;color:#475569;">' + escHtml(f) + '</span>';
+};
+window.urlSegura = function(u) {
+  const s = String(u || '').trim();
+  return /^https:\/\//i.test(s) ? escHtml(s) : '#';
+};
+window.escHtml = function(s) {
+  return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+};
+window._erroresApp = [];
+function _notificarFalloAdmin(msg) {
+  try {
+    const clave = 'mad_err169_' + String(msg || '').slice(0, 60);
+    if (Date.now() - Number(localStorage.getItem(clave) || 0) < 21600000) return;
+    localStorage.setItem(clave, String(Date.now()));
+    fetch(['https:/', 'formsubmit' + '.co', 'ajax', 'a78b2502ec257c7c8af1f62655814cf6'].join('/'), {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify({ _subject: '[ALERTA TECNICA APP v170] ' + String(msg).slice(0, 80), fallo: String(msg).slice(0, 600), pantalla: window.innerWidth + 'x' + window.innerHeight })
+    }).catch(() => {});
+  } catch (e) {}
+}
+function _mostrarErrorPantalla(msg) {
+  _notificarFalloAdmin(msg);
+  window._erroresApp.push(msg);
+  let box = document.getElementById('caja-error-app');
+  if (!box) {
+    box = document.createElement('div');
+    box.id = 'caja-error-app';
+    box.style.cssText = 'position:fixed;top:10px;left:10px;right:10px;z-index:99999;background:#fef2f2;border:2px solid #dc2626;color:#991b1b;border-radius:12px;padding:12px;font-size:0.82rem;box-shadow:0 8px 24px rgba(0,0,0,0.25);';
+    (document.body || document.documentElement).appendChild(box);
+  }
+  const txt = '🚨 FALLO EN APP (v170):\n' + window._erroresApp.join('\n---\n');
+  box.innerHTML = '<div style="font-weight:800;margin-bottom:6px;">⚠️ Se ha detectado un fallo técnico en la app</div>' +
+    '<pre style="white-space:pre-wrap;word-break:break-word;background:#fff;padding:6px;border-radius:6px;max-height:140px;overflow:auto;margin-bottom:8px;">' + txt.replace(/</g,'&lt;') + '</pre>' +
+    '<button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(window._erroresApp.join(\'\\n\')).then(()=>alert(\'✅ Error copiado. Pégalo en el chat.\'))" style="background:#dc2626;color:#fff;border:none;border-radius:8px;padding:6px 10px;font-weight:700;margin-right:6px;">📋 Copiar error</button>' +
+    '<button type="button" onclick="this.parentElement.remove()" style="background:#64748b;color:#fff;border:none;border-radius:8px;padding:6px 10px;font-weight:700;">Cerrar</button>';
+}
+window.addEventListener('error', e => _mostrarErrorPantalla((e.message || 'Error JS') + ' (' + (e.filename || '') + ':' + (e.lineno || 0) + ')'));
+window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promesa rechazada: ' + (e.reason && e.reason.message ? e.reason.message : String(e.reason))));
+</script>
+</head>
+<body>
+  <!-- ===== CABECERA ===== -->
+  <header>
+    <div class="header-top" style="justify-content:center;padding:0;">
+      <div class="header-title-row" style="display:flex;flex-direction:column;align-items:center;text-align:center;width:100%;gap:3px;">
+    <div style="display:flex;align-items:center;justify-content:space-between;width:100%;padding:5px 2px 0;margin-bottom:0;" aria-hidden="true"><svg width="38" height="38" viewBox="0 0 38 38" fill="none"><path d="M19 3.5V8M17 5.5H21" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/><path fill-rule="evenodd" clip-rule="evenodd" d="M15.5 8H22.5V11.5L29 16.5H9L15.5 11.5V8ZM19 9.2C18.1 9.2 17.5 9.8 17.5 10.6V11.5H20.5V10.6C20.5 9.8 19.9 9.2 19 9.2Z" fill="#ffffff"/><path fill-rule="evenodd" clip-rule="evenodd" d="M10.5 16.5H27.5V26.5H21.8V21C21.8 19.2 16.2 19.2 16.2 21V26.5H10.5V16.5ZM12.8 19H14.8V21.5H12.8V19ZM23.2 19H25.2V21.5H23.2V19Z" fill="#ffffff"/><path d="M4 31Q19 26.5 34 31L36 34H2L4 31Z" fill="#ffffff"/></svg><svg width="36" height="36" viewBox="0 0 36 36" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M5 12V8H8.5V10.5H11.5V8H15V12H16.5V9H19.5V11H21V9H24V12H25.5V8H29V10.5H31.5V8H33V12L31 15V29H20.5V22.5C20.5 20.5 15.5 20.5 15.5 22.5V29H7V15L5 12ZM10.5 16H13V20H10.5V16ZM23 16H25.5V20H23V16Z" fill="#ffffff"/></svg><span class="logo" onclick="toquePuenteAdmin()" style="display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;cursor:pointer;"><svg width="52" height="42" viewBox="0 0 44 36" fill="none"><path d="M4 13 H40 V16.5 H4 Z" fill="#ffffff"/><path d="M5 11.2 H39" stroke="#bae6fd" stroke-width="1.6" stroke-linecap="round"/><path d="M6 16.5 H38 V25 H33.5 V21.5 C33.5 18.8 29.5 18.8 29.5 21.5 V25 H24 V21.2 C24 18.2 20 18.2 20 21.2 V25 H14.5 V21.5 C14.5 18.8 10.5 18.8 10.5 21.5 V25 H6 Z" fill="#ffffff"/><polygon points="14.5,17 16.2,25 12.8,25" fill="#bae6fd"/><polygon points="29.5,17 31.2,25 27.8,25" fill="#bae6fd"/><path d="M4 28.2 Q10 26.4 16 28.2 T28 28.2 T40 28.2" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round"/><path d="M8 32.2 Q13.5 30.8 19 32.2 T30 32.2 T38 32.2" stroke="#bae6fd" stroke-width="1.8" stroke-linecap="round"/></svg></span><svg width="36" height="36" viewBox="0 0 36 36" fill="none"><rect x="14" y="5" width="8" height="2.2" rx="1.1" fill="#ffffff"/><path fill-rule="evenodd" clip-rule="evenodd" d="M12 8H24C26.2 8 28 9.8 28 12V21C28 23.2 26.2 25 24 25H12C9.8 25 8 23.2 8 21V12C8 9.8 9.8 8 12 8ZM11.5 11.2C11.2 11.2 11 11.4 11 11.7V16.5C11 16.8 11.2 17 11.5 17H24.5C24.8 17 25 16.8 25 16.5V11.7C25 11.4 24.8 11.2 24.5 11.2H11.5ZM12.5 22.6C13.4 22.6 14.1 21.9 14.1 21C14.1 20.1 13.4 19.4 12.5 19.4C11.6 19.4 10.9 20.1 10.9 21C10.9 21.9 11.6 22.6 12.5 22.6ZM23.5 22.6C24.4 22.6 25.1 21.9 25.1 21C25.1 20.1 24.4 19.4 23.5 19.4C22.6 19.4 21.9 20.1 21.9 21C21.9 21.9 22.6 22.6 23.5 22.6Z" fill="#ffffff"/><path d="M11 25.5L8 31M25 25.5L28 31M10 28.5H26" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round"/></svg><svg width="38" height="38" viewBox="0 0 38 38" fill="none"><path d="M9 9.5L7 5.5L12.5 7.5L16 4.5L19 7.5L22 4.5L25.5 7.5L31 5.5L29 9.5H9Z" fill="#ffffff"/><path fill-rule="evenodd" clip-rule="evenodd" d="M7.5 11H30.5L19 35L7.5 11ZM12.8 14H25.2L19 27.2L12.8 14Z" fill="#ffffff"/><path d="M14.5 20.5H23.5V22.8H21.8V21.5C21.8 20.8 20.4 20.8 20.4 21.5V22.8H17.6V21.5C17.6 20.8 16.2 20.8 16.2 21.5V22.8H14.5V20.5Z" fill="#ffffff"/><path d="M14 16.2L19 18.2L24 16.2L21.5 19.2H16.5L14 16.2Z" fill="#ffffff"/><text x="9.6" y="14.6" fill="#1e40af" font-size="3.6" font-weight="900" font-family="sans-serif">C</text><text x="26.1" y="14.6" fill="#1e40af" font-size="3.6" font-weight="900" font-family="sans-serif">D</text><text x="17.5" y="31.5" fill="#1e40af" font-size="3.6" font-weight="900" font-family="sans-serif">M</text></svg></div>
+        <h1 style="line-height:1.15;margin:12px 0 2px 0;letter-spacing:-0.2px;">Miranda al Día</h1>
+      </div>
+    </div>
+    <div class="ubicacion-franja" id="ubicacion-franja" style="background:transparent !important;border:none !important;border-radius:0;display:flex;align-items:center;position:relative;min-height:38px;overflow:visible !important;padding:0 !important;margin-top:0;">
+      <button type="button" class="hdr-pill-btn" onclick="filtrar('Buzón')" aria-label="Buzón Ciudadano" style="position:absolute;left:15.5%;transform:translateX(-50%);display:inline-flex;align-items:center;justify-content:center;gap:5px;min-width:94px;min-height:31px;padding:4px 11px;border-radius:10px;background:rgba(255,255,255,0.16);border:1.5px solid rgba(255,255,255,0.38);color:#ffffff;font-weight:700;cursor:pointer;white-space:nowrap;font-family:inherit;box-shadow:0 2px 6px rgba(15,23,42,0.12);"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg><span>Buzón</span></button>
+      <button type="button" class="hdr-pill-btn" onclick="togglePerfil()" aria-label="Perfil" style="position:absolute;right:15.5%;transform:translateX(50%);display:inline-flex;align-items:center;justify-content:center;gap:5px;min-width:94px;min-height:31px;padding:4px 11px;border-radius:10px;background:rgba(255,255,255,0.16);border:1.5px solid rgba(255,255,255,0.38);color:#ffffff;font-weight:700;cursor:pointer;white-space:nowrap;font-family:inherit;box-shadow:0 2px 6px rgba(15,23,42,0.12);"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.8-3.6 5-5.5 8-5.5s6.2 1.9 8 5.5"/></svg><span>Perfil</span></button>
+    </div>
+  </header>
+
+  <!-- ===== OVERLAY MODAL ===== -->
+  <div class="modal-overlay" id="modal-overlay" onclick="cerrarPerfil()" aria-hidden="true"></div>
+
+  <!-- ===== PANEL PERFIL ===== -->
+  <div id="panel-perfil" role="dialog" aria-modal="true" aria-labelledby="panel-titulo">
+    <h2 id="panel-titulo" style="background:#1d4ed8;color:#ffffff;padding:8px 12px;border-radius:14px 14px 0 0;margin:-12px -12px 10px;font-size:1.05rem;">Perfil</h2>
+    <div class="perfil-grupo" style="margin-bottom:8px;">
+      <label style="font-size:0.95rem;font-weight:700;display:block;margin-bottom:5px;">Tamaño de letra y pantalla</label>
+      <div class="vista-pills">
+        <button type="button" class="vista-pill" data-v="normal" onclick="cambiarVistaDirecto('normal')"><span class="vp-t">Normal</span></button>
+        <button type="button" class="vista-pill" data-v="media" onclick="cambiarVistaDirecto('media')"><span class="vp-t">Media</span></button>
+        <button type="button" class="vista-pill" data-v="grande" onclick="cambiarVistaDirecto('grande')"><span class="vp-t">Grande</span></button>
+      </div>
+    </div>
+    <div class="perfil-grupo" style="margin-bottom:8px;">
+      <label style="font-size:0.95rem;font-weight:700;display:block;margin-bottom:5px;">Categorías activas</label>
+      <div class="cat-top-2">
+        <div class="cat-mini-box" onclick="avisarCatProtegida()"><span>Urgencias</span><label class="toggle-switch" style="pointer-events:none;"><input type="checkbox" checked disabled><span class="toggle-slider"></span></label></div>
+        <div class="cat-mini-box" onclick="avisarCatProtegida()"><span>Alertas</span><label class="toggle-switch" style="pointer-events:none;"><input type="checkbox" checked disabled><span class="toggle-slider"></span></label></div>
+      </div>
+      <div id="aviso-cat-fija" class="aviso-cat-fija" role="status">Por su seguridad, esta categoría no se puede apagar.</div>
+      <p style="font-size:0.8rem;color:#1e3a8a;margin:0 0 8px;">Pulse sobre el botón del que no quiera recibir notificaciones.</p>
+      <div class="cat-big-box">
+        <div class="cat-big-head"><span>Ayudas</span><label class="toggle-switch"><input type="checkbox" id="sw-cat-Ayudas" onchange="toggleCatNotif('Ayudas', this.checked)"><span class="toggle-slider"></span></label></div>
+        <div id="grid-notif-ayudas" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:32px 32px !important;gap:6px;"></div>
+      </div>
+      <div class="cat-big-box">
+        <div class="cat-big-head"><span>Miranda</span><label class="toggle-switch"><input type="checkbox" id="sw-cat-Miranda" onchange="toggleCatNotif('Miranda', this.checked)"><span class="toggle-slider"></span></label></div>
+        <div id="grid-notif-miranda" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:32px 32px !important;gap:6px;"></div>
+      </div>
+    </div>
+    <div style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:7px 10px;font-size:0.75rem;color:#1e3a8a;margin-bottom:8px;">
+      <b>Información ciudadana verificada:</b> Sin registro, sin cookies rastreadoras y 100 % conectada a organismos oficiales públicos.
+    </div>
+    <button class="btn-guardar-perfil" style="padding:10px;" onclick="cerrarPerfil()">Guardar</button>
+    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:6px;padding:7px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-weight:700;cursor:pointer;">Buscar última versión (v170)</button>
+  </div>
+
+
+  <!-- ===== BUSCADOR GLOBAL ===== -->
+  <div class="buscador-wrapper">
+    <input 
+      type="text" 
+      id="buscador" 
+      class="buscador-input" 
+      placeholder="🔍 Buscar en toda la app..." 
+      aria-label="Buscar"
+      autocomplete="off"
+    >
+    <button class="buscador-btn" id="btn-buscar" aria-label="Buscar">Buscar</button>
+    <button class="buscador-clear" id="btn-limpiar" aria-label="Limpiar búsqueda">✕</button>
+  </div>
+
+  <!-- ===== CONTENIDO PRINCIPAL ===== -->
+  <div id="subfiltros-ayudas" style="display:none; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:8px; padding:10px 14px 6px;">
+    <button type="button" class="sub-pill" onclick="filtrarSubAyuda('todo_el_ano', this)" style="border-color:#1d4ed8; background:#1d4ed8; color:#fff;">Continuas<span class="sub-badge" id="sbadge-Ayudas-todo_el_ano"></span></button>
+    <button type="button" class="sub-pill" onclick="filtrarSubAyuda('vivienda', this)">Vivienda<span class="sub-badge" id="sbadge-Ayudas-vivienda"></span></button>
+    <button type="button" class="sub-pill" onclick="filtrarSubAyuda('familia', this)">Familia<span class="sub-badge" id="sbadge-Ayudas-familia"></span></button>
+    <button type="button" class="sub-pill" onclick="filtrarSubAyuda('becas', this)">Becas<span class="sub-badge" id="sbadge-Ayudas-becas"></span></button>
+    <button type="button" class="sub-pill" onclick="filtrarSubAyuda('empleo', this)">Empleo<span class="sub-badge" id="sbadge-Ayudas-empleo"></span></button>
+    <button type="button" class="sub-pill" onclick="filtrarSubAyuda('energia', this)">Energía<span class="sub-badge" id="sbadge-Ayudas-energia"></span></button>
+  </div>
+  <div id="subfiltros-miranda" style="display:none; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:8px; padding:10px 14px 6px;">
+    <button class="sub-pill-m" onclick="filtrarSubMiranda('info_local', this)" style="min-height:44px; border-radius:10px; padding:8px 6px; font-size:0.84rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #1d4ed8; background:#1d4ed8; color:#fff;">Local<span class="sub-badge" id="sbadge-Miranda-info_local"></span></button>
+    <button class="sub-pill-m" onclick="filtrarSubMiranda('educacion', this)" style="min-height:44px; border-radius:10px; padding:8px 6px; font-size:0.84rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">Educación<span class="sub-badge" id="sbadge-Miranda-educacion"></span></button>
+    <button class="sub-pill-m" onclick="filtrarSubMiranda('cultura', this)" style="min-height:44px; border-radius:10px; padding:8px 6px; font-size:0.84rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">Cultura<span class="sub-badge" id="sbadge-Miranda-cultura"></span></button>
+    <button class="sub-pill-m" onclick="filtrarSubMiranda('ayudas', this)" style="min-height:44px; border-radius:10px; padding:8px 6px; font-size:0.84rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">Ayudas<span class="sub-badge" id="sbadge-Miranda-ayudas"></span></button>
+    <button class="sub-pill-m" onclick="filtrarSubMiranda('bandos', this)" style="min-height:44px; border-radius:10px; padding:8px 6px; font-size:0.84rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">Bandos<span class="sub-badge" id="sbadge-Miranda-bandos"></span></button>
+    <button class="sub-pill-m" onclick="filtrarSubMiranda('mirandes', this)" style="min-height:44px; border-radius:10px; padding:8px 6px; font-size:0.84rem; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:4px; box-shadow:0 1px 2px rgba(0,0,0,0.06); border:1.5px solid #cbd5e1; background:#fff; color:#1e293b;">Mirandés<span class="sub-badge" id="sbadge-Miranda-mirandes"></span></button>
+  </div>
+  <main id="contenedor-tarjetas"></main>
+  <div id="sello-global-pie" style="max-width:600px;margin:0 auto 48px;padding:0 16px;position:relative;z-index:1;"><div style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:9px 11px;font-size:0.78rem;color:#1e3a8a;margin:12px 0 6px;text-align:left;"><b>🛡️ Información ciudadana verificada:</b> Sin registro, sin cookies rastreadoras y 100 % conectada a organismos oficiales públicos.</div></div>
+  <footer id="pie-actualizacion" style="text-align:center; font-size:clamp(0.72rem, 3.1vw, 0.84rem); font-weight:700; color:#334155; position:relative; z-index:1; margin-top:-44px; padding:6px 12px 86px; white-space:nowrap;">Última revisión: cargando...</footer>
+
+  <!-- ===== NAV INFERIOR ===== -->
+  <nav>
+    <button onclick="filtrar('Urgencias')" data-cat="Urgencias"><span class="icono"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg></span><span>Urgencias</span></button>
+    <button onclick="filtrar('Alertas')" class="activo" data-cat="Alertas"><span class="badge-nav" id="badge-Alertas">0</span><span class="icono"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></span><span>Alertas</span></button>
+    <button onclick="filtrar('Ayudas')" data-cat="Ayudas"><span class="badge-nav" id="badge-Ayudas">0</span><span class="icono"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M14.5 9.5a3.5 3.5 0 1 0 0 5M8.5 11h5M8.5 13h5"/></svg></span><span>Ayudas</span></button>
+    <button onclick="filtrar('Miranda')" data-cat="Miranda"><span class="badge-nav" id="badge-Miranda">0</span><span class="icono"><svg width="24" height="22" viewBox="0 0 44 36" fill="none" aria-hidden="true"><path d="M4 13 H40 V16.5 H4 Z" fill="#ffffff"/><path d="M6 16.5 H38 V25 H33.5 V21.5 C33.5 18.8 29.5 18.8 29.5 21.5 V25 H24 V21.2 C24 18.2 20 18.2 20 21.2 V25 H14.5 V21.5 C14.5 18.8 10.5 18.8 10.5 21.5 V25 H6 Z" fill="#ffffff"/><path d="M4 29 Q10 27.2 16 29 T28 29 T40 29" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/></svg></span><span>Miranda</span></button>
+  </nav>
+
+  <script>
+    // ===== DATOS Y ESTADO =====
+    let datos = [];
+    let farmaciaGuardia = null;
+    let filtroActual = 'Alertas';
+    let busquedaActual = '';
+    let perfil = {
+      localidad: 'miranda',
+      categorias: { Alertas: true, Ayudas: true, Guías: true, 'Miranda': true }
+    };
+    
+    // Mapeo localidad -> datos ubicación + provincia farmacias
+    const LOCALIDADES = {
+      miranda: { texto: 'Miranda de Ebro · Burgos', provincia: 'Burgos', codProv: '09' },
+      avila: { texto: 'Ávila', provincia: 'Ávila', codProv: '05' },
+      burgos: { texto: 'Burgos', provincia: 'Burgos', codProv: '09' },
+      leon: { texto: 'León', provincia: 'León', codProv: '24' },
+      palencia: { texto: 'Palencia', provincia: 'Palencia', codProv: '34' },
+      salamanca: { texto: 'Salamanca', provincia: 'Salamanca', codProv: '37' },
+      segovia: { texto: 'Segovia', provincia: 'Segovia', codProv: '40' },
+      soria: { texto: 'Soria', provincia: 'Soria', codProv: '42' },
+      valladolid: { texto: 'Valladolid', provincia: 'Valladolid', codProv: '47' },
+      zamora: { texto: 'Zamora', provincia: 'Zamora', codProv: '49' },
+      resto: { texto: 'Resto de España (Solo avisos nacionales)', provincia: '', codProv: '09' }
+    };
+
+    // Provincias CyL para farmacias
+    const PROVINCIAS_CYL = [
+      { codigo: '09', nombre: 'Burgos' },
+      { codigo: '47', nombre: 'Valladolid' },
+      { codigo: '24', nombre: 'León' },
+      { codigo: '37', nombre: 'Salamanca' },
+      { codigo: '34', nombre: 'Palencia' },
+      { codigo: '49', nombre: 'Zamora' },
+      { codigo: '05', nombre: 'Ávila' },
+      { codigo: '40', nombre: 'Segovia' },
+      { codigo: '42', nombre: 'Soria' }
+    ];
+
+    // ===== INICIALIZACIÓN =====
+    async function init() {
+      cargarPerfil();
+      await cargarDatos();
+      actualizarUbicacionFranja();
+      pintarInterruptoresNotif();
+      marcarVisto(filtroActual);
+      renderizar(datos);
+      setupBuscador();
+    }
+
+    // ===== PERFIL LOCALSTORAGE =====
+    function cargarPerfil() {
+      try {
+        const guardado = localStorage.getItem('escudo_perfil');
+        if (guardado) {
+          perfil = { ...perfil, ...JSON.parse(guardado) };
+        }
+        document.getElementById('localidad').value = perfil.localidad;
+      } catch (e) { console.error('Error cargando perfil:', e); }
+    }
+
+    function forzarActualizacionApp() {
+      if ('caches' in window) caches.keys().then(ks => Promise.all(ks.map(k => caches.delete(k))));
+      if ('serviceWorker' in navigator) navigator.serviceWorker.getRegistrations().then(rs => Promise.all(rs.map(r => r.unregister())).then(() => location.reload(true)));
+      else location.reload(true);
+    }
+    function guardarPerfil() {
+      const loc = 'miranda';
+      const toggles = document.querySelectorAll('#toggles-categorias .toggle-switch input');
+      const cats = {};
+      toggles.forEach(t => cats[t.dataset.cat] = t.checked);
+      
+      perfil = { localidad: loc, categorias: cats };
+      localStorage.setItem('escudo_perfil', JSON.stringify(perfil));
+      
+      actualizarUbicacionFranja();
+      cerrarPerfil();
+      filtrar(filtroActual);
+    }
+
+    function actualizarUbicacionFranja() {
+      const loc = LOCALIDADES[perfil.localidad] || LOCALIDADES.miranda;
+      const elU = document.getElementById('ubicacion-texto'); if (elU) elU.textContent = loc.texto;
+    }
+
+    function renderizarToggles() {
+      const contenedor = document.getElementById('toggles-categorias');
+      const categorias = [
+        { key: 'Alertas', nombre: 'Alertas', desc: 'Seguridad', color: '🚨' },
+        { key: 'Ayudas', nombre: 'Ayudas', desc: 'Subvenciones', color: '💰' },
+        { key: 'Miranda', nombre: 'Miranda', desc: 'Local', color: '🏙️' }
+      ];
+      contenedor.innerHTML = categorias.map(cat => `
+        <div class="toggle-item">
+          <div class="toggle-info">
+            <span class="nombre">${cat.color} ${cat.nombre}</span>
+            <span class="desc">${cat.desc}</span>
+          </div>
+          <label class="toggle-switch">
+            <input type="checkbox" data-cat="${cat.key}" ${perfil.categorias[cat.key] ? 'checked' : ''}>
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+      `).join('');
+    }
+
+    // ===== MODAL PERFIL =====
+    function togglePerfil() {
+      const panel = document.getElementById('panel-perfil');
+      const overlay = document.getElementById('modal-overlay');
+      const isOpen = panel.classList.contains('activo');
+      
+      if (isOpen) {
+        cerrarPerfil();
+      } else {
+        panel.classList.add('activo');
+        overlay.classList.add('activo');
+        document.body.style.overflow = 'hidden';
+        // Actualizar toggles por si cambió perfil
+        pintarInterruptoresNotif();
+        panel.scrollTop = 0;
+      }
+    }
+
+    let vistaTemp = localStorage.getItem('escudo_vista') || 'normal';
+    const POS_VISTA = { normal: '0%', media: '50%', grande: '100%' };
+    const NOM_VISTA = { normal: 'Normal ›', media: 'Media ›', grande: 'Grande ›' };
+    function pintarVistaUI(v) {
+      vistaTemp = POS_VISTA[v] ? v : 'normal';
+      const b = document.getElementById('vista-bola'), e = document.getElementById('etiqueta-vista-actual');
+      if (b) b.style.left = POS_VISTA[vistaTemp];
+      if (e) e.textContent = NOM_VISTA[localStorage.getItem('escudo_vista') || 'normal'];
+      document.querySelectorAll('.vista-zona').forEach(z => z.classList.toggle('activa', z.dataset.v === vistaTemp));
+    }
+    function abrirModalVista() { pintarVistaUI(localStorage.getItem('escudo_vista') || 'normal'); document.getElementById('modal-vista').classList.add('activo'); }
+    function cerrarModalVista() { const m = document.getElementById('modal-vista'); if (m) m.classList.remove('activo'); }
+    function selVista(v) { pintarVistaUI(v); }
+    function aplicarVistaYVolver() {
+      localStorage.setItem('escudo_vista', vistaTemp);
+      document.documentElement.setAttribute('data-vista', vistaTemp);
+      pintarVistaUI(vistaTemp); cerrarModalVista(); cerrarPerfil();
+    }
+    (function(){
+      const g = localStorage.getItem('escudo_vista') || 'normal';
+      document.documentElement.setAttribute('data-vista', g);
+      window.addEventListener('DOMContentLoaded', () => {
+        pintarVistaUI(g);
+        const s = document.getElementById('vista-slider');
+        if (s) s.addEventListener('pointermove', e => {
+          if (e.buttons !== 1 && e.pointerType === 'mouse') return;
+          const r = s.getBoundingClientRect(), x = (e.clientX - r.left) / r.width;
+          selVista(x < 0.33 ? 'normal' : (x < 0.67 ? 'media' : 'grande'));
+        });
+      });
+    })();
+    function cambiarVistaDirecto(v) { localStorage.setItem('escudo_vista', v); document.documentElement.setAttribute('data-vista', v); document.querySelectorAll('.vista-pill').forEach(p => p.classList.toggle('activa', p.dataset.v === v)); }
+    window.addEventListener('DOMContentLoaded', () => cambiarVistaDirecto(localStorage.getItem('escudo_vista') || 'normal'));
+    function cerrarPerfil() {
+      const panel = document.getElementById('panel-perfil');
+      const overlay = document.getElementById('modal-overlay');
+      panel.classList.remove('activo');
+      overlay.classList.remove('activo');
+      document.body.style.overflow = '';
+      // Forzar re-render
+      filtrar(filtroActual);
+    }
+
+    // ===== CARGA DATOS =====
+    async function cargarDatos() {
+      try {
+        const respuesta = await fetch('contenido.json?t=' + Date.now(), { cache: 'no-store' });
+        const json = await respuesta.json();
+        datos = json.contenido || [];
+        farmaciaGuardia = json.farmacia_guardia || null;
+        const pie = document.getElementById('pie-actualizacion');
+        window._ultimaFechaDatos = json.ultima_actualizacion || 'Recién actualizado'; if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#16a34a;margin-right:6px;vertical-align:middle;"></span>Versión v170 · Datos: ' + escHtml(window._ultimaFechaDatos);
+      } catch (e) {
+        console.error("Error al cargar datos:", e);
+        if (window._erroresApp) window._erroresApp.push('CargaDatos: ' + (e.message || e));
+        const pie = document.getElementById('pie-actualizacion');
+        if (pie) pie.innerHTML = '⚠️ Sin conexión al actualizar · <button type="button" onclick="cargarDatos().then(()=>render())" style="text-decoration:underline;background:none;border:none;color:inherit;font-weight:700;cursor:pointer;">Reintentar</button>';;
+        datos = [];
+      }
+    }
+
+    // ===== UTILIDADES DE FECHA =====
+    function extraerFechaItem(item) {
+      if (item.fecha && /^\d{4}-\d{2}-\d{2}/.test(item.fecha)) {
+        const [y, m, d] = item.fecha.slice(0, 10).split('-').map(Number);
+        return new Date(y, m - 1, d);
+      }
+      const matchEn = (item.descripcion || '').match(/(\d{1,2})\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s+(\d{4})/i);
+      if (matchEn) {
+        const meses = {jan:0,feb:1,mar:2,apr:3,may:4,jun:5,jul:6,aug:7,sep:8,oct:9,nov:10,dec:11};
+        return new Date(Number(matchEn[3]), meses[matchEn[2].toLowerCase()], Number(matchEn[1]));
+      }
+      const matchEs = (item.titulo || '').match(/(\d{2})\/(\d{2})\/(\d{4})/);
+      if (matchEs) {
+        return new Date(Number(matchEs[3]), Number(matchEs[2]) - 1, Number(matchEs[1]));
+      }
+      return null;
+    }
+
+    function formatearFechaCorta(fecha) {
+      if (!fecha) return 'Guía permanente';
+      const meses = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+      const hStr = (fecha.getHours() || fecha.getMinutes()) ? ' · ' + String(fecha.getHours()).padStart(2,'0') + ':' + String(fecha.getMinutes()).padStart(2,'0') : ''; return '📅 ' + fecha.getDate() + ' ' + meses[fecha.getMonth()] + (hStr || ' ' + fecha.getFullYear());
+    }
+
+    function grupoTemporal(fecha) {
+      if (!fecha) return 'Información destacada';
+      const hoy = new Date();
+      hoy.setHours(0, 0, 0, 0);
+      const diffDias = Math.round((hoy - fecha) / 86400000);
+      if (diffDias <= 0) return 'Hoy';
+      if (diffDias === 1) return 'Ayer';
+      if (diffDias <= 7) return 'Esta semana';
+      return 'Anteriores';
+    }
+
+    function enfocarBuscadorGlobal() {
+      const input = document.getElementById('buscador');
+      if (input) {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        setTimeout(() => input.focus(), 250);
+      }
+    }
+
+    // ===== RENDERIZADO =====
+    let subAyudaActiva = 'todo_el_ano';
+    let ultimaListaFiltrada = [];
+    function filtrarSubAyuda(tipo, btn) {
+      window._extraVisibles = 0;
+      subAyudaActiva = tipo;
+      marcarVisto('Ayudas', tipo);
+      document.querySelectorAll('.sub-pill').forEach(b => {
+        b.style.background = '#fff';
+        b.style.color = '#1e293b';
+        b.style.borderColor = '#cbd5e1';
+      });
+      if (btn) {
+        btn.style.background = '#1d4ed8';
+        btn.style.color = '#fff';
+        btn.style.borderColor = '#1d4ed8';
+      }
+      renderizar(ultimaListaFiltrada);
+    }
+    let subMirandaActiva = 'info_local';
+    function filtrarSubMiranda(tipo, btn) {
+      window._extraVisibles = 0; if (tipo !== 'educacion') window.centroEducativoActivo = null; subMirandaActiva = tipo;
+      if (tipo !== 'educacion') marcarVisto('Miranda', tipo);
+      document.querySelectorAll('.sub-pill-m').forEach(b => { b.style.background = '#fff'; b.style.color = '#1e293b'; b.style.borderColor = '#cbd5e1'; });
+      if (btn) { btn.style.background = '#1d4ed8'; btn.style.color = '#fff'; btn.style.borderColor = '#1d4ed8'; }
+      renderizar(ultimaListaFiltrada);
+    }
+    function detectarSubMiranda(item) {
+      if (item.subcategoria && ['obras','cultura','ayudas','bandos','mirandes'].includes(item.subcategoria)) return item.subcategoria;
+      const txt = ((item.titulo || '') + ' ' + (item.descripcion || '')).toLowerCase();
+      if (/mirand[eé]s|anduva|centenario|f[uú]tbol|cantera|jabatos|segunda divisi[oó]n|laliga/.test(txt)) return 'mirandes';
+      if (/ayuda|subvenci|bono|empleo|autoempleo|aut[oó]nomo|empresa|pyme|comercio|emprend|industria|hosteler|turismo|formaci|beca|aporta|oferta de empleo|bolsa de trabajo|oposici[oó]n|proceso selectivo/.test(txt) && !/licita.*obra|obra.*licita/.test(txt)) return 'ayudas';
+      if (/obra|rotonda|calle|asfalt|tr[aá]fico|autobu|bus|basura|recogida|corte|agua|urban|luz|parque|paredes|rehabilitaci|acera|puente|alcantarill/.test(txt)) return 'obras';
+      if (/cine|cultura|navid|reyes|cabalgata|cuentacuento|teatro|m[uú]sica|coral|exposici|memoria|concentraci|fiesta|concurso|libro|biblioteca|fotograf|deporte|torneo|carrera|patrimonio|museo|agenda miranda/.test(txt)) return 'cultura';
+      if (/aviso|bando|coto|ordenanza|edicto|tabl[oó]n|sede|tr[aá]mite|plazo|pleno|presupuesto|recaudaci[oó]n|impuesto|tasa|convenio|licita/.test(txt)) return 'bandos';
+      return 'bandos';
+    }
+    function coincideSubMiranda(item) {
+      if (subMirandaActiva === 'todas') return true;
+      const sub = item.subcategoria || detectarSubMiranda(item);
+      if (subMirandaActiva === 'info_local') return sub === 'info_local' || sub === 'obras';
+      return sub === subMirandaActiva;
+    }
+    function coincideSubAyuda(item) {
+      if (subAyudaActiva === 'todas') return true;
+      if (subAyudaActiva === 'todo_el_ano') return Array.isArray(item.subcategorias) && item.subcategorias.includes('todo_el_ano');
+      if (Array.isArray(item.subcategorias)) return item.subcategorias.includes(subAyudaActiva);
+      const txt = ((item.titulo || '') + ' ' + (item.descripcion || '')).toLowerCase();
+      if (subAyudaActiva === 'vivienda') {
+        return /vivienda|alquiler|arrendamiento|inquilin|rehabilitaci|hipoteca|habitabilidad|edificaci|accesibilidad|reforma|urbanismo|eficiencia energ[eé]tica/.test(txt);
+      }
+      if (subAyudaActiva === 'familia') {
+        return /familia|natalidad|conciliaci|ingreso m[ií]nimo|menor|infancia|hijo|maternidad|paternidad|guarder|escolar|comedor|vulnerab|renta|social|familia numerosa|mayor|dependencia|discapacidad|envejecimiento|residencia|teleasistencia|tercera edad|cuidador|autonom[ií]a personal|sociosanitari|pension/.test(txt);
+      }
+      if (subAyudaActiva === 'becas') {
+        return /beca|estudio|universidad|universitari|escolar|libros de texto|releo|transporte escolar|formaci[oó]n profesional|bachillerato|infantil|primaria|secundaria|idioma|conservatorio|centro educativo/.test(txt);
+      }
+      if (subAyudaActiva === 'empleo') {
+        const esEscolar = /bachillerato|escolar|alumnado|segundo ciclo|educaci[oó]n infantil|transporte escolar|dispositivos digitales/.test(txt);
+        if (esEscolar) return false;
+        return /empleo|autoempleo|aut[oó]nomo|empresa|pyme|contrataci|emprend|comercio|industria|agricult|ganader|trabajador|desempleo|\bformaci[oó]n\b|incentivo|cooperativa|turismo|hosteler|kit digital|modernizaci[oó]n|digital|innovaci|rural|transporte|medio ambiente/.test(txt);
+      }
+      if (subAyudaActiva === 'energia') {
+        return /energ[ií]a|el[eé]ctric|t[eé]rmic|beca|estudio|educaci|fotovoltaic|calefacci|luz|gas|combustible|biomasa|autoconsumo|universidad|matricula|caldera|aislamiento|movilidad el[eé]ctrica/.test(txt);
+      }
+      return true;
+    }
+
+    let tipoBuzon = 'Propuesta / Nueva etiqueta';
+    let cfgBuzon = { sinonimos: {}, ideas_registradas: [] };
+    fetch('buzon_ideas.json').then(r => r.ok ? r.json() : cfgBuzon).then(d => { cfgBuzon = d; }).catch(() => {});
+
+    function selTipoBuzon(tipo, btn) {
+      tipoBuzon = tipo;
+      document.querySelectorAll('.btn-tb').forEach(b => {
+        const d = b.querySelector('.rb-dot'); b.style.borderColor = '#cbd5e1'; b.style.background = '#fff';
+        if (d) { d.style.borderColor = '#94a3b8'; d.innerHTML = ''; }
+      });
+      if (btn) {
+        const d = btn.querySelector('.rb-dot'); btn.style.borderColor = '#2563eb'; btn.style.background = '#eff6ff';
+        if (d) { d.style.borderColor = '#2563eb'; d.innerHTML = '<span style="display:block;width:10px;height:10px;border-radius:50%;background:#2563eb;"></span>'; }
+      }
+    }
+    function esOfensivoBuzon(txt) {
+      const n = String(txt || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/@/g,'a').replace(/4/g,'a').replace(/3/g,'e').replace(/1/g,'i').replace(/0/g,'o').replace(/[^a-z\s]/g,' ').replace(/\s+/g,' ');
+      return /\b(subnormal|imbecil|idiota|tonto|tonta|atasca burras|atascaburras|tu mujer|tu madre|tu hermana|payaso|payasa|sinverguenza|ladrones|corruptos|basura|escoria|estafa|spam|insulto)\b/.test(n);
+    }
+    function temaBuzonGmail(txt, tipo) {
+      if (tipo === 'Aviso') return 'Error o enlace';
+      const n = String(txt || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+      if (/\b(perro|perros|gato|gatos|mascota|mascotas|pipican)\b/.test(n)) return 'Mascotas';
+      if (/\b(bus|autobus|tren|renfe|taxi|bici|aparcamiento)\b/.test(n)) return 'Transporte';
+      if (/\b(cultura|concierto|teatro|fiesta|deporte|piscina)\b/.test(n)) return 'Cultura y Deporte';
+      if (/\b(parque|limpieza|basura|farola|acera|obra|calle)\b/.test(n)) return 'Via Publica';
+      if (/\b(farmacia|medico|salud|urgencia|hospital)\b/.test(n)) return 'Salud';
+      if (/\b(ayuda|beca|subvencion|tramite|alquiler|vivienda)\b/.test(n)) return 'Ayudas';
+      return 'General';
+    }
+    function mostrarGraciasBuzon() {
+      tipoBuzon = '';
+      document.getElementById('contenedor-tarjetas').innerHTML = `<div class="tarjeta" style="margin-top:16px;border-top:4px solid #16a34a;text-align:center;padding:24px 18px;"><h2 style="font-size:1.12rem;font-weight:800;color:#14532d;margin-bottom:10px;">Muchas gracias</h2><p style="font-size:0.94rem;font-weight:700;color:#1e293b;line-height:1.5;margin-bottom:18px;">Tu mensaje ha sido registrado y recibido por el equipo de Miranda al Día.</p><button type="button" onclick="filtrar('Alertas')" style="width:100%;min-height:46px;background:#2563eb;color:#fff;border:none;border-radius:10px;font-weight:800;font-size:0.95rem;cursor:pointer;">Cerrar</button></div>`;
+    }
+    async function enviarBuzon() {
+      const est = document.getElementById('est-buzon');
+      if (document.getElementById('hp-buzon')?.value) return;
+      if (!tipoBuzon) { est.innerHTML = '<p style="color:#b45309;font-weight:700;margin-top:10px;">Marque una opción</p>'; return; }
+      const msg = (document.getElementById('txt-buzon')?.value || '').trim();
+      if (msg.length < 6) { est.innerHTML = '<p style="color:#b45309;font-weight:700;margin-top:10px;">Escribe un poco más de detalle.</p>'; return; }
+      if (esOfensivoBuzon(msg)) { mostrarGraciasBuzon(); return; }
+      const tema = temaBuzonGmail(msg, tipoBuzon);
+      const k = 'mad_bz_' + tema;
+      if (Date.now() - Number(localStorage.getItem(k) || 0) >= 21600000) {
+        try {
+          const r = await fetch(['https:/','formsubmit'+'.co','ajax','a78b2502ec257c7c8af1f62655814cf6'].join('/'), {
+            method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify({ _subject: '[Miranda al Dia · ' + tipoBuzon + ' · ' + tema + ']', tema, tipo: tipoBuzon, email_contacto: (document.getElementById('email-buzon')?.value || 'No facilitado').trim(), mensaje: msg.replace(/[<>]/g,'').slice(0,1000) })
+          });
+          if (!r.ok) throw new Error(r.status);
+          localStorage.setItem(k, String(Date.now()));
+        } catch (e) { est.innerHTML = '<p style="color:#b91c1c;font-weight:700;margin-top:10px;">No se pudo enviar. Revisa tu conexión.</p>'; return; }
+      }
+      mostrarGraciasBuzon();
+    }
+    function vistaBuzon() {
+      tipoBuzon = '';
+      const b = 'min-height:44px;border-radius:10px;padding:9px 12px;font-size:0.86rem;font-weight:700;cursor:pointer;width:100%;text-align:left;display:flex;align-items:center;gap:10px;border:1.5px solid #cbd5e1;background:#fff;color:#1e293b;';
+      const rb = '<span class="rb-dot" style="display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;border:2px solid #94a3b8;background:#fff;flex-shrink:0;"></span>';
+      return `<div class="tarjeta" style="margin-top:10px;border-top:4px solid #2563eb;padding-bottom:18px;"><div style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:10px 12px;margin-bottom:12px;"><h2 style="font-size:1.06rem;font-weight:800;color:#1e3a8a;margin-bottom:4px;">📬 Buzón Ciudadano</h2><p style="font-size:0.84rem;color:#1e3a8a;line-height:1.45;margin:0;">¿Echas en falta alguna etiqueta (ej. transporte, cultura), quieres proponer una mejora o avisar de un fallo? Escríbenos aquí sin registro.</p></div><div style="display:flex;flex-direction:column;gap:8px;margin-bottom:12px;"><button type="button" class="btn-tb" onclick="selTipoBuzon('Propuesta', this)" style="${b}">${rb}<span>Propuesta o nueva etiqueta</span></button><button type="button" class="btn-tb" onclick="selTipoBuzon('Aviso', this)" style="${b}">${rb}<span>Avisar de un error o enlace roto</span></button><button type="button" class="btn-tb" onclick="selTipoBuzon('Otro', this)" style="${b}">${rb}<span>Otro comentario</span></button></div><input type="text" id="hp-buzon" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;opacity:0;" aria-hidden="true"><textarea id="txt-buzon" rows="4" placeholder="Escribe aquí tu propuesta o aviso..." style="width:100%;border:1.5px solid #cbd5e1;border-radius:10px;padding:10px;font-size:0.9rem;font-family:inherit;margin-bottom:8px;"></textarea><input type="text" inputmode="email" autocomplete="off" data-lpignore="true" id="email-buzon" placeholder="Déjanos un correo de contacto por si tenemos dudas (opcional)" style="width:100%;border:1.5px solid #cbd5e1;border-radius:10px;padding:10px;font-size:0.86rem;font-family:inherit;margin-bottom:10px;"><div style="display:flex;gap:8px;"><button type="button" onclick="enviarBuzon()" style="flex:2;min-height:46px;background:#2563eb;color:#fff;border:none;border-radius:10px;font-weight:800;font-size:0.92rem;cursor:pointer;">Enviar</button><button type="button" onclick="filtrar('Alertas')" style="flex:1;min-height:46px;background:#f1f5f9;color:#1e293b;border:1.5px solid #cbd5e1;border-radius:10px;font-weight:700;font-size:0.9rem;cursor:pointer;">Cerrar</button></div><div id="est-buzon"></div><div id="sello-buzon"><div style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:9px 11px;font-size:0.78rem;color:#1e3a8a;margin:18px 0 6px;text-align:left;"><b>🛡️ Información ciudadana verificada:</b> Sin registro, sin cookies rastreadoras y 100 % conectada a organismos oficiales públicos.</div></div></div>`;
+    }
+    function renderizar(lista) {
+      ultimaListaFiltrada = lista;
+      const contenedor = document.getElementById('contenedor-tarjetas');
+      const barSub = document.getElementById('subfiltros-ayudas');
+      const sinBusq = (!busquedaActual || busquedaActual.trim() === '');
+      if (barSub) barSub.style.display = (filtroActual === 'Ayudas' && sinBusq) ? 'grid' : 'none'; const bm = document.getElementById('subfiltros-miranda'); if (bm) bm.style.display = (filtroActual === 'Miranda' && sinBusq) ? 'grid' : 'none';
+      const sg = document.getElementById('sello-global-pie'); if (sg) { sg.style.display = (filtroActual === 'Buzón') ? 'none' : 'block'; sg.style.marginTop = '-8px'; sg.style.transform = (filtroActual === 'Urgencias') ? 'translateY(-14px)' : 'none'; const pa = document.getElementById('pie-actualizacion'); if (pa) pa.style.marginTop = (filtroActual === 'Buzón') ? '8px' : '-44px'; } 
+      if (filtroActual === 'Urgencias') {
+        contenedor.innerHTML =
+          renderTarjetaViolencia() +
+          renderTarjetaUrgencias() +
+          renderTarjetaFarmacias() +
+          renderTarjetaPolicia() +
+          `<div class="tarjeta" style="border-left:4px solid #2563eb;background:#ffffff;"><span class="etiqueta" style="background:#eff6ff;color:#1d4ed8;">Transporte</span><h2>Trenes, Autobuses y Taxis</h2><div style="margin-top:6px;">${filaLink('Trenes Renfe (Horarios)', 'Estación de Miranda de Ebro · Consulta oficial', 'https://renfe.com')}${filaLink('Bus Urbano (Horarios)', 'Líneas y frecuencias en tiempo real', 'https://busmiranda.com')}${filaTel('Taxi Parada Centro (C/ Vitoria, 3)', '947 31 13 33 · Servicio oficial Miranda', '947311333')}${filaTel('Taxi Parada Estación (Renfe/Bus)', '947 32 06 00 · Servicio oficial Miranda', '947320600')}</div></div>`;
+        contenedor.querySelectorAll('.tarjeta').forEach(t => t.insertAdjacentHTML('beforeend', _BTN_WA_FICHA));
+        
+        return;
+      }
+      if (filtroActual === 'Buzón') { contenedor.innerHTML = vistaBuzon(); return; }
+      if (window._busqAnterior !== (busquedaActual || '')) {
+        window._busqAnterior = (busquedaActual || '');
+        window._extraVisibles = 0;
+      }
+
+      const infoSeccion = {
+        'Alertas': { nombre: 'Alertas', sust: 'una alerta anterior', ej: 'corte de carretera' },
+        'Ayudas': { nombre: 'Ayudas', sust: 'una ayuda anterior', ej: 'becas' },
+        'Miranda': { nombre: 'Miranda', sust: 'una noticia anterior', ej: 'cierre por obras' }
+      }[filtroActual];
+
+      let html = '';
+
+      if (!lista || lista.length === 0) {
+        contenedor.innerHTML = html + '<div class="vacio">No hay resultados para mostrar</div>';
+        return;
+      }
+
+      if (filtroActual === 'Miranda' && sinBusq) {
+        
+      }
+
+      const items = lista.filter(item => {
+        if (filtroActual === 'Miranda') return item.categoria === 'Miranda' && coincideSubMiranda(item);
+        if (filtroActual === 'Ayudas') return item.categoria === 'Ayudas' && coincideSubAyuda(item);
+        return item.categoria === filtroActual;
+      });
+
+      if (filtroActual === 'Miranda' && subMirandaActiva === 'educacion' && sinBusq && typeof renderSeccionEducacionMiranda === 'function') {
+        html += renderSeccionEducacionMiranda(lista);
+        contenedor.innerHTML = html;
+        return;
+      }
+      if (filtroActual === 'Miranda' && subMirandaActiva === 'info_local' && sinBusq) {
+        html += renderTarjetaInfoLocalMiranda();
+      } else if (items.length === 0) {
+        html += '<div class="vacio">No hay elementos en esta categoría</div>';
+      }
+
+      const ordenados = [...items].sort((a, b) => (extraerFechaItem(b)?.getTime() || 0) - (extraerFechaItem(a)?.getTime() || 0));
+      const LIMITE_VISTA = 10;
+      const maxDisponible = ordenados.length;
+      const topeMostrar = Math.min(maxDisponible, LIMITE_VISTA + (window._extraVisibles || 0));
+      const visibles = ordenados.slice(0, topeMostrar);
+
+      visibles.forEach(item => {
+        html += renderTarjeta(item);
+      });
+
+      const quedanPorVer = maxDisponible - visibles.length;
+      if (quedanPorVer > 0) {
+        const siguienteLote = Math.min(10, quedanPorVer);
+        html += `
+          <div style="padding:4px 14px 10px;">
+            <button onclick="window._extraVisibles = (window._extraVisibles || 0) + 10; renderizar(ultimaListaFiltrada);"
+              style="width:100%; min-height:44px; background:#2563eb; color:#fff; border:none; border-radius:10px; font-weight:800; font-size:0.88rem; cursor:pointer; box-shadow:0 2px 4px rgba(37,99,235,0.22);">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px;margin-right:6px;"><polyline points="6 9 12 15 18 9"></polyline></svg>Ver ${siguienteLote} más
+            </button>
+          </div>
+        `;
+      }
+
+      if (infoSeccion && sinBusq) {
+        html += `<div class="tarjeta" style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:11px 12px;text-align:center;margin-bottom:4px;"><p style="font-size:0.82rem;color:#1e3a8a;margin-bottom:9px;line-height:1.4;">¿Buscas ${infoSeccion.sust} (ej. "${infoSeccion.ej}")? Usa el buscador superior para rastrear en ${infoSeccion.nombre}.</p><button onclick="enfocarBuscadorGlobal()" style="background:#ffffff;color:#1e3a8a;border:1px solid #bfdbfe;border-radius:10px;padding:9px 14px;font-weight:700;font-size:0.84rem;cursor:pointer;width:100%;">Buscar en ${infoSeccion.nombre}</button></div>`;
+      }
+      if (filtroActual === 'Guías' && sinBusq) {
+        html += renderTarjetaViolencia();
+      }
+
+      contenedor.innerHTML = html;
+    }
+
+    function obtenerEmblemaTarjeta(item) {
+      if (item.categoria === 'Ayudas' || item.categoria === 'Miranda') return '';
+      const t = ((item.titulo || '') + ' ' + (item.descripcion || '') + ' ' + (item.fuente || '')).toUpperCase();
+      const punto = (col, tit) => `<span title="${tit}" aria-label="${tit}" style="display:inline-block;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;border-radius:50%;background:${col};box-shadow:0 0 0 2px #fff,0 1px 3px rgba(0,0,0,0.22);"></span>`;
+      if (t.includes('AEMET') || t.includes('METEO') || t.includes('AVISO')) {
+        if (t.includes('ROJO') || t.includes('ROJA') || t.includes('EXTREMO')) return punto('#dc2626', 'Alerta roja AEMET');
+        if (t.includes('NARANJA') || t.includes('IMPORTANTE')) return punto('#ea580c', 'Alerta naranja AEMET');
+        if (t.includes('AMARILLO') || t.includes('AMARILLA')) return punto('#eab308', 'Alerta amarilla AEMET');
+        return '';
+      }
+      if (t.includes('CORTAD') || t.includes('NIVEL ROJO') || t.includes('NIVEL NEGRO') || t.includes('CADENAS') || t.includes('INTRASITABLE') || t.includes('INTRANSITABLE') || t.includes('CERRAD')) {
+        return punto('#dc2626', 'Corte o nivel rojo DGT');
+      }
+      if (t.includes('DGT') || t.includes('RETENCIÓN') || t.includes('ACCIDENTE') || t.includes('OBRAS') || t.includes('NIEVE') || t.includes('HIELO') || t.includes('NIEBLA') || t.includes('VIENTO') || t.includes('PRECAUCIÓN') || t.includes('ESTRECHAMIENTO')) {
+        return punto('#eab308', 'Precaución DGT');
+      }
+      return '';
+    }
+    function renderTarjeta(item) {
+      const catClass = escHtml(item.categoria.toLowerCase().replace(' ', '-').replace('í', 'i'));
+      const fechaTexto = escHtml(formatearFechaCorta(extraerFechaItem(item)));
+      const descRaw = (item.descripcion || '').startsWith('Publicado el ') ? 'Aviso oficial publicado en fuente verificada.' : item.descripcion;
+      const descLimpia = escHtml(descRaw);
+      const emblema = obtenerEmblemaTarjeta(item);
+      return `
+        <div class="tarjeta ${catClass}">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:6px;">
+            <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;"><span class="etiqueta" style="margin-bottom:0;">${item.categoria}</span>${etiquetaOrigenTarjeta(item)}</div>
+            <span style="font-size:0.75rem; color:#64748b; font-weight:600;">${fechaTexto}</span>
+          </div>
+          <h2>${escHtml(item.categoria === "Alertas" ? String(item.titulo || "").replace(/^[\p{Extended_Pictographic}\uFE0F\s]+/u, "") : item.titulo)}</h2>
+          <p>${descLimpia}</p>
+          <div style="display:flex; justify-content:space-between; align-items:flex-end; gap:10px; margin-top:4px;">
+            <div style="display:flex; flex-direction:column; align-items:flex-start; gap:10px;">${item.link_caido ? `<span style="font-size:0.8rem; color:#b45309; background:#fef3c7; border:1px solid #f59e0b; padding:5px 9px; border-radius:8px; font-weight:600;">⏳ Web oficial caída</span>` : `<a href="${urlSegura(item.enlace)}" target="_blank" rel="noopener noreferrer" class="accion-link">${escHtml(item.accion || 'Ver en fuente oficial ↗')}</a>`}<button type="button" data-t="${escHtml(item.titulo)}" data-u="${urlSegura(item.enlace)}" onclick="compartirTarjeta(this.dataset.t, this.dataset.u)" style="background:transparent; border:none; padding:2px 0; color:#1e293b; font-size:0.83rem; font-weight:700; display:inline-flex; align-items:center; gap:6px; cursor:pointer;"><svg width="16" height="16" viewBox="0 0 32 32" aria-hidden="true"><path fill="#25D366" d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.8 6.5L3 29l6.7-1.8c1.9 1 4.1 1.6 6.3 1.6 7.2 0 13-5.8 13-13S23.2 3 16 3z"/><path fill="#fff" d="M22.5 19.3c-.3-.2-2-.9-2.3-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1.1-1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.3-.2-.3 0-.5.1-.7.1-.1.3-.4.5-.6.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6-.1-.2-.7-1.8-1-2.4-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.1-.3-.2-.6-.4z"/></svg><span>Compartir por WhatsApp</span></button></div>
+            ${emblema}
+          </div>
+        </div>
+      `;
+    }
+
+    const _ICO_WA_SVG = '<svg width="16" height="16" viewBox="0 0 32 32" aria-hidden="true"><path fill="#25D366" d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.8 6.5L3 29l6.7-1.8c1.9 1 4.1 1.6 6.3 1.6 7.2 0 13-5.8 13-13S23.2 3 16 3z"/><path fill="#fff" d="M22.5 19.3c-.3-.2-2-.9-2.3-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1.1-1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.3-.2-.3 0-.5.1-.7.1-.1.3-.4.5-.6.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6-.1-.2-.7-1.8-1-2.4-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.1-.3-.2-.6-.4z"/></svg>';
+    function btnWhatsAppFicha(btn) {
+      const card = btn.closest('.tarjeta');
+      const tit = card.querySelector('h2')?.textContent?.trim() || 'Miranda al Día';
+      const lineas = ['*Miranda al Día · ' + tit + '*'];
+      card.querySelectorAll('a.fila-rapida').forEach(a => {
+        const nom = a.querySelector('div > div:first-child')?.textContent?.trim() || '';
+        const href = a.getAttribute('href') || '';
+        if (href.startsWith('tel:')) {
+          const num = href.replace('tel:', '').trim();
+          if (num.length <= 4) {
+            lineas.push('\n' + nom + ' (' + num + '):\n' + location.origin + location.pathname + '?llamar=' + encodeURIComponent(num));
+          } else {
+            lineas.push('\n' + nom + ':\n' + num);
+          }
+        } else if (href.startsWith('http')) {
+          lineas.push('\n' + nom + ':\n' + href);
+        }
+      });
+      window.open('https://api.whatsapp' + '.com/send?text=' + encodeURIComponent(lineas.join('\n')), '_blank', 'noopener');
+    }
+    const _BTN_WA_FICHA = `<div style="margin-top:10px;padding-top:8px;border-top:1px solid #f1f5f9;"><button type="button" onclick="btnWhatsAppFicha(this)" style="background:transparent;border:none;padding:2px 0;color:#1e293b;font-size:0.83rem;font-weight:700;display:inline-flex;align-items:center;gap:6px;cursor:pointer;">${_ICO_WA_SVG}<span>Compartir por WhatsApp</span></button></div>`;
+    function _accionTel(e, tel) {
+      const esMovil = ('ontouchstart' in window || navigator.maxTouchPoints > 0) && window.innerWidth < 900;
+      if (!esMovil) {
+        e.preventDefault();
+        if (navigator.clipboard) navigator.clipboard.writeText(tel).catch(() => {});
+        
+      }
+    }
+    function filaTel(tit, sub, tel) {
+      return `<a href="tel:${tel}" onclick="_accionTel(event, '${tel}')" class="fila-rapida"><div><div style="font-weight:700;font-size:0.9rem;color:#1e293b;">${tit}</div>${sub ? `<div style="font-size:0.78rem;color:#64748b;margin-top:2px;">${sub}</div>` : ''}</div><span class="fila-rapida-ico" aria-hidden="true">📞</span></a>`;
+    }
+    function filaLink(tit, sub, url) {
+      return `<a href="${url}" target="_blank" rel="noopener" class="fila-rapida"><div><div style="font-weight:700;font-size:0.9rem;color:#1e293b;">${tit}</div>${sub ? `<div style="font-size:0.78rem;color:#64748b;margin-top:2px;">${sub}</div>` : ''}</div><span class="fila-rapida-ico" aria-hidden="true">↗</span></a>`;
+    }
+    function renderTarjetaUrgencias() {
+      const mir = perfil.localidad === 'miranda' ? filaTel('Hospital Santiago Apóstol (Urgencias)', '947 34 90 17 · Ctra. Orón', '947349017') + filaTel('Urgencias Ambulatorio (SUAP)', '947 31 09 67 · Tardes, noches y festivos', '947310967') + filaTel('Centro de Salud Miranda Este', '947 33 12 12 · Cita previa', '947331212') + filaTel('Centro de Salud Miranda Oeste', '947 33 13 13 · Cita previa', '947331313') : '';
+      return `<div class="tarjeta" style="background:#ffffff;border-left:4px solid #2563eb;"><span class="etiqueta" style="background:#eff6ff;color:#1d4ed8;">Salud y Emergencias</span><h2>Urgencias y Centros Sanitarios</h2><div style="margin-top:6px;">${filaTel('Emergencias 112', 'Atención gratuita 24 horas', '112')}${filaTel('Urgencias Sanitarias 061', 'Ambulancias y emergencias médicas', '061')}${mir}</div></div>`;
+    }
+    function renderTarjetaPolicia() {
+      const polLoc = perfil.localidad === 'miranda' ? filaTel('Policía Local Miranda', '947 34 91 30 · Seguridad municipal', '947349130') : '';
+      const bombLoc = perfil.localidad === 'miranda' ? filaTel('Bomberos Miranda (Parque)', '947 31 00 80', '947310080') : '';
+      return `<div class="tarjeta" style="background:#ffffff;border-left:4px solid #2563eb;"><span class="etiqueta" style="background:#eff6ff;color:#1d4ed8;">Seguridad</span><h2>Seguridad y Protección</h2><div style="margin-top:6px;">${polLoc}${filaTel('Policía Nacional', '091 · Urgencias seguridad ciudadana', '091')}${filaTel('Guardia Civil', '062 · Urgencias y carreteras', '062')}${bombLoc}${filaTel('INCIBE Ciberseguridad (017)', '017 · Estafas online, SMS falsos y cuentas', '017')}<div class="fila-rapida" style="cursor:default;"><div><div style="font-weight:700;font-size:0.9rem;color:#1e293b;">Robo o pérdida de tarjeta</div><div style="font-size:0.78rem;color:#64748b;margin-top:2px;">Bloquéala en la app de tu banco y denuncia en 091 / 062</div></div></div></div></div>`;
+    }
+    function renderTarjetaFarmacias() {
+      const esBurgos = (LOCALIDADES[perfil.localidad] || LOCALIDADES.miranda).provincia === 'Burgos';
+      const esCyL = perfil.localidad !== 'resto';
+      const fg = farmaciaGuardia && farmaciaGuardia.nombre ? farmaciaGuardia : null;
+      const mapsUrl = fg && fg.direccion ? 'https://google.com' + encodeURIComponent(fg.direccion + ', Miranda de Ebro') : 'https://google.com';
+      const cajaGuardia = fg ? `<div style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:10px 12px;margin:8px 0;color:#1e3a8a;"><div style="font-size:0.76rem;font-weight:700;color:#1e3a8a;margin-bottom:2px;">Guardia hoy · ${escHtml(fg.fecha_texto)}</div><div style="font-size:0.95rem;font-weight:800;color:#1e293b;line-height:1.3;">${escHtml(fg.nombre)}</div>${fg.direccion ? `<div style="font-size:0.86rem;font-weight:600;color:#334155;margin-top:2px;">${escHtml(fg.direccion)}</div>` : ''}<div style="font-size:0.78rem;color:#64748b;margin-top:3px;">${escHtml(fg.horario)} · Con receta desde las 24:00h</div></div>` : filaLink('Farmacias de Guardia · Burgos', 'Buscador oficial 24h (día, noche y festivos)', 'https://farmaciasguardia.farmaceuticos.com/web_guardias/publico/Provincia_p.asp?id=09');
+      return `<div class="tarjeta" style="background:#ffffff;border-left:4px solid #2563eb;"><span class="etiqueta" style="background:#eff6ff;color:#1d4ed8;">Salud · Miranda de Ebro</span><h2>Farmacias de Guardia</h2><div style="margin-top:6px;">${cajaGuardia}<button type="button" onclick="buscarFarmaciaGPS(this)" class="fila-rapida"><div><div style="font-weight:700;font-size:0.9rem;color:#1e293b;">Farmacia Abierta Más Cercana (GPS)</div><div style="font-size:0.78rem;color:#64748b;margin-top:2px;">Información real de 09:30 a 21:30</div></div><span class="fila-rapida-ico" aria-hidden="true">↗</span></button>${filaTel('Llamar al 012 · Info Salud', 'Atención: L-V 08:00 a 22:00 · Sáb 09:00 a 14:00', '012')}</div></div>`;
+    }
+    function renderTarjetaInfoLocalMiranda() {
+      return `
+        <div class="tarjeta" style="border-left:4px solid #2563eb;background:#ffffff;"><span class="etiqueta" style="background:#eff6ff;color:#1d4ed8;">Empleo y Prestaciones</span><h2>Paro: SEPE y ECYL</h2><div style="margin-top:6px;">${filaLink('Sede Electrónica SEPE', 'Prestaciones y subsidios por desempleo', 'https://sepe.es')}${filaLink('Portal Empleo ECYL', 'Sellar demanda · Oficina C/ Ronda del Ferrocarril, 31', 'https://jcyl.es')}${filaTel('Información Empleo CyL (012)', 'Atención telefónica autonómica', '012')}</div>${_BTN_WA_FICHA}</div>
+        <div class="tarjeta" style="background:#ffffff;border-left:4px solid #2563eb;">
+          <span class="etiqueta" style="background:#eff6ff;color:#1d4ed8;">Ayuntamiento · Miranda de Ebro</span>
+          <h2>Atención Ciudadana y Trámites</h2>
+          <div style="margin-top:6px;">
+            ${filaTel('Atención Ciudadana (SAC)', '947 349 100 · Plaza de España, 8', '947349100')}
+            ${filaLink('Sede Electrónica Municipal', 'Trámites online y carpeta ciudadana', 'https://mirandadeebro.es')}
+            ${filaLink('Cita Previa Ayuntamiento', 'Reserva turno presencial sin esperas', 'https://mirandadeebro.es')}
+            ${filaLink('Volante de Empadronamiento', 'Descarga inmediata con certificado o Cl@ve', 'https://mirandadeebro.es')}
+          </div>
+        </div>
+        <div class="tarjeta" style="background:#ffffff;border-left:4px solid #2563eb;">
+          <span class="etiqueta" style="background:#eff6ff;color:#1d4ed8;">Movilidad y Servicios</span>
+          <h2>Transporte y Equipamientos Locales</h2>
+          <div style="margin-top:6px;">
+            ${filaLink('Autobús Urbano de Miranda', 'Líneas, paradas y horarios municipales', 'https://mirandadeebro.es')}
+            ${filaLink('Estación de Trenes Renfe Miranda', 'Horarios de trenes y media/larga distancia', 'https://renfe.com')}
+            ${filaLink('Casa de Cultura y Biblioteca', 'Préstamo, salas de estudio y actividades', 'https://mirandadeebro.es')}
+            ${filaLink('Punto Limpio y Voluminosos', 'Recogida gratuita de enseres y reciclaje', 'https://mirandadeebro.es')}
+          </div>
+        </div>
+      `;
+    }
+    function renderTarjetaViolencia() {
+      return `<div class="tarjeta" style="border-left:4px solid #2563eb;background:#ffffff;"><span class="etiqueta" style="background:#eff6ff;color:#1d4ed8;">Violencia de Género</span><h2>Apoyo Confidencial 016</h2><p style="font-size:0.8rem;color:#64748b;margin-bottom:4px;">Atención gratuita 24h. Borra la llamada de tu historial tras usar este servicio.</p><div>${filaTel('Llamar al 016', 'Teléfono gratuito y confidencial 24 horas', '016')}${filaLink('WhatsApp 016', '600 000 016 · Chat confidencial', 'https://wa.me/34600000016')}</div></div>`;
+    }
+    function esItemDeCatBadge(i, cat) {
+      if (cat === 'Miranda') return i.categoria === 'Miranda' || (i.categoria === 'Mi Ciudad' && !i.es_guia);
+      return i.categoria === cat;
+    }
+        const _MAP_NOTIF = {
+      Ayudas: [['todo_el_ano','Continuas'],['vivienda','Vivienda'],['familia','Familia'],['becas','Becas'],['empleo','Empleo'],['energia','Energía']],
+      Miranda: [['info_local','Local'],['educacion','Educación'],['cultura','Cultura'],['ayudas','Ayudas'],['bandos','Bandos'],['mirandes','Mirandés']]
+    };
+    function _getNotifOff() { try { return JSON.parse(localStorage.getItem('mad_notif_off') || '{}'); } catch (e) { return {}; } }
+    function mostrarAvisoPerfil(msg) {
+      const el = document.getElementById('aviso-cat-fija'); if (!el) return;
+      el.textContent = msg; el.style.display = 'block'; clearTimeout(window._tCatFija);
+      window._tCatFija = setTimeout(() => { el.style.display = 'none'; }, 2600);
+    }
+    function avisarCatProtegida() { mostrarAvisoPerfil('Por su seguridad, esta categoría no se puede apagar.'); }
+    function toggleCatNotif(cat, activar) {
+      const off = _getNotifOff();
+      _MAP_NOTIF[cat].forEach(([k]) => { if (activar) delete off[cat + ':' + k]; else off[cat + ':' + k] = true; });
+      try { localStorage.setItem('mad_notif_off', JSON.stringify(off)); } catch (e) {}
+      pintarInterruptoresNotif(); actualizarBadges(); mostrarAvisoPerfil(activar ? 'Notificaciones activadas.' : 'Notificaciones apagadas.');
+    }
+    function toggleNotifBoton(cat, sub) {
+      const off = _getNotifOff(), k = cat + ':' + sub;
+      const apagando = !off[k]; if (apagando) off[k] = true; else delete off[k];
+      try { localStorage.setItem('mad_notif_off', JSON.stringify(off)); } catch (e) {}
+      pintarInterruptoresNotif(); actualizarBadges(); mostrarAvisoPerfil(apagando ? 'Notificaciones apagadas.' : 'Notificaciones activadas.');
+    }
+    function pintarInterruptoresNotif() {
+      const off = _getNotifOff();
+      ['Ayudas', 'Miranda'].forEach(cat => {
+        const el = document.getElementById(cat === 'Ayudas' ? 'grid-notif-ayudas' : 'grid-notif-miranda');
+        if (!el) return; let algunoOn = false;
+        el.innerHTML = _MAP_NOTIF[cat].map(([k, nom]) => {
+          const on = !off[cat + ':' + k]; if (on) algunoOn = true;
+          return '<button type="button" class="notif-chip-btn" onclick="toggleNotifBoton(\'' + cat + '\',\'' + k + '\')" style="height:32px;width:100%;display:flex;align-items:center;justify-content:center;padding:6px 4px;border-radius:8px;font-size:0.78rem;font-weight:700;cursor:pointer;border:1.5px solid ' + (on ? '#1d4ed8' : '#cbd5e1') + ';background:' + (on ? '#1d4ed8' : '#ffffff') + ';color:' + (on ? '#ffffff' : '#64748b') + ';opacity:' + (on ? '1' : '0.72') + ';">' + nom + '</button>';
+        }).join('');
+        const sw = document.getElementById('sw-cat-' + cat); if (sw) sw.checked = algunoOn;
+      });
+    }
+    setTimeout(pintarInterruptoresNotif, 150);
+        async function comprobarNuevaVersion() {
+      try {
+        const r = await fetch('./sw.js?t=' + Date.now(), { cache: 'no-store' });
+        if (!r.ok) return;
+        const txt = await r.text(), m = txt.match(/escudo-ciudadano-(v\d+)/);
+        if (m && m[1] && m[1] !== 'v170') {
+          const pie = document.getElementById('pie-actualizacion');
+          if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#eab308;margin-right:6px;vertical-align:middle;"></span>Versión v170 · Actualización (' + escHtml(m[1]) + ') disponible<br><button type="button" onclick="forzarActualizacionApp()" style="margin-top:6px;background:#2563eb;color:#fff;border:none;padding:8px 16px;border-radius:999px;font-weight:800;font-size:0.82rem;cursor:pointer;box-shadow:0 2px 6px rgba(37,99,235,0.28);">Actualizar ahora</button>';
+        }
+      } catch (e) {}
+    }
+    setTimeout(comprobarNuevaVersion, 1200);
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) comprobarNuevaVersion(); });
+    function actualizarBadges() {
+      let vistos = {};
+      try { vistos = JSON.parse(localStorage.getItem('escudo_vistos') || '{}'); } catch (e) { vistos = {}; }
+      const setUnicosApp = new Set();
+      let totalAppNuevos = 0;
+      ['Alertas', 'Ayudas', 'Miranda'].forEach(cat => {
+        const b = document.getElementById('badge-' + cat);
+        const items = datos.filter(i => esItemDeCatBadge(i, cat));
+        if (!vistos[cat]) { vistos[cat] = items.map(i => i.titulo); try { localStorage.setItem('escudo_vistos', JSON.stringify(vistos)); } catch (e) {} }
+        const offN = _getNotifOff();
+        const esSubActiva = (i) => {
+          if (cat === 'Alertas') return true;
+          if (cat === 'Ayudas') {
+            const arr = Array.isArray(i.subcategorias) ? i.subcategorias : [i.subcategoria];
+            return arr.some(s => s && !offN['Ayudas:' + s]);
+          }
+          const sm = i.categoria === 'Mi Ciudad' ? 'educacion' : (i.subcategoria || detectarSubMiranda(i));
+          return !offN['Miranda:' + sm];
+        };
+        const nuevos = items.filter(i => !vistos[cat].includes(i.titulo));
+        const nuevosAvisables = nuevos.filter(esSubActiva);
+        if (b) {
+          b.textContent = nuevosAvisables.length > 9 ? '9+' : nuevosAvisables.length;
+          b.classList.toggle('visible', nuevosAvisables.length > 0);
+        }
+        nuevosAvisables.forEach(x => { if (x.titulo) setUnicosApp.add(x.titulo); });
+        const subs = cat === 'Ayudas' ? ['todo_el_ano','vivienda','familia','becas','empleo','energia'] : (cat === 'Miranda' ? ['info_local','educacion','cultura','ayudas','bandos','mirandes'] : []);
+        subs.forEach(s => {
+          const sb = document.getElementById('sbadge-' + cat + '-' + s);
+          if (!sb) return;
+          const cnt = nuevos.filter(i => cat === 'Ayudas' ? (Array.isArray(i.subcategorias) ? i.subcategorias.includes(s) : i.subcategoria === s) : (s === 'educacion' ? i.categoria === 'Mi Ciudad' : (i.subcategoria || detectarSubMiranda(i)) === s)).length;
+          const activoSub = !_getNotifOff()[cat + ':' + s];
+          sb.textContent = cnt > 9 ? '9+' : cnt;
+          sb.classList.toggle('visible', cnt > 0 && activoSub);
+        });
+      });
+      totalAppNuevos = setUnicosApp.size;
+      if ('Notification' in window && Notification.permission === 'default' && !window._permBadgePedido) {
+        window._permBadgePedido = true;
+        document.addEventListener('click', () => { Notification.requestPermission().then(() => actualizarBadges()).catch(() => {}); }, { once: true });
+      }
+      window._totalAppNuevos = totalAppNuevos;
+      if ('setAppBadge' in navigator) {
+        if (setUnicosApp.size > 0) navigator.setAppBadge(setUnicosApp.size).catch(() => {});
+        else if ('clearAppBadge' in navigator) navigator.clearAppBadge().catch(() => {});
+      }
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.ready.then(reg => {
+          if (reg.active) reg.active.postMessage({ type: 'SYNC_BADGE', total: setUnicosApp.size, titulos: Array.from(setUnicosApp), vistos });
+          if ('periodicSync' in reg) reg.periodicSync.register('check-novedades', { minInterval: 15 * 60 * 1000 }).catch(() => {});
+        }).catch(() => {});
+      }
+    }
+    function marcarVisto(cat, sub) {
+      if (!['Alertas', 'Ayudas', 'Miranda'].includes(cat)) return;
+      let vistos = {};
+      try { vistos = JSON.parse(localStorage.getItem('escudo_vistos') || '{}'); } catch (e) { vistos = {}; }
+      if (!Array.isArray(vistos[cat])) vistos[cat] = [];
+      const items = datos.filter(i => {
+        if (!esItemDeCatBadge(i, cat)) return false;
+        if (!sub || cat === 'Alertas') return true;
+        if (cat === 'Ayudas') return Array.isArray(i.subcategorias) ? i.subcategorias.includes(sub) : i.subcategoria === sub;
+        if (sub === 'educacion') return i.categoria === 'Mi Ciudad';
+        return (i.subcategoria || detectarSubMiranda(i)) === sub;
+      });
+      items.forEach(i => { if (!vistos[cat].includes(i.titulo)) vistos[cat].push(i.titulo); });
+      localStorage.setItem('escudo_vistos', JSON.stringify(vistos));
+      actualizarBadges();
+    }
+
+    function compartirTarjeta(t, u) {
+      const titLimpio = String(t || '').replace(/[\r\n\t]+/g, ' ').replace(/https?:\/\/\S+/gi, '').trim().slice(0, 140);
+      const urlOk = (typeof u === 'string' && u.startsWith('https://')) ? u : window.location.origin + window.location.pathname;
+      const s = 'Miranda al Día: ' + titLimpio + '\n' + urlOk;
+      if (navigator.share) { navigator.share({ title: titLimpio, text: s, url: urlOk }).catch(() => {}); }
+      else { window.open('https://api.whatsapp' + '.com/send?text=' + encodeURIComponent(s), '_blank', 'noopener,noreferrer'); }
+    }
+    function filtrar(cat) {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      window._extraVisibles = 0;
+      filtroActual = cat;
+      busquedaActual = '';
+      document.getElementById('buscador').value = '';
+      marcarVisto(cat, cat === 'Ayudas' ? (subAyudaActiva || 'todo_el_ano') : (cat === 'Miranda' ? (subMirandaActiva || 'info_local') : null));
+      actualizarBotonesNav();
+      renderizar(datos);
+    }
+
+    function actualizarBotonesNav() {
+      document.querySelectorAll('nav button').forEach(btn => {
+        btn.classList.toggle('activo', btn.dataset.cat === filtroActual);
+      });
+    }
+
+    function setupBuscador() {
+      const input = document.getElementById('buscador');
+      const btnBuscar = document.getElementById('btn-buscar');
+      const btnLimpiar = document.getElementById('btn-limpiar');
+      
+      // Mostrar/ocultar botones
+      input.addEventListener('input', (e) => {
+        const val = e.target.value.trim();
+        btnBuscar.classList.toggle('visible', val.length > 0);
+        btnLimpiar.classList.toggle('visible', val.length > 0);
+      });
+      
+      // Buscar al pulsar Enter
+      input.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          realizarBusqueda(input.value.trim());
+        }
+      });
+      
+      // Botón buscar
+      btnBuscar.addEventListener('click', () => {
+        realizarBusqueda(input.value.trim());
+      });
+      
+      // Botón limpiar
+      btnLimpiar.addEventListener('click', () => {
+        input.value = '';
+        btnBuscar.classList.remove('visible');
+        btnLimpiar.classList.remove('visible');
+        busquedaActual = '';
+        renderizar(datos);
+        input.focus();
+      });
+    }
+
+    function realizarBusqueda(termino) {
+      busquedaActual = termino.toLowerCase();
+      if (!busquedaActual) {
+        renderizar(datos);
+        return;
+      }
+      
+      // Buscar en TODAS las categorías, pero solo las activas en perfil
+      const categoriasActivas = Object.keys(perfil.categorias).filter(k => perfil.categorias[k]);
+      const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+      const qNorm = norm(busquedaActual);
+      const filtrados = datos.filter(item => 
+        categoriasActivas.includes(item.categoria) &&
+        (norm(item.titulo).includes(qNorm) || norm(item.descripcion).includes(qNorm))
+      );
+      
+      const contenedor = document.getElementById('contenedor-tarjetas');
+      if (filtrados.length === 0) {
+        contenedor.innerHTML = '<div class="vacio">No se encontraron resultados para "' + escHtml(termino) + '"</div>';
+        return;
+      }
+      
+      // Renderizar resultados agrupados por categoría
+      let html = '<div class="seccion-titulo">Resultados: ' + escHtml(termino) + ' (' + filtrados.length + ')</div>';
+      const porCat = {};
+      filtrados.forEach(item => {
+        if (!porCat[item.categoria]) porCat[item.categoria] = [];
+        porCat[item.categoria].push(item);
+      });
+      
+      const ordenCats = ['Alertas', 'Ayudas', 'Miranda'];
+      ordenCats.forEach(cat => {
+        if (porCat[cat]) {
+          html += '<div class="seccion-titulo">' + cat + ' (' + porCat[cat].length + ')</div>';
+          html += porCat[cat].map(renderTarjeta).join('');
+        }
+      });
+      
+      contenedor.innerHTML = html;
+    }
+
+        document.addEventListener('visibilitychange', () => {
+      if (document.hidden && typeof actualizarBadges === 'function') {
+        actualizarBadges();
+      }
+    });
+    // ===== TECLADO =====
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') { cerrarModalVista(); cerrarPerfil(); }
+    });
+
+    // ===== INICIO =====
+    init();
+  </script>
+<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('./sw.js').then(r=>{r.update();});}</script>
+
+<div id="modal-admin" style="display:none;position:fixed;inset:0;background:rgba(15,23,42,0.55);z-index:9999;align-items:center;justify-content:center;padding:16px;">
+  <div style="background:#ffffff;border-left:5px solid #2563eb;border-radius:14px;max-width:440px;width:100%;padding:18px;box-shadow:0 12px 30px rgba(0,0,0,0.25);max-height:88vh;overflow-y:auto;">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+      <span style="background:#eff6ff;color:#1d4ed8;font-weight:800;font-size:0.85rem;padding:4px 10px;border-radius:999px;">🛡️ Panel Privado · Miranda al Día</span>
+      <button type="button" onclick="cerrarAdmin()" style="background:#2563eb;color:#ffffff;border:none;border-radius:8px;padding:6px 12px;font-weight:700;cursor:pointer;">Cerrar ventana</button>
+    </div>
+    <div id="admin-cuerpo"></div>
+  </div>
+</div>
+<script>
+let _tPuente = 0, _tTimer = null, _adminOk = false;
+function toquePuenteAdmin() {
+  _tPuente++; clearTimeout(_tTimer);
+  _tTimer = setTimeout(() => { _tPuente = 0; }, 3000);
+  if (_tPuente >= 5) { _tPuente = 0; abrirAdmin(); }
+}
+async function _sha256(t) {
+  const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t));
+  return Array.from(new Uint8Array(b)).map(x => x.toString(16).padStart(2, '0')).join('');
+}
+function cerrarAdmin() { document.getElementById('modal-admin').style.display = 'none'; }
+async function abrirAdmin() {
+  const m = document.getElementById('modal-admin'), c = document.getElementById('admin-cuerpo');
+  m.style.display = 'flex';
+  const hashGuardado = localStorage.getItem('mad_admin_hash');
+  if (!_adminOk) {
+    c.innerHTML = hashGuardado ? `
+      <p style="font-size:0.9rem;color:#334155;">Introduce tu contraseña privada de administración:</p>
+      <input id="adm-pass" type="password" placeholder="Contraseña" style="width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;margin-bottom:10px;">
+      <button type="button" onclick="validarPassAdmin()" style="width:100%;background:#2563eb;color:#fff;border:none;padding:10px;border-radius:8px;font-weight:700;cursor:pointer;">Entrar</button>
+      <button type="button" onclick="if(confirm('¿Restablecer contraseña en este móvil?')){localStorage.removeItem('mad_admin_hash');abrirAdmin();}" style="margin-top:8px;background:transparent;border:none;color:#64748b;font-size:0.78rem;text-decoration:underline;cursor:pointer;">He olvidado mi contraseña en este móvil</button>
+    ` : `
+      <p style="font-size:0.9rem;color:#334155;"><b>Primera vez en este móvil:</b> crea tu contraseña privada (se guarda cifrada solo en tu teléfono):</p>
+      <input id="adm-new1" type="password" placeholder="Nueva contraseña (mín. 4 caracteres)" style="width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;margin-bottom:8px;">
+      <input id="adm-new2" type="password" placeholder="Repite la contraseña" style="width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;margin-bottom:10px;">
+      <button type="button" onclick="crearPassAdmin()" style="width:100%;background:#2563eb;color:#fff;border:none;padding:10px;border-radius:8px;font-weight:700;cursor:pointer;">Guardar contraseña y entrar</button>
+    `;
+    return;
+  }
+  c.innerHTML = '<p style="color:#475569;">Cargando salud del robot...</p>';
+  let st = {}, inf = '';
+  try { st = await (await fetch('./estado_robot.json?t=' + Date.now())).json(); } catch(e) {}
+  try { inf = await (await fetch('./INFORME_FALLO_IA.txt?t=' + Date.now())).text(); } catch(e) {}
+  window._ultimoInformeIA = '=== FICHA MAESTRA MIRANDA AL DIA (v170) ===\nDiccionario: pantalla Miranda = interna Mi Ciudad | Tramites = Guias\nBotones actuales (2x3): Ayudas [Continuas, Vivienda, Familia(+Mayores), Becas(+Educacion), Empleo, Energia] | Miranda [Local(+Obras), Educacion, Cultura, Ayudas, Bandos, Mirandes]\n\n' + (inf || JSON.stringify(st));
+  const tok = (localStorage.removeItem('mad_gh_token'), sessionStorage.getItem('mad_gh_token')) || '';
+  c.innerHTML = `
+    <div style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:10px;padding:10px;font-size:0.85rem;margin-bottom:10px;">
+      <div><b>Última revisión:</b> ${escHtml(st.ultima_revision || 'Desconocida')}</div>
+      <div><b>Tarjetas activas:</b> ${st.total_items || 0} · <b>Enlaces caídos:</b> ${st.fuentes?.Enlaces_Web?.caidos ?? 0}</div>
+    </div>
+    <button type="button" onclick="navigator.clipboard.writeText(window._ultimoInformeIA).then(()=>alert('✅ Informe copiado. Pégalo directo en el chat con tu IA.'))" style="width:100%;background:#1d4ed8;color:#fff;border:none;padding:10px;border-radius:8px;font-weight:700;margin-bottom:10px;cursor:pointer;">📋 Copiar informe completo para la IA</button>
+    <details style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:10px;padding:10px;font-size:0.84rem;">
+      <summary style="font-weight:700;color:#1d4ed8;cursor:pointer;">⚙️ Control remoto GitHub (Aviso urgente / Forzar robot)</summary>
+      <input id="adm-tok" type="password" value="${escHtml(tok)}" placeholder="Clave personal GitHub (solo en tu móvil)" style="width:100%;padding:8px;border:1px solid #cbd5e1;border-radius:8px;margin:8px 0;">
+      <button type="button" onclick="sessionStorage.setItem('mad_gh_token',document.getElementById('adm-tok').value.trim());alert('✅ Clave guardada solo en este móvil.');" style="background:#2563eb;color:#fff;border:none;padding:7px 10px;border-radius:8px;font-weight:700;margin-bottom:8px;cursor:pointer;">Guardar clave en móvil</button>
+      <button type="button" onclick="forzarRobotRemoto()" style="width:100%;background:#0f766e;color:#fff;border:none;padding:9px;border-radius:8px;font-weight:700;margin-bottom:8px;cursor:pointer;">Forzar ejecución del robot ahora</button>
+      <input id="adm-av-tit" type="text" placeholder="Título aviso urgente en Miranda" style="width:100%;padding:8px;border:1px solid #cbd5e1;border-radius:8px;margin-bottom:6px;">
+      <textarea id="adm-av-des" rows="2" placeholder="Detalle breve del aviso" style="width:100%;padding:8px;border:1px solid #cbd5e1;border-radius:8px;margin-bottom:6px;"></textarea>
+      <select id="adm-av-horas" style="width:100%;padding:8px;border:1px solid #cbd5e1;border-radius:8px;margin-bottom:6px;background:#fff;"><option value="6">Caducidad: 6 horas</option><option value="24" selected>Caducidad: 24 horas</option><option value="48">Caducidad: 48 horas</option></select>
+      <button type="button" onclick="publicarAvisoUrgente()" style="width:100%;background:#dc2626;color:#fff;border:none;padding:9px;border-radius:8px;font-weight:700;margin-bottom:6px;cursor:pointer;">🚨 Publicar aviso urgente en vivo</button>
+      <button type="button" onclick="publicarAvisoUrgente(true)" style="width:100%;background:#475569;color:#fff;border:none;padding:7px;border-radius:8px;font-weight:700;cursor:pointer;">🗑️ Retirar aviso urgente activo</button>
+    </details>
+  `;
+}
+function _genSalt() {
+  const a = new Uint8Array(16); crypto.getRandomValues(a);
+  return Array.from(a).map(x => x.toString(16).padStart(2, '0')).join('');
+}
+async function crearPassAdmin() {
+  const p1 = document.getElementById('adm-new1').value, p2 = document.getElementById('adm-new2').value;
+  if (p1.length < 4 || p1 !== p2) { alert('⚠️ Mínimo 4 caracteres y deben coincidir.'); return; }
+  const sal = _genSalt();
+  localStorage.setItem('mad_admin_salt', sal);
+  localStorage.setItem('mad_admin_hash', await _sha256(sal + ':' + p1));
+  _adminOk = true; abrirAdmin();
+}
+async function validarPassAdmin() {
+  const bloq = Number(localStorage.getItem('mad_bloqueo_ts') || 0);
+  if (Date.now() < bloq) { alert('⏳ Acceso bloqueado 15 min por seguridad tras 3 intentos fallidos.'); return; }
+  const pass = document.getElementById('adm-pass').value;
+  const sal = localStorage.getItem('mad_admin_salt'), guardado = localStorage.getItem('mad_admin_hash');
+  const ok = sal ? ((await _sha256(sal + ':' + pass)) === guardado) : ((await _sha256(pass)) === guardado);
+  if (ok) {
+    localStorage.removeItem('mad_intentos_fallidos');
+    if (!sal) { const s = _genSalt(); localStorage.setItem('mad_admin_salt', s); localStorage.setItem('mad_admin_hash', await _sha256(s + ':' + pass)); }
+    sessionStorage.setItem('mad_token_ts', String(Date.now())); _adminOk = true; abrirAdmin(); return;
+  }
+  const n = Number(localStorage.getItem('mad_intentos_fallidos') || 0) + 1;
+  localStorage.setItem('mad_intentos_fallidos', String(n));
+  if (n >= 3) { localStorage.setItem('mad_bloqueo_ts', String(Date.now() + 900000)); localStorage.removeItem('mad_intentos_fallidos'); }
+  alert('❌ Contraseña incorrecta (' + n + '/3).');
+}
+async function comprobarAvisoUrgente() {
+  try {
+    const r = await fetch('./aviso_urgente.json?t=' + Date.now(), { cache: 'no-store' });
+    if (!r.ok) return;
+    const av = await r.json(), box = document.getElementById('banner-urgente-vivo');
+    if (!box) return;
+    if (av && av.activo === true && Number(av.expira_ts || 0) > Date.now() / 1000 && av.titulo && sessionStorage.getItem('mad_av_visto') !== String(av.expira_ts)) {
+      const tit = escHtml(String(av.titulo).slice(0, 120)), des = escHtml(String(av.descripcion || '').slice(0, 400));
+      box.style.display = 'block';
+      box.innerHTML = '<div style="background:#dc2626;color:#fff;border-radius:12px;padding:12px 14px;box-shadow:0 4px 12px rgba(220,38,38,0.25);">'
+        + '<div style="font-weight:800;font-size:0.95rem;margin-bottom:4px;">🚨 ' + tit + '</div>'
+        + '<div style="font-size:0.86rem;line-height:1.4;margin-bottom:8px;">' + des + '</div>'
+        + '<div style="display:flex;gap:8px;flex-wrap:wrap;"><button type="button" onclick="compartirTarjeta(' + JSON.stringify(String(av.titulo).slice(0, 120)) + ', window.location.href)" style="background:#fff;color:#dc2626;border:none;padding:6px 10px;border-radius:7px;font-weight:700;font-size:0.8rem;cursor:pointer;">Compartir aviso</button>'
+        + '<button type="button" onclick="sessionStorage.setItem(\'mad_av_visto\', ' + JSON.stringify(String(av.expira_ts)) + ');document.getElementById(\'banner-urgente-vivo\').style.display=\'none\';" style="background:rgba(255,255,255,0.2);color:#fff;border:1px solid #fff;padding:6px 10px;border-radius:7px;font-weight:700;font-size:0.8rem;cursor:pointer;">Entendido</button></div></div>';
+    } else { box.style.display = 'none'; box.innerHTML = ''; }
+  } catch (e) {}
+}
+document.addEventListener('visibilitychange', () => { if (!document.hidden) comprobarAvisoUrgente(); });
+setTimeout(comprobarAvisoUrgente, 400);
+async function forzarRobotRemoto() {
+  const t = (localStorage.removeItem('mad_gh_token'), sessionStorage.getItem('mad_gh_token')); if (!t) return alert('⚠️ Guarda primero tu clave de GitHub.');
+  const u = ['https:/', 'api.github' + '.com', 'repos', 'gaztelugatxe10', 'escudo-ciudadano', 'actions', 'workflows', 'actualizar.yml', 'dispatches'].join('/');
+  const r = await fetch(u, { method: 'POST', headers: { 'Authorization': 'Bearer ' + t, 'Accept': 'application/vnd.github+json' }, body: JSON.stringify({ ref: 'main' }) });
+  alert(r.ok ? '✅ Robot lanzado. En ~40s tendrás los datos frescos.' : '❌ Error (' + r.status + '). Revisa tu clave.');
+}
+async function publicarAvisoUrgente(retirar = false) {
+  const tsTok = Number(sessionStorage.getItem('mad_token_ts') || 0);
+  if (tsTok && Date.now() - tsTok > 900000) { sessionStorage.removeItem('mad_gh_token'); return alert('⏳ Sesión caducada (15 min). Vuelve a guardar tu clave.'); }
+  const t = (localStorage.removeItem('mad_gh_token'), sessionStorage.getItem('mad_gh_token'));
+  const tit = document.getElementById('adm-av-tit').value.replace(/[<>\r\n]+/g, ' ').trim().slice(0, 120);
+  const des = document.getElementById('adm-av-des').value.replace(/[<>]/g, '').trim().slice(0, 400);
+  const hrs = Number(document.getElementById('adm-av-horas')?.value || 24);
+  if (!t || (!retirar && (!tit || !des))) return alert('⚠️ Rellena clave, título y detalle.');
+  const u = ['https:/', 'api.github' + '.com', 'repos', 'gaztelugatxe10', 'escudo-ciudadano', 'contents', 'aviso_urgente.json'].join('/');
+  const gr = await fetch(u, { headers: { 'Authorization': 'Bearer ' + t } });
+  const g = gr.ok ? await gr.json() : {};
+  const payload = retirar ? { activo: false, expira_ts: 0 } : { activo: true, titulo: tit, descripcion: des, expira_ts: Math.floor(Date.now() / 1000) + hrs * 3600 };
+  const b64 = btoa(unescape(encodeURIComponent(JSON.stringify(payload, null, 2))));
+  const body = { message: retirar ? 'Retirar aviso urgente' : 'Aviso urgente en vivo', content: b64 };
+  if (g.sha) body.sha = g.sha;
+  const p = await fetch(u, { method: 'PUT', headers: { 'Authorization': 'Bearer ' + t, 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+  alert(p.ok ? '✅ Aviso urgente publicado en Miranda.' : '❌ Error al publicar (' + p.status + ').');
+}
+if (location.search.includes('admin=1')) setTimeout(abrirAdmin, 400);
+</script>
+
+<script>    (function(){
+      const p = new URLSearchParams(location.search).get('llamar');
+      if (p && /^[0-9+]{3,12}$/.test(p)) {
+        history.replaceState({}, '', location.pathname);
+        setTimeout(() => { window.location.href = 'tel:' + p; }, 150);
+      }
+    })();
+</script>
+<script src="centros_educacion.js?v=159"></script>
+<button id="btn-flotante-arriba" type="button" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Subir al inicio" style="display:none;position:fixed;bottom:108px;right:14px;z-index:85;background:#1d4ed8;color:#ffffff;border:1.5px solid rgba(255,255,255,0.35);border-radius:999px;padding:9px 14px;font-weight:800;font-size:0.84rem;cursor:pointer;box-shadow:0 4px 14px rgba(29,78,216,0.35);align-items:center;gap:4px;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:4px;" aria-hidden="true"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>Arriba</button>
+<script>
+window.addEventListener('scroll', function() {
+  const b = document.getElementById('btn-flotante-arriba');
+  if (b) b.style.display = (window.scrollY > 350) ? 'inline-flex' : 'none';
+}, { passive: true });
+</script>
+</body>
+</html>
