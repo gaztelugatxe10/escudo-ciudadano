@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "26-12-26 02:31",
+  "ultima_actualizacion": "26-12-26 02:47",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -14,8 +14,7 @@
       "subcategorias": [
         "vivienda"
       ],
-      "subcategoria": "vivienda",
-      "link_caido": true
+      "subcategoria": "vivienda"
     },
     {
       "tipo": "ayuda",
@@ -30,8 +29,7 @@
       "subcategorias": [
         "empleo"
       ],
-      "subcategoria": "empleo",
-      "link_caido": true
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -46,8 +44,7 @@
       "subcategorias": [
         "familia"
       ],
-      "subcategoria": "familia",
-      "link_caido": true
+      "subcategoria": "familia"
     },
     {
       "tipo": "ayuda",
@@ -62,8 +59,7 @@
       "subcategorias": [
         "becas"
       ],
-      "subcategoria": "becas",
-      "link_caido": true
+      "subcategoria": "becas"
     },
     {
       "tipo": "ayuda",
@@ -78,8 +74,7 @@
       "subcategorias": [
         "empleo"
       ],
-      "subcategoria": "empleo",
-      "link_caido": true
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -94,8 +89,7 @@
       "subcategorias": [
         "empleo"
       ],
-      "subcategoria": "empleo",
-      "link_caido": true
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -110,8 +104,7 @@
       "subcategorias": [
         "empleo"
       ],
-      "subcategoria": "empleo",
-      "link_caido": true
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -126,8 +119,7 @@
       "subcategorias": [
         "empleo"
       ],
-      "subcategoria": "empleo",
-      "link_caido": true
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -143,6 +135,7 @@
         "educacion"
       ],
       "subcategoria": "educacion",
+      "link_caido": true,
       "centro_id": "ies_urbina",
       "orden_edu": 47
     },
@@ -160,6 +153,7 @@
         "educacion"
       ],
       "subcategoria": "educacion",
+      "link_caido": true,
       "centro_id": "ies_obarenes",
       "orden_edu": 47
     },
@@ -177,6 +171,7 @@
         "educacion"
       ],
       "subcategoria": "educacion",
+      "link_caido": true,
       "centro_id": "col_sscc",
       "orden_edu": 47
     },
@@ -193,8 +188,7 @@
       "subcategorias": [
         "empleo"
       ],
-      "subcategoria": "empleo",
-      "link_caido": true
+      "subcategoria": "empleo"
     },
     {
       "titulo": "Bono Social Eléctrico y Térmico (Descuento Factura Luz y Calefacción)",
@@ -987,8 +981,7 @@
       ],
       "subcategoria": "empleo",
       "fecha": "2026-12-22",
-      "auditado_web": true,
-      "link_caido": true
+      "auditado_web": true
     },
     {
       "tipo": "ayuda",
@@ -1003,8 +996,7 @@
       ],
       "subcategoria": "empleo",
       "fecha": "2026-12-22",
-      "auditado_web": true,
-      "link_caido": true
+      "auditado_web": true
     },
     {
       "tipo": "ayuda",
@@ -1016,7 +1008,8 @@
       "ambito": "Castilla y León",
       "fecha": "2026-12-20",
       "subcategorias": [
-        "empleo"
+        "empleo",
+        "becas"
       ],
       "subcategoria": "empleo",
       "auditado_web": true
@@ -1099,6 +1092,193 @@
     {
       "tipo": "ayuda",
       "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ceip_anduva",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ceip_cervantes",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ceip_lacharca",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ceip_matillas",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ceip_angeles",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ceip_principe",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ceip_altamira",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "col_safam",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "col_sscc",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ies_urbina",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ies_obarenes",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
       "titulo": "Subvenciones para financiar actividades de las federaciones y confederaciones de asociaciones de madres y padres de alumnos de enseñanza no universitaria (Curso Escolar 2026-2027)",
       "descripcion": "⏳ Plazo hasta 05/02/2027 · Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
@@ -1161,8 +1341,7 @@
         "todo_el_ano",
         "empleo"
       ],
-      "subcategoria": "todo_el_ano",
-      "link_caido": true
+      "subcategoria": "todo_el_ano"
     },
     {
       "tipo": "ayuda",
@@ -1178,8 +1357,7 @@
         "todo_el_ano",
         "familia"
       ],
-      "subcategoria": "todo_el_ano",
-      "link_caido": true
+      "subcategoria": "todo_el_ano"
     },
     {
       "tipo": "ayuda",
@@ -3327,197 +3505,10 @@
       "subcategorias": [
         "todo_el_ano",
         "empleo",
-        "becas"
+        "familia"
       ],
       "subcategoria": "todo_el_ano",
       "auditado_web": true
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Becas y Ayudas para trabajadores desempleados que participen en formación de oferta (oferta formativa prevista en la Orden EFP/942/2022) (2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593702730/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "auditado_web": true,
-      "centro_id": "ceip_anduva",
-      "orden_edu": 47
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Becas y Ayudas para trabajadores desempleados que participen en formación de oferta (oferta formativa prevista en la Orden EFP/942/2022) (2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593702730/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "auditado_web": true,
-      "centro_id": "ceip_cervantes",
-      "orden_edu": 47
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Becas y Ayudas para trabajadores desempleados que participen en formación de oferta (oferta formativa prevista en la Orden EFP/942/2022) (2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593702730/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "auditado_web": true,
-      "centro_id": "ceip_lacharca",
-      "orden_edu": 47
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Becas y Ayudas para trabajadores desempleados que participen en formación de oferta (oferta formativa prevista en la Orden EFP/942/2022) (2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593702730/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "auditado_web": true,
-      "centro_id": "ceip_matillas",
-      "orden_edu": 47
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Becas y Ayudas para trabajadores desempleados que participen en formación de oferta (oferta formativa prevista en la Orden EFP/942/2022) (2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593702730/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "auditado_web": true,
-      "centro_id": "ceip_angeles",
-      "orden_edu": 47
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Becas y Ayudas para trabajadores desempleados que participen en formación de oferta (oferta formativa prevista en la Orden EFP/942/2022) (2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593702730/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "auditado_web": true,
-      "centro_id": "ceip_principe",
-      "orden_edu": 47
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Becas y Ayudas para trabajadores desempleados que participen en formación de oferta (oferta formativa prevista en la Orden EFP/942/2022) (2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593702730/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "auditado_web": true,
-      "centro_id": "ceip_altamira",
-      "orden_edu": 47
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Becas y Ayudas para trabajadores desempleados que participen en formación de oferta (oferta formativa prevista en la Orden EFP/942/2022) (2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593702730/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "auditado_web": true,
-      "centro_id": "col_safam",
-      "orden_edu": 47
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Becas y Ayudas para trabajadores desempleados que participen en formación de oferta (oferta formativa prevista en la Orden EFP/942/2022) (2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593702730/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "auditado_web": true,
-      "centro_id": "col_sscc",
-      "orden_edu": 47
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Becas y Ayudas para trabajadores desempleados que participen en formación de oferta (oferta formativa prevista en la Orden EFP/942/2022) (2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593702730/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "auditado_web": true,
-      "centro_id": "ies_urbina",
-      "orden_edu": 47
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Becas y Ayudas para trabajadores desempleados que participen en formación de oferta (oferta formativa prevista en la Orden EFP/942/2022) (2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593702730/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "auditado_web": true,
-      "centro_id": "ies_obarenes",
-      "orden_edu": 47
     }
   ],
   "farmacia_guardia": {
