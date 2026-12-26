@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "26-12-26 12:16",
+  "ultima_actualizacion": "26-12-26 12:32",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1559,10 +1559,32 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT CL-629: 2 tramos afectados",
-      "descripcion": "Incidencias activas en CL-629: Vehículo detenido / averiado en Merindad de Valdivielso, Burgos km 50.488 · Vehículo detenido / averiado en Valle de Mena, Burgos km 85.851.",
+      "titulo": "🚨 DGT N-623: 2 tramos afectados",
+      "descripcion": "Incidencias activas en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3 · Vehículo detenido / averiado en Valle de Sedano, Burgos km 59.796.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.84013,-3.609554&z=13",
+      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT A-62: 2 tramos afectados",
+      "descripcion": "Incidencias activas en A-62: Vehículo detenido / averiado en Villaldemiro, Burgos km 30.07 · Vehículo detenido / averiado en Villazopeque, Burgos km 36.867.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.234066,-3.984348&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT N-627: 2 tramos afectados",
+      "descripcion": "Incidencias activas en N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2 · Vehículo detenido / averiado en Burgos, Burgos km 5.757.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=13",
       "ambito": "Burgos",
       "fecha": "2026-12-26",
       "tiempo_real": true
@@ -1788,17 +1810,6 @@
       ]
     },
     {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT A-62: Vehículo detenido / averiado en Villaldemiro, Burgos km 30.07",
-      "descripcion": "Incidencia activa en A-62: Vehículo detenido / averiado en Villaldemiro, Burgos km 30.07.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.234066,-3.984348&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
-    },
-    {
       "titulo": "Transporte Escolar Urbano Infantil y Primaria (Sagrados Corazones)",
       "descripcion": "Modalidad ordinaria de 4 viajes diarios (entradas y salidas) o modalidad de 2 servicios.",
       "enlace": "https://www.ssccmiranda.com/transporte-escolar/",
@@ -1809,6 +1820,17 @@
       "permanente": true,
       "orden_edu": 37,
       "fecha": "2026-12-26"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT BU-V-1009: Vehículo detenido / averiado en Estépar, Burgos km 1.34",
+      "descripcion": "Incidencia activa en BU-V-1009: Vehículo detenido / averiado en Estépar, Burgos km 1.34.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.25986,-3.89211&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
     },
     {
       "titulo": "Programa Madrugadores 07:45–09:15 y 08:45–09:15 (Sagrados Corazones)",
@@ -1866,32 +1888,6 @@
       "centro_id": "ceip_angeles",
       "orden_edu": 35,
       "fecha": "2026-12-26"
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2",
-      "descripcion": "Incidencia activa en N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Miranda",
-      "titulo": "🚨 DGT N-1: Vehículo detenido / averiado en Burgos, Burgos km 245.326",
-      "descripcion": "Incidencia activa en N-1: Vehículo detenido / averiado en Burgos, Burgos km 245.326.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.364113,-3.625144&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true,
-      "subcategoria": "bandos",
-      "subcategorias": [
-        "bandos"
-      ]
     },
     {
       "titulo": "Comedor Escolar: Normas y Solicitud de Plaza (CEIP Cervantes)",
