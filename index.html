@@ -647,11 +647,11 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
       <p style="font-size:0.8rem;color:#1e3a8a;margin:0 0 8px;">Pulse sobre el botón del que no quiera recibir notificaciones.</p>
       <div class="cat-big-box">
         <div class="cat-big-head"><span>Ayudas</span><label class="toggle-switch"><input type="checkbox" id="sw-cat-Ayudas" onchange="toggleCatNotif('Ayudas', this.checked)"><span class="toggle-slider"></span></label></div>
-        <div id="grid-notif-ayudas" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;"></div>
+        <div id="grid-notif-ayudas" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:1fr;gap:6px;"></div>
       </div>
       <div class="cat-big-box">
         <div class="cat-big-head"><span>Miranda</span><label class="toggle-switch"><input type="checkbox" id="sw-cat-Miranda" onchange="toggleCatNotif('Miranda', this.checked)"><span class="toggle-slider"></span></label></div>
-        <div id="grid-notif-miranda" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;"></div>
+        <div id="grid-notif-miranda" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:1fr;gap:6px;"></div>
       </div>
     </div>
     <div style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:9px 11px;font-size:0.78rem;color:#1e3a8a;margin-bottom:10px;">
@@ -1308,7 +1308,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
         if (!el) return; let algunoOn = false;
         el.innerHTML = _MAP_NOTIF[cat].map(([k, nom]) => {
           const on = !off[cat + ':' + k]; if (on) algunoOn = true;
-          return '<button type="button" onclick="toggleNotifBoton(\'' + cat + '\',\'' + k + '\')" style="min-height:36px;display:flex;align-items:center;justify-content:center;padding:6px 4px;border-radius:8px;font-size:0.78rem;font-weight:700;cursor:pointer;border:1.5px solid ' + (on ? '#1d4ed8' : '#cbd5e1') + ';background:' + (on ? '#1d4ed8' : '#ffffff') + ';color:' + (on ? '#ffffff' : '#64748b') + ';opacity:' + (on ? '1' : '0.72') + ';">' + nom + '</button>';
+          return '<button type="button" onclick="toggleNotifBoton(\'' + cat + '\',\'' + k + '\')" style="height:32px;width:100%;display:flex;align-items:center;justify-content:center;padding:6px 4px;border-radius:8px;font-size:0.78rem;font-weight:700;cursor:pointer;border:1.5px solid ' + (on ? '#1d4ed8' : '#cbd5e1') + ';background:' + (on ? '#1d4ed8' : '#ffffff') + ';color:' + (on ? '#ffffff' : '#64748b') + ';opacity:' + (on ? '1' : '0.72') + ';">' + nom + '</button>';
         }).join('');
         const sw = document.getElementById('sw-cat-' + cat); if (sw) sw.checked = algunoOn;
       });
