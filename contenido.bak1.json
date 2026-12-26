@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "26-12-26 23:46",
+  "ultima_actualizacion": "27-12-26 00:02",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -3617,7 +3617,7 @@
   },
   "tiempo_miranda": {
     "code": 3,
-    "tmax": 12,
-    "tmin": 1
+    "tmax": 10,
+    "tmin": 2
   }
 }
