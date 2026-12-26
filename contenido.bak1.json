@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "26-12-26 10:31",
+  "ultima_actualizacion": "26-12-26 10:47",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1327,8 +1327,8 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT AP-1: 5 tramos afectados",
-      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0 · Daños en infraestructura en Pancorbo, Burgos km 59.0 · Meteorología adversa en Miranda de Ebro, Burgos km 76.0 (+1 más).",
+      "titulo": "🚨 DGT AP-1: 6 tramos afectados",
+      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0 · Daños en infraestructura en Pancorbo, Burgos km 59.0 · Meteorología adversa en Miranda de Ebro, Burgos km 76.0 (+2 más).",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
       "ambito": "Burgos",
@@ -1568,28 +1568,6 @@
       "orden_edu": 47
     },
     {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT A-1: 2 tramos afectados",
-      "descripcion": "Incidencias activas en A-1: Meteorología adversa en Aranda de Duero, Burgos km 162.0 · Meteorología adversa en Villagonzalo Pedernales, Burgos km 234.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.70223,-3.701957&z=13",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT A-231: 2 tramos afectados",
-      "descripcion": "Incidencias activas en A-231: Meteorología adversa en Sasamón, Burgos km 137.0 · Meteorología adversa en Tardajos, Burgos km 156.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.39427,-4.016803&z=13",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
-    },
-    {
       "titulo": "Conservatorio Profesional de Música Dionisio Díez (Información y Tasas)",
       "descripcion": "C/ Entrehuertas, 10 · L–V 15:00–22:00 · Tel: 947 33 58 44 / 670 50 62 06 · secretaria.conservatorio@mirandadeebro.es.",
       "enlace": "https://www.mirandadeebro.es/",
@@ -1676,6 +1654,17 @@
       "fecha": "2026-12-26"
     },
     {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT BU-526: Vehículo detenido / averiado en Merindad de Montija, Burgos km 3.795",
+      "descripcion": "Incidencia activa en BU-526: Vehículo detenido / averiado en Merindad de Montija, Burgos km 3.795.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=43.08815,-3.480726&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
+    },
+    {
       "titulo": "Admisiones y Solicitud de Entrevista Familias (Sagrados Corazones)",
       "descripcion": "Presentación de proyectos educativos por etapa y solicitud de entrevista en C/ San Francisco, 15.",
       "enlace": "https://www.ssccmiranda.com/admisiones/",
@@ -1697,17 +1686,6 @@
       "centro_id": "cifp_rioebro",
       "orden_edu": 39,
       "fecha": "2026-12-26"
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT CL-619: Vehículo detenido / averiado en Olmedillo de Roa, Burgos km 51.62",
-      "descripcion": "Incidencia activa en CL-619: Vehículo detenido / averiado en Olmedillo de Roa, Burgos km 51.62.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.78157,-3.929195&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
     },
     {
       "titulo": "Oferta Formativa 2026/2027 Adultos (CEPA Real Aquende)",
@@ -1899,6 +1877,21 @@
       "ambito": "Burgos",
       "fecha": "2026-12-26",
       "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Miranda",
+      "titulo": "🚨 DGT N-1: Vehículo detenido / averiado en Burgos, Burgos km 245.328",
+      "descripcion": "Incidencia activa en N-1: Vehículo detenido / averiado en Burgos, Burgos km 245.328.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.363922,-3.6250758&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true,
+      "subcategoria": "bandos",
+      "subcategorias": [
+        "bandos"
+      ]
     },
     {
       "titulo": "Comedor Escolar: Normas y Solicitud de Plaza (CEIP Cervantes)",
