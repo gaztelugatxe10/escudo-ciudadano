@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "26-12-26 04:02",
+  "ultima_actualizacion": "26-12-26 04:16",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -2515,17 +2515,6 @@
       "centro_id": "ceip_altamira",
       "orden_edu": 35,
       "fecha": "2026-12-26"
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT A-1: Obstáculo en la vía en Burgos, Burgos km 247.0",
-      "descripcion": "Incidencia activa en A-1: Obstáculo en la vía en Burgos, Burgos km 247.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.3612,-3.6397617&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
     },
     {
       "titulo": "Libros Talleres de Inglés 2026/2027 (CEPA Real Aquende)",
