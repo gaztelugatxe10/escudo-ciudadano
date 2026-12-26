@@ -1,5 +1,5 @@
 {
-  "ultima_revision": "26-12-26 02:31",
+  "ultima_revision": "26-12-26 02:47",
   "total_items": 267,
   "fuentes": {
     "AEMET": {
@@ -23,91 +23,12 @@
       "items": 195
     },
     "Enlaces_Web": {
-      "ok": false,
-      "caidos": 13
+      "ok": true,
+      "caidos": 0
     }
   },
-  "enlaces_caidos": [
-    {
-      "titulo": "Bono alquiler joven en la Comunidad de Castilla y León",
-      "categoria": "Ayudas",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285193085226/Propuesta",
-      "error": "HTTP 503"
-    },
-    {
-      "titulo": "Subvenciones destinadas a financiar proyectos de expansión internacion",
-      "categoria": "Ayudas",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285663561098/Propuesta",
-      "error": "HTTP 503"
-    },
-    {
-      "titulo": "Subvenciones para facilitar la obtención del permiso de conducción de ",
-      "categoria": "Ayudas",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285684640457/Propuesta",
-      "error": "HTTP 503"
-    },
-    {
-      "titulo": "Subvenciones para la financiación de actividades de participación educ",
-      "categoria": "Ayudas",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705338589/Propuesta",
-      "error": "HTTP 503"
-    },
-    {
-      "titulo": "Subvenciones del programa de formación a la carta en empresas con cará",
-      "categoria": "Ayudas",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285632140652/Propuesta",
-      "error": "HTTP 503"
-    },
-    {
-      "titulo": "Subvenciones del Programa de formación de trabajadores ocupados en emp",
-      "categoria": "Ayudas",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638706518/Propuesta",
-      "error": "HTTP 503"
-    },
-    {
-      "titulo": "Subvenciones para la financiación de costes salariales de trabajadores",
-      "categoria": "Ayudas",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285695518131/Propuesta",
-      "error": "HTTP 503"
-    },
-    {
-      "titulo": "Ayudas a inversiones materiales e inmateriales en instalaciones de tra",
-      "categoria": "Ayudas",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285692494937/Propuesta",
-      "error": "HTTP 503"
-    },
-    {
-      "titulo": "Subvenciones destinadas a favorecer la digitalización básica en las mi",
-      "categoria": "Ayudas",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285693554264/Propuesta",
-      "error": "HTTP 503"
-    },
-    {
-      "titulo": "Ayudas a la suscripción de pólizas de seguros agrarios incluidos en lo",
-      "categoria": "Ayudas",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285644012206/Propuesta",
-      "error": "HTTP 503"
-    },
-    {
-      "titulo": "Ayudas a la vacunación frente a salmonela en avicultura de puesta (202",
-      "categoria": "Ayudas",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705453642/Propuesta",
-      "error": "HTTP 503"
-    },
-    {
-      "titulo": "Subvenciones para la financiación del programa específico de itinerari",
-      "categoria": "Ayudas",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285530038525/Propuesta",
-      "error": "HTTP 503"
-    },
-    {
-      "titulo": "Ayuda económica a las mujeres víctimas de violencia de género",
-      "categoria": "Ayudas",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1217924366309/Propuesta",
-      "error": "HTTP 503"
-    }
-  ],
-  "fallos_seguidos": 1,
+  "enlaces_caidos": [],
+  "fallos_seguidos": 0,
   "fallos_fuentes": [],
   "ultima_alarma_ts": 0,
   "urls_descartadas": {
