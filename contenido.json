@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "26-12-26 23:02",
+  "ultima_actualizacion": "26-12-26 23:16",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1795,17 +1795,6 @@
       "tiempo_real": true
     },
     {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-925: Vehículo detenido / averiado en Aranda de Duero, Burgos km 0.633",
-      "descripcion": "Incidencia activa en BU-925: Vehículo detenido / averiado en Aranda de Duero, Burgos km 0.633.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.67263,-3.6774232&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
-    },
-    {
       "titulo": "Comedor Escolar y Programa Activa-Madrugadores (Sagrada Familia)",
       "descripcion": "Madrugadores 07:45–09:30, Comedor (Gastronomía Cantábrica) 12:30–15:00 y Extraescolares AMPA.",
       "enlace": "https://safamiranda.blogspot.com/p/servicios.html",
@@ -1893,17 +1882,6 @@
       "subcategorias": [
         "cultura"
       ]
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT SC-BU-18: Vehículo detenido / averiado en Cogollos, Burgos km 2.621",
-      "descripcion": "Incidencia activa en SC-BU-18: Vehículo detenido / averiado en Cogollos, Burgos km 2.621.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.203808,-3.700343&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
     },
     {
       "titulo": "Transporte Escolar Urbano Infantil y Primaria (Sagrados Corazones)",
@@ -2622,6 +2600,17 @@
       "centro_id": "ceip_altamira",
       "orden_edu": 35,
       "fecha": "2026-12-26"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT A-1: Obstáculo en la vía en Burgos, Burgos km 247.0",
+      "descripcion": "Incidencia activa en A-1: Obstáculo en la vía en Burgos, Burgos km 247.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.3612,-3.6397617&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
     },
     {
       "titulo": "Libros Talleres de Inglés 2026/2027 (CEPA Real Aquende)",
