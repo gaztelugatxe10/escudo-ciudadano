@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "26-12-26 09:32",
+  "ultima_actualizacion": "26-12-26 09:46",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1571,9 +1571,9 @@
       "tipo": "alerta",
       "categoria": "Alertas",
       "titulo": "🚧 DGT A-1: 2 tramos afectados",
-      "descripcion": "Incidencias activas en A-1: Meteorología adversa en Villagonzalo Pedernales, Burgos km 234.0 · Meteorología adversa en Gumiel de Izán, Burgos km 170.0.",
+      "descripcion": "Incidencias activas en A-1: Meteorología adversa en Gumiel de Izán, Burgos km 170.0 · Meteorología adversa en Villagonzalo Pedernales, Burgos km 234.0.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.301163,-3.703032&z=13",
+      "enlace": "https://www.google.com/maps?q=41.769054,-3.6966512&z=13",
       "ambito": "Burgos",
       "fecha": "2026-12-26",
       "tiempo_real": true
@@ -1582,9 +1582,9 @@
       "tipo": "alerta",
       "categoria": "Alertas",
       "titulo": "🚧 DGT A-231: 2 tramos afectados",
-      "descripcion": "Incidencias activas en A-231: Meteorología adversa en Sasamón, Burgos km 137.0 · Meteorología adversa en Tardajos, Burgos km 156.0.",
+      "descripcion": "Incidencias activas en A-231: Meteorología adversa en Tardajos, Burgos km 156.0 · Meteorología adversa en Sasamón, Burgos km 137.0.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.39427,-4.016803&z=13",
+      "enlace": "https://www.google.com/maps?q=42.356266,-3.7997468&z=13",
       "ambito": "Burgos",
       "fecha": "2026-12-26",
       "tiempo_real": true
@@ -1723,10 +1723,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-925: Vehículo detenido / averiado en Aranda de Duero, Burgos km 0.413",
-      "descripcion": "Incidencia activa en BU-925: Vehículo detenido / averiado en Aranda de Duero, Burgos km 0.413.",
+      "titulo": "🚨 DGT BU-925: Vehículo detenido / averiado en Aranda de Duero, Burgos km 0.197",
+      "descripcion": "Incidencia activa en BU-925: Vehículo detenido / averiado en Aranda de Duero, Burgos km 0.197.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.67208,-3.68009&z=15",
+      "enlace": "https://www.google.com/maps?q=41.67187,-3.68274&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-26",
       "tiempo_real": true
