@@ -546,7 +546,8 @@
     .vista-pill { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 10px; padding: 7px 4px; text-align: center; cursor: pointer; font-family: inherit; color: #1e3a8a; transition: all 0.15s; }
     .cat-top-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 8px; }
     .cat-mini-box { border-left: 4px solid #1d4ed8 !important; display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: 7px 10px; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 10px; color: #1e3a8a; font-size: 0.88rem; font-weight: 700; cursor: pointer; }
-    .cat-big-box { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 10px; padding: 9px 10px; margin-bottom: 8px; color: #1e3a8a; }
+    .cat-mini-box label, .cat-big-head label { margin: 0 !important; }
+    .cat-big-box { border-left: 4px solid #1d4ed8 !important; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 10px; padding: 9px 10px; margin-bottom: 8px; color: #1e3a8a; }
     .cat-big-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; font-size: 0.96rem; font-weight: 800; }
     .cat-mini-box .toggle-switch, .cat-big-head .toggle-switch { width: 38px; height: 20px; }
     .cat-mini-box .toggle-slider::before, .cat-big-head .toggle-slider::before { width: 16px; height: 16px; }
@@ -643,6 +644,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
         <div class="cat-mini-box" onclick="avisarCatProtegida()"><span>Alertas</span><label class="toggle-switch" style="pointer-events:none;"><input type="checkbox" checked disabled><span class="toggle-slider"></span></label></div>
       </div>
       <div id="aviso-cat-fija" class="aviso-cat-fija" role="status">Por su seguridad, esta categoría no se puede apagar.</div>
+      <p style="font-size:0.8rem;color:#1e3a8a;margin:0 0 8px;">Pulse sobre el botón del que no quiera recibir notificaciones.</p>
       <div class="cat-big-box">
         <div class="cat-big-head"><span>Ayudas</span><label class="toggle-switch"><input type="checkbox" id="sw-cat-Ayudas" onchange="toggleCatNotif('Ayudas', this.checked)"><span class="toggle-slider"></span></label></div>
         <div id="grid-notif-ayudas" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;"></div>
@@ -1281,22 +1283,23 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
       Miranda: [['info_local','Local'],['educacion','Educación'],['cultura','Cultura'],['ayudas','Ayudas'],['bandos','Bandos'],['mirandes','Mirandés']]
     };
     function _getNotifOff() { try { return JSON.parse(localStorage.getItem('mad_notif_off') || '{}'); } catch (e) { return {}; } }
-    function avisarCatProtegida() {
+    function mostrarAvisoPerfil(msg) {
       const el = document.getElementById('aviso-cat-fija'); if (!el) return;
-      el.style.display = 'block'; clearTimeout(window._tCatFija);
-      window._tCatFija = setTimeout(() => { el.style.display = 'none'; }, 2800);
+      el.textContent = msg; el.style.display = 'block'; clearTimeout(window._tCatFija);
+      window._tCatFija = setTimeout(() => { el.style.display = 'none'; }, 2600);
     }
+    function avisarCatProtegida() { mostrarAvisoPerfil('Por su seguridad, esta categoría no se puede apagar.'); }
     function toggleCatNotif(cat, activar) {
       const off = _getNotifOff();
       _MAP_NOTIF[cat].forEach(([k]) => { if (activar) delete off[cat + ':' + k]; else off[cat + ':' + k] = true; });
       try { localStorage.setItem('mad_notif_off', JSON.stringify(off)); } catch (e) {}
-      pintarInterruptoresNotif(); actualizarBadges();
+      pintarInterruptoresNotif(); actualizarBadges(); mostrarAvisoPerfil(activar ? 'Notificaciones activadas.' : 'Notificaciones apagadas.');
     }
     function toggleNotifBoton(cat, sub) {
       const off = _getNotifOff(), k = cat + ':' + sub;
-      if (off[k]) delete off[k]; else off[k] = true;
+      const apagando = !off[k]; if (apagando) off[k] = true; else delete off[k];
       try { localStorage.setItem('mad_notif_off', JSON.stringify(off)); } catch (e) {}
-      pintarInterruptoresNotif(); actualizarBadges();
+      pintarInterruptoresNotif(); actualizarBadges(); mostrarAvisoPerfil(apagando ? 'Notificaciones apagadas.' : 'Notificaciones activadas.');
     }
     function pintarInterruptoresNotif() {
       const off = _getNotifOff();
