@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "26-12-26 20:58",
+  "ultima_actualizacion": "26-12-26 21:02",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1586,6 +1586,17 @@
       "orden_edu": 47
     },
     {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT A-1: 2 tramos afectados",
+      "descripcion": "Incidencias activas en A-1: Vehículo detenido / averiado en Oquillas, Burgos km 175.938 · Vehículo detenido / averiado en Burgos, Burgos km 245.12.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=41.821083,-3.70408&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
+    },
+    {
       "titulo": "🚗 DGT: Puntos del Carné, Multas, Cambio de Domicilio Vehículo y Cita Burgos",
       "descripcion": "Consulta tu saldo de puntos, paga o recurre multas, cambia el domicilio fiscal al empadronarte en Miranda o tramita transferencias.",
       "enlace": "https://dgt.gob.es",
@@ -1714,10 +1725,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT N-120: Vehículo detenido / averiado en Melgar de Fernamental, Burgos km 162.347",
-      "descripcion": "Incidencia activa en N-120: Vehículo detenido / averiado en Melgar de Fernamental, Burgos km 162.347.",
+      "titulo": "🚨 DGT N-120: Vehículo detenido / averiado en Melgar de Fernamental, Burgos km 166.134",
+      "descripcion": "Incidencia activa en N-120: Vehículo detenido / averiado en Melgar de Fernamental, Burgos km 166.134.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.40266,-4.234882&z=15",
+      "enlace": "https://www.google.com/maps?q=42.40719,-4.278445&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-26",
       "tiempo_real": true
@@ -1970,17 +1981,6 @@
       "descripcion": "Incidencia activa en N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2.",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT A-1: Vehículo detenido / averiado en Cogollos, Burgos km 221.64",
-      "descripcion": "Incidencia activa en A-1: Vehículo detenido / averiado en Cogollos, Burgos km 221.64.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.194813,-3.6970584&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-26",
       "tiempo_real": true
