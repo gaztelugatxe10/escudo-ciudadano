@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "26-12-26 21:47",
+  "ultima_actualizacion": "26-12-26 22:02",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1599,6 +1599,17 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
+      "titulo": "🚨 DGT N-122a: 2 tramos afectados",
+      "descripcion": "Incidencias activas en N-122a: Vehículo detenido / averiado en Aranda de Duero, Burgos km 269.688 · Vehículo detenido / averiado en Aranda de Duero, Burgos km 269.907.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=41.66395,-3.68766&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
       "titulo": "🚨 DGT N-627: 2 tramos afectados",
       "descripcion": "Incidencias activas en N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2 · Vehículo detenido / averiado en Merindad de Río Ubierna, Burgos km 10.299.",
       "accion": "Ver tramo en mapa ↗",
@@ -1782,17 +1793,6 @@
       "centro_id": "cifp_rioebro",
       "orden_edu": 39,
       "fecha": "2026-12-26"
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT N-122a: Vehículo detenido / averiado en Aranda de Duero, Burgos km 269.688",
-      "descripcion": "Incidencia activa en N-122a: Vehículo detenido / averiado en Aranda de Duero, Burgos km 269.688.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.66395,-3.68766&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
     },
     {
       "titulo": "Oferta Formativa 2026/2027 Adultos (CEPA Real Aquende)",
