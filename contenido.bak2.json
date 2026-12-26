@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "26-12-26 07:47",
+  "ultima_actualizacion": "26-12-26 08:02",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1846,17 +1846,6 @@
       "fecha": "2026-12-26"
     },
     {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT A-231: Meteorología adversa en Padilla de Abajo, Burgos km 125.0",
-      "descripcion": "Incidencia activa en A-231: Meteorología adversa en Padilla de Abajo, Burgos km 125.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.40018,-4.1567307&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
-    },
-    {
       "titulo": "Libros de Texto 2026/2027 (CEIP Los Ángeles)",
       "descripcion": "Listado oficial de libros de texto del curso vigente en el CEIP Comarcal Los Ángeles.",
       "enlace": "https://ceiplosangeles.centros.educa.jcyl.es/sitio/upload/LIBROS_2026-2027_1.pdf",
@@ -1885,6 +1874,17 @@
       "descripcion": "Incidencia activa en N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2.",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT N-1: Vehículo detenido / averiado en Ameyugo, Burgos km 309.697",
+      "descripcion": "Incidencia activa en N-1: Vehículo detenido / averiado en Ameyugo, Burgos km 309.697.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.660698,-3.048758&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-26",
       "tiempo_real": true
@@ -1966,6 +1966,17 @@
       "centro_id": "cifp_rioebro",
       "orden_edu": 48,
       "fecha": "2026-12-26"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT A-1: Meteorología adversa en Gumiel de Izán, Burgos km 170.0",
+      "descripcion": "Incidencia activa en A-1: Meteorología adversa en Gumiel de Izán, Burgos km 170.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=41.769054,-3.6966512&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
     },
     {
       "titulo": "Transporte Escolar Gratuito Rural (CEIP Los Ángeles)",
@@ -2414,6 +2425,17 @@
       "permanente": true,
       "orden_edu": 27,
       "fecha": "2026-12-26"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT A-231: Meteorología adversa en Sasamón, Burgos km 137.0",
+      "descripcion": "Incidencia activa en A-231: Meteorología adversa en Sasamón, Burgos km 137.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.39427,-4.016803&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
     },
     {
       "titulo": "Información y Plazos de Matrícula Miranda 2026/2027 (CEPA Real Aquende)",
