@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "26-12-26 22:32",
+  "ultima_actualizacion": "26-12-26 22:46",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1597,28 +1597,6 @@
       "tiempo_real": true
     },
     {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT N-627: 2 tramos afectados",
-      "descripcion": "Incidencias activas en N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2 · Vehículo detenido / averiado en Merindad de Río Ubierna, Burgos km 10.299.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=13",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT N-623: 2 tramos afectados",
-      "descripcion": "Incidencias activas en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3 · Vehículo detenido / averiado en Burgos, Burgos km 1.261.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=13",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
-    },
-    {
       "titulo": "🚗 DGT: Puntos del Carné, Multas, Cambio de Domicilio Vehículo y Cita Burgos",
       "descripcion": "Consulta tu saldo de puntos, paga o recurre multas, cambia el domicilio fiscal al empadronarte en Miranda o tramita transferencias.",
       "enlace": "https://dgt.gob.es",
@@ -1852,6 +1830,17 @@
       "fecha": "2026-12-26"
     },
     {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3",
+      "descripcion": "Incidencia activa en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
+    },
+    {
       "titulo": "Libros de Texto 2026/2027 y Guía Compra Educamos (Sagrada Familia)",
       "descripcion": "Compra por lotes en Educamos (pago antes del 3 sept). Dudas: libros@sfm.fundacioneducere.es.",
       "enlace": "https://safamiranda.blogspot.com/p/libros-de-texto.html",
@@ -1862,6 +1851,17 @@
       "permanente": true,
       "orden_edu": 46,
       "fecha": "2026-12-26"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT VS-A-1-D: Vehículo detenido / averiado en Sarracín, Burgos km 227.447",
+      "descripcion": "Incidencia activa en VS-A-1-D: Vehículo detenido / averiado en Sarracín, Burgos km 227.447.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.245575,-3.7053607&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
     },
     {
       "titulo": "Portal Oficial EEI Nuestra Señora de Altamira (0–3 años)",
@@ -1984,6 +1984,17 @@
       "centro_id": "ceip_angeles",
       "orden_edu": 35,
       "fecha": "2026-12-26"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2",
+      "descripcion": "Incidencia activa en N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
     },
     {
       "titulo": "Comedor Escolar: Normas y Solicitud de Plaza (CEIP Cervantes)",
@@ -2510,17 +2521,6 @@
       "permanente": true,
       "orden_edu": 27,
       "fecha": "2026-12-26"
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT A-231: Meteorología adversa en Sasamón, Burgos km 137.0",
-      "descripcion": "Incidencia activa en A-231: Meteorología adversa en Sasamón, Burgos km 137.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.39427,-4.016803&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
     },
     {
       "titulo": "Información y Plazos de Matrícula Miranda 2026/2027 (CEPA Real Aquende)",
