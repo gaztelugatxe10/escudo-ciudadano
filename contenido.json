@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "26-12-26 17:32",
+  "ultima_actualizacion": "26-12-26 17:47",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1570,17 +1570,6 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT A-1: 2 tramos afectados",
-      "descripcion": "Incidencias activas en A-1: Vehículo detenido / averiado en Cardeñajimeno, Burgos km 242.771 · Vehículo detenido / averiado en Burgos, Burgos km 238.475.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.33411,-3.6249&z=13",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
       "titulo": "🚨 DGT BU-550: 2 tramos afectados",
       "descripcion": "Incidencias activas en BU-550: Obstáculo en calzada en Valle de Mena, Burgos km 34.0 · Vehículo detenido / averiado en Valle de Losa, Burgos km 25.356.",
       "accion": "Ver tramo en mapa ↗",
@@ -1745,6 +1734,17 @@
       "fecha": "2026-12-26"
     },
     {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3",
+      "descripcion": "Incidencia activa en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
+    },
+    {
       "titulo": "Libros de Texto 2026/2027 y Guía Compra Educamos (Sagrada Familia)",
       "descripcion": "Compra por lotes en Educamos (pago antes del 3 sept). Dudas: libros@sfm.fundacioneducere.es.",
       "enlace": "https://safamiranda.blogspot.com/p/libros-de-texto.html",
@@ -1877,21 +1877,6 @@
       "ambito": "Burgos",
       "fecha": "2026-12-26",
       "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Miranda",
-      "titulo": "🚨 DGT N-1: Vehículo detenido / averiado en Burgos, Burgos km 245.247",
-      "descripcion": "Incidencia activa en N-1: Vehículo detenido / averiado en Burgos, Burgos km 245.247.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.363464,-3.6259434&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true,
-      "subcategoria": "bandos",
-      "subcategorias": [
-        "bandos"
-      ]
     },
     {
       "titulo": "Comedor Escolar: Normas y Solicitud de Plaza (CEIP Cervantes)",
@@ -2407,6 +2392,17 @@
       "permanente": true,
       "orden_edu": 27,
       "fecha": "2026-12-26"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚧 DGT A-231: Meteorología adversa en Sasamón, Burgos km 137.0",
+      "descripcion": "Incidencia activa en A-231: Meteorología adversa en Sasamón, Burgos km 137.0.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.39427,-4.016803&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
     },
     {
       "titulo": "Información y Plazos de Matrícula Miranda 2026/2027 (CEPA Real Aquende)",

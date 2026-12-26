@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "26-12-26 17:17",
+  "ultima_actualizacion": "26-12-26 17:32",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1570,6 +1570,17 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
+      "titulo": "🚨 DGT A-1: 2 tramos afectados",
+      "descripcion": "Incidencias activas en A-1: Vehículo detenido / averiado en Cardeñajimeno, Burgos km 242.771 · Vehículo detenido / averiado en Burgos, Burgos km 238.475.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.33411,-3.6249&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
       "titulo": "🚨 DGT BU-550: 2 tramos afectados",
       "descripcion": "Incidencias activas en BU-550: Obstáculo en calzada en Valle de Mena, Burgos km 34.0 · Vehículo detenido / averiado en Valle de Losa, Burgos km 25.356.",
       "accion": "Ver tramo en mapa ↗",
@@ -1688,17 +1699,6 @@
       "fecha": "2026-12-26"
     },
     {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-520: Vehículo detenido / averiado en Valle de Tobalina, Burgos km 2.333",
-      "descripcion": "Incidencia activa en BU-520: Vehículo detenido / averiado en Valle de Tobalina, Burgos km 2.333.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.775116,-3.2667217&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
-    },
-    {
       "titulo": "Oferta Formativa 2026/2027 Adultos (CEPA Real Aquende)",
       "descripcion": "ESPA (Secundaria), Español para extranjeros, Inglés, Informática, Fontanería y Pruebas Libres.",
       "enlace": "https://ceparealaquende.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=26&wid_item=73",
@@ -1743,17 +1743,6 @@
       "permanente": true,
       "orden_edu": 33,
       "fecha": "2026-12-26"
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3",
-      "descripcion": "Incidencia activa en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
     },
     {
       "titulo": "Libros de Texto 2026/2027 y Guía Compra Educamos (Sagrada Familia)",
