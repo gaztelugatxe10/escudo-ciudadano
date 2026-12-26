@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "26-12-26 19:47",
+  "ultima_actualizacion": "26-12-26 20:02",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1588,10 +1588,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT N-122a: 2 tramos afectados",
-      "descripcion": "Incidencias activas en N-122a: Vehículo detenido / averiado en Aranda de Duero, Burgos km 269.879 · Vehículo detenido / averiado en Aranda de Duero, Burgos km 270.118.",
+      "titulo": "🚧 DGT AP-1: 3 tramos afectados",
+      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0 · Daños en infraestructura en Pancorbo, Burgos km 59.0.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.66629,-3.68819&z=13",
+      "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
       "ambito": "Burgos",
       "fecha": "2026-12-26",
       "tiempo_real": true
@@ -1795,6 +1795,17 @@
       "fecha": "2026-12-26"
     },
     {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT N-122a: Vehículo detenido / averiado en Aranda de Duero, Burgos km 270.118",
+      "descripcion": "Incidencia activa en N-122a: Vehículo detenido / averiado en Aranda de Duero, Burgos km 270.118.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=41.66911,-3.69021&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
+    },
+    {
       "titulo": "Oferta Formativa 2026/2027 Adultos (CEPA Real Aquende)",
       "descripcion": "ESPA (Secundaria), Español para extranjeros, Inglés, Informática, Fontanería y Pruebas Libres.",
       "enlace": "https://ceparealaquende.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=26&wid_item=73",
@@ -1812,6 +1823,17 @@
       "descripcion": "Incidencia activa en N-122: Vehículo detenido / averiado en La Vid y Barrios, Burgos km 249.0.",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=41.62585,-3.457162&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT VS-A-1-D: Vehículo detenido / averiado en Villalmanzo, Burgos km 203.602",
+      "descripcion": "Incidencia activa en VS-A-1-D: Vehículo detenido / averiado en Villalmanzo, Burgos km 203.602.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.040985,-3.7525213&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-26",
       "tiempo_real": true
@@ -1865,17 +1887,6 @@
       "fecha": "2026-12-26"
     },
     {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-627: Vehículo detenido / averiado en Villadiego, Burgos km 14.007",
-      "descripcion": "Incidencia activa en BU-627: Vehículo detenido / averiado en Villadiego, Burgos km 14.007.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.486923,-3.985759&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
-    },
-    {
       "tipo": "noticia",
       "categoria": "Miranda",
       "titulo": "Agenda Miranda: Taller fotografia digital enero marzo 2027",
@@ -1904,17 +1915,6 @@
       "subcategorias": [
         "cultura"
       ]
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT A-1: Vehículo detenido / averiado en Villalmanzo, Burgos km 208.365",
-      "descripcion": "Incidencia activa en A-1: Vehículo detenido / averiado en Villalmanzo, Burgos km 208.365.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.08141,-3.7314527&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
     },
     {
       "titulo": "Transporte Escolar Urbano Infantil y Primaria (Sagrados Corazones)",
@@ -3627,7 +3627,7 @@
     "horario": "De 9:30h a 9:30h del día siguiente"
   },
   "tiempo_miranda": {
-    "code": 3,
+    "code": 1,
     "tmax": 12,
     "tmin": 1
   }
