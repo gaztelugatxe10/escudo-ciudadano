@@ -3629,5 +3629,10 @@
     "nombre": "Lda. L. Yarritu Martinez",
     "direccion": "Concepción Arenal, 36",
     "horario": "De 9:30h a 9:30h del día siguiente"
+  },
+  "tiempo_miranda": {
+    "code": 3,
+    "tmax": 12,
+    "tmin": 1
   }
 }

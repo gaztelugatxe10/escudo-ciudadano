@@ -1480,6 +1480,15 @@ def obtener_educacion_miranda(items_previos):
             pass
     return nuevos
 
+def obtener_tiempo_miranda():
+    try:
+        u = "https://api.open-meteo" + ".com/v1/forecast?latitude=42.6865&longitude=-2.9469&current=weather_code&daily=temperature_2m_max,temperature_2m_min&timezone=Europe%2FMadrid&forecast_days=1"
+        raw = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), timeout=8).read().decode('utf-8')
+        d = json.loads(raw)
+        return {"code": int(d["current"]["weather_code"]), "tmax": round(d["daily"]["temperature_2m_max"][0]), "tmin": round(d["daily"]["temperature_2m_min"][0])}
+    except Exception:
+        return {"code": 2, "tmax": None, "tmin": None}
+
 if __name__ == '__main__':
     print(f"🔄 Actualizando datos... ({datetime.now().strftime('%Y-%m-%d %H:%M')})")
     auto_sanar_contenido()
@@ -1488,6 +1497,7 @@ if __name__ == '__main__':
     data['contenido'].extend(obtener_educacion_miranda(data['contenido']))
     clasificar_y_etiquetar_todo(data['contenido'])
     data['farmacia_guardia'] = obtener_farmacia_miranda()
+    data['tiempo_miranda'] = obtener_tiempo_miranda()
     auditar_enlaces_y_guardar_salud(data['contenido'], data['ultima_actualizacion'])
     guardar_datos(data)
     total = len(data['contenido'])
