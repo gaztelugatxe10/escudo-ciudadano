@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "26-12-26 13:32",
+  "ultima_actualizacion": "26-12-26 13:46",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1481,17 +1481,6 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT N-623: 3 tramos afectados",
-      "descripcion": "Incidencias activas en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3 · Vehículo detenido / averiado en Burgos, Burgos km 1.306 · Vehículo detenido / averiado en Burgos, Burgos km 0.759.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=13",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
       "titulo": "Recomendaciones de ciberseguridad ante ciberincidentes",
       "descripcion": "Cualquier persona que reciba una comunicación sobre un supuesto incidente, especialmente si utiliza los servicios de la entidad suplantada o si esta le ha informado de que sus datos han quedado expuestos.",
       "accion": "Ver en fuente oficial ↗",
@@ -1570,10 +1559,32 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
+      "titulo": "🚨 DGT N-627: 2 tramos afectados",
+      "descripcion": "Incidencias activas en N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2 · Vehículo detenido / averiado en Merindad de Río Ubierna, Burgos km 16.707.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
       "titulo": "🚨 DGT A-1: 2 tramos afectados",
-      "descripcion": "Incidencias activas en A-1: Vehículo detenido / averiado en Oquillas, Burgos km 178.342 · Vehículo detenido / averiado en Bahabón de Esgueva, Burgos km 184.364.",
+      "descripcion": "Incidencias activas en A-1: Vehículo detenido / averiado en Oquillas, Burgos km 178.342 · Vehículo detenido / averiado en Gumiel de Izán, Burgos km 172.144.",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=41.840927,-3.713164&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT N-623: 2 tramos afectados",
+      "descripcion": "Incidencias activas en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3 · Vehículo detenido / averiado en Burgos, Burgos km 1.306.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=13",
       "ambito": "Burgos",
       "fecha": "2026-12-26",
       "tiempo_real": true
@@ -1640,10 +1651,21 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT N-234a: Vehículo detenido / averiado en Salas de los Infantes, Burgos km 437.221",
-      "descripcion": "Incidencia activa en N-234a: Vehículo detenido / averiado en Salas de los Infantes, Burgos km 437.221.",
+      "titulo": "🚨 DGT BU-526: Vehículo detenido / averiado en Espinosa de los Monteros, Burgos km 10.089",
+      "descripcion": "Incidencia activa en BU-526: Vehículo detenido / averiado en Espinosa de los Monteros, Burgos km 10.089.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.0132,-3.2915962&z=15",
+      "enlace": "https://www.google.com/maps?q=43.07593,-3.550273&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT N-234a: Vehículo detenido / averiado en Salas de los Infantes, Burgos km 438.254",
+      "descripcion": "Incidencia activa en N-234a: Vehículo detenido / averiado en Salas de los Infantes, Burgos km 438.254.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.021614,-3.288508&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-26",
       "tiempo_real": true
@@ -1699,17 +1721,6 @@
       "fecha": "2026-12-26"
     },
     {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-V-5433: Vehículo detenido / averiado en Valle de Mena, Burgos km 6.234",
-      "descripcion": "Incidencia activa en BU-V-5433: Vehículo detenido / averiado en Valle de Mena, Burgos km 6.234.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=43.098953,-3.2864048&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
-    },
-    {
       "titulo": "Oferta Formativa 2026/2027 Adultos (CEPA Real Aquende)",
       "descripcion": "ESPA (Secundaria), Español para extranjeros, Inglés, Informática, Fontanería y Pruebas Libres.",
       "enlace": "https://ceparealaquende.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=26&wid_item=73",
@@ -1727,17 +1738,6 @@
       "descripcion": "Incidencia activa en N-122: Vehículo detenido / averiado en La Vid y Barrios, Burgos km 249.0.",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=41.62585,-3.457162&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-925: Vehículo detenido / averiado en Aranda de Duero, Burgos km 2.029",
-      "descripcion": "Incidencia activa en BU-925: Vehículo detenido / averiado en Aranda de Duero, Burgos km 2.029.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.67593,-3.66112&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-26",
       "tiempo_real": true
@@ -1868,6 +1868,17 @@
       "fecha": "2026-12-26"
     },
     {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT N-1: Vehículo detenido / averiado en Pancorbo, Burgos km 305.309",
+      "descripcion": "Incidencia activa en N-1: Vehículo detenido / averiado en Pancorbo, Burgos km 305.309.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.647144,-3.0908043&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
+    },
+    {
       "titulo": "Libros de Texto 2026/2027 (CEIP Los Ángeles)",
       "descripcion": "Listado oficial de libros de texto del curso vigente en el CEIP Comarcal Los Ángeles.",
       "enlace": "https://ceiplosangeles.centros.educa.jcyl.es/sitio/upload/LIBROS_2026-2027_1.pdf",
@@ -1888,17 +1899,6 @@
       "centro_id": "ceip_angeles",
       "orden_edu": 35,
       "fecha": "2026-12-26"
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2",
-      "descripcion": "Incidencia activa en N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
     },
     {
       "titulo": "Comedor Escolar: Normas y Solicitud de Plaza (CEIP Cervantes)",
