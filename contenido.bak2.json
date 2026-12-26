@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "26-12-26 12:47",
+  "ultima_actualizacion": "26-12-26 13:02",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1559,10 +1559,32 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT A-62: 2 tramos afectados",
-      "descripcion": "Incidencias activas en A-62: Vehículo detenido / averiado en Villaldemiro, Burgos km 30.07 · Vehículo detenido / averiado en Villazopeque, Burgos km 36.867.",
+      "titulo": "🚧 DGT AP-1: 3 tramos afectados",
+      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0 · Daños en infraestructura en Pancorbo, Burgos km 59.0.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.234066,-3.984348&z=13",
+      "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT N-623: 2 tramos afectados",
+      "descripcion": "Incidencias activas en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3 · Vehículo detenido / averiado en Valle de Valdebezana, Burgos km 80.078.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT A-231: 2 tramos afectados",
+      "descripcion": "Incidencias activas en A-231: Meteorología adversa en Sasamón, Burgos km 137.0 · Vehículo detenido / averiado en Tardajos, Burgos km 155.769.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.39427,-4.016803&z=13",
       "ambito": "Burgos",
       "fecha": "2026-12-26",
       "tiempo_real": true
@@ -1627,6 +1649,17 @@
       "orden_edu": 47
     },
     {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT A-1: Vehículo detenido / averiado en Villamayor de los Montes, Burgos km 211.379",
+      "descripcion": "Incidencia activa en A-1: Vehículo detenido / averiado en Villamayor de los Montes, Burgos km 211.379.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.1071,-3.719776&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-26",
+      "tiempo_real": true
+    },
+    {
       "tipo": "ayuda",
       "categoria": "Miranda",
       "titulo": "Bases que han de regir la constitucion de una bolsa de empleo de tecnico a en cultura del ayuntamiento de miranda de ebro (Empleo Público · Miranda)",
@@ -1664,17 +1697,6 @@
       "permanente": true,
       "orden_edu": 44,
       "fecha": "2026-12-26"
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-P-1102: Vehículo detenido / averiado en Aranda de Duero, Burgos km 0.295",
-      "descripcion": "Incidencia activa en BU-P-1102: Vehículo detenido / averiado en Aranda de Duero, Burgos km 0.295.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.67758,-3.69954&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
     },
     {
       "titulo": "Bolsa de Empleo FP Alumnos y Empresas (bolsaempleo@rioebrofp.es)",
@@ -1746,17 +1768,6 @@
       "fecha": "2026-12-26"
     },
     {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-813: Vehículo detenido / averiado en Pradoluengo, Burgos km 13.687",
-      "descripcion": "Incidencia activa en BU-813: Vehículo detenido / averiado en Pradoluengo, Burgos km 13.687.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.32677,-3.2044883&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
-    },
-    {
       "titulo": "Portal Oficial EEI Nuestra Señora de Altamira (0–3 años)",
       "descripcion": "Escuela Pública Infantil (Camino de Anduva, s/n · Tel: 947 31 03 73). Horario 07:30–17:00.",
       "enlace": "https://eeinuestrasenoradealtamira.centros.educa.jcyl.es/sitio/",
@@ -1809,17 +1820,6 @@
       "permanente": true,
       "orden_edu": 37,
       "fecha": "2026-12-26"
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-V-1009: Vehículo detenido / averiado en Estépar, Burgos km 1.34",
-      "descripcion": "Incidencia activa en BU-V-1009: Vehículo detenido / averiado en Estépar, Burgos km 1.34.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.25986,-3.89211&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-26",
-      "tiempo_real": true
     },
     {
       "titulo": "Programa Madrugadores 07:45–09:15 y 08:45–09:15 (Sagrados Corazones)",
