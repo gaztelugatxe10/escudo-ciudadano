@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "27-12-26 07:02",
-  "total_items": 279,
+  "ultima_revision": "27-12-26 09:47",
+  "total_items": 219,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -8,58 +8,27 @@
     },
     "DGT": {
       "ok": true,
-      "items": 7
+      "items": 8
     },
     "Ayudas": {
       "ok": true,
-      "items": 60
+      "items": 42
     },
     "Miranda": {
       "ok": true,
-      "items": 45
+      "items": 39
     },
     "Educacion": {
       "ok": true,
-      "items": 224
+      "items": 162
     },
     "Enlaces_Web": {
-      "ok": false,
-      "caidos": 5
+      "ok": true,
+      "caidos": 0
     }
   },
-  "enlaces_caidos": [
-    {
-      "titulo": "🚗 DGT: Puntos del Carné, Multas, Cambio de Domicilio Vehículo y Cita B",
-      "categoria": "Miranda",
-      "enlace": "https://dgt.gob.es",
-      "error": "<urlopen error [Errno -5] No address associated with hostname>"
-    },
-    {
-      "titulo": "FP Dual (Formación compartida centro y empresa — ITM)",
-      "categoria": "Mi Ciudad",
-      "enlace": "https://www.itimiranda.com/que-es-formacion-profesional/fp-dual/",
-      "error": "HTTP 500"
-    },
-    {
-      "titulo": "FP Instalación y Mantenimiento (Electromecánica y Mecatrónica)",
-      "categoria": "Mi Ciudad",
-      "enlace": "https://www.itimiranda.com/que-es-formacion-profesional/instalacion-y-mantenimiento/",
-      "error": "HTTP 500"
-    },
-    {
-      "titulo": "Servicio de Catering (ITM Miranda)",
-      "categoria": "Mi Ciudad",
-      "enlace": "https://www.itimiranda.com/otros-servicios/servicio-de-catering/",
-      "error": "HTTP 500"
-    },
-    {
-      "titulo": "🛡️ Seguridad Social (Importass): Vida Laboral, Jubilación y Complement",
-      "categoria": "Ayudas",
-      "enlace": "https://seg-social.gob.es",
-      "error": "<urlopen error [Errno -5] No address associated with hostname>"
-    }
-  ],
-  "fallos_seguidos": 1,
+  "enlaces_caidos": [],
+  "fallos_seguidos": 0,
   "fallos_fuentes": [],
   "ultima_alarma_ts": 0,
   "urls_descartadas": {

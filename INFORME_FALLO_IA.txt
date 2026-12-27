@@ -1,8 +1,4 @@
-INFORME MIRANDA AL DIA | SW v161 | Miranda='Mi Ciudad' | Botones: 2x3 (6 Ayudas, 6 Miranda) | Revision: 27-12-26 07:02 | Items: 282
+INFORME MIRANDA AL DIA | SW v161 | Miranda='Mi Ciudad' | Botones: 2x3 (6 Ayudas, 6 Miranda) | Revision: 27-12-26 09:47 | Items: 222
 Repo: gaztelugatxe10/escudo-ciudadano | Despertador: cron-job.org -> workflow_dispatch (actualizar.yml)
-Fallos seguidos: 1 | Enlaces caidos:
-- 🚗 DGT: Puntos del Carné, Multas, Cambio de Domicilio Vehículo y Cita B -> <urlopen error [Errno -5] No address associated with hostname>
-- FP Dual (Formación compartida centro y empresa — ITM) -> HTTP 500
-- FP Instalación y Mantenimiento (Electromecánica y Mecatrónica) -> HTTP 500
-- Servicio de Catering (ITM Miranda) -> HTTP 500
-- 🛡️ Seguridad Social (Importass): Vida Laboral, Jubilación y Complement -> <urlopen error [Errno -5] No address associated with hostname>
+Fallos seguidos: 0 | Enlaces caidos:
+Ninguno (0 caídos)
