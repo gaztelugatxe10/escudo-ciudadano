@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "27-12-26 15:47",
+  "ultima_actualizacion": "27-12-26 16:03",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1062,16 +1062,31 @@
       "fecha": "2026-12-27"
     },
     {
+      "tipo": "noticia",
+      "categoria": "Miranda",
+      "titulo": "🏛️ Memoria Histórica: Centro de Interpretación Campo de Concentración",
+      "descripcion": "C.C. Raimundo Porres (C/ República Argentina, 93). Visitas guiadas y exposición permanente. Tel: 647 791 400.",
+      "accion": "Ver horarios y visitas ↗",
+      "enlace": "https://mirandamemoria.es/centro-de-interpretacion/",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-27",
+      "auditado_web": true,
+      "subcategoria": "cultura",
+      "subcategorias": [
+        "cultura"
+      ]
+    },
+    {
       "tipo": "ayuda",
       "categoria": "Miranda",
       "subcategoria": "ayudas",
       "subcategorias": [
         "ayudas"
       ],
-      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE CUATRO PLAZAS DE LIMPIADOR/A",
+      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE UNA PLAZA DE NOTIFICADOR/A",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
       "accion": "Ver convocatoria ↗",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-cuatro-plazas-de-limpiador-a-del-ayuntamiento-de-miranda-de-ebro/",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-notificador-a-del-ayuntamiento-de-miranda-de-ebro/",
       "ambito": "Miranda de Ebro",
       "permanente": true,
       "fecha": "2026-12-27",
@@ -1084,25 +1099,14 @@
       "subcategorias": [
         "ayudas"
       ],
-      "titulo": "💼 Empleo Ayto. Miranda: CONVOCATORIA Y BASES OPOSICIÓN LIBRE UNA PLAZA DE PROFESOR DE MÚSICA ESPECIALIDAD OBOE",
+      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE DOS PLAZAS DE PROFESOR DE MÚSICA ESPECIALIDAD PIANO",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
       "accion": "Ver convocatoria ↗",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-una-plaza-de-profesor-de-musica-especialidad-oboe/",
+      "enlace": "https://www.mirandadeebro.es/documentacion/oposicion-libre-dos-plazas-de-profesor-de-musica-especialidad-piano/",
       "ambito": "Miranda de Ebro",
       "permanente": true,
       "fecha": "2026-12-27",
       "auditado_web": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT N-627: Vehículo detenido / averiado en Merindad de Río Ubierna, Burgos km 10.282",
-      "descripcion": "Incidencia activa en N-627: Vehículo detenido / averiado en Merindad de Río Ubierna, Burgos km 10.282.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.432095,-3.6818027&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-27",
-      "tiempo_real": true
     },
     {
       "titulo": "Comedor Escolar con Cocina Propia (Colegio Sagrados Corazones)",
@@ -1151,6 +1155,17 @@
       "fecha": "2026-12-27"
     },
     {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT N-627: Vehículo detenido / averiado en Quintanilla Vivar, Burgos km 7.48",
+      "descripcion": "Incidencia activa en N-627: Vehículo detenido / averiado en Quintanilla Vivar, Burgos km 7.48.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.40769,-3.6891189&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-27",
+      "tiempo_real": true
+    },
+    {
       "titulo": "Comedor Escolar y Programa Activa-Madrugadores (Sagrada Familia)",
       "descripcion": "Madrugadores 07:45–09:30, Comedor (Gastronomía Cantábrica) 12:30–15:00 y Extraescolares AMPA.",
       "enlace": "https://safamiranda.blogspot.com/p/servicios.html",
@@ -1187,6 +1202,17 @@
       "fecha": "2026-12-27"
     },
     {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT A-1: Vehículo detenido / averiado en Cardeñajimeno, Burgos km 243.269",
+      "descripcion": "Incidencia activa en A-1: Vehículo detenido / averiado en Cardeñajimeno, Burgos km 243.269.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.336033,-3.623536&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-27",
+      "tiempo_real": true
+    },
+    {
       "titulo": "Portal Oficial EEI Nuestra Señora de Altamira (0–3 años)",
       "descripcion": "Escuela Pública Infantil (Camino de Anduva, s/n · Tel: 947 31 03 73). Horario 07:30–17:00.",
       "enlace": "https://eeinuestrasenoradealtamira.centros.educa.jcyl.es/sitio/",
@@ -1199,13 +1225,24 @@
       "fecha": "2026-12-27"
     },
     {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT A-62: Vehículo detenido / averiado en Villaldemiro, Burgos km 30.219",
+      "descripcion": "Incidencia activa en A-62: Vehículo detenido / averiado en Villaldemiro, Burgos km 30.219.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.23337,-3.98587&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-27",
+      "tiempo_real": true
+    },
+    {
       "tipo": "noticia",
       "categoria": "Miranda",
-      "titulo": "Agenda Miranda: Taller fotografia digital enero marzo 2027",
+      "titulo": "Agenda Miranda: Talleres municipales 2026 2027",
       "descripcion": "Actividad o taller municipal publicado en la agenda oficial de eventos de Miranda de Ebro.",
       "fecha": "2026-12-27",
       "accion": "Consultar horarios e inscripción",
-      "enlace": "https://www.mirandadeebro.es/evento/taller-fotografia-digital-enero-marzo-2027/",
+      "enlace": "https://www.mirandadeebro.es/evento/talleres-municipales-2026-2027/",
       "ambito": "Miranda de Ebro",
       "auditado_web": true,
       "subcategoria": "cultura",
@@ -1226,17 +1263,6 @@
       "fecha": "2026-12-27"
     },
     {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-P-1001: Vehículo detenido / averiado en Burgos, Burgos km 0.195",
-      "descripcion": "Incidencia activa en BU-P-1001: Vehículo detenido / averiado en Burgos, Burgos km 0.195.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.3325,-3.70189&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-27",
-      "tiempo_real": true
-    },
-    {
       "titulo": "Programa Madrugadores 07:45–09:15 y 08:45–09:15 (Sagrados Corazones)",
       "descripcion": "Servicio continuo de septiembre a junio con dos franjas horarias y dinamización lúdica.",
       "enlace": "https://www.ssccmiranda.com/madrugadores/",
@@ -1247,6 +1273,17 @@
       "permanente": true,
       "orden_edu": 36,
       "fecha": "2026-12-27"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT N-120: Vehículo detenido / averiado en Belorado, Burgos km 67.562",
+      "descripcion": "Incidencia activa en N-120: Vehículo detenido / averiado en Belorado, Burgos km 67.562.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.418262,-3.205222&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-27",
+      "tiempo_real": true
     },
     {
       "titulo": "Libros de Texto 2026/2027 (CEIP Cervantes)",
@@ -2235,314 +2272,6 @@
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
       "orden_edu": 20,
-      "fecha": "2026-12-27"
-    },
-    {
-      "titulo": "Libros de texto (CEIP Las Matillas)",
-      "descripcion": "Información oficial de CEIP Las Matillas · Curso 2026/2027.",
-      "enlace": "https://ceiplasmatillas.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=30&wid_item=154",
-      "fuente": "CEIP Las Matillas",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "ceip_matillas",
-      "orden_edu": 40,
-      "fecha": "2026-12-27"
-    },
-    {
-      "titulo": "Horario del centro (CEIP Las Matillas)",
-      "descripcion": "Información oficial de CEIP Las Matillas · Curso 2026/2027.",
-      "enlace": "https://ceiplasmatillas.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=3&wid_item=60",
-      "fuente": "CEIP Las Matillas",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "ceip_matillas",
-      "orden_edu": 20,
-      "fecha": "2026-12-27"
-    },
-    {
-      "titulo": "Atención a padres (CEIP Las Matillas)",
-      "descripcion": "Información oficial de CEIP Las Matillas · Curso 2026/2027.",
-      "enlace": "https://ceiplasmatillas.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=3&wid_item=61",
-      "fuente": "CEIP Las Matillas",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "ceip_matillas",
-      "orden_edu": 20,
-      "fecha": "2026-12-27"
-    },
-    {
-      "titulo": "Calendario Escolar. (CEIP Las Matillas)",
-      "descripcion": "Información oficial de CEIP Las Matillas · Curso 2026/2027.",
-      "enlace": "https://ceiplasmatillas.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=3&wid_item=138",
-      "fuente": "CEIP Las Matillas",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "ceip_matillas",
-      "orden_edu": 20,
-      "fecha": "2026-12-27"
-    },
-    {
-      "titulo": "MADRUGADORES (CEIP Las Matillas)",
-      "descripcion": "Información oficial de CEIP Las Matillas · Curso 2026/2027.",
-      "enlace": "https://ceiplasmatillas.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=7&wid_item=135",
-      "fuente": "CEIP Las Matillas",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "ceip_matillas",
-      "orden_edu": 30,
-      "fecha": "2026-12-27"
-    },
-    {
-      "titulo": "COMEDOR ESCOLAR (CEIP Las Matillas)",
-      "descripcion": "Información oficial de CEIP Las Matillas · Curso 2026/2027.",
-      "enlace": "https://ceiplasmatillas.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=7&wid_item=136",
-      "fuente": "CEIP Las Matillas",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "ceip_matillas",
-      "orden_edu": 30,
-      "fecha": "2026-12-27"
-    },
-    {
-      "titulo": "Justificante de faltas de asistencia (CEIP Las Matillas)",
-      "descripcion": "Información oficial de CEIP Las Matillas · Curso 2026/2027.",
-      "enlace": "https://ceiplasmatillas.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=22&wid_item=141",
-      "fuente": "CEIP Las Matillas",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "ceip_matillas",
-      "orden_edu": 20,
-      "fecha": "2026-12-27"
-    },
-    {
-      "titulo": "PROGRAMA MADRUGADORES (CEIP La Charca)",
-      "descripcion": "Información oficial de CEIP La Charca · Curso 2026/2027.",
-      "enlace": "https://ceiplacharca.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=30&wid_item=135",
-      "fuente": "CEIP La Charca",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "ceip_lacharca",
-      "orden_edu": 30,
-      "fecha": "2026-12-27"
-    },
-    {
-      "titulo": "PLAN DE ACCION TUTORIAL (CEIP La Charca)",
-      "descripcion": "Información oficial de CEIP La Charca · Curso 2026/2027.",
-      "enlace": "https://ceiplacharca.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=30&wid_item=146",
-      "fuente": "CEIP La Charca",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "ceip_lacharca",
-      "orden_edu": 20,
-      "fecha": "2026-12-27"
-    },
-    {
-      "titulo": "PLAN FUNCIONAMIENTO COMEDOR (CEIP La Charca)",
-      "descripcion": "Información oficial de CEIP La Charca · Curso 2026/2027.",
-      "enlace": "https://ceiplacharca.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=30&wid_item=153",
-      "fuente": "CEIP La Charca",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "ceip_lacharca",
-      "orden_edu": 30,
-      "fecha": "2026-12-27"
-    },
-    {
-      "titulo": "CALENDARIO ESCOLAR (CEIP La Charca)",
-      "descripcion": "Información oficial de CEIP La Charca · Curso 2026/2027.",
-      "enlace": "https://ceiplacharca.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=3&wid_item=139",
-      "fuente": "CEIP La Charca",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "ceip_lacharca",
-      "orden_edu": 20,
-      "fecha": "2026-12-27"
-    },
-    {
-      "titulo": "LIBROS DE TEXTO 2026 / 2027 (CEIP La Charca)",
-      "descripcion": "Información oficial de CEIP La Charca · Curso 2026/2027.",
-      "enlace": "https://ceiplacharca.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=23&wid_item=83",
-      "fuente": "CEIP La Charca",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "ceip_lacharca",
-      "orden_edu": 40,
-      "fecha": "2026-12-27"
-    },
-    {
-      "titulo": "PLAN FUNCIONAMIENTO COMEDOR ESCOLAR (CEIP La Charca)",
-      "descripcion": "Información oficial de CEIP La Charca · Curso 2026/2027.",
-      "enlace": "https://ceiplacharca.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=34&wid_item=114",
-      "fuente": "CEIP La Charca",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "ceip_lacharca",
-      "orden_edu": 30,
-      "fecha": "2026-12-27"
-    },
-    {
-      "titulo": "Becas Ayuntamiento (CEIP La Charca)",
-      "descripcion": "Información oficial de CEIP La Charca · Curso 2026/2027.",
-      "enlace": "https://ceiplacharca.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=45&wid_item=155",
-      "fuente": "CEIP La Charca",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "ceip_lacharca",
-      "orden_edu": 40,
-      "fecha": "2026-12-27"
-    },
-    {
-      "titulo": "Horario del centro (CEIP Anduva)",
-      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
-      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=4&wid_item=51",
-      "fuente": "CEIP Anduva",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "ceip_anduva",
-      "orden_edu": 20,
-      "fecha": "2026-12-27"
-    },
-    {
-      "titulo": "Horario de secretaría (CEIP Anduva)",
-      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
-      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=4&wid_item=53",
-      "fuente": "CEIP Anduva",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "ceip_anduva",
-      "orden_edu": 20,
-      "fecha": "2026-12-27"
-    },
-    {
-      "titulo": "Calendario escolar (CEIP Anduva)",
-      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
-      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=4&wid_item=54",
-      "fuente": "CEIP Anduva",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "ceip_anduva",
-      "orden_edu": 20,
-      "fecha": "2026-12-27"
-    },
-    {
-      "titulo": "Horario de las Sesiones (CEIP Anduva)",
-      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
-      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=4&wid_item=189",
-      "fuente": "CEIP Anduva",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "ceip_anduva",
-      "orden_edu": 20,
-      "fecha": "2026-12-27"
-    },
-    {
-      "titulo": "Libros de Texto Curso 2026 / 2027 (CEIP Anduva)",
-      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
-      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=8&wid_item=178",
-      "fuente": "CEIP Anduva",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "ceip_anduva",
-      "orden_edu": 40,
-      "fecha": "2026-12-27"
-    },
-    {
-      "titulo": "Escolarización Extraordinaria (CEIP Anduva)",
-      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
-      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=37&wid_item=196",
-      "fuente": "CEIP Anduva",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "ceip_anduva",
-      "orden_edu": 50,
-      "fecha": "2026-12-27"
-    },
-    {
-      "titulo": "Admisión 2026/2027 (CEIP Anduva)",
-      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
-      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=18&wid_item=176",
-      "fuente": "CEIP Anduva",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "ceip_anduva",
-      "orden_edu": 50,
-      "fecha": "2026-12-27"
-    },
-    {
-      "titulo": "Calendario de admisión (CEIP Anduva)",
-      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
-      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=18&wid_item=186",
-      "fuente": "CEIP Anduva",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "ceip_anduva",
-      "orden_edu": 50,
-      "fecha": "2026-12-27"
-    },
-    {
-      "titulo": "Baremo (CEIP Anduva)",
-      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
-      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=18&wid_item=187",
-      "fuente": "CEIP Anduva",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "ceip_anduva",
-      "orden_edu": 20,
-      "fecha": "2026-12-27"
-    },
-    {
-      "titulo": "Tutorial Admisión (CEIP Anduva)",
-      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
-      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=18&wid_item=191",
-      "fuente": "CEIP Anduva",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "ceip_anduva",
-      "orden_edu": 50,
-      "fecha": "2026-12-27"
-    },
-    {
-      "titulo": "Comedor escolar (CEIP Anduva)",
-      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
-      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=7&wid_item=67",
-      "fuente": "CEIP Anduva",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "ceip_anduva",
-      "orden_edu": 30,
-      "fecha": "2026-12-27"
-    },
-    {
-      "titulo": "Madrugadores (CEIP Anduva)",
-      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
-      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=7&wid_item=130",
-      "fuente": "CEIP Anduva",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "ceip_anduva",
-      "orden_edu": 30,
-      "fecha": "2026-12-27"
-    },
-    {
-      "titulo": "Ayudas de Comedor (CEIP Anduva)",
-      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
-      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=27&wid_item=132",
-      "fuente": "CEIP Anduva",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "ceip_anduva",
-      "orden_edu": 40,
-      "fecha": "2026-12-27"
-    },
-    {
-      "titulo": "Ayudas de libros y material educación infantil (CEIP Anduva)",
-      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
-      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=27&wid_item=181",
-      "fuente": "CEIP Anduva",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "ceip_anduva",
-      "orden_edu": 40,
       "fecha": "2026-12-27"
     },
     {
