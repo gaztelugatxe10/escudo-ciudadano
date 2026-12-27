@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "27-12-26 01:46",
+  "ultima_actualizacion": "27-12-26 02:02",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1750,17 +1750,6 @@
       "fecha": "2026-12-27"
     },
     {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-V-9012: Vehículo detenido / averiado en Madrigal del Monte, Burgos km 0.0",
-      "descripcion": "Incidencia activa en BU-V-9012: Vehículo detenido / averiado en Madrigal del Monte, Burgos km 0.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.143414,-3.6766322&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-27",
-      "tiempo_real": true
-    },
-    {
       "titulo": "Admisiones y Solicitud de Entrevista Familias (Sagrados Corazones)",
       "descripcion": "Presentación de proyectos educativos por etapa y solicitud de entrevista en C/ San Francisco, 15.",
       "enlace": "https://www.ssccmiranda.com/admisiones/",
@@ -1970,17 +1959,6 @@
       "descripcion": "Incidencia activa en N-627: Vehículo detenido / averiado en Montorio, Burgos km 31.2.",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.592445,-3.7857525&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-27",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT N-1: Vehículo detenido / averiado en Bugedo, Burgos km 312.447",
-      "descripcion": "Incidencia activa en N-1: Vehículo detenido / averiado en Bugedo, Burgos km 312.447.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.66577,-3.016516&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-27",
       "tiempo_real": true
