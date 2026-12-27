@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "27-12-26 07:00",
+  "ultima_actualizacion": "27-12-26 07:02",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -2451,8 +2451,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 41,
-      "fecha": "2026-12-27",
-      "link_caido": true
+      "fecha": "2026-12-27"
     },
     {
       "titulo": "Catálogo de Cursos Online y Presenciales (Excel, Word, Carretilla, Grúa...)",
@@ -2488,7 +2487,8 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 38,
-      "fecha": "2026-12-27"
+      "fecha": "2026-12-27",
+      "link_caido": true
     },
     {
       "titulo": "FP Comercio, Marketing y Administración (Grado Medio y Superior)",
@@ -2597,7 +2597,8 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 29,
-      "fecha": "2026-12-27"
+      "fecha": "2026-12-27",
+      "link_caido": true
     },
     {
       "titulo": "Servicio de Restaurante (ITM Miranda)",
@@ -2609,8 +2610,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 28,
-      "fecha": "2026-12-27",
-      "link_caido": true
+      "fecha": "2026-12-27"
     },
     {
       "titulo": "Otros Servicios y Alquiler de Espacios para Reuniones/Charlas (ITM)",

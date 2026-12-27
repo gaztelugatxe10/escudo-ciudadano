@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "27-12-26 06:47",
-  "total_items": 272,
+  "ultima_revision": "27-12-26 07:02",
+  "total_items": 279,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -12,23 +12,54 @@
     },
     "Ayudas": {
       "ok": true,
-      "items": 47
+      "items": 60
     },
     "Miranda": {
       "ok": true,
-      "items": 34
+      "items": 45
     },
     "Educacion": {
       "ok": true,
-      "items": 195
+      "items": 224
     },
     "Enlaces_Web": {
-      "ok": true,
-      "caidos": 0
+      "ok": false,
+      "caidos": 5
     }
   },
-  "enlaces_caidos": [],
-  "fallos_seguidos": 0,
+  "enlaces_caidos": [
+    {
+      "titulo": "🚗 DGT: Puntos del Carné, Multas, Cambio de Domicilio Vehículo y Cita B",
+      "categoria": "Miranda",
+      "enlace": "https://dgt.gob.es",
+      "error": "<urlopen error [Errno -5] No address associated with hostname>"
+    },
+    {
+      "titulo": "FP Dual (Formación compartida centro y empresa — ITM)",
+      "categoria": "Mi Ciudad",
+      "enlace": "https://www.itimiranda.com/que-es-formacion-profesional/fp-dual/",
+      "error": "HTTP 500"
+    },
+    {
+      "titulo": "FP Instalación y Mantenimiento (Electromecánica y Mecatrónica)",
+      "categoria": "Mi Ciudad",
+      "enlace": "https://www.itimiranda.com/que-es-formacion-profesional/instalacion-y-mantenimiento/",
+      "error": "HTTP 500"
+    },
+    {
+      "titulo": "Servicio de Catering (ITM Miranda)",
+      "categoria": "Mi Ciudad",
+      "enlace": "https://www.itimiranda.com/otros-servicios/servicio-de-catering/",
+      "error": "HTTP 500"
+    },
+    {
+      "titulo": "🛡️ Seguridad Social (Importass): Vida Laboral, Jubilación y Complement",
+      "categoria": "Ayudas",
+      "enlace": "https://seg-social.gob.es",
+      "error": "<urlopen error [Errno -5] No address associated with hostname>"
+    }
+  ],
+  "fallos_seguidos": 1,
   "fallos_fuentes": [],
   "ultima_alarma_ts": 0,
   "urls_descartadas": {
@@ -264,6 +295,8 @@
     "https://www.educa.jcyl.es/es/resumenbocyl/orden-edu-1439-2026-17-diciembre-establece-servicio-atencio": "2026-12-23",
     "https://www.educa.jcyl.es/es/resumenbocyl/orden-edu-1440-2026-17-diciembre-modifican-centros-publicos": "2026-12-23",
     "https://saludcastillayleon.es": "2026-12-26",
-    "https://jcyl.es": "2026-12-27"
+    "https://jcyl.es": "2026-12-27",
+    "https://www.mirandadeebro.es/documentacion/becas-conservatorio-2026-2027/": "2026-12-27",
+    "https://www.mirandadeebro.es/documentacion/subvenciones-a-clubes-y-asociaciones-de-cualquier-tipo-2026/": "2026-12-27"
   }
 }
