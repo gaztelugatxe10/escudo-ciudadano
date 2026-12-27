@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "28-12-26 00:17",
+  "ultima_actualizacion": "28-12-26 00:32",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -646,6 +646,17 @@
       "orden_edu": 47
     },
     {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT N-1: 3 tramos afectados",
+      "descripcion": "Incidencias activas en N-1: Vehículo detenido / averiado en Pancorbo, Burgos km 302.401 · Vehículo detenido / averiado en Aranda de Duero, Burgos km 163.126 · Vehículo detenido / averiado en Aranda de Duero, Burgos km 161.789.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.629284,-3.1109884&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-27",
+      "tiempo_real": true
+    },
+    {
       "tipo": "ayuda",
       "categoria": "Ayudas",
       "titulo": "Subvenciones para la financiación del programa específico de itinerarios personalizados de inserción sociolaboral para personas con discapacidad (Años 2025 y 2026)",
@@ -1050,31 +1061,16 @@
       "fecha": "2026-12-27"
     },
     {
-      "tipo": "noticia",
-      "categoria": "Miranda",
-      "titulo": "🏛️ Memoria Histórica: Centro de Interpretación Campo de Concentración",
-      "descripcion": "C.C. Raimundo Porres (C/ República Argentina, 93). Visitas guiadas y exposición permanente. Tel: 647 791 400.",
-      "accion": "Ver horarios y visitas ↗",
-      "enlace": "https://mirandamemoria.es/centro-de-interpretacion/",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-27",
-      "auditado_web": true,
-      "subcategoria": "cultura",
-      "subcategorias": [
-        "cultura"
-      ]
-    },
-    {
       "tipo": "ayuda",
       "categoria": "Miranda",
       "subcategoria": "ayudas",
       "subcategorias": [
         "ayudas"
       ],
-      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE UNA PLAZA DE PROGRAMADOR INFORMÁTICO",
+      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE UNA PLAZA DE NOTIFICADOR/A",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
       "accion": "Ver convocatoria ↗",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-programador-informatico-del-ayuntamiento-de-miranda-de-ebro/",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-notificador-a-del-ayuntamiento-de-miranda-de-ebro/",
       "ambito": "Miranda de Ebro",
       "permanente": true,
       "fecha": "2026-12-27",
@@ -1087,10 +1083,10 @@
       "subcategorias": [
         "ayudas"
       ],
-      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE CUATRO PLAZAS DE LIMPIADOR/A",
+      "titulo": "💼 Empleo Ayto. Miranda: CONVOCATORIA Y BASES OPOSICIÓN LIBRE UNA PLAZA DE PROFESOR DE MÚSICA ESPECIALIDAD OBOE",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
       "accion": "Ver convocatoria ↗",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-cuatro-plazas-de-limpiador-a-del-ayuntamiento-de-miranda-de-ebro/",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-una-plaza-de-profesor-de-musica-especialidad-oboe/",
       "ambito": "Miranda de Ebro",
       "permanente": true,
       "fecha": "2026-12-27",
@@ -1141,6 +1137,17 @@
       "centro_id": "cepa_aquende",
       "orden_edu": 48,
       "fecha": "2026-12-27"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT BU-950: Vehículo detenido / averiado en Aranda de Duero, Burgos km 0.533",
+      "descripcion": "Incidencia activa en BU-950: Vehículo detenido / averiado en Aranda de Duero, Burgos km 0.533.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=41.69838,-3.67728&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-27",
+      "tiempo_real": true
     },
     {
       "titulo": "Comedor Escolar y Programa Activa-Madrugadores (Sagrada Familia)",
@@ -1262,17 +1269,6 @@
       "permanente": true,
       "orden_edu": 45,
       "fecha": "2026-12-27"
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT N-1: Vehículo detenido / averiado en Pancorbo, Burgos km 302.401",
-      "descripcion": "Incidencia activa en N-1: Vehículo detenido / averiado en Pancorbo, Burgos km 302.401.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.629284,-3.1109884&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-27",
-      "tiempo_real": true
     },
     {
       "titulo": "Libros de Texto 2026/2027 (CEIP Los Ángeles)",
