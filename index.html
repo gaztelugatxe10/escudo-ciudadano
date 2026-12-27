@@ -552,9 +552,9 @@
     .notif-chip-btn { box-sizing: border-box !important; height: 100% !important; min-height: 100% !important; max-height: 100% !important; line-height: 1 !important; padding: 0 4px !important; width: 100% !important; display: flex !important; align-items: center !important; justify-content: center !important; border-radius: 8px; font-size: 13.5px !important; font-weight: 700; cursor: pointer; }
     .cat-big-box { border-left: 4px solid #1d4ed8 !important; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 10px; padding: 9px 10px; margin-bottom: 8px; color: #1e3a8a; }
     .cat-big-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; font-size: 0.96rem; font-weight: 800; }
-    .cat-mini-box .toggle-switch, .cat-big-head .toggle-switch { width: 38px; height: 20px; }
-    .cat-mini-box .toggle-slider::before, .cat-big-head .toggle-slider::before { width: 16px; height: 16px; }
-    .cat-mini-box .toggle-switch input:checked + .toggle-slider::before, .cat-big-head .toggle-switch input:checked + .toggle-slider::before { transform: translateX(18px); }
+    .cat-mini-box .toggle-switch, .cat-big-head .toggle-switch { width: 30px; height: 16px; }
+    .cat-mini-box .toggle-slider::before, .cat-big-head .toggle-slider::before { width: 12px; height: 12px; }
+    .cat-mini-box .toggle-switch input:checked + .toggle-slider::before, .cat-big-head .toggle-switch input:checked + .toggle-slider::before { transform: translateX(14px); }
     .aviso-cat-fija { display: none; background: #1e3a8a; color: #ffffff; font-size: 0.8rem; font-weight: 600; padding: 8px 10px; border-radius: 8px; margin-bottom: 8px; text-align: center; }
     .vista-pill .vp-t { display: block; font-size: 14px; font-weight: 700; color: #1e293b; white-space: nowrap; }
     .vista-pill .vp-d { display: block; font-size: 11px; color: #64748b; margin-top: 2px; }
@@ -587,7 +587,7 @@ function _notificarFalloAdmin(msg) {
     fetch(['https:/', 'formsubmit' + '.co', 'ajax', 'a78b2502ec257c7c8af1f62655814cf6'].join('/'), {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-      body: JSON.stringify({ _subject: '[ALERTA TECNICA APP v189] ' + String(msg).slice(0, 80), fallo: String(msg).slice(0, 600), pantalla: window.innerWidth + 'x' + window.innerHeight })
+      body: JSON.stringify({ _subject: '[ALERTA TECNICA APP v190] ' + String(msg).slice(0, 80), fallo: String(msg).slice(0, 600), pantalla: window.innerWidth + 'x' + window.innerHeight })
     }).catch(() => {});
   } catch (e) {}
 }
@@ -601,7 +601,7 @@ function _mostrarErrorPantalla(msg) {
     box.style.cssText = 'position:fixed;top:10px;left:10px;right:10px;z-index:99999;background:#fef2f2;border:2px solid #dc2626;color:#991b1b;border-radius:12px;padding:12px;font-size:0.82rem;box-shadow:0 8px 24px rgba(0,0,0,0.25);';
     (document.body || document.documentElement).appendChild(box);
   }
-  const txt = '🚨 FALLO EN APP (v189):\n' + window._erroresApp.join('\n---\n');
+  const txt = '🚨 FALLO EN APP (v190):\n' + window._erroresApp.join('\n---\n');
   box.innerHTML = '<div style="font-weight:800;margin-bottom:6px;">⚠️ Se ha detectado un fallo técnico en la app</div>' +
     '<pre style="white-space:pre-wrap;word-break:break-word;background:#fff;padding:6px;border-radius:6px;max-height:140px;overflow:auto;margin-bottom:8px;">' + txt.replace(/</g,'&lt;') + '</pre>' +
     '<button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(window._erroresApp.join(\'\\n\')).then(()=>alert(\'✅ Error copiado. Pégalo en el chat.\'))" style="background:#dc2626;color:#fff;border:none;border-radius:8px;padding:6px 10px;font-weight:700;margin-right:6px;">📋 Copiar error</button>' +
@@ -626,7 +626,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
           </div>
           <h1 style="line-height:1.15;margin:0;letter-spacing:-0.2px;text-align:center;">Miranda al Día</h1>
           <div style="display:flex;justify-content:flex-end;">
-            <a id="widget-tiempo-miranda" href="https://www.meteoblue.com/es/tiempo/hoy/miranda-de-ebro_espa%C3%B1a_3116689" target="_blank" rel="noopener noreferrer" aria-label="El tiempo en Miranda de Ebro en Meteoblue" title="Ver previsión de más días en Meteoblue Miranda de Ebro" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:2px 4px;background:transparent;border:none;color:#ffffff;font-size:0.76rem;font-weight:800;text-decoration:none;white-space:nowrap;">
+            <a id="widget-tiempo-miranda" href="https://www.meteoblue.com/es/tiempo/semana/miranda-de-ebro_espa%c3%b1a_3116689" target="_blank" rel="noopener noreferrer" aria-label="El tiempo en Miranda de Ebro en Meteoblue" title="Ver previsión de más días en Meteoblue Miranda de Ebro" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:2px 4px;background:transparent;border:none;color:#ffffff;font-size:0.76rem;font-weight:800;text-decoration:none;white-space:nowrap;">
               <span id="tiempo-ico" style="display:inline-flex;align-items:center;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></span>
               <span id="tiempo-temp">--°</span>
             </a>
@@ -645,10 +645,10 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
 
   <!-- ===== PANEL PERFIL ===== -->
   <div id="panel-perfil" role="dialog" aria-modal="true" aria-labelledby="panel-titulo">
-    <h2 id="panel-titulo" style="background:#1d4ed8;color:#ffffff;padding:5px 12px;border-radius:12px 12px 0 0;margin:-18px -18px 14px -18px;display:flex;justify-content:space-between;align-items:center;"><span>Perfil</span><button type="button" onclick="cerrarPerfil()" aria-label="Cerrar" style="background:#ffffff;color:#1d4ed8;border:none;border-radius:8px;width:28px;height:28px;font-size:1rem;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center;line-height:1;">✕</button></h2>
+    <h2 id="panel-titulo" style="position:relative;background:#1d4ed8;color:#ffffff;padding:6px 12px;border-radius:12px 12px 0 0;margin:-18px -18px 14px -18px;display:flex;justify-content:center;align-items:center;"><span>Mi Perfil</span><button type="button" onclick="cerrarPerfil()" aria-label="Cerrar" style="position:absolute;right:10px;background:#ffffff;color:#1d4ed8;border:none;border-radius:8px;width:26px;height:26px;font-size:0.95rem;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center;line-height:1;">✕</button></h2>
     <div class="perfil-grupo" style="margin-bottom:14px;">
-      <label for="rango-vista" style="font-size:0.95rem;font-weight:800;color:#1e3a8a;display:block;margin-bottom:8px;">Tamaño de letra y pantalla</label>
-      <div style="display:flex;align-items:center;gap:12px;">
+      <label for="rango-vista" style="font-size:0.95rem;font-weight:800;color:#0f172a;display:block;margin-bottom:10px;padding-right:108px;">Tamaño de letra y pantalla</label>
+      <div style="display:flex;align-items:flex-start;gap:12px;margin-top:-28px;">
         <div style="flex:1;min-width:0;">
           <input id="rango-vista" type="range" min="1" max="3" step="1" value="1" oninput="cambiarVistaRango(this.value)" style="width:100%;accent-color:#1d4ed8;height:26px;cursor:pointer;margin:0;">
           <div style="display:grid;grid-template-columns:repeat(3,1fr);align-items:center;margin-top:2px;">
@@ -661,13 +661,13 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
       </div>
     </div>
     <div class="perfil-grupo" style="margin-bottom:10px;">
-      <label style="font-size:0.95rem;font-weight:800;color:#1e3a8a;display:block;margin-bottom:10px;">Categorías activas</label>
+      <label style="font-size:0.95rem;font-weight:800;color:#0f172a;display:block;margin-bottom:10px;">Categorías activas</label>
       <div class="cat-top-2" style="margin-bottom:14px;">
         <div class="cat-mini-box" onclick="avisarCatProtegida()"><span>Urgencias</span><label class="toggle-switch"><input type="checkbox" checked disabled><span class="toggle-slider"></span></label></div>
         <div class="cat-mini-box" onclick="avisarCatProtegida()"><span>Alertas</span><label class="toggle-switch"><input type="checkbox" checked disabled><span class="toggle-slider"></span></label></div>
       </div>
       <div id="aviso-cat-fija" class="aviso-cat-fija" role="status">Por su seguridad, esta categoría no se puede apagar</div>
-      <p style="font-size:0.95rem;font-weight:800;color:#1e3a8a;text-align:center;margin:6px 4px 12px;line-height:1.3;">Pulse sobre cualquier botón para activar o desactivar las notificaciones</p>
+      <p style="font-size:0.95rem;font-weight:800;color:#0f172a;text-align:center;margin:6px 4px 12px;line-height:1.3;">Pulse en cada botón para activar o apagar avisos</p>
       <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:0 4px;">
         <div class="cat-big-box" style="padding:8px;margin:0;">
           <div class="cat-big-head" style="margin-bottom:8px;"><span>Ayudas</span><label class="toggle-switch"><input type="checkbox" id="sw-cat-Ayudas" checked onchange="toggleCatNotif('Ayudas', this.checked)"><span class="toggle-slider"></span></label></div>
@@ -682,7 +682,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
     <div style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:7px 10px;font-size:0.76rem;color:#1e3a8a;line-height:1.35;margin-top:10px;">
       <b>Información ciudadana verificada:</b> Sin registro, sin cookies rastreadoras y 100 % conectada a fuentes oficiales.
     </div>
-    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:8px;padding:8px;background:#f8fafc;color:#1d4ed8;border:1px solid #bfdbfe;border-radius:10px;font-size:0.8rem;font-weight:700;cursor:pointer;">Buscar última versión (v189)</button>
+    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:8px;padding:8px;background:#f8fafc;color:#1d4ed8;border:1px solid #bfdbfe;border-radius:10px;font-size:0.8rem;font-weight:700;cursor:pointer;">Buscar última versión (v190)</button>
   </div>
 
   <!-- ===== BUSCADOR GLOBAL ===== -->
@@ -903,7 +903,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
         datos = json.contenido || [];
         farmaciaGuardia = json.farmacia_guardia || null;
         const pie = document.getElementById('pie-actualizacion');
-        window._ultimaFechaDatos = json.ultima_actualizacion || 'Recién actualizado'; if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#16a34a;margin-right:6px;vertical-align:middle;"></span>Versión v189 · Datos: ' + escHtml(window._ultimaFechaDatos);
+        window._ultimaFechaDatos = json.ultima_actualizacion || 'Recién actualizado'; if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#16a34a;margin-right:6px;vertical-align:middle;"></span>Versión v190 · Datos: ' + escHtml(window._ultimaFechaDatos);
       } catch (e) {
         console.error("Error al cargar datos:", e);
         if (window._erroresApp) window._erroresApp.push('CargaDatos: ' + (e.message || e));
@@ -1355,7 +1355,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
         if (!el) return; let algunoOn = false;
         el.innerHTML = _MAP_NOTIF[cat].map(([k, nom]) => {
           const on = !off[cat + ':' + k]; if (on) algunoOn = true;
-          return '<div onclick="toggleNotifBoton(\'' + cat + '\',\'' + k + '\')" style="border-left:4px solid ' + (on ? '#1d4ed8' : '#94a3b8') + ';background:#ffffff;border-top:1px solid #bfdbfe;border-right:1px solid #bfdbfe;border-bottom:1px solid #bfdbfe;border-radius:9px;padding:6px 7px;display:flex;align-items:center;justify-content:space-between;gap:4px;cursor:pointer;"><span style="font-size:0.82rem;font-weight:700;color:' + (on ? '#1e3a8a' : '#64748b') + ';white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;">' + nom + '</span><label class="toggle-switch" style="width:34px;height:18px;flex-shrink:0;margin:0;pointer-events:none;"><input type="checkbox"' + (on ? ' checked' : '') + '><span class="toggle-slider"></span></label></div>';
+          return '<div onclick="toggleNotifBoton(\'' + cat + '\',\'' + k + '\')" style="border-left:4px solid ' + (on ? '#1d4ed8' : '#94a3b8') + ';background:#ffffff;border-top:1px solid #bfdbfe;border-right:1px solid #bfdbfe;border-bottom:1px solid #bfdbfe;border-radius:9px;padding:6px 7px;display:flex;align-items:center;justify-content:space-between;gap:4px;cursor:pointer;"><span style="font-size:0.82rem;font-weight:700;color:' + (on ? '#1e3a8a' : '#64748b') + ';white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;">' + nom + '</span><label class="toggle-switch" style="width:28px;height:15px;flex-shrink:0;margin:0;pointer-events:none;"><input type="checkbox"' + (on ? ' checked' : '') + '><span class="toggle-slider"></span></label></div>';
         }).join('');
         const sw = document.getElementById('sw-cat-' + cat); if (sw) sw.checked = algunoOn;
       });
@@ -1366,9 +1366,9 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
         const r = await fetch('./sw.js?t=' + Date.now(), { cache: 'no-store' });
         if (!r.ok) return;
         const txt = await r.text(), m = txt.match(/escudo-ciudadano-(v\d+)/);
-        if (m && m[1] && m[1] !== 'v189') {
+        if (m && m[1] && m[1] !== 'v190') {
           const pie = document.getElementById('pie-actualizacion');
-          if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#eab308;margin-right:6px;vertical-align:middle;"></span>Versión v189 · Actualización (' + escHtml(m[1]) + ') disponible<br><button type="button" onclick="forzarActualizacionApp()" style="margin-top:6px;background:#2563eb;color:#fff;border:none;padding:8px 16px;border-radius:999px;font-weight:800;font-size:0.82rem;cursor:pointer;box-shadow:0 2px 6px rgba(37,99,235,0.28);">Actualizar ahora</button>';
+          if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#eab308;margin-right:6px;vertical-align:middle;"></span>Versión v190 · Actualización (' + escHtml(m[1]) + ') disponible<br><button type="button" onclick="forzarActualizacionApp()" style="margin-top:6px;background:#2563eb;color:#fff;border:none;padding:8px 16px;border-radius:999px;font-weight:800;font-size:0.82rem;cursor:pointer;box-shadow:0 2px 6px rgba(37,99,235,0.28);">Actualizar ahora</button>';
         }
       } catch (e) {}
     }
@@ -1571,7 +1571,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
       const elIco = document.getElementById('tiempo-ico');
       const elTmp = document.getElementById('tiempo-temp');
       try {
-        const uOm = '/'.join(['https:/', 'api.' + 'open-meteo.com', 'v1', 'forecast?latitude=42.6865&longitude=-2.9469&current=temperature_2m,weather_code']);
+        const uOm = 'https://' + 'api.open-meteo.com' + '/v1/forecast?latitude=42.6865&longitude=-2.9469&current=temperature_2m,weather_code';
         const r = await fetch(uOm, { cache: 'no-store' });
         if (r.ok) {
           const j = await r.json();
@@ -1687,7 +1687,7 @@ async function abrirAdmin() {
   let st = {}, inf = '';
   try { st = await (await fetch('./estado_robot.json?t=' + Date.now())).json(); } catch(e) {}
   try { inf = await (await fetch('./INFORME_FALLO_IA.txt?t=' + Date.now())).text(); } catch(e) {}
-  window._ultimoInformeIA = '=== FICHA MAESTRA MIRANDA AL DIA (v189) ===\nDiccionario: pantalla Miranda = interna Mi Ciudad | Tramites = Guias\nBotones actuales (2x3): Ayudas [Continuas, Vivienda, Familia(+Mayores), Becas(+Educacion), Empleo, Energia] | Miranda [Local(+Obras), Educacion, Cultura, Ayudas, Bandos, Mirandes]\n\n' + (inf || JSON.stringify(st));
+  window._ultimoInformeIA = '=== FICHA MAESTRA MIRANDA AL DIA (v190) ===\nDiccionario: pantalla Miranda = interna Mi Ciudad | Tramites = Guias\nBotones actuales (2x3): Ayudas [Continuas, Vivienda, Familia(+Mayores), Becas(+Educacion), Empleo, Energia] | Miranda [Local(+Obras), Educacion, Cultura, Ayudas, Bandos, Mirandes]\n\n' + (inf || JSON.stringify(st));
   const tok = (localStorage.removeItem('mad_gh_token'), sessionStorage.getItem('mad_gh_token')) || '';
   c.innerHTML = `
     <div style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:10px;padding:10px;font-size:0.85rem;margin-bottom:10px;">
