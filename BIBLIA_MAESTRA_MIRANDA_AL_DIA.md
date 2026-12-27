@@ -163,3 +163,26 @@ Es una aplicación gratuita y sin registro que reúne en un solo sitio toda la i
 - **Cadena de 3 Robots y blindaje:** `actualizar_datos.py` (`contenido_candidato.json`) -> `escudo_seguridad.py` (anti-XSS, *Prompt Injection*, URLs `https://`, `aviso_urgente.json` y teléfonos `016`/`112`/`061`) -> `centinela_check.py` (Juez con promoción atómica `os.replace` y doble búfer `bak1`/`bak2`). Semáforo de gravedad AEMET/DGT, sello institucional y pie en 1 línea, Zona Admin (5 toques Puente Carlos III, bloqueo 15 min tras 3 fallos, Aviso Urgente 6/24/48h) y caja negra por email (`formsubmit.co`, antispam 24h).
 - **Pendiente UX anotado:** Ocultar botón `Llamar` en PC/Escritorio (manteniendo el teléfono escrito en la ficha) y dejarlo táctil solo en móvil; mantener *Secret Scanning + Push Protection* en GitHub web.
 - **Disciplina obligatoria de sesión (`MANUAL MAESTRO UNIVERSAL`):** Criterio Crítico 360° y cero complacencia antes de codificar; español 100 % sin excusas; cero código mientras debatimos; 1 único bloque pendiente por turno (`<40 líneas`, líneas `<100 caracteres`); inspección previa (`Regla #4`) y respaldo en `/tmp/` (`Regla Ultra #0`) sin encadenar `open(p,'w')`; URLs por segmentos (`'/'.join()`); validación con `py_compile`/`node --check` y prueba adversa (sin red, datos vacíos y letra ampliada); `UFW`, `SSH Ed25519`, hooks `pre-commit`/`pre-push`, acciones fijadas por SHA-256, topes `2 MB`, timeouts `5-8 s` y `CSP` estricta.
+
+
+---
+## Cierre de Sesión (27/12/2026 · v184) y Protocolo Directo de Trabajo con el Creador
+
+### 1. Cómo trabajar conmigo (Reglas de oro para arrancar al 100 % desde el primer mensaje)
+- **Debate primero, código después:** Mientras estamos hablando o pidiendo opinión crítica, **NO dar bloques de código ni modificar archivos** hasta recibir luz verde explícita.
+- **Modo Crítico Total 360°:** Cero complacencia. Analizar fallos reales, riesgos ocultos y proponer mejoras concretas antes de actuar.
+- **Lectura completa obligatoria:** El Robot y el Juez deben leer **el texto completo** de cada ficha antes de decidir si es válida y en qué botón va; nunca juzgar solo por el título ni arrastrar etiquetas viejas del almacén.
+- **Bloques cortos y blindados:** Máximo ~35–40 líneas por comando, siempre con respaldo en `/tmp/`, `assert` antes de reemplazar, y URLs construidas por trozos (`'/'.join()`) para que el editor no recorte el `www.`.
+- **Equipo completo:** Apoyarse en **OpenCode (`Auditor · Fusion`, solo lectura)** para auditorías críticas de seguridad, arquitectura y compatibilidad cuando aporte valor.
+
+### 2. Logros consolidados hoy (hasta v184)
+- **Cabecera:** Icono blanco del tiempo + **temperatura actual en tiempo real** en Miranda de Ebro.
+- **Pipeline Robot + Escudo + Juez (`v178`–`v180`):** Doble lectura completa del texto web real (`_texto_completo`), deduplicación semántica por entidades duras y bigramas, regeneración limpia de recursos fijos y `0` enlaces caídos.
+- **Orden en pantalla:** 1º Novedades (últimos 3 días) -> 2º Continuas -> 3º Relleno día a día debajo de Continuas hasta llegar al **mínimo garantizado de 4 novedades**.
+- **Interfaz y Compatibilidad (`v181`–`v184`):** Vuelta a **rejilla `2x3` 100 % uniforme** (6 botones en `Ayudas` y 6 en `Miranda`, misma letra y altura), Banco de España eliminado, y **`0` operadores modernos (`?.` / `??`)** para compatibilidad **100 % real desde Android 7.0 sin actualizar (Chrome 55+)**, iPhone/iPad (iOS 12.2+), Huawei/HarmonyOS y PC.
+- **Guía Ciudadana:** Generada en PDF listo para descarga/impresión (`Guia_Miranda_al_Dia.pdf`).
+
+### 3. Pendiente prioritario para la próxima sesión
+1. **Globitos (`sbadge`) en los botones `2x3`:** Revisar por qué no se muestran los contadores/globitos en los botones `2x3` (`sb-*` / `sb-m-*`) y activarlos limpios.
+2. **Integración en la app (`v185`):** Meter dentro de `index.html` la **Guía Ciudadana completa con ejemplos y pasos de instalación por dispositivo** + los botones directos **Compartir Miranda al Día** e **Instalar App**.
+3. **Seguridad PC Ubuntu:** Revisar llaves SSH (`~/.ssh/`) y credenciales Git locales.
