@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "27-12-26 13:17",
+  "ultima_actualizacion": "27-12-26 13:33",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -875,20 +875,9 @@
       "tipo": "alerta",
       "categoria": "Alertas",
       "titulo": "🚨 DGT CL-629: 2 tramos afectados",
-      "descripcion": "Incidencias activas en CL-629: Vehículo detenido / averiado en Merindad de Río Ubierna, Burgos km 4.173 · Vehículo detenido / averiado en Merindad de Río Ubierna, Burgos km 6.083.",
+      "descripcion": "Incidencias activas en CL-629: Vehículo detenido / averiado en Merindad de Río Ubierna, Burgos km 4.173 · Vehículo detenido / averiado en Merindad de Río Ubierna, Burgos km 15.137.",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.47667,-3.65776&z=13",
-      "ambito": "Burgos",
-      "fecha": "2026-12-27",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-120: 2 tramos afectados",
-      "descripcion": "Incidencias activas en BU-120: Vehículo detenido / averiado en Roa, Burgos km 14.615 · Vehículo detenido / averiado en Berlangas de Roa, Burgos km 9.747.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.69451,-3.91307&z=13",
       "ambito": "Burgos",
       "fecha": "2026-12-27",
       "tiempo_real": true
@@ -1073,16 +1062,31 @@
       "fecha": "2026-12-27"
     },
     {
+      "tipo": "noticia",
+      "categoria": "Miranda",
+      "titulo": "🏛️ Memoria Histórica: Centro de Interpretación Campo de Concentración",
+      "descripcion": "C.C. Raimundo Porres (C/ República Argentina, 93). Visitas guiadas y exposición permanente. Tel: 647 791 400.",
+      "accion": "Ver horarios y visitas ↗",
+      "enlace": "https://mirandamemoria.es/centro-de-interpretacion/",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-27",
+      "auditado_web": true,
+      "subcategoria": "cultura",
+      "subcategorias": [
+        "cultura"
+      ]
+    },
+    {
       "tipo": "ayuda",
       "categoria": "Miranda",
       "subcategoria": "ayudas",
       "subcategorias": [
         "ayudas"
       ],
-      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE UNA PLAZA DE NOTIFICADOR/A",
+      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE CUATRO PLAZAS DE LIMPIADOR/A",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
       "accion": "Ver convocatoria ↗",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-notificador-a-del-ayuntamiento-de-miranda-de-ebro/",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-cuatro-plazas-de-limpiador-a-del-ayuntamiento-de-miranda-de-ebro/",
       "ambito": "Miranda de Ebro",
       "permanente": true,
       "fecha": "2026-12-27",
@@ -1095,25 +1099,14 @@
       "subcategorias": [
         "ayudas"
       ],
-      "titulo": "💼 Empleo Ayto. Miranda: CONVOCATORIA Y BASES OPOSICIÓN LIBRE UNA PLAZA DE PROFESOR DE MÚSICA ESPECIALIDAD OBOE",
+      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE DOS PLAZAS DE PROFESOR DE MÚSICA ESPECIALIDAD PIANO",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
       "accion": "Ver convocatoria ↗",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-una-plaza-de-profesor-de-musica-especialidad-oboe/",
+      "enlace": "https://www.mirandadeebro.es/documentacion/oposicion-libre-dos-plazas-de-profesor-de-musica-especialidad-piano/",
       "ambito": "Miranda de Ebro",
       "permanente": true,
       "fecha": "2026-12-27",
       "auditado_web": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT N-232: Vehículo detenido / averiado en Merindad de Valdivielso, Burgos km 535.145",
-      "descripcion": "Incidencia activa en N-232: Vehículo detenido / averiado en Merindad de Valdivielso, Burgos km 535.145.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.866787,-3.591835&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-27",
-      "tiempo_real": true
     },
     {
       "titulo": "Comedor Escolar con Cocina Propia (Colegio Sagrados Corazones)",
@@ -1234,11 +1227,11 @@
     {
       "tipo": "noticia",
       "categoria": "Miranda",
-      "titulo": "Agenda Miranda: Taller fotografia digital enero marzo 2027",
+      "titulo": "Agenda Miranda: Talleres municipales 2026 2027",
       "descripcion": "Actividad o taller municipal publicado en la agenda oficial de eventos de Miranda de Ebro.",
       "fecha": "2026-12-27",
       "accion": "Consultar horarios e inscripción",
-      "enlace": "https://www.mirandadeebro.es/evento/taller-fotografia-digital-enero-marzo-2027/",
+      "enlace": "https://www.mirandadeebro.es/evento/talleres-municipales-2026-2027/",
       "ambito": "Miranda de Ebro",
       "auditado_web": true,
       "subcategoria": "cultura",
@@ -1269,6 +1262,17 @@
       "permanente": true,
       "orden_edu": 36,
       "fecha": "2026-12-27"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT BU-P-1007: Vehículo detenido / averiado en Arcos, Burgos km 3.608",
+      "descripcion": "Incidencia activa en BU-P-1007: Vehículo detenido / averiado en Arcos, Burgos km 3.608.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.245716,-3.7813778&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-27",
+      "tiempo_real": true
     },
     {
       "titulo": "Libros de Texto 2026/2027 (CEIP Cervantes)",
