@@ -1,4 +1,4 @@
-const CACHE_NAME = 'miranda-al-dia-v187';
+const CACHE_NAME = 'miranda-al-dia-v188';
 const CACHE_ESTADO = 'miranda-estado-vistos';
 const ASSETS = ['./', './index.html', './manifest.json', './icono.svg', './centros_educacion.js'];
 
@@ -63,7 +63,7 @@ self.addEventListener('activate', event => {
   event.waitUntil(
     caches.keys()
       .then(keys => Promise.all(keys.filter(k => k !== CACHE_NAME && k !== CACHE_ESTADO).map(k => caches.delete(k))))
-      .then(() => self.clients.claim())
+      .then(() => self.clients.claim()).then(() => comprobarNovedadesSegundoPlano())
   );
 });
 
