@@ -10,6 +10,19 @@ cand_ok = (os.path.getsize("contenido_candidato.json") > 10000) if hay_cand else
 total_ok = int(st.get("total_items", 0)) >= 20
 ok = (not fallos) and (not silencios) and total_ok and cand_ok and (seg < 2) and ("🚨" not in inf)
 
+if hay_cand:
+    import re as _re
+    _d = json.load(open("contenido_candidato.json", encoding="utf-8"))
+    _rx = _re.compile(r"avicultura|salmonela en avicultura|daños producidos por el lobo|especies cazables|coto de caza|seguros agrarios|vallados ganaderos|ha sido ganador|ganadores del concurso", _re.I)
+    _lim = []
+    for _x in _d.get("contenido", []):
+        _tf = (_x.get("titulo", "") + " " + _x.get("descripcion", "") + " " + _x.pop("_texto_completo", "")).lower()
+        if _rx.search(_tf): continue
+        if "protagonista en los premios a la transformación empresarial" in _tf and _x.get("categoria") == "Ayudas": continue
+        _lim.append(_x)
+    _d["contenido"] = _lim
+    _f = open("contenido_candidato.json", "w", encoding="utf-8"); _f.write(json.dumps(_d, ensure_ascii=False, indent=2)); _f.close()
+
 if ok:
     if os.path.exists("contenido.bak1.json"): shutil.copy2("contenido.bak1.json", "contenido.bak2.json")
     if os.path.exists("contenido.json"): shutil.copy2("contenido.json", "contenido.bak1.json")

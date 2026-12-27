@@ -45,7 +45,7 @@ FEEDS = [
 
 AÑO_ACTUAL = datetime.now().year
 AÑOS_ACEPTADOS = {str(AÑO_ACTUAL), str(AÑO_ACTUAL + 1)}  # 2026, 2027
-MAX_POR_CATEGORIA = 45
+MAX_POR_CATEGORIA = 120
 DIAS_MAX_ANTIGUEDAD = 30
 
 # Guías atemporales fijas (SIEMPRE incluidas)
@@ -1082,6 +1082,9 @@ def auditar_web_item(it):
                 if est_m == "CADUCADA": return None
                 if f_m and "⏳ Plazo hasta" not in it.get("descripcion", ""):
                     it["descripcion"] = f"⏳ Plazo hasta {f_m} · " + it.get("descripcion", "")
+        it["_texto_completo"] = c_low[:3500]
+        if any(x in c_low for x in ("ha sido ganador", "ganadores del concurso", "resolución definitiva", "plazo cerrado", "finalizado el plazo")):
+            if "releo plus" not in c_low: return None
         if it.get("categoria") == "Ayudas":
             est, f_txt = extraer_fecha_limite(cuerpo)
             if est == "CADUCADA": return None
@@ -1164,7 +1167,7 @@ def _guardar_cache_descartados(cache):
 def clasificar_y_etiquetar_todo(items):
     cache_desc = _cargar_cache_descartados()
     hoy_s = datetime.now().strftime("%Y-%m-%d")
-    rx_no = re.compile(r"^(assistance for|financial assistance|grants for|language study|study grants|supplementary grants|convocatorias de ayudas)|\ba \d+\s+(agricultor|ganader|apicultor|titular|beneficiari)|por orden agr/\d+/2026 a los|ejecuci[oó]n de sentencia|jefaturas de negociado|comisi[oó]n de servicios|^(ayudas a los municipios|ayudas a municipios|ayudas de la cooperaci[oó]n|ayudas directas de cooperaci[oó]n|fondo de cohesi[oó]n|fondo de impuestos propios|subvenciones a entidades locales|subvenciones destinadas a financiar proyectos de dinamizaci[oó]n|selecci[oó]n de proyectos de investigaci[oó]n biosanitaria|subvenciones directas / aportaci[oó]n|subvenciones directas de la direcci[oó]n|subvenciones nominativas|subvenciones a titulares de inmuebles)|centros tecnol[oó]gicos de castilla|agrupaciones empresariales innovadoras|coto de caza|extrav[ií]o de certificado|nombra funcionari|nombra profesor|nombra catedr[aá]tic|libre designaci[oó]n|emplaza a los interesados|recurso contencioso|concentraci[oó]n parcelaria|ayuntamiento de (?!miranda)", re.I)
+    rx_no = re.compile(r"^(assistance for|v edici[oó]n del certamen|13ª edici[oó]n del concurso|3\.ª edici[oó]n del concurso|xxiii edici[oó]n del concurso|bases concurso de fachadas|miranda ilumina de nuevo|entradas a la venta para el pontevedra|financial assistance|grants for|language study|study grants|supplementary grants|convocatorias de ayudas)|\ba \d+\s+(agricultor|ganader|apicultor|titular|beneficiari)|por orden agr/\d+/2026 a los|ejecuci[oó]n de sentencia|jefaturas de negociado|comisi[oó]n de servicios|^(ayudas a los municipios|ayudas a municipios|ayudas de la cooperaci[oó]n|ayudas directas de cooperaci[oó]n|fondo de cohesi[oó]n|fondo de impuestos propios|subvenciones a entidades locales|subvenciones destinadas a financiar proyectos de dinamizaci[oó]n|selecci[oó]n de proyectos de investigaci[oó]n biosanitaria|subvenciones directas / aportaci[oó]n|subvenciones directas de la direcci[oó]n|subvenciones nominativas|subvenciones a titulares de inmuebles)|centros tecnol[oó]gicos de castilla|agrupaciones empresariales innovadoras|coto de caza|extrav[ií]o de certificado|nombra funcionari|nombra profesor|nombra catedr[aá]tic|libre designaci[oó]n|emplaza a los interesados|recurso contencioso|concentraci[oó]n parcelaria|ayuntamiento de (?!miranda)", re.I)
     items[:] = [x for x in items if x.get("categoria") != "Guías" and x.get("enlace") not in cache_desc and not rx_no.search(x.get("titulo", ""))]
     from concurrent.futures import ThreadPoolExecutor
     def _auditar_con_cache(it):
@@ -1208,7 +1211,10 @@ def clasificar_y_etiquetar_todo(items):
             res[f"Miranda -> {sub}"] = res.get(f"Miranda -> {sub}", 0) + 1
         elif cat == 'Ayudas':
             es_perm = it.pop('_es_permanente', '⏳ Plazo hasta' not in it.get('descripcion', ''))
-            es_campo = bool(re.search(r"agricult|agr[ií]col|agrari|ganad|avicult|ap[ií]col|viñed|vitivin|forestal|feader|pac\b|sigpac|silvopastor|razas aut[oó]ctonas|razas puras|frutas y hortalizas|lobo|oso pardo|caza|cineg[eé]tic", tit))
+            es_campo = bool(re.search(r"agricult|agr[ií]col|agrari|ganad|avicult|ap[ií]col|viñed|vitivin|forestal|feader|pac\b|sigpac|silvopastor|razas aut[oó]ctonas|razas puras|frutas y hortalizas|lobo|oso pardo|caza|cineg[eé]tic", tit + ' ' + t_full[:500]))
+            if es_campo:
+                it['_descartar'] = True
+                continue
             puntos = {k: len(rx.findall(tit))*3 + len(rx.findall(t_full)) for k, (u, rx) in bloques.items() if not (es_campo and k in ('familia','energia','becas','salud')) and (len(rx.findall(tit))*3 + len(rx.findall(t_full))) >= u}
             temas = [k for k, _ in sorted(puntos.items(), key=lambda x: x[1], reverse=True)[:2]]
             if es_perm:
@@ -1297,6 +1303,7 @@ def clasificar_y_etiquetar_todo(items):
     if proyectados:
         items.extend(proyectados)
         print(f"🔀 Proyección transversal: {len(proyectados)} copias educativas enviadas a centros de Miranda.")
+    items[:] = [x for x in items if not x.pop("_descartar", False)]
     print(f"🧭 Desglose v144: {res}")
 
 
