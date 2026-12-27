@@ -19,6 +19,7 @@ if hay_cand:
         _tf = (_x.get("titulo", "") + " " + _x.get("descripcion", "") + " " + _x.pop("_texto_completo", "")).lower()
         if _rx.search(_tf): continue
         if "protagonista en los premios a la transformación empresarial" in _tf and _x.get("categoria") == "Ayudas": continue
+        if _x.get("permanente") and any(y in _tf for y in ("2023", "2024", "2025")) and not any(y in _tf for y in ("2026", "2027")): continue
         _lim.append(_x)
     _d["contenido"] = _lim
     _f = open("contenido_candidato.json", "w", encoding="utf-8"); _f.write(json.dumps(_d, ensure_ascii=False, indent=2)); _f.close()

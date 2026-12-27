@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "27-12-26 07:02",
+  "ultima_actualizacion": "27-12-26 09:06",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -241,58 +241,6 @@
       "auditado_web": true,
       "subcategorias": [
         "becas"
-      ]
-    },
-    {
-      "titulo": "Concurso escolar para la realización de trabajos relacionados con la prevención de riesgos laborales 2026",
-      "descripcion": "⏳ Plazo hasta 04/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
-      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/concurso-escolar-realizacion-trabajos-relacionados-prevenci",
-      "fuente": "Educacyl · Junta CyL",
-      "categoria": "Ayudas",
-      "subcategoria": "becas",
-      "fecha": "2026-12-14",
-      "auditado_web": true,
-      "subcategorias": [
-        "becas"
-      ]
-    },
-    {
-      "titulo": "Programa de gratuidad de libros de texto RELEO PLUS 2026/2027. Ayudas dinerarias. Resolución definitiva",
-      "descripcion": "⏳ Plazo hasta 11/01/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
-      "enlace": "https://www.educa.jcyl.es/es/becas_alumnado/programa-gratuidad-libros-texto-releo-plus/programa-gratuidad-libros-texto-releo-plus-2026-2027/programa-gratuidad-libros-texto-releo-plus-2026-2027-ayudas",
-      "fuente": "Educacyl · Junta CyL",
-      "categoria": "Ayudas",
-      "subcategoria": "becas",
-      "fecha": "2026-11-27",
-      "auditado_web": true,
-      "subcategorias": [
-        "becas"
-      ]
-    },
-    {
-      "titulo": "5.ª edición del concurso escolar 2040 - Si nada cambia",
-      "descripcion": "⏳ Plazo hasta 28/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
-      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/5-edicion-concurso-escolar-2040-cambia",
-      "fuente": "Educacyl · Junta CyL",
-      "categoria": "Ayudas",
-      "subcategoria": "becas",
-      "fecha": "2026-11-19",
-      "auditado_web": true,
-      "subcategorias": [
-        "becas"
-      ]
-    },
-    {
-      "titulo": "X Premios al Mérito y Liderazgo",
-      "descripcion": "⏳ Plazo hasta 15/02/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
-      "enlace": "https://www.educa.jcyl.es/es/informacion/concursos-premios/x-premios-merito-liderazgo",
-      "fuente": "Educacyl · Junta CyL",
-      "categoria": "Ayudas",
-      "subcategoria": "todo_el_ano",
-      "fecha": "2026-11-11",
-      "auditado_web": true,
-      "subcategorias": [
-        "todo_el_ano"
       ]
     },
     {
@@ -974,55 +922,10 @@
     {
       "tipo": "ayuda",
       "categoria": "Ayudas",
-      "titulo": "Subvenciones destinadas a financiar proyectos de creación de empresas (2026)",
-      "descripcion": "⏳ Plazo hasta 31/12/2026 · Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638707227/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "empleo"
-      ],
-      "subcategoria": "empleo",
-      "auditado_web": true
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
       "titulo": "Subvenciones para complementar los costes salariales de trabajadores con discapacidad con especiales dificultades de empleabilidad, en Centros Especiales de Empleo (Octubre, Noviembre y Diciembre de 2026)",
       "descripcion": "⏳ Plazo hasta 31/01/2027 · Actualidad oficial",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285702479010/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "empleo"
-      ],
-      "subcategoria": "empleo",
-      "auditado_web": true
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones para financiar actividades de las federaciones y confederaciones de asociaciones de madres y padres de alumnos de enseñanza no universitaria (Curso Escolar 2026-2027)",
-      "descripcion": "⏳ Plazo hasta 05/02/2027 · Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705434434/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "becas"
-      ],
-      "subcategoria": "becas",
-      "auditado_web": true
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones para financiar proyectos empresariales de inversión (2026)",
-      "descripcion": "⏳ Plazo hasta 30/12/2026 · Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285619475146/Propuesta",
       "ambito": "Castilla y León",
       "fecha": "2026-12-20",
       "subcategorias": [
@@ -1529,25 +1432,9 @@
       ]
     },
     {
-      "tipo": "ayuda",
-      "categoria": "Miranda",
-      "titulo": "Convocatoria y bases 3 plazas vacantes de fontanero oficial de primera 2 plazas mediante el sistema de oposicion libre y 1 plaza mediante el sistema de concurso oposicion por promocion interna del a (Empleo Público · Miranda)",
-      "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
-      "fecha": "2026-10-02",
-      "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-3-plazas-vacantes-de-fontanero-oficial-de-primera-2-plazas-mediante-el-sistema-de-oposicion-libre-y-1-plaza-mediante-el-sistema-de-concurso-oposicion-por-promocion-interna-del-a/",
-      "ambito": "Miranda de Ebro",
-      "permanente": true,
-      "auditado_web": true,
-      "subcategoria": "ayudas",
-      "subcategorias": [
-        "ayudas"
-      ]
-    },
-    {
       "titulo": "🚗 DGT: Puntos del Carné, Multas, Cambio de Domicilio Vehículo y Cita Burgos",
       "descripcion": "Consulta tu saldo de puntos, paga o recurre multas, cambia el domicilio fiscal al empadronarte en Miranda o tramita transferencias.",
-      "enlace": "https://dgt.gob.es",
+      "enlace": "https://www.dgt.gob.es",
       "fuente": "Dirección General de Tráfico",
       "categoria": "Miranda",
       "subcategoria": "info_local",
@@ -1589,7 +1476,7 @@
     {
       "titulo": "🛡️ Seguridad Social (Importass): Vida Laboral, Jubilación y Complemento Infancia IMV",
       "descripcion": "Descarga tu vida laboral al instante, simula tu jubilación o consulta el Ingreso Mínimo Vital y complemento a la infancia.",
-      "enlace": "https://seg-social.gob.es",
+      "enlace": "https://www.seg-social.gob.es",
       "fuente": "Seguridad Social",
       "categoria": "Ayudas",
       "subcategoria": "todo_el_ano",
@@ -1621,10 +1508,10 @@
       "subcategorias": [
         "ayudas"
       ],
-      "titulo": "💼 Empleo Ayto. Miranda: CONVOCATORIA Y BASES OPOSICIÓN LIBRE DE UNA PLAZA DE PROGRAMADOR INFORMÁTICO DEL AYUNTAMIENTO…",
+      "titulo": "💼 Empleo Ayto. Miranda: CONVOCATORIA Y BASES OPOSICIÓN LIBRE DE UNA PLAZA DE ENTERRADOR/A DEL AYUNTAMIENTO DE…",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
       "accion": "Ver convocatoria ↗",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-programador-informatico-del-ayuntamiento-de-miranda-de-ebro/",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-enterrador-a-del-ayuntamiento-de-miranda-de-ebro/",
       "ambito": "Miranda de Ebro",
       "permanente": true,
       "fecha": "2026-12-27",
@@ -1675,38 +1562,6 @@
       "ambito": "Miranda de Ebro",
       "permanente": true,
       "fecha": "2026-10-02",
-      "auditado_web": true
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Miranda",
-      "subcategoria": "ayudas",
-      "subcategorias": [
-        "ayudas"
-      ],
-      "titulo": "💼 Empleo Ayto. Miranda: CONVOCATORIA Y BASES OPOSICIÓN LIBRE DE CUATRO PLAZAS DE LIMPIADOR/A DEL AYUNTAMIENTO DE…",
-      "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
-      "accion": "Ver convocatoria ↗",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-cuatro-plazas-de-limpiador-a-del-ayuntamiento-de-miranda-de-ebro/",
-      "ambito": "Miranda de Ebro",
-      "permanente": true,
-      "fecha": "2026-10-02",
-      "auditado_web": true
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Miranda",
-      "subcategoria": "ayudas",
-      "subcategorias": [
-        "ayudas"
-      ],
-      "titulo": "💼 Empleo Ayto. Miranda: CONVOCATORIA Y BASES OPOSICIÓN LIBRE UNA PLAZA DE PROFESOR DE MÚSICA ESPECIALIDAD…",
-      "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
-      "accion": "Ver convocatoria ↗",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-una-plaza-de-profesor-de-musica-especialidad-oboe/",
-      "ambito": "Miranda de Ebro",
-      "permanente": true,
-      "fecha": "2026-09-22",
       "auditado_web": true
     },
     {
@@ -1829,36 +1684,6 @@
       "permanente": true,
       "orden_edu": 45,
       "fecha": "2026-12-27"
-    },
-    {
-      "tipo": "noticia",
-      "categoria": "Miranda",
-      "titulo": "Agenda Miranda: Taller fotografia digital enero marzo 2027",
-      "descripcion": "Actividad o taller municipal publicado en la agenda oficial de eventos de Miranda de Ebro.",
-      "fecha": "2026-12-09",
-      "accion": "Consultar horarios e inscripción",
-      "enlace": "https://www.mirandadeebro.es/evento/taller-fotografia-digital-enero-marzo-2027/",
-      "ambito": "Miranda de Ebro",
-      "auditado_web": true,
-      "subcategoria": "cultura",
-      "subcategorias": [
-        "cultura"
-      ]
-    },
-    {
-      "tipo": "noticia",
-      "categoria": "Miranda",
-      "titulo": "Agenda Miranda: Talleres municipales 2026 2027",
-      "descripcion": "Actividad o taller municipal publicado en la agenda oficial de eventos de Miranda de Ebro.",
-      "fecha": "2026-08-26",
-      "accion": "Consultar horarios e inscripción",
-      "enlace": "https://www.mirandadeebro.es/evento/talleres-municipales-2026-2027/",
-      "ambito": "Miranda de Ebro",
-      "auditado_web": true,
-      "subcategoria": "cultura",
-      "subcategorias": [
-        "cultura"
-      ]
     },
     {
       "titulo": "Transporte Escolar Urbano Infantil y Primaria (Sagrados Corazones)",
@@ -2356,8 +2181,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 37,
-      "fecha": "2026-12-27",
-      "link_caido": true
+      "fecha": "2026-12-27"
     },
     {
       "titulo": "FP Fabricación Mecánica (Mecanizado, Diseño y Programación)",
@@ -2381,7 +2205,8 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 35,
-      "fecha": "2026-12-27"
+      "fecha": "2026-12-27",
+      "link_caido": true
     },
     {
       "titulo": "FP Hostelería y Turismo (Cocina, Gastronomía y Dirección)",
@@ -2429,8 +2254,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 31,
-      "fecha": "2026-12-27",
-      "link_caido": true
+      "fecha": "2026-12-27"
     },
     {
       "titulo": "Quejas y Sugerencias (Atención al usuario — ITM)",
@@ -2454,8 +2278,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 29,
-      "fecha": "2026-12-27",
-      "link_caido": true
+      "fecha": "2026-12-27"
     },
     {
       "titulo": "Servicio de Restaurante (ITM Miranda)",
@@ -2467,7 +2290,8 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 28,
-      "fecha": "2026-12-27"
+      "fecha": "2026-12-27",
+      "link_caido": true
     },
     {
       "titulo": "Otros Servicios y Alquiler de Espacios para Reuniones/Charlas (ITM)",
@@ -3415,42 +3239,12 @@
     {
       "tipo": "ayuda",
       "categoria": "Miranda",
-      "titulo": "El Ayuntamiento de Miranda licita obras por valor de casi un millón de euros",
-      "descripcion": "Publicado el Fri, 18 Dec 2026",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.mirandadeebro.es/el-ayuntamiento-de-miranda-licita-obras-por-valor-de-casi-un-millon-de-euros/",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-18",
-      "subcategoria": "obras",
-      "subcategorias": [
-        "obras"
-      ],
-      "auditado_web": true
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Miranda",
       "titulo": "`Una Navidad de cine´ofrece tres películas a 1 euros en el Cine Novedades",
       "descripcion": "Publicado el Fri, 11 Dec 2026",
       "accion": "Ver en fuente oficial ↗",
       "enlace": "https://www.mirandadeebro.es/una-navidad-de-cineofrece-tres-peliculas-a-1-euros-en-el-cine-novedades/",
       "ambito": "Miranda de Ebro",
       "fecha": "2026-12-11",
-      "subcategoria": "cultura",
-      "subcategorias": [
-        "cultura"
-      ],
-      "auditado_web": true
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Miranda",
-      "titulo": "Segundo trimestre curso de fotografía digital",
-      "descripcion": "Publicado el Wed, 09 Dec 2026",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.mirandadeebro.es/segundo-trimestre-curso-de-fotografia-digital/",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-09",
       "subcategoria": "cultura",
       "subcategorias": [
         "cultura"
@@ -3469,21 +3263,6 @@
       "subcategoria": "cultura",
       "subcategorias": [
         "cultura"
-      ],
-      "auditado_web": true
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Miranda",
-      "titulo": "Rotonda José Luis Solana Sojo",
-      "descripcion": "Publicado el Thu, 17 Dec 2026",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.mirandadeebro.es/rotonda-jose-luis-solana-sojo/",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-11-18",
-      "subcategoria": "bandos",
-      "subcategorias": [
-        "bandos"
       ],
       "auditado_web": true
     },
@@ -3546,8 +3325,8 @@
   ],
   "farmacia_guardia": {
     "fecha_texto": "27/12/2026",
-    "nombre": "Lda. L. Yarritu Martinez",
-    "direccion": "Concepción Arenal, 36",
+    "nombre": "Ldo. J. M. Ojeda San Miguel",
+    "direccion": "Ciudad de Vierzon, 36",
     "horario": "De 9:30h a 9:30h del día siguiente"
   },
   "tiempo_miranda": {

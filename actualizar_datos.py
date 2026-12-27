@@ -876,9 +876,44 @@ def limpiar_backups_antiguos(dias=15):
         if os.path.isfile(fp) and os.path.getmtime(fp) < limite:
             os.remove(fp)
 
+def deduplicar_semantico_avanzado(items):
+    sw = {'para','con','por','los','las','del','una','unos','unas','sobre','entre','mediante','ayudas','ayuda','subvenciones','subvencion','convocatoria','extracto','resolucion','orden','bases','curso','ano','castilla','leon','miranda','ebro','programa','fomento','desarrollo','financiacion','destinadas','dirigidas','oficial','general','agenda','segundo','trimestre'}
+    def norm(s):
+        s = re.sub(r'[áäâà]', 'a', s.lower()); s = re.sub(r'[éëêè]', 'e', s); s = re.sub(r'[íïîì]', 'i', s); s = re.sub(r'[óöôò]', 'o', s); s = re.sub(r'[úüûù]', 'u', s)
+        out = []
+        for p in re.findall(r'[a-zñ]{3,}', s):
+            if p in sw: continue
+            if p.endswith('es') and len(p) > 4: p = p[:-2]
+            elif p.endswith('s') and len(p) > 3: p = p[:-1]
+            out.append(p)
+        return out
+    def ents(s):
+        sl = s.lower()
+        return set(re.findall(r'\d+(?:\.\d+)?\s*(?:€|euros)', sl)), set(re.findall(r'\d{2}/\d{2}/202\d', sl)), set(re.findall(r'(?:bocyl|boe|bop)[\w\sno\.º\-/]+\d{1,4}', sl))
+    unicos, vistos = [], []
+    for it in items:
+        if it.get('categoria') == 'Mi Ciudad':
+            unicos.append(it); continue
+        txt = f"{it.get('titulo','')} {it.get('descripcion','')} {it.get('_texto_completo','')[:600]}"
+        tok, (imp, fec, bol), cat = norm(txt), ents(txt), it.get('categoria', '')
+        bg1 = set(zip(tok, tok[1:])) if len(tok) > 1 else set(tok)
+        dup = False
+        for pv in vistos:
+            if cat != pv['cat']: continue
+            com = len(set(tok) & set(pv['tok']))
+            if (((imp and imp == pv['imp']) or (bol and bol == pv['bol'])) and com >= 2) or ((fec and fec == pv['fec']) and com >= 4):
+                dup = True; break
+            if bg1 and pv['bg'] and (len(bg1 & pv['bg']) / len(bg1 | pv['bg'])) >= 0.65:
+                dup = True; break
+        if not dup:
+            vistos.append({'tok': tok, 'bg': bg1, 'imp': imp, 'fec': fec, 'bol': bol, 'cat': cat})
+            unicos.append(it)
+    return unicos
+
 def guardar_datos(datos):
     limpiar_backups_antiguos()
-    items = datos.get('contenido', [])
+    datos['contenido'] = deduplicar_semantico_avanzado(datos.get('contenido', []))
+    items = datos['contenido']
     items.sort(key=lambda x: (1 if '⏳ Plazo hasta' in x.get('descripcion', '') else 0, len(x.get('descripcion', '')), 1 if x.get('fuente') else 0), reverse=True)
     enlaces_unicos, huellas_sem, huellas_tokens, descartados_sem, items_limpios = set(), set(), [], [], []
     for it in items:
