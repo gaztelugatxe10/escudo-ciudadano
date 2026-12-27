@@ -128,7 +128,9 @@ def cargar_contenido_existente():
                 except:
                     pass
             
-            es_cont = bool(item.get('permanente')) or ('📌 Bases publicadas' in desc) or ('⏳ Plazo hasta' in desc)
+            if item.get('permanente') or any(k in titulo_item.lower() for k in ('banco de espa', 'seguridad social', 'dgt:', 'sacyl:', 'dependencia', 'club de los 60', 'oficina electr', 'impresos oficiales', 'calendario fiscal', 'miranda empresas', 'memoria hist')):
+                continue
+            es_cont = ('📌 Bases publicadas' in desc) or ('⏳ Plazo hasta' in desc)
             if es_cont or (fecha_item and fecha_item >= limite_fecha):
                 items_validos.append(item)
             elif not fecha_item and cat in ['Alertas', 'Ayudas', 'Miranda']:
@@ -1106,6 +1108,9 @@ def auditar_web_item(it):
         cuerpo = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", cuerpo))
         c_low = cuerpo.lower()
         if it.get("categoria") == "Miranda" and "/documentacion/" in url:
+            m_den = re.search(r"denominaci[oó]n:\s*(.+?)\s*(?:publicaci[oó]n|plazo|documento)", cuerpo, re.I)
+            if m_den and len(m_den.group(1).strip()) > 6:
+                it["titulo"] = "💼 Empleo Ayto. Miranda: " + m_den.group(1).strip()
             if any(y in c_low for y in ("2020", "2021", "2022", "2023", "2024", "2025")) and "2026" not in c_low and "2027" not in c_low:
                 return None
             if "no abierto plazo" in c_low:
@@ -1238,7 +1243,7 @@ def clasificar_y_etiquetar_todo(items):
             it['categoria'] = 'Miranda'
             if r_mir.search(t_full): sub = 'mirandes'
             elif r_mba.search(tit): sub = 'bandos'
-            elif r_may.search(tit) and not re.search(r"licita.*obra|obra.*licita", tit): sub = 'ayudas'
+            elif r_may.search(tit) and not re.search(r"licita.*obra|obra.*licita|protagonista en los premios", tit): sub = 'ayudas'
             elif r_mob.search(tit) and 'vestir paredes' not in tit: sub = 'obras'
             elif r_mcu.search(t_full): sub = 'cultura'
             else: sub = 'info_local'

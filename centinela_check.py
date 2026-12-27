@@ -13,12 +13,12 @@ ok = (not fallos) and (not silencios) and total_ok and cand_ok and (seg < 2) and
 if hay_cand:
     import re as _re
     _d = json.load(open("contenido_candidato.json", encoding="utf-8"))
-    _rx = _re.compile(r"avicultura|salmonela en avicultura|daños producidos por el lobo|especies cazables|coto de caza|seguros agrarios|vallados ganaderos|ha sido ganador|ganadores del concurso", _re.I)
+    _rx = _re.compile(r"avicultura|salmonela en avicultura|daños producidos por el lobo|especies cazables|coto de caza|seguros agrarios|vallados ganaderos|ha sido ganador|ganadores del concurso|pontevedra cf - cd mirand", _re.I)
     _lim = []
     for _x in _d.get("contenido", []):
         _tf = (_x.get("titulo", "") + " " + _x.get("descripcion", "") + " " + _x.pop("_texto_completo", "")).lower()
         if _rx.search(_tf): continue
-        if "protagonista en los premios a la transformación empresarial" in _tf and _x.get("categoria") == "Ayudas": continue
+        if "protagonista en los premios a la transformación empresarial" in _tf : _x["subcategoria"] = "info_local"; _x["subcategorias"] = ["info_local"]
         if _x.get("permanente") and any(y in _tf for y in ("2023", "2024", "2025")) and not any(y in _tf for y in ("2026", "2027")): continue
         _lim.append(_x)
     _d["contenido"] = _lim
