@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "27-12-26 06:47",
+  "ultima_actualizacion": "27-12-26 07:00",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1765,10 +1765,10 @@
       "subcategorias": [
         "ayudas"
       ],
-      "titulo": "💼 Empleo Ayto. Miranda: CONVOCATORIA Y BASES OPOSICIÓN LIBRE DE UNA PLAZA DE PROGRAMADOR INFORMÁTICO DEL AYUNTAMIENTO…",
+      "titulo": "💼 Empleo Ayto. Miranda: CONVOCATORIA Y BASES OPOSICIÓN LIBRE DE UNA PLAZA DE ENTERRADOR/A DEL AYUNTAMIENTO DE…",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
       "accion": "Ver convocatoria ↗",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-programador-informatico-del-ayuntamiento-de-miranda-de-ebro/",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-enterrador-a-del-ayuntamiento-de-miranda-de-ebro/",
       "ambito": "Miranda de Ebro",
       "permanente": true,
       "fecha": "2026-12-27",
@@ -2512,8 +2512,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 36,
-      "fecha": "2026-12-27",
-      "link_caido": true
+      "fecha": "2026-12-27"
     },
     {
       "titulo": "FP Instalación y Mantenimiento (Electromecánica y Mecatrónica)",
@@ -2525,7 +2524,8 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 35,
-      "fecha": "2026-12-27"
+      "fecha": "2026-12-27",
+      "link_caido": true
     },
     {
       "titulo": "FP Hostelería y Turismo (Cocina, Gastronomía y Dirección)",
@@ -2561,8 +2561,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 32,
-      "fecha": "2026-12-27",
-      "link_caido": true
+      "fecha": "2026-12-27"
     },
     {
       "titulo": "Trabaja con nosotros (Envío de CV al ITM Miranda)",
@@ -2610,7 +2609,8 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 28,
-      "fecha": "2026-12-27"
+      "fecha": "2026-12-27",
+      "link_caido": true
     },
     {
       "titulo": "Otros Servicios y Alquiler de Espacios para Reuniones/Charlas (ITM)",
@@ -3753,7 +3753,6 @@
   },
   "tiempo_miranda": {
     "code": 3,
-    "tmax": 9,
-    "tmin": 1
+    "temp": 2
   }
 }
