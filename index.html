@@ -585,7 +585,7 @@ function _notificarFalloAdmin(msg) {
     fetch(['https:/', 'formsubmit' + '.co', 'ajax', 'a78b2502ec257c7c8af1f62655814cf6'].join('/'), {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-      body: JSON.stringify({ _subject: '[ALERTA TECNICA APP v183] ' + String(msg).slice(0, 80), fallo: String(msg).slice(0, 600), pantalla: window.innerWidth + 'x' + window.innerHeight })
+      body: JSON.stringify({ _subject: '[ALERTA TECNICA APP v184] ' + String(msg).slice(0, 80), fallo: String(msg).slice(0, 600), pantalla: window.innerWidth + 'x' + window.innerHeight })
     }).catch(() => {});
   } catch (e) {}
 }
@@ -599,7 +599,7 @@ function _mostrarErrorPantalla(msg) {
     box.style.cssText = 'position:fixed;top:10px;left:10px;right:10px;z-index:99999;background:#fef2f2;border:2px solid #dc2626;color:#991b1b;border-radius:12px;padding:12px;font-size:0.82rem;box-shadow:0 8px 24px rgba(0,0,0,0.25);';
     (document.body || document.documentElement).appendChild(box);
   }
-  const txt = '🚨 FALLO EN APP (v183):\n' + window._erroresApp.join('\n---\n');
+  const txt = '🚨 FALLO EN APP (v184):\n' + window._erroresApp.join('\n---\n');
   box.innerHTML = '<div style="font-weight:800;margin-bottom:6px;">⚠️ Se ha detectado un fallo técnico en la app</div>' +
     '<pre style="white-space:pre-wrap;word-break:break-word;background:#fff;padding:6px;border-radius:6px;max-height:140px;overflow:auto;margin-bottom:8px;">' + txt.replace(/</g,'&lt;') + '</pre>' +
     '<button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(window._erroresApp.join(\'\\n\')).then(()=>alert(\'✅ Error copiado. Pégalo en el chat.\'))" style="background:#dc2626;color:#fff;border:none;border-radius:8px;padding:6px 10px;font-weight:700;margin-right:6px;">📋 Copiar error</button>' +
@@ -673,7 +673,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
       <b>Información ciudadana verificada:</b> Sin registro, sin cookies rastreadoras y 100 % conectada a organismos oficiales públicos.
     </div>
     <button class="btn-guardar-perfil" style="padding:10px;" onclick="cerrarPerfil()">Guardar</button>
-    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:6px;padding:7px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-weight:700;cursor:pointer;">Buscar última versión (v183)</button>
+    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:6px;padding:7px;background:#f1f5f9;color:#475569;border:1px solid #cbd5e1;border-radius:10px;font-weight:700;cursor:pointer;">Buscar última versión (v184)</button>
   </div>
 
 
@@ -895,7 +895,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
         datos = json.contenido || [];
         farmaciaGuardia = json.farmacia_guardia || null;
         const pie = document.getElementById('pie-actualizacion');
-        window._ultimaFechaDatos = json.ultima_actualizacion || 'Recién actualizado'; if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#16a34a;margin-right:6px;vertical-align:middle;"></span>Versión v183 · Datos: ' + escHtml(window._ultimaFechaDatos);
+        window._ultimaFechaDatos = json.ultima_actualizacion || 'Recién actualizado'; if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#16a34a;margin-right:6px;vertical-align:middle;"></span>Versión v184 · Datos: ' + escHtml(window._ultimaFechaDatos);
       } catch (e) {
         console.error("Error al cargar datos:", e);
         if (window._erroresApp) window._erroresApp.push('CargaDatos: ' + (e.message || e));
@@ -1052,9 +1052,9 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
     }
     async function enviarBuzon() {
       const est = document.getElementById('est-buzon');
-      if (document.getElementById('hp-buzon')?.value) return;
+      var _hp = document.getElementById('hp-buzon'); if (_hp && _hp.value) return;
       if (!tipoBuzon) { est.innerHTML = '<p style="color:#b45309;font-weight:700;margin-top:10px;">Marque una opción</p>'; return; }
-      const msg = (document.getElementById('txt-buzon')?.value || '').trim();
+      var _tb = document.getElementById('txt-buzon'); const msg = ((_tb && _tb.value) || '').trim();
       if (msg.length < 6) { est.innerHTML = '<p style="color:#b45309;font-weight:700;margin-top:10px;">Escribe un poco más de detalle.</p>'; return; }
       if (esOfensivoBuzon(msg)) { mostrarGraciasBuzon(); return; }
       const tema = temaBuzonGmail(msg, tipoBuzon);
@@ -1063,7 +1063,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
         try {
           const r = await fetch(['https:/','formsubmit'+'.co','ajax','a78b2502ec257c7c8af1f62655814cf6'].join('/'), {
             method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-            body: JSON.stringify({ _subject: '[Miranda al Dia · ' + tipoBuzon + ' · ' + tema + ']', tema, tipo: tipoBuzon, email_contacto: (document.getElementById('email-buzon')?.value || 'No facilitado').trim(), mensaje: msg.replace(/[<>]/g,'').slice(0,1000) })
+            body: JSON.stringify({ _subject: '[Miranda al Dia · ' + tipoBuzon + ' · ' + tema + ']', tema, tipo: tipoBuzon, email_contacto: ((document.getElementById('email-buzon') && document.getElementById('email-buzon').value) || 'No facilitado').trim(), mensaje: msg.replace(/[<>]/g,'').slice(0,1000) })
           });
           if (!r.ok) throw new Error(r.status);
           localStorage.setItem(k, String(Date.now()));
@@ -1136,8 +1136,8 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
       }
 
       const _esCont = x => Boolean(x.permanente) || /📌\s*bases publicadas/i.test((x.titulo||'')+(x.descripcion||''));
-      const _dias = x => Math.max(0, Math.floor((Date.now() - (extraerFechaItem(x)?.getTime() || Date.now())) / 86400000));
-      const _byF = (a, b) => (extraerFechaItem(b)?.getTime() || 0) - (extraerFechaItem(a)?.getTime() || 0);
+      const _dias = x => { var f = extraerFechaItem(x); return Math.max(0, Math.floor((Date.now() - (f ? f.getTime() : Date.now())) / 86400000)); };
+      const _byF = (a, b) => { var fb = extraerFechaItem(b), fa = extraerFechaItem(a); return (fb ? fb.getTime() : 0) - (fa ? fa.getTime() : 0); };
       let ordenados = [...items].sort(_byF);
       if (sinBusq) {
         const nov3 = items.filter(x => !_esCont(x) && _dias(x) <= 3).sort(_byF);
@@ -1229,10 +1229,10 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
     const _ICO_WA_SVG = '<svg width="16" height="16" viewBox="0 0 32 32" aria-hidden="true"><path fill="#25D366" d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.8 6.5L3 29l6.7-1.8c1.9 1 4.1 1.6 6.3 1.6 7.2 0 13-5.8 13-13S23.2 3 16 3z"/><path fill="#fff" d="M22.5 19.3c-.3-.2-2-.9-2.3-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1.1-1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.3-.2-.3 0-.5.1-.7.1-.1.3-.4.5-.6.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6-.1-.2-.7-1.8-1-2.4-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5.1.8.3 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.1-.3-.2-.6-.4z"/></svg>';
     function btnWhatsAppFicha(btn) {
       const card = btn.closest('.tarjeta');
-      const tit = card.querySelector('h2')?.textContent?.trim() || 'Miranda al Día';
+      var _h2 = card.querySelector('h2'); const tit = (_h2 && _h2.textContent ? _h2.textContent.trim() : '') || 'Miranda al Día';
       const lineas = ['*Miranda al Día · ' + tit + '*'];
       card.querySelectorAll('a.fila-rapida').forEach(a => {
-        const nom = a.querySelector('div > div:first-child')?.textContent?.trim() || '';
+        var _dv = a.querySelector('div > div:first-child'); const nom = (_dv && _dv.textContent ? _dv.textContent.trim() : '');
         const href = a.getAttribute('href') || '';
         if (href.startsWith('tel:')) {
           const num = href.replace('tel:', '').trim();
@@ -1352,9 +1352,9 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
         const r = await fetch('./sw.js?t=' + Date.now(), { cache: 'no-store' });
         if (!r.ok) return;
         const txt = await r.text(), m = txt.match(/escudo-ciudadano-(v\d+)/);
-        if (m && m[1] && m[1] !== 'v183') {
+        if (m && m[1] && m[1] !== 'v184') {
           const pie = document.getElementById('pie-actualizacion');
-          if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#eab308;margin-right:6px;vertical-align:middle;"></span>Versión v183 · Actualización (' + escHtml(m[1]) + ') disponible<br><button type="button" onclick="forzarActualizacionApp()" style="margin-top:6px;background:#2563eb;color:#fff;border:none;padding:8px 16px;border-radius:999px;font-weight:800;font-size:0.82rem;cursor:pointer;box-shadow:0 2px 6px rgba(37,99,235,0.28);">Actualizar ahora</button>';
+          if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#eab308;margin-right:6px;vertical-align:middle;"></span>Versión v184 · Actualización (' + escHtml(m[1]) + ') disponible<br><button type="button" onclick="forzarActualizacionApp()" style="margin-top:6px;background:#2563eb;color:#fff;border:none;padding:8px 16px;border-radius:999px;font-weight:800;font-size:0.82rem;cursor:pointer;box-shadow:0 2px 6px rgba(37,99,235,0.28);">Actualizar ahora</button>';
         }
       } catch (e) {}
     }
@@ -1558,12 +1558,12 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
         const r = await fetch('./contenido.json?t=' + Date.now(), { cache: 'no-store' });
         if (!r.ok) return;
         const d = await r.json();
-        const tm = d?.tiempo_miranda;
+        const tm = d && d.tiempo_miranda;
         if (!tm) return;
         const elIco = document.getElementById('tiempo-ico');
         const elTmp = document.getElementById('tiempo-temp');
-        if (elIco) elIco.innerHTML = iconoBlancoTiempo(Number(tm.code ?? 2));
-        const gr = tm.temp ?? tm.tmax; if (elTmp && gr !== null && gr !== undefined) elTmp.textContent = `${gr}°`;
+        if (elIco) elIco.innerHTML = iconoBlancoTiempo(Number(tm.code !== null && tm.code !== undefined ? tm.code : 2));
+        const gr = (tm.temp !== null && tm.temp !== undefined) ? tm.temp : tm.tmax; if (elTmp && gr !== null && gr !== undefined) elTmp.textContent = `${gr}°`;
       } catch (e) {}
     }
     actualizarTiempoMiranda();
@@ -1634,12 +1634,12 @@ async function abrirAdmin() {
   let st = {}, inf = '';
   try { st = await (await fetch('./estado_robot.json?t=' + Date.now())).json(); } catch(e) {}
   try { inf = await (await fetch('./INFORME_FALLO_IA.txt?t=' + Date.now())).text(); } catch(e) {}
-  window._ultimoInformeIA = '=== FICHA MAESTRA MIRANDA AL DIA (v183) ===\nDiccionario: pantalla Miranda = interna Mi Ciudad | Tramites = Guias\nBotones actuales (2x3): Ayudas [Continuas, Vivienda, Familia(+Mayores), Becas(+Educacion), Empleo, Energia] | Miranda [Local(+Obras), Educacion, Cultura, Ayudas, Bandos, Mirandes]\n\n' + (inf || JSON.stringify(st));
+  window._ultimoInformeIA = '=== FICHA MAESTRA MIRANDA AL DIA (v184) ===\nDiccionario: pantalla Miranda = interna Mi Ciudad | Tramites = Guias\nBotones actuales (2x3): Ayudas [Continuas, Vivienda, Familia(+Mayores), Becas(+Educacion), Empleo, Energia] | Miranda [Local(+Obras), Educacion, Cultura, Ayudas, Bandos, Mirandes]\n\n' + (inf || JSON.stringify(st));
   const tok = (localStorage.removeItem('mad_gh_token'), sessionStorage.getItem('mad_gh_token')) || '';
   c.innerHTML = `
     <div style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:10px;padding:10px;font-size:0.85rem;margin-bottom:10px;">
       <div><b>Última revisión:</b> ${escHtml(st.ultima_revision || 'Desconocida')}</div>
-      <div><b>Tarjetas activas:</b> ${st.total_items || 0} · <b>Enlaces caídos:</b> ${st.fuentes?.Enlaces_Web?.caidos ?? 0}</div>
+      <div><b>Tarjetas activas:</b> ${st.total_items || 0} · <b>Enlaces caídos:</b> ${(st.fuentes && st.fuentes.Enlaces_Web && st.fuentes.Enlaces_Web.caidos !== undefined ? st.fuentes.Enlaces_Web.caidos : 0)}</div>
     </div>
     <button type="button" onclick="navigator.clipboard.writeText(window._ultimoInformeIA).then(()=>alert('✅ Informe copiado. Pégalo directo en el chat con tu IA.'))" style="width:100%;background:#1d4ed8;color:#fff;border:none;padding:10px;border-radius:8px;font-weight:700;margin-bottom:10px;cursor:pointer;">📋 Copiar informe completo para la IA</button>
     <details style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:10px;padding:10px;font-size:0.84rem;">
