@@ -1,5 +1,5 @@
 {
-  "ultima_revision": "27-12-26 00:49",
+  "ultima_revision": "27-12-26 01:03",
   "total_items": 274,
   "fuentes": {
     "AEMET": {
@@ -263,6 +263,7 @@
     "https://www.educa.jcyl.es/es/resumenbocyl/correccion-errores-orden-edu-478-2026-25-mayo-aprueba-calen": "2026-12-23",
     "https://www.educa.jcyl.es/es/resumenbocyl/orden-edu-1439-2026-17-diciembre-establece-servicio-atencio": "2026-12-23",
     "https://www.educa.jcyl.es/es/resumenbocyl/orden-edu-1440-2026-17-diciembre-modifican-centros-publicos": "2026-12-23",
-    "https://saludcastillayleon.es": "2026-12-26"
+    "https://saludcastillayleon.es": "2026-12-26",
+    "https://jcyl.es": "2026-12-27"
   }
 }
