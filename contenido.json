@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "27-12-26 17:46",
+  "ultima_actualizacion": "27-12-26 17:50",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -160,11 +160,11 @@
     {
       "tipo": "ayuda",
       "categoria": "Miranda",
-      "titulo": "💼 Empleo Ayto. Miranda: CONVOCATORIA Y BASES OPOSICIÓN LIBRE 1 PLAZA INGENIERO TÉCNICO DE PARQUES Y JARDINES",
-      "descripcion": "⏳ Plazo hasta 04/01/2027 · Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
-      "fecha": "2026-12-27",
+      "titulo": "💼 Empleo Ayto. Miranda: TÉCNICO EN CULTURA",
+      "descripcion": "⏳ Plazo hasta 28/12/2026 · Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
+      "fecha": "2026-12-10",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-1-plaza-vacante-de-ingeniero-tecnico-de-parques-y-jardines-del-ayuntamiento-de-miranda-de-ebro/",
+      "enlace": "https://www.mirandadeebro.es/documentacion/bases-que-han-de-regir-la-constitucion-de-una-bolsa-de-empleo-de-tecnico-a-en-cultura-del-ayuntamiento-de-miranda-de-ebro/",
       "ambito": "Miranda de Ebro",
       "auditado_web": true,
       "subcategoria": "ayudas",
@@ -175,11 +175,11 @@
     {
       "tipo": "ayuda",
       "categoria": "Miranda",
-      "titulo": "💼 Empleo Ayto. Miranda: TÉCNICO EN CULTURA",
-      "descripcion": "⏳ Plazo hasta 28/12/2026 · Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
-      "fecha": "2026-12-10",
+      "titulo": "💼 Empleo Ayto. Miranda: CONVOCATORIA Y BASES OPOSICIÓN LIBRE 1 PLAZA INGENIERO TÉCNICO DE PARQUES Y JARDINES",
+      "descripcion": "⏳ Plazo hasta 04/01/2027 · Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
+      "fecha": "2026-09-22",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
-      "enlace": "https://www.mirandadeebro.es/documentacion/bases-que-han-de-regir-la-constitucion-de-una-bolsa-de-empleo-de-tecnico-a-en-cultura-del-ayuntamiento-de-miranda-de-ebro/",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-1-plaza-vacante-de-ingeniero-tecnico-de-parques-y-jardines-del-ayuntamiento-de-miranda-de-ebro/",
       "ambito": "Miranda de Ebro",
       "auditado_web": true,
       "subcategoria": "ayudas",
@@ -1072,16 +1072,31 @@
       "fecha": "2026-12-27"
     },
     {
+      "tipo": "noticia",
+      "categoria": "Miranda",
+      "titulo": "🏛️ Memoria Histórica: Centro de Interpretación Campo de Concentración",
+      "descripcion": "C.C. Raimundo Porres (C/ República Argentina, 93). Visitas guiadas y exposición permanente. Tel: 647 791 400.",
+      "accion": "Ver horarios y visitas ↗",
+      "enlace": "https://mirandamemoria.es/centro-de-interpretacion/",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-27",
+      "auditado_web": true,
+      "subcategoria": "cultura",
+      "subcategorias": [
+        "cultura"
+      ]
+    },
+    {
       "tipo": "ayuda",
       "categoria": "Miranda",
       "subcategoria": "ayudas",
       "subcategorias": [
         "ayudas"
       ],
-      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE CUATRO PLAZAS DE LIMPIADOR/A",
+      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE UNA PLAZA DE PROGRAMADOR INFORMÁTICO",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
       "accion": "Ver convocatoria ↗",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-cuatro-plazas-de-limpiador-a-del-ayuntamiento-de-miranda-de-ebro/",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-programador-informatico-del-ayuntamiento-de-miranda-de-ebro/",
       "ambito": "Miranda de Ebro",
       "permanente": true,
       "fecha": "2026-12-27",
@@ -1094,26 +1109,10 @@
       "subcategorias": [
         "ayudas"
       ],
-      "titulo": "💼 Empleo Ayto. Miranda: CONVOCATORIA Y BASES OPOSICIÓN LIBRE UNA PLAZA DE PROFESOR DE MÚSICA ESPECIALIDAD OBOE",
+      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE UNA PLAZA DE NOTIFICADOR/A",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
       "accion": "Ver convocatoria ↗",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-una-plaza-de-profesor-de-musica-especialidad-oboe/",
-      "ambito": "Miranda de Ebro",
-      "permanente": true,
-      "fecha": "2026-12-27",
-      "auditado_web": true
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Miranda",
-      "subcategoria": "ayudas",
-      "subcategorias": [
-        "ayudas"
-      ],
-      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE DOS PLAZAS DE PROFESOR DE MÚSICA ESPECIALIDAD PIANO",
-      "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
-      "accion": "Ver convocatoria ↗",
-      "enlace": "https://www.mirandadeebro.es/documentacion/oposicion-libre-dos-plazas-de-profesor-de-musica-especialidad-piano/",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-notificador-a-del-ayuntamiento-de-miranda-de-ebro/",
       "ambito": "Miranda de Ebro",
       "permanente": true,
       "fecha": "2026-12-27",
@@ -1130,6 +1129,17 @@
       "permanente": true,
       "orden_edu": 38,
       "fecha": "2026-12-27"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT SC-BU-19: Vehículo detenido / averiado en Bahabón de Esgueva, Burgos km 0.305",
+      "descripcion": "Incidencia activa en SC-BU-19: Vehículo detenido / averiado en Bahabón de Esgueva, Burgos km 0.305.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=41.86369,-3.73198&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-27",
+      "tiempo_real": true
     },
     {
       "titulo": "Admisiones y Solicitud de Entrevista Familias (Sagrados Corazones)",
@@ -1213,6 +1223,17 @@
       "fecha": "2026-12-27"
     },
     {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT BU-553: Vehículo detenido / averiado en Valle de Losa, Burgos km 0.851",
+      "descripcion": "Incidencia activa en BU-553: Vehículo detenido / averiado en Valle de Losa, Burgos km 0.851.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.92334,-3.2853525&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-27",
+      "tiempo_real": true
+    },
+    {
       "titulo": "Portal Oficial EEI Nuestra Señora de Altamira (0–3 años)",
       "descripcion": "Escuela Pública Infantil (Camino de Anduva, s/n · Tel: 947 31 03 73). Horario 07:30–17:00.",
       "enlace": "https://eeinuestrasenoradealtamira.centros.educa.jcyl.es/sitio/",
@@ -1227,11 +1248,11 @@
     {
       "tipo": "noticia",
       "categoria": "Miranda",
-      "titulo": "Agenda Miranda: Taller fotografia digital enero marzo 2027",
+      "titulo": "Agenda Miranda: Talleres municipales 2026 2027",
       "descripcion": "Actividad o taller municipal publicado en la agenda oficial de eventos de Miranda de Ebro.",
       "fecha": "2026-12-27",
       "accion": "Consultar horarios e inscripción",
-      "enlace": "https://www.mirandadeebro.es/evento/taller-fotografia-digital-enero-marzo-2027/",
+      "enlace": "https://www.mirandadeebro.es/evento/talleres-municipales-2026-2027/",
       "ambito": "Miranda de Ebro",
       "auditado_web": true,
       "subcategoria": "cultura",
