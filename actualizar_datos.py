@@ -45,7 +45,7 @@ FEEDS = [
 
 AÑO_ACTUAL = datetime.now().year
 AÑOS_ACEPTADOS = {str(AÑO_ACTUAL), str(AÑO_ACTUAL + 1)}  # 2026, 2027
-MAX_POR_CATEGORIA = 12
+MAX_POR_CATEGORIA = 45
 DIAS_MAX_ANTIGUEDAD = 30
 
 # Guías atemporales fijas (SIEMPRE incluidas)
@@ -79,8 +79,8 @@ AYUDAS_FIJAS = [
 ]
 
 def es_anio_aceptado(titulo):
-    """Para feeds sin fecha: acepta solo si menciona año actual o siguiente"""
-    return any(año in titulo for año in AÑOS_ACEPTADOS)
+    tl = titulo.lower()
+    return any(a in tl for a in AÑOS_ACEPTADOS) or any(k in tl for k in ("permanente", "todo el año", "bono", "dependencia", "renta garantizada", "alquiler"))
 
 def parse_fecha(pub_date_str):
     """Parsea pubDate RSS a datetime. Retorna datetime.min si falla."""
@@ -128,7 +128,8 @@ def cargar_contenido_existente():
                 except:
                     pass
             
-            if fecha_item and fecha_item >= limite_fecha:
+            es_cont = bool(item.get('permanente')) or ('📌 Bases publicadas' in desc) or ('⏳ Plazo hasta' in desc)
+            if es_cont or (fecha_item and fecha_item >= limite_fecha):
                 items_validos.append(item)
             elif not fecha_item and cat in ['Alertas', 'Ayudas', 'Miranda']:
                 items_validos.append(item)
@@ -947,7 +948,7 @@ def obtener_documentacion_oculta_miranda(existentes):
 
     secciones = [
         ("/tipo-documentacion/ayudas-y-subvenciones/", "Subvención Municipal · Miranda", "Consultar bases en el Ayuntamiento de Miranda", 6),
-        ("/tipo-documentacion/ofertas-de-empleo/", "Empleo Público · Miranda", "Ver bases y plazo en el Ayuntamiento de Miranda", 8)
+        ("/tipo-documentacion/ofertas-de-empleo/", "Empleo Público · Miranda", "Ver bases y plazo en el Ayuntamiento de Miranda", 18)
     ]
     for ruta, etiqueta, accion, limite in secciones:
         try:
@@ -965,7 +966,9 @@ def obtener_documentacion_oculta_miranda(existentes):
                     continue
                 if any(y in tit for y in ('2024', '2025')) and anio_act not in tit and anio_sig not in tit:
                     continue
-                if re.search(r'ejecuci[oó]n de sentencia|oposici[oó]n|concurso-oposici[oó]n|plaza vacante|plazas vacantes|jefaturas de negociado', tit, re.I):
+                if re.search(r'ejecuci[oó]n de sentencia|jefaturas de negociado|comisi[oó]n de servicios', tit, re.I):
+                    continue
+                if 'promoci' in tit.lower() and 'libre' not in tit.lower():
                     continue
                 if ('...' in tit or '…' in tit) and '/documentacion/' in enlace:
                     slug_doc = enlace.rstrip('/').split('/')[-1].replace('-', ' ').strip()
@@ -1067,6 +1070,18 @@ def auditar_web_item(it):
         cuerpo = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", html, flags=re.S | re.I)
         cuerpo = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", cuerpo))
         c_low = cuerpo.lower()
+        if it.get("categoria") == "Miranda" and "/documentacion/" in url:
+            if any(y in c_low for y in ("2020", "2021", "2022", "2023", "2024", "2025")) and "2026" not in c_low and "2027" not in c_low:
+                return None
+            if "no abierto plazo" in c_low:
+                if "Pendiente apertura" not in it.get("descripcion", ""):
+                    it["descripcion"] = "📌 Bases publicadas · Pendiente apertura plazo BOE · " + it.get("descripcion", "")
+                it["permanente"] = True
+            else:
+                est_m, f_m = extraer_fecha_limite(cuerpo)
+                if est_m == "CADUCADA": return None
+                if f_m and "⏳ Plazo hasta" not in it.get("descripcion", ""):
+                    it["descripcion"] = f"⏳ Plazo hasta {f_m} · " + it.get("descripcion", "")
         if it.get("categoria") == "Ayudas":
             est, f_txt = extraer_fecha_limite(cuerpo)
             if est == "CADUCADA": return None
@@ -1149,8 +1164,8 @@ def _guardar_cache_descartados(cache):
 def clasificar_y_etiquetar_todo(items):
     cache_desc = _cargar_cache_descartados()
     hoy_s = datetime.now().strftime("%Y-%m-%d")
-    rx_no = re.compile(r"^(assistance for|financial assistance|grants for|language study|study grants|supplementary grants|convocatorias de ayudas)|\ba \d+\s+(agricultor|ganader|apicultor|titular|beneficiari)|por orden agr/\d+/2026 a los|ejecuci[oó]n de sentencia|oposici[oó]n|concurso-oposici[oó]n|plaza vacante|plazas vacantes|jefaturas de negociado|^(ayudas a los municipios|ayudas a municipios|ayudas de la cooperaci[oó]n|ayudas directas de cooperaci[oó]n|fondo de cohesi[oó]n|fondo de impuestos propios|subvenciones a entidades locales|subvenciones destinadas a financiar proyectos de dinamizaci[oó]n|selecci[oó]n de proyectos de investigaci[oó]n biosanitaria|subvenciones directas / aportaci[oó]n|subvenciones directas de la direcci[oó]n|subvenciones nominativas|subvenciones a titulares de inmuebles)|centros tecnol[oó]gicos de castilla|agrupaciones empresariales innovadoras|coto de caza|extrav[ií]o de certificado|nombra funcionari|nombra profesor|nombra catedr[aá]tic|libre designaci[oó]n|emplaza a los interesados|recurso contencioso|concentraci[oó]n parcelaria|ayuntamiento de (?!miranda)", re.I)
-    items[:] = [x for x in items if x.get("enlace") not in cache_desc and not rx_no.search(x.get("titulo", ""))]
+    rx_no = re.compile(r"^(assistance for|financial assistance|grants for|language study|study grants|supplementary grants|convocatorias de ayudas)|\ba \d+\s+(agricultor|ganader|apicultor|titular|beneficiari)|por orden agr/\d+/2026 a los|ejecuci[oó]n de sentencia|jefaturas de negociado|comisi[oó]n de servicios|^(ayudas a los municipios|ayudas a municipios|ayudas de la cooperaci[oó]n|ayudas directas de cooperaci[oó]n|fondo de cohesi[oó]n|fondo de impuestos propios|subvenciones a entidades locales|subvenciones destinadas a financiar proyectos de dinamizaci[oó]n|selecci[oó]n de proyectos de investigaci[oó]n biosanitaria|subvenciones directas / aportaci[oó]n|subvenciones directas de la direcci[oó]n|subvenciones nominativas|subvenciones a titulares de inmuebles)|centros tecnol[oó]gicos de castilla|agrupaciones empresariales innovadoras|coto de caza|extrav[ií]o de certificado|nombra funcionari|nombra profesor|nombra catedr[aá]tic|libre designaci[oó]n|emplaza a los interesados|recurso contencioso|concentraci[oó]n parcelaria|ayuntamiento de (?!miranda)", re.I)
+    items[:] = [x for x in items if x.get("categoria") != "Guías" and x.get("enlace") not in cache_desc and not rx_no.search(x.get("titulo", ""))]
     from concurrent.futures import ThreadPoolExecutor
     def _auditar_con_cache(it):
         r = auditar_web_item(it)
@@ -1194,7 +1209,7 @@ def clasificar_y_etiquetar_todo(items):
         elif cat == 'Ayudas':
             es_perm = it.pop('_es_permanente', '⏳ Plazo hasta' not in it.get('descripcion', ''))
             es_campo = bool(re.search(r"agricult|agr[ií]col|agrari|ganad|avicult|ap[ií]col|viñed|vitivin|forestal|feader|pac\b|sigpac|silvopastor|razas aut[oó]ctonas|razas puras|frutas y hortalizas|lobo|oso pardo|caza|cineg[eé]tic", tit))
-            puntos = {k: len(rx.findall(tit))*3 + len(rx.findall(t_full)) for k, (u, rx) in bloques.items() if not (es_campo and k in ('familia','energia','becas')) and (len(rx.findall(tit))*3 + len(rx.findall(t_full))) >= u}
+            puntos = {k: len(rx.findall(tit))*3 + len(rx.findall(t_full)) for k, (u, rx) in bloques.items() if not (es_campo and k in ('familia','energia','becas','salud')) and (len(rx.findall(tit))*3 + len(rx.findall(t_full))) >= u}
             temas = [k for k, _ in sorted(puntos.items(), key=lambda x: x[1], reverse=True)[:2]]
             if es_perm:
                 subs = ['todo_el_ano'] + [t for t in temas if t != 'todo_el_ano']
@@ -1220,10 +1235,10 @@ def clasificar_y_etiquetar_todo(items):
         {"titulo": "👵 Reconocimiento de Dependencia, Ayuda a Domicilio y Descanso del Cuidador", "descripcion": "Trámite continuo Junta CyL (IAPA 1454): valoración de grado, teleasistencia, ayuda a domicilio y prestación cuidador familiar. Tels: 983 415 194 / 983 412 251 / 012 y CEAS Miranda.", "enlace": "https://jcyl.es", "fuente": "Servicios Sociales CyL", "categoria": "Ayudas", "subcategoria": "mayores", "subcategorias": ["mayores", "todo_el_ano"], "permanente": True, "fecha": hoy_iso},
         {"titulo": "🧓 Club de los 60, Envejecimiento Activo y Renta Garantizada de Ciudadanía", "descripcion": "Programas de viajes y actividades para mayores de 60 años y prestación económica periódica continua para familias vulnerables en Castilla y León.", "enlace": "https://jcyl.es", "fuente": "Servicios Sociales CyL", "categoria": "Ayudas", "subcategoria": "mayores", "subcategorias": ["mayores", "familia", "todo_el_ano"], "permanente": True, "fecha": hoy_iso},
         {"titulo": "💼 Oficina Electrónica de Empleo ECYL (Ofertas y Cursos Gratuitos)", "descripcion": "Consulta ofertas de empleo y formación en Miranda/Burgos (para inscribirte en ofertas del paro necesitas estar dado de alta como demandante ECYL y entrar con Cl@ve, certificado o usuario).", "enlace": "https://jcyl.es", "fuente": "ECYL — Junta de Castilla y León", "categoria": "Ayudas", "subcategoria": "empleo", "subcategorias": ["empleo", "todo_el_ano"], "permanente": True, "fecha": hoy_iso},
-        {"titulo": "🏦 Banco de España: Atención Gratuita (900 545 454), Simuladores Hipoteca y Reclamaciones", "descripcion": "Simulador de deudores hipotecarios (Código Buenas Prácticas), cálculo de cuota/TAE, reclamación contra bancos y guía de herencias.", "enlace": "https://bde.es", "fuente": "Banco de España", "categoria": "Guías", "subcategoria": "dinero", "subcategorias": ["dinero"], "permanente": True, "fecha": hoy_iso},
-        {"titulo": "🚗 DGT: Puntos del Carné, Multas, Cambio de Domicilio Vehículo y Cita Burgos", "descripcion": "Consulta tu saldo de puntos, paga o recurre multas, cambia el domicilio fiscal al empadronarte en Miranda o tramita transferencias.", "enlace": "https://dgt.gob.es", "fuente": "Dirección General de Tráfico", "categoria": "Guías", "subcategoria": "trafico", "subcategorias": ["trafico"], "permanente": True, "fecha": hoy_iso},
-        {"titulo": "🛡️ Seguridad Social (Importass): Vida Laboral, Jubilación y Complemento Infancia IMV", "descripcion": "Descarga tu vida laboral al instante, simula tu jubilación o consulta el Ingreso Mínimo Vital y complemento a la infancia.", "enlace": "https://seg-social.gob.es", "fuente": "Seguridad Social", "categoria": "Guías", "subcategoria": "dinero", "subcategorias": ["dinero"], "permanente": True, "fecha": hoy_iso},
-        {"titulo": "⚖️ Consumo Castilla y León: Reclamaciones, Arbitraje Gratuito y Bono Social", "descripcion": "Presenta consultas o solicitudes de arbitraje gratuito de consumo y revisa alertas de productos en Castilla y León.", "enlace": "https://jcyl.es", "fuente": "Consumo — Junta de Castilla y León", "categoria": "Guías", "subcategoria": "consumo", "subcategorias": ["consumo"], "permanente": True, "fecha": hoy_iso}
+        {"titulo": "🏦 Banco de España: Atención Gratuita (900 545 454), Simuladores Hipoteca y Reclamaciones", "descripcion": "Simulador de deudores hipotecarios (Código Buenas Prácticas), cálculo de cuota/TAE, reclamación contra bancos y guía de herencias.", "enlace": "https://bde.es", "fuente": "Banco de España", "categoria": "Ayudas", "subcategoria": "todo_el_ano", "subcategorias": ["todo_el_ano"], "permanente": True, "fecha": hoy_iso},
+        {"titulo": "🚗 DGT: Puntos del Carné, Multas, Cambio de Domicilio Vehículo y Cita Burgos", "descripcion": "Consulta tu saldo de puntos, paga o recurre multas, cambia el domicilio fiscal al empadronarte en Miranda o tramita transferencias.", "enlace": "https://www.dgt.gob.es", "fuente": "Dirección General de Tráfico", "categoria": "Miranda", "subcategoria": "tramites", "subcategorias": ["tramites"], "permanente": True, "fecha": hoy_iso},
+        {"titulo": "🛡️ Seguridad Social (Importass): Vida Laboral, Jubilación y Complemento Infancia IMV", "descripcion": "Descarga tu vida laboral al instante, simula tu jubilación o consulta el Ingreso Mínimo Vital y complemento a la infancia.", "enlace": "https://www.seg-social.gob.es", "fuente": "Seguridad Social", "categoria": "Ayudas", "subcategoria": "todo_el_ano", "subcategorias": ["todo_el_ano", "mayores", "familia"], "permanente": True, "fecha": hoy_iso},
+        {"titulo": "⚖️ Consumo Castilla y León: Reclamaciones, Arbitraje Gratuito y Bono Social", "descripcion": "Presenta consultas o solicitudes de arbitraje gratuito de consumo y revisa alertas de productos en Castilla y León.", "enlace": "https://jcyl.es", "fuente": "Consumo — Junta de Castilla y León", "categoria": "Ayudas", "subcategoria": "todo_el_ano", "subcategorias": ["todo_el_ano"], "permanente": True, "fecha": hoy_iso}
     ]
     for rf in recursos_auditados:
         if not any(rf['titulo'][:28] in x.get('titulo', '') for x in items):
@@ -1482,12 +1497,12 @@ def obtener_educacion_miranda(items_previos):
 
 def obtener_tiempo_miranda():
     try:
-        u = "https://api.open-meteo" + ".com/v1/forecast?latitude=42.6865&longitude=-2.9469&current=weather_code&daily=temperature_2m_max,temperature_2m_min&timezone=Europe%2FMadrid&forecast_days=1"
+        u = "https://api.open-meteo" + ".com/v1/forecast?latitude=42.6865&longitude=-2.9469&current=temperature_2m,weather_code&timezone=Europe%2FMadrid&forecast_days=1"
         raw = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), timeout=8).read().decode('utf-8')
         d = json.loads(raw)
-        return {"code": int(d["current"]["weather_code"]), "tmax": round(d["daily"]["temperature_2m_max"][0]), "tmin": round(d["daily"]["temperature_2m_min"][0])}
+        return {"code": int(d["current"]["weather_code"]), "temp": round(d["current"]["temperature_2m"])}
     except Exception:
-        return {"code": 2, "tmax": None, "tmin": None}
+        return {"code": 2, "temp": None}
 
 if __name__ == '__main__':
     print(f"🔄 Actualizando datos... ({datetime.now().strftime('%Y-%m-%d %H:%M')})")
