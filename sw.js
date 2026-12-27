@@ -1,4 +1,4 @@
-const CACHE_NAME = 'miranda-al-dia-v197';
+const CACHE_NAME = 'miranda-al-dia-v198';
 const CACHE_ESTADO = 'miranda-estado-vistos';
 const ASSETS = ['./', './index.html', './manifest.json', './icono.svg', './centros_educacion.js'];
 
@@ -15,7 +15,16 @@ async function aplicarGloboIcono(total, titulosNuevos, permitirAviso) {
       prev.forEach(n => { if ((n.tag || '').startsWith('miranda-')) n.close(); });
       return;
     }
-    if (!permitirAviso) return;
+    if (!permitirAviso) {
+      const prev = await self.registration.getNotifications({ tag: 'miranda-resumen' });
+      if (!prev.length) {
+        await self.registration.showNotification('Miranda al Día', {
+          body: nTotal === 1 ? 'Tienes 1 novedad sin leer' : 'Tienes ' + nTotal + ' novedades sin leer',
+          icon: './icono.svg', badge: './icono.svg', tag: 'miranda-resumen', silent: true, data: { url: './' }
+        });
+      }
+      return;
+    }
     const cEst = await caches.open(CACHE_ESTADO);
     const rN = await cEst.match('/notificados.json');
     const yaNotif = rN ? await rN.json() : [];
