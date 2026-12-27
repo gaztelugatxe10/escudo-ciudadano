@@ -1,4 +1,4 @@
-const CACHE_NAME = 'miranda-al-dia-v192';
+const CACHE_NAME = 'miranda-al-dia-v193';
 const CACHE_ESTADO = 'miranda-estado-vistos';
 const ASSETS = ['./', './index.html', './manifest.json', './icono.svg', './centros_educacion.js'];
 
@@ -104,32 +104,29 @@ self.addEventListener('fetch', event => {
   if (event.request.method !== 'GET') return;
   if (event.request.mode === 'navigate') {
     event.respondWith((async () => {
-      const enCache = await caches.match('./index.html');
-      const red = fetch(event.request).then(res => {
-        if (res && res.status === 200) {
-          const copia = res.clone();
-          caches.open(CACHE_NAME).then(c => c.put('./index.html', copia)).catch(() => {});
-        }
-        return res;
-      });
-      if (!enCache) return red;
       try {
-        return await Promise.race([red, new Promise((_, rej) => setTimeout(rej, 3500))]);
-      } catch (_) {
-        return enCache;
-      }
+        const ctrl = new AbortController();
+        const tid = setTimeout(() => ctrl.abort(), 4500);
+        const res = await fetch('./index.html?v=' + Date.now(), { cache: 'no-store', signal: ctrl.signal });
+        clearTimeout(tid);
+        if (res && res.status === 200) {
+          const c = await caches.open(CACHE_NAME);
+          c.put('./index.html', res.clone()).catch(() => {});
+          return res;
+        }
+      } catch (_) {}
+      const cached = await caches.match('./index.html');
+      return cached || fetch(event.request);
     })());
     return;
   }
   event.respondWith(
-    fetch(event.request)
-      .then(res => {
-        if (res && res.status === 200) {
-          const copia = res.clone();
-          caches.open(CACHE_NAME).then(c => c.put(event.request, copia)).catch(() => {});
-        }
-        return res;
-      })
-      .catch(() => caches.match(event.request))
+    fetch(event.request).then(res => {
+      if (res && res.status === 200) {
+        const copia = res.clone();
+        caches.open(CACHE_NAME).then(c => c.put(event.request, copia)).catch(() => {});
+      }
+      return res;
+    }).catch(() => caches.match(event.request))
   );
 });
