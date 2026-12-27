@@ -1,36 +1,33 @@
-const CACHE_NAME = 'miranda-al-dia-v174';
+const CACHE_NAME = 'miranda-al-dia-v175';
 const CACHE_ESTADO = 'miranda-estado-vistos';
 const ASSETS = ['./', './index.html', './manifest.json', './icono.svg', './centros_educacion.js'];
 
-async function aplicarGloboIcono(total, titulosNuevos) {
+async function aplicarGloboIcono(total, titulosNuevos, permitirAviso) {
   try {
     const nTotal = Math.max(0, Number(total) || 0);
     if (self.registration && 'setAppBadge' in self.registration) {
       if (nTotal > 0) await self.registration.setAppBadge(nTotal);
       else if ('clearAppBadge' in self.registration) await self.registration.clearAppBadge();
     }
-    if (self.registration && typeof Notification !== 'undefined' && Notification.permission === 'granted') {
+    if (!self.registration || typeof Notification === 'undefined' || Notification.permission !== 'granted') return;
+    if (nTotal === 0) {
       const prev = await self.registration.getNotifications();
-      prev.forEach(n => {
-        if ((n.tag || '').startsWith('miranda-')) n.close();
+      prev.forEach(n => { if ((n.tag || '').startsWith('miranda-')) n.close(); });
+      return;
+    }
+    if (!permitirAviso) return;
+    const cEst = await caches.open(CACHE_ESTADO);
+    const rN = await cEst.match('/notificados.json');
+    const yaNotif = rN ? await rN.json() : [];
+    const nuevos = (Array.isArray(titulosNuevos) ? titulosNuevos : []).filter(x => x && !yaNotif.includes(x));
+    for (let i = 0; i < Math.min(nuevos.length, 5); i++) {
+      await self.registration.showNotification('Miranda al Día', {
+        body: nuevos[i], icon: './icono.svg', badge: './icono.svg',
+        tag: 'miranda-aviso-' + Date.now() + '-' + i, renotify: false, data: { url: './' }
       });
-      if (nTotal > 0) {
-        const tope = Math.min(nTotal, 20);
-        const lista = Array.isArray(titulosNuevos) ? titulosNuevos : [];
-        for (let idx = 0; idx < tope; idx++) {
-          const txt = lista[idx] || `Novedad ciudadana #${idx + 1} en Miranda al Día`;
-          await self.registration.showNotification('Miranda al Día', {
-            body: txt,
-            icon: './icono.svg',
-            badge: './icono.svg',
-            tag: 'miranda-novedad-' + idx,
-            renotify: false,
-            silent: true,
-            data: { url: './' }
-          });
-          await new Promise(r => setTimeout(r, 80));
-        }
-      }
+    }
+    if (nuevos.length) {
+      await cEst.put('/notificados.json', new Response(JSON.stringify(yaNotif.concat(nuevos).slice(-80))));
     }
   } catch (_) {}
 }
@@ -51,7 +48,7 @@ async function comprobarNovedadesSegundoPlano() {
       const arrV = Array.isArray(vistos[cat]) ? vistos[cat] : [];
       items.forEach(i => { if (i.titulo && !arrV.includes(i.titulo)) pendientes.push(i.titulo); });
     });
-    await aplicarGloboIcono(pendientes.length, pendientes);
+    await aplicarGloboIcono(pendientes.length, pendientes, true);
   } catch (_) {}
 }
 
@@ -80,7 +77,7 @@ self.addEventListener('message', event => {
           await cEst.put('/vistos.json', new Response(JSON.stringify(msg.vistos)));
         } catch (_) {}
       }
-      await aplicarGloboIcono(Number(msg.total) || 0, msg.titulos || []);
+      await aplicarGloboIcono(Number(msg.total) || 0, msg.titulos || [], false);
     })());
   }
 });
