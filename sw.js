@@ -1,4 +1,4 @@
-const CACHE_NAME = 'miranda-al-dia-v191';
+const CACHE_NAME = 'miranda-al-dia-v192';
 const CACHE_ESTADO = 'miranda-estado-vistos';
 const ASSETS = ['./', './index.html', './manifest.json', './icono.svg', './centros_educacion.js'];
 
@@ -103,18 +103,22 @@ self.addEventListener('notificationclick', event => {
 self.addEventListener('fetch', event => {
   if (event.request.method !== 'GET') return;
   if (event.request.mode === 'navigate') {
-    event.respondWith(
-      Promise.race([
-        fetch(event.request).then(res => {
-          if (res && res.status === 200) {
-            const copia = res.clone();
-            caches.open(CACHE_NAME).then(c => c.put('./index.html', copia)).catch(() => {});
-          }
-          return res;
-        }),
-        new Promise((_, rej) => setTimeout(rej, 3000))
-      ]).catch(() => caches.match('./index.html').then(r => r || fetch(event.request)))
-    );
+    event.respondWith((async () => {
+      const enCache = await caches.match('./index.html');
+      const red = fetch(event.request).then(res => {
+        if (res && res.status === 200) {
+          const copia = res.clone();
+          caches.open(CACHE_NAME).then(c => c.put('./index.html', copia)).catch(() => {});
+        }
+        return res;
+      });
+      if (!enCache) return red;
+      try {
+        return await Promise.race([red, new Promise((_, rej) => setTimeout(rej, 3500))]);
+      } catch (_) {
+        return enCache;
+      }
+    })());
     return;
   }
   event.respondWith(
