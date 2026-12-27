@@ -12,7 +12,16 @@ async function aplicarGloboIcono(total, titulosNuevos, permitirAviso) {
       prev.forEach(n => { if ((n.tag || '').startsWith('miranda-')) n.close(); });
       return;
     }
-    if (!permitirAviso) return;
+    if (!permitirAviso) {
+      const prev = await self.registration.getNotifications({ tag: 'miranda-resumen' });
+      if (!prev.length) {
+        await self.registration.showNotification('Miranda al Día', {
+          body: nTotal === 1 ? 'Tienes 1 novedad sin leer' : 'Tienes ' + nTotal + ' novedades sin leer',
+          icon: './icono.svg', badge: './icono.svg', tag: 'miranda-resumen', silent: true, data: { url: './' }
+        });
+      }
+      return;
+    }
     const lista = Array.isArray(titulosNuevos) ? titulosNuevos.filter(Boolean) : [];
     if (!lista.length || !self.registration || typeof self.registration.showNotification !== 'function') return;
     const titulo = lista.length === 1 ? 'Miranda al Día · 1 novedad' : 'Miranda al Día · ' + lista.length + ' novedades';
