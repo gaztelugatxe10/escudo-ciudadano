@@ -771,9 +771,9 @@
       "enlace": "https://mirandadeebro.es",
       "fuente": "Ayuntamiento de Miranda de Ebro",
       "categoria": "Miranda",
-      "subcategoria": "tramites",
+      "subcategoria": "info_local",
       "subcategorias": [
-        "tramites"
+        "info_local"
       ],
       "permanente": true,
       "fecha": "2026-12-27"
@@ -989,9 +989,9 @@
       "enlace": "https://www.dgt.gob.es",
       "fuente": "Dirección General de Tráfico",
       "categoria": "Miranda",
-      "subcategoria": "tramites",
+      "subcategoria": "info_local",
       "subcategorias": [
-        "tramites"
+        "info_local"
       ],
       "permanente": true,
       "fecha": "2026-12-27"
@@ -1002,22 +1002,9 @@
       "enlace": "https://mirandaempresas.com",
       "fuente": "Miranda Empresas",
       "categoria": "Miranda",
-      "subcategoria": "empresas",
+      "subcategoria": "ayudas",
       "subcategorias": [
-        "empresas"
-      ],
-      "permanente": true,
-      "fecha": "2026-12-27"
-    },
-    {
-      "titulo": "🏦 Banco de España: Atención Gratuita (900 545 454), Simuladores Hipoteca y Reclamaciones",
-      "descripcion": "Simulador de deudores hipotecarios (Código Buenas Prácticas), cálculo de cuota/TAE, reclamación contra bancos y guía de herencias.",
-      "enlace": "https://bde.es",
-      "fuente": "Banco de España",
-      "categoria": "Ayudas",
-      "subcategoria": "todo_el_ano",
-      "subcategorias": [
-        "todo_el_ano"
+        "ayudas"
       ],
       "permanente": true,
       "fecha": "2026-12-27"
@@ -1028,9 +1015,9 @@
       "enlace": "https://saludcastillayleon.es",
       "fuente": "Sacyl — Junta de Castilla y León",
       "categoria": "Ayudas",
-      "subcategoria": "salud",
+      "subcategoria": "familia",
       "subcategorias": [
-        "salud",
+        "familia",
         "todo_el_ano"
       ],
       "permanente": true,
