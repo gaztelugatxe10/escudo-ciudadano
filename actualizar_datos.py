@@ -1,3 +1,8 @@
+# © 2026 Gaztelugatxe10. Todos los derechos reservados.
+# Obra original: 'Miranda al Día' (código fuente, arquitectura, robots y diseño).
+# Huella criptográfica de autoría (SHA-256): 523d389952ee13fe6ebcb44ce055bddf49046dc32a93c5d385b49c7d2820e8d8
+# Prohibida su reproducción, distribución, modificación, alojamiento o uso por cualquier
+# organismo público, administración o empresa privada sin autorización previa y por escrito.
 import html as _html
 import os
 import shutil

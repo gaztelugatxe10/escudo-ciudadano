@@ -1,3 +1,10 @@
+/*
+© 2026 Gaztelugatxe10. Todos los derechos reservados.
+Obra original: 'Miranda al Día' (código fuente, arquitectura, robots y diseño).
+Huella criptográfica de autoría (SHA-256): 523d389952ee13fe6ebcb44ce055bddf49046dc32a93c5d385b49c7d2820e8d8
+Prohibida su reproducción, distribución, modificación, alojamiento o uso por cualquier
+organismo público, administración o empresa privada sin autorización previa y por escrito.
+*/
 window.CENTROS_MIRANDA = [
   { id: 'eei_altamira', etapa: 'Escuelas Infantiles (0–3 años)', nombre: 'EEI Nuestra Señora de Altamira', tipo: 'Pública (Junta CyL)', dir: 'C/ Anduva, s/n · 09200 Miranda de Ebro', tel: '947 31 03 73', email: '09009036@educa.jcyl.es', horario: 'Consultar secretaría del centro', web: 'https://eeinuestrasenoradealtamira.centros.educa.jcyl.es/sitio/' },
   { id: 'ei_colorines', etapa: 'Escuelas Infantiles (0–3 años)', nombre: 'C.Pr.E.I. Colorines', tipo: 'Privada autorizada', dir: 'C/ Ronda del Ferrocarril, 14 · 09200 Miranda de Ebro', tel: '680 50 07 24', email: '09012850@educa.jcyl.es', horario: 'Consultar secretaría del centro', web: '' },
