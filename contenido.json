@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "28-12-26 10:03",
+  "ultima_actualizacion": "28-12-26 10:17",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -678,8 +678,8 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT AP-1: 5 tramos afectados",
-      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0 · Daños en infraestructura en Pancorbo, Burgos km 59.0 · Meteorología adversa en Monasterio de Rodilla, Burgos km 20.0 (+1 más).",
+      "titulo": "🚧 DGT AP-1: 4 tramos afectados",
+      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0 · Daños en infraestructura en Pancorbo, Burgos km 59.0 · Meteorología adversa en Monasterio de Rodilla, Burgos km 20.0.",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
       "ambito": "Burgos",
@@ -928,6 +928,17 @@
       "fecha": "2026-12-28"
     },
     {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT N-623: 2 tramos afectados",
+      "descripcion": "Incidencias activas en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3 · Vehículo detenido / averiado en Burgos, Burgos km 1.599.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-28",
+      "tiempo_real": true
+    },
+    {
       "tipo": "ayuda",
       "categoria": "Miranda",
       "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN CUATRO PLAZAS DE ALBAÑIL: DOS POR OPOSICIÓN LIBRE Y DOS POR CONCURSO OPOSICIÓN POR PROMOCIÓN INTERNA DEL AYUNTAMIENTO DE MIRANDA DE EBRO",
@@ -1091,31 +1102,16 @@
       "fecha": "2026-12-28"
     },
     {
-      "tipo": "noticia",
-      "categoria": "Miranda",
-      "titulo": "🏛️ Memoria Histórica: Centro de Interpretación Campo de Concentración",
-      "descripcion": "C.C. Raimundo Porres (C/ República Argentina, 93). Visitas guiadas y exposición permanente. Tel: 647 791 400.",
-      "accion": "Ver horarios y visitas ↗",
-      "enlace": "https://mirandamemoria.es/centro-de-interpretacion/",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-28",
-      "auditado_web": true,
-      "subcategoria": "cultura",
-      "subcategorias": [
-        "cultura"
-      ]
-    },
-    {
       "tipo": "ayuda",
       "categoria": "Miranda",
       "subcategoria": "ayudas",
       "subcategorias": [
         "ayudas"
       ],
-      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE UNA PLAZA DE PROGRAMADOR INFORMÁTICO",
+      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE UNA PLAZA DE NOTIFICADOR/A",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
       "accion": "Ver convocatoria ↗",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-programador-informatico-del-ayuntamiento-de-miranda-de-ebro/",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-notificador-a-del-ayuntamiento-de-miranda-de-ebro/",
       "ambito": "Miranda de Ebro",
       "permanente": true,
       "fecha": "2026-12-28",
@@ -1128,10 +1124,10 @@
       "subcategorias": [
         "ayudas"
       ],
-      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE CUATRO PLAZAS DE LIMPIADOR/A",
+      "titulo": "💼 Empleo Ayto. Miranda: CONVOCATORIA Y BASES OPOSICIÓN LIBRE UNA PLAZA DE PROFESOR DE MÚSICA ESPECIALIDAD OBOE",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
       "accion": "Ver convocatoria ↗",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-cuatro-plazas-de-limpiador-a-del-ayuntamiento-de-miranda-de-ebro/",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-una-plaza-de-profesor-de-musica-especialidad-oboe/",
       "ambito": "Miranda de Ebro",
       "permanente": true,
       "fecha": "2026-12-28",
@@ -1175,10 +1171,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-P-1102: Vehículo detenido / averiado en Aranda de Duero, Burgos km 0.29",
-      "descripcion": "Incidencia activa en BU-P-1102: Vehículo detenido / averiado en Aranda de Duero, Burgos km 0.29.",
+      "titulo": "🚨 DGT CL-632: Vehículo detenido / averiado en Aguilar de Bureba, Burgos km 7.24",
+      "descripcion": "Incidencia activa en CL-632: Vehículo detenido / averiado en Aguilar de Bureba, Burgos km 7.24.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.67749,-3.6995&z=15",
+      "enlace": "https://www.google.com/maps?q=42.59192,-3.342981&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-28",
       "tiempo_real": true
@@ -1219,17 +1215,6 @@
       "fecha": "2026-12-28"
     },
     {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3",
-      "descripcion": "Incidencia activa en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-28",
-      "tiempo_real": true
-    },
-    {
       "titulo": "Libros de Texto 2026/2027 y Guía Compra Educamos (Sagrada Familia)",
       "descripcion": "Compra por lotes en Educamos (pago antes del 3 sept). Dudas: libros@sfm.fundacioneducere.es.",
       "enlace": "https://safamiranda.blogspot.com/p/libros-de-texto.html",
@@ -1256,11 +1241,11 @@
     {
       "tipo": "noticia",
       "categoria": "Miranda",
-      "titulo": "Agenda Miranda: Talleres municipales 2026 2027",
+      "titulo": "Agenda Miranda: Taller fotografia digital enero marzo 2027",
       "descripcion": "Actividad o taller municipal publicado en la agenda oficial de eventos de Miranda de Ebro.",
       "fecha": "2026-12-28",
       "accion": "Consultar horarios e inscripción",
-      "enlace": "https://www.mirandadeebro.es/evento/talleres-municipales-2026-2027/",
+      "enlace": "https://www.mirandadeebro.es/evento/taller-fotografia-digital-enero-marzo-2027/",
       "ambito": "Miranda de Ebro",
       "auditado_web": true,
       "subcategoria": "cultura",
