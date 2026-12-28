@@ -1272,7 +1272,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
       const esMovil = ('ontouchstart' in window || navigator.maxTouchPoints > 0) && window.innerWidth < 900;
       if (!esMovil) {
         e.preventDefault();
-        if (navigator.clipboard) navigator.clipboard.writeText(tel).catch(() => {});
+        
         
       }
     }
@@ -1810,5 +1810,6 @@ window.addEventListener('scroll', function() {
   if (b) b.style.display = (window.scrollY > 350) ? 'inline-flex' : 'none';
 }, { passive: true });
 </script>
+<style>@media(hover:hover)and(pointer:fine){a[href^='tel:']{cursor:default;color:inherit!important;text-decoration:none!important}a[href^='tel:'] .fila-rapida-ico{display:none}}</style>
 </body>
 </html>
