@@ -25,8 +25,8 @@
   },
   "urgencias_016": {
     "archivo": "index.html",
-    "ini": "016",
-    "fin": "112",
-    "hash": "d7004035138503ac22387721b7822b40d6ad02dc9f78e415559cc2bdb144a676"
+    "ini": "function renderTarjetaViolencia()",
+    "fin": "function esItemDeCatBadge(",
+    "hash": "725db2540f8892eadff9467378f7c752fa5aaaa2c769be9f7e0c7b3f4f3fbdfa"
   }
 }
