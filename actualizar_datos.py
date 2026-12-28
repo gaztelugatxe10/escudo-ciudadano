@@ -465,6 +465,26 @@ def obtener_locales_extra_miranda(enlaces_vistos, titulos_vistos):
                 break
     except Exception as e:
         print(f"⚠️ Aviso CD Mirandés: {e}")
+    # 2. Actividades vigentes de Memoria Histórica (mirandamemoria.es/actividades)
+    try:
+        u_mem = "https://mirandamemoria" + ".es/actividades/"
+        rm = urllib.request.urlopen(urllib.request.Request(u_mem, headers=headers), context=ctx, timeout=10).read(1024*1024).decode("utf-8", errors="ignore")
+        for b_act in re.findall(r'data-elementor-type="loop-item".*?</div>\s*</div>\s*</div>', rm, flags=re.S|re.I):
+            mh2 = re.search(r'<h2[^>]*>(.*?)</h2>', b_act, flags=re.S|re.I)
+            mh3 = re.search(r'<h3[^>]*>(.*?)</h3>', b_act, flags=re.S|re.I)
+            ma = re.search(r'href=["\'](https://mirandamemoria\.es/[^"\']+)["\']', b_act, flags=re.I)
+            if not mh2 or not mh3:
+                continue
+            tit_m = re.sub(r'\s+', ' ', _html.unescape(re.sub(r'<[^>]+>', ' ', mh2.group(1)))).strip()
+            per_m = re.sub(r'\s+', ' ', _html.unescape(re.sub(r'<[^>]+>', ' ', mh3.group(1)))).strip()
+            lnk_m = ma.group(1) if ma else u_mem
+            if len(tit_m) < 8 or not any(y in per_m for y in ("2026", "2027")) or lnk_m in enlaces_vistos:
+                continue
+            enlaces_vistos.add(lnk_m)
+            extras.append({"tipo": "noticia", "categoria": "Miranda", "subcategoria": "cultura", "subcategorias": ["cultura"], "titulo": f"🏛️ Memoria Histórica ({per_m}): {tit_m}", "descripcion": "Actividad oficial de la Concejalía de Memoria Histórica de Miranda de Ebro.", "accion": "Ver actividad ↗", "enlace": lnk_m, "ambito": "Miranda de Ebro", "fecha": hoy_str})
+    except Exception:
+        pass
+
     # 3. Empleo y Subvenciones Municipales de Miranda (lectura profunda)
     u_ayto = "https://www.mirandadeebro" + ".es"
     hoy_dt = datetime.now(ZoneInfo("Europe/Madrid")).date()
