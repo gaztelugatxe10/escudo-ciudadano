@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "28-12-26 22:02",
+  "ultima_actualizacion": "28-12-26 22:17",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -676,17 +676,6 @@
       "orden_edu": 47
     },
     {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT N-122: 3 tramos afectados",
-      "descripcion": "Incidencias activas en N-122: Vehículo detenido / averiado en Aranda de Duero, Burgos km 273.601 · Vehículo detenido / averiado en Aranda de Duero, Burgos km 271.189 · Vehículo detenido / averiado en Aranda de Duero, Burgos km 269.903.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.66363,-3.73512&z=13",
-      "ambito": "Burgos",
-      "fecha": "2026-12-28",
-      "tiempo_real": true
-    },
-    {
       "tipo": "ayuda",
       "categoria": "Ayudas",
       "titulo": "Subvenciones para la financiación del programa específico de itinerarios personalizados de inserción sociolaboral para personas con discapacidad (Años 2025 y 2026)",
@@ -1097,10 +1086,10 @@
       "subcategorias": [
         "ayudas"
       ],
-      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE UNA PLAZA DE PROGRAMADOR INFORMÁTICO",
+      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE 1 PLAZA CONSERJE (RESERVADO A DISCAPACIDAD) DEL AYTO. DE MIRANDA DE EBRO",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
       "accion": "Ver convocatoria ↗",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-programador-informatico-del-ayuntamiento-de-miranda-de-ebro/",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-cuatro-plazas-de-limpiador-a-del-ayuntamiento-de-miranda-de-ebro-2/",
       "ambito": "Miranda de Ebro",
       "permanente": true,
       "fecha": "2026-12-28",
@@ -1113,14 +1102,25 @@
       "subcategorias": [
         "ayudas"
       ],
-      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE UNA PLAZA DE NOTIFICADOR/A",
+      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE CUATRO PLAZAS DE LIMPIADOR/A",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
       "accion": "Ver convocatoria ↗",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-notificador-a-del-ayuntamiento-de-miranda-de-ebro/",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-cuatro-plazas-de-limpiador-a-del-ayuntamiento-de-miranda-de-ebro/",
       "ambito": "Miranda de Ebro",
       "permanente": true,
       "fecha": "2026-12-28",
       "auditado_web": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT N-232: Vehículo detenido / averiado en Valle de Valdebezana, Burgos km 554.204",
+      "descripcion": "Incidencia activa en N-232: Vehículo detenido / averiado en Valle de Valdebezana, Burgos km 554.204.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.937054,-3.726408&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-28",
+      "tiempo_real": true
     },
     {
       "titulo": "Comedor Escolar con Cocina Propia (Colegio Sagrados Corazones)",
@@ -1156,6 +1156,17 @@
       "centro_id": "cifp_rioebro",
       "orden_edu": 39,
       "fecha": "2026-12-28"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT N-122: Vehículo detenido / averiado en Aranda de Duero, Burgos km 269.903",
+      "descripcion": "Incidencia activa en N-122: Vehículo detenido / averiado en Aranda de Duero, Burgos km 269.903.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=41.66208,-3.69124&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-28",
+      "tiempo_real": true
     },
     {
       "titulo": "Oferta Formativa 2026/2027 Adultos (CEPA Real Aquende)",
@@ -1230,11 +1241,11 @@
     {
       "tipo": "noticia",
       "categoria": "Miranda",
-      "titulo": "Agenda Miranda: Taller fotografia digital enero marzo 2027",
+      "titulo": "Agenda Miranda: Talleres municipales 2026 2027",
       "descripcion": "Actividad o taller municipal publicado en la agenda oficial de eventos de Miranda de Ebro.",
       "fecha": "2026-12-28",
       "accion": "Consultar horarios e inscripción",
-      "enlace": "https://www.mirandadeebro.es/evento/taller-fotografia-digital-enero-marzo-2027/",
+      "enlace": "https://www.mirandadeebro.es/evento/talleres-municipales-2026-2027/",
       "ambito": "Miranda de Ebro",
       "auditado_web": true,
       "subcategoria": "cultura",
@@ -1310,6 +1321,17 @@
       "centro_id": "ceip_angeles",
       "orden_edu": 35,
       "fecha": "2026-12-28"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT BU-30: Vehículo detenido / averiado en Burgos, Burgos km 24.888",
+      "descripcion": "Incidencia activa en BU-30: Vehículo detenido / averiado en Burgos, Burgos km 24.888.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.37397,-3.6444945&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-28",
+      "tiempo_real": true
     },
     {
       "titulo": "Comedor Escolar: Normas y Solicitud de Plaza (CEIP Cervantes)",
@@ -1919,6 +1941,21 @@
       "centro_id": "ceip_altamira",
       "orden_edu": 30,
       "fecha": "2026-12-28"
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Miranda",
+      "subcategoria": "cultura",
+      "subcategorias": [
+        "cultura"
+      ],
+      "titulo": "🏛️ Memoria Histórica (Octubre a Diciembre de 2026): Visitas al Campo de Concentración",
+      "descripcion": "Actividad oficial de la Concejalía de Memoria Histórica de Miranda de Ebro.",
+      "accion": "Ver actividad ↗",
+      "enlace": "https://mirandamemoria.es/visitas-al-campo-de-concentracion/",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-28",
+      "auditado_web": true
     },
     {
       "titulo": "Madrugadores: Cuota 16 €/mes y Solicitud (CEIP Cervantes)",
