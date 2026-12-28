@@ -54,3 +54,8 @@
 - **Cabecera (`Puente de Carlos III`):** Eliminados los dos triángulos interiores, dejando los 3 arcos transparentes y su huella renovada en `zonas_protegidas.json`.
 - **Etiquetas `NOVEDAD` y separadores:** Las tarjetas nuevas muestran insignia azul `NOVEDAD` arriba del todo bajo `— NOVEDADES (N) —` y `— AVISOS ANTERIORES —`, apagando el globo numérico al entrar.
 - **Marcadores exactos en `zonas_protegidas.json`:** `urgencias_016` ajustado exactamente sobre `renderTarjetaViolencia()`.
+
+## 6. Punto Certificado Actualizado (`v206` — 28/12/2026)
+- **Teléfonos en PC vs. Móvil:** En escritorio (`>=900px`) ocultos los iconos `📞` y subrayados de llamada, neutralizando el clic sin copiar al portapapeles; Android/móvil intacto.
+- **Sello de Propiedad Intelectual (`Gaztelugatxe10`):** Archivo `LICENSE` y cabeceras legales con huella SHA-256 (`523d389952ee13fe6ebcb44ce055bddf49046dc32a93c5d385b49c7d2820e8d8`) incrustadas en `index.html`, `sw.js`, `actualizar_datos.py` y `centros_educacion.js` (`commit 8004249`).
+- **Respaldo físico y modo piloto automático:** Copia completa (proyecto + `~/.ssh` + certificado privado) guardada en USB `MIRANDA_USB` y en papel; app funcionando autónoma cada 15 min.
