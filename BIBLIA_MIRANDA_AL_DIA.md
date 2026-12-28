@@ -48,3 +48,9 @@
 1. **Globitos (`sbadge`) en los botones `2x3`:** Revisar por qué no se muestran los contadores/globitos en los botones `2x3` (`sb-*` / `sb-m-*`) y activarlos limpios.
 2. **Integración en la app (`v185`):** Meter dentro de `index.html` la **Guía Ciudadana completa con ejemplos y pasos de instalación por dispositivo** + los botones directos **Compartir Miranda al Día** e **Instalar App**.
 3. **Seguridad PC Ubuntu:** Revisar llaves SSH (`~/.ssh/`) y credenciales Git locales.
+
+
+## 5. Punto Certificado Actualizado (`v205` — 28/12/2026)
+- **Cabecera (`Puente de Carlos III`):** Eliminados los dos triángulos interiores, dejando los 3 arcos transparentes y su huella renovada en `zonas_protegidas.json`.
+- **Etiquetas `NOVEDAD` y separadores:** Las tarjetas nuevas muestran insignia azul `NOVEDAD` arriba del todo bajo `— NOVEDADES (N) —` y `— AVISOS ANTERIORES —`, apagando el globo numérico al entrar.
+- **Marcadores exactos en `zonas_protegidas.json`:** `urgencias_016` ajustado exactamente sobre `renderTarjetaViolencia()`.

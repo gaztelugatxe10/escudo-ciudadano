@@ -45,3 +45,10 @@
 1. **Globitos (`sbadge`) en los botones `2x3`:** Revisar por qué no se muestran los contadores/globitos en los botones `2x3` (`sb-*` / `sb-m-*`) y activarlos limpios.
 2. **Integración en la app (`v185`):** Meter dentro de `index.html` la **Guía Ciudadana completa con ejemplos y pasos de instalación por dispositivo** + los botones directos **Compartir Miranda al Día** e **Instalar App**.
 3. **Seguridad PC Ubuntu:** Revisar llaves SSH (`~/.ssh/`) y credenciales Git locales.
+
+
+## REGLA DE FUEGO ABSOLUTA (28/12/2026) — CERO MENTIRAS Y CERO TIEMPO PERDIDO
+- **Viabilidad real antes de dar un paso:** Comprobar siempre con datos reales qué es viable y qué no con el hardware y herramientas disponibles.
+- **Si se puede hacer con la calidad esperada, adelante; si no se puede lograr con calidad real, se descarta en el minuto uno.**
+- **Prohibido hacer perder el tiempo** en pruebas a medias, rodeos o soluciones que no van a dar el resultado pedido.
+- **Pedir y buscar toda la información necesaria antes** de ejecutar nada, y pensar/responder siempre en español puro.
