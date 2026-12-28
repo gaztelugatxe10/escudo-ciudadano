@@ -1179,16 +1179,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
       const topeMostrar = Math.min(maxDisponible, LIMITE_VISTA + (window._extraVisibles || 0));
       const visibles = ordenados.slice(0, topeMostrar);
 
-      const _esNov = x => Boolean(window._novSesion && x && x.titulo && window._novSesion.has(x.titulo));
-      const _novs = sinBusq ? ordenados.filter(_esNov) : [];
-      const _listaFinal = _novs.length ? [..._novs, ...visibles.filter(x => !_esNov(x))] : visibles;
-      if (_novs.length) html += '<div style="display:flex;align-items:center;gap:8px;margin:2px 14px 8px;color:#1d4ed8;font-size:0.75rem;font-weight:800;letter-spacing:0.4px;text-transform:uppercase;"><span style="flex:1;height:1px;background:#bfdbfe;"></span><span>Novedades (' + _novs.length + ')</span><span style="flex:1;height:1px;background:#bfdbfe;"></span></div>';
-      let _finNovMostrado = false;
-      _listaFinal.forEach(item => {
-        if (_novs.length && !_finNovMostrado && !_esNov(item)) {
-          _finNovMostrado = true;
-          html += '<div style="display:flex;align-items:center;gap:8px;margin:10px 14px 8px;color:#64748b;font-size:0.72rem;font-weight:700;letter-spacing:0.3px;text-transform:uppercase;"><span style="flex:1;height:1px;background:#e2e8f0;"></span><span>Avisos anteriores</span><span style="flex:1;height:1px;background:#e2e8f0;"></span></div>';
-        }
+      visibles.forEach(item => {
         html += renderTarjeta(item);
       });
 
@@ -1242,7 +1233,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
       return `
         <div class="tarjeta ${catClass}">
           <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:6px;">
-            <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">${(window._novSesion && window._novSesion.has(item.titulo)) ? '<span style="background:#eff6ff;color:#1d4ed8;border:1px solid #93c5fd;border-radius:999px;padding:2px 8px;font-size:0.68rem;font-weight:800;letter-spacing:0.3px;">NOVEDAD</span>' : ''}<span class="etiqueta" style="margin-bottom:0;">${item.categoria}</span>${etiquetaOrigenTarjeta(item)}</div>
+            <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;"><span class="etiqueta" style="margin-bottom:0;">${item.categoria}</span>${etiquetaOrigenTarjeta(item)}</div>
             <span style="font-size:0.75rem; color:#64748b; font-weight:600;">${fechaTexto}</span>
           </div>
           <h2>${escHtml(item.categoria === "Alertas" ? String(item.titulo || "").replace(/^[\p{Extended_Pictographic}\uFE0F\s]+/u, "") : item.titulo)}</h2>
@@ -1420,7 +1411,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
           b.textContent = nuevosAvisables.length > 9 ? '9+' : nuevosAvisables.length;
           b.classList.toggle('visible', nuevosAvisables.length > 0);
         }
-        window._novSesion = window._novSesion || new Set(); nuevosAvisables.forEach(x => { if (x.titulo) { setUnicosApp.add(x.titulo); window._novSesion.add(x.titulo); } });
+        nuevosAvisables.forEach(x => { if (x.titulo) setUnicosApp.add(x.titulo); });
         const subs = cat === 'Ayudas' ? ['todo_el_ano','vivienda','familia','becas','empleo','energia'] : (cat === 'Miranda' ? ['info_local','educacion','cultura','ayudas','bandos','mirandes'] : []);
         subs.forEach(s => {
           const sb = document.getElementById('sbadge-' + cat + '-' + s);
@@ -1475,7 +1466,6 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
     function filtrar(cat) {
       window.scrollTo({ top: 0, behavior: 'smooth' });
       window._extraVisibles = 0;
-      if (window._novSesion && filtroActual && filtroActual !== cat) { datos.filter(i => esItemDeCatBadge(i, filtroActual)).forEach(i => window._novSesion.delete(i.titulo)); }
       filtroActual = cat;
       busquedaActual = '';
       document.getElementById('buscador').value = '';

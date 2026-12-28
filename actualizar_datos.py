@@ -465,21 +465,6 @@ def obtener_locales_extra_miranda(enlaces_vistos, titulos_vistos):
                 break
     except Exception as e:
         print(f"⚠️ Aviso CD Mirandés: {e}")
-    # 2. Centro de Interpretación Campo de Concentración (mirandamemoria.es)
-    u_mem = "https://mirandamemoria" + ".es/centro-de-interpretacion/"
-    if u_mem not in enlaces_vistos:
-        enlaces_vistos.add(u_mem)
-        extras.append({
-            "tipo": "noticia",
-            "categoria": "Miranda",
-            "titulo": "🏛️ Memoria Histórica: Centro de Interpretación Campo de Concentración",
-            "descripcion": "C.C. Raimundo Porres (C/ República Argentina, 93). Visitas guiadas y exposición permanente. Tel: 647 791 400.",
-            "accion": "Ver horarios y visitas ↗",
-            "enlace": u_mem,
-            "ambito": "Miranda de Ebro",
-            "fecha": hoy_str
-        })
-
     # 3. Empleo y Subvenciones Municipales de Miranda (lectura profunda)
     u_ayto = "https://www.mirandadeebro" + ".es"
     hoy_dt = datetime.now(ZoneInfo("Europe/Madrid")).date()
