@@ -1629,9 +1629,8 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
       <strong style="font-size:1.02rem;color:#1e3a8a;">Guía completa · Miranda al Día</strong>
       <button type="button" onclick="document.getElementById('modal-guia-app').style.display='none'" style="background:#1d4ed8;color:#fff;border:none;border-radius:8px;padding:7px 13px;font-weight:700;cursor:pointer;">Cerrar</button>
     </div>
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px;">
-      <button type="button" onclick="compartirAppMiranda()" style="min-height:44px;background:#2563eb;color:#fff;border:none;border-radius:10px;font-weight:800;font-size:0.86rem;cursor:pointer;padding:8px;">Compartir App</button>
-      <button type="button" onclick="instalarAppMiranda()" style="min-height:44px;background:#eff6ff;color:#1d4ed8;border:2px solid #2563eb;border-radius:10px;font-weight:800;font-size:0.86rem;cursor:pointer;padding:8px;">Instalar App</button>
+    <div style="margin-bottom:12px;">
+      <button type="button" onclick="instalarAppMiranda()" style="width:100%;min-height:44px;background:#2563eb;color:#ffffff;border:none;border-radius:10px;font-weight:800;font-size:0.88rem;cursor:pointer;padding:8px;">Instalar App</button>
     </div>
     <div id="aviso-instalar-guia" style="display:none;background:#eff6ff;border:1px solid #93c5fd;border-radius:10px;padding:9px 11px;margin-bottom:10px;font-size:0.84rem;color:#1e3a8a;"></div>
     <p style="font-size:0.88rem;margin-bottom:8px;"><b>1. ¿Qué es y cómo funciona?</b><br>Reúne en un solo sitio las ayudas, empleo público, avisos del Ayuntamiento, colegios, farmacias de guardia y noticias del CD Mirandés desde fuentes oficiales. Arriba verás primero las <b>novedades de los últimos 3 días</b>, después las <b>ayudas continuas</b> y debajo los avisos más recientes. El <b>punto azul</b> indica novedades sin leer.</p>
@@ -1661,11 +1660,6 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
 </div>
 <script>
 function abrirGuiaApp(){ var m=document.getElementById('modal-guia-app'); if(m) m.style.display='flex'; }
-function compartirAppMiranda(){
-  var u = window.location.origin + window.location.pathname;
-  if (navigator.share) { navigator.share({ title: 'Miranda al Día', text: 'Ayudas, empleo público, farmacias de guardia y avisos oficiales de Miranda de Ebro:', url: u }).catch(function(){}); }
-  else if (navigator.clipboard) { navigator.clipboard.writeText(u).then(function(){ var a=document.getElementById('aviso-instalar-guia'); if(a){ a.textContent='Enlace copiado al portapapeles. Ya puedes pegarlo en WhatsApp o correo.'; a.style.display='block'; } }); }
-}
 function instalarAppMiranda(){
   var a=document.getElementById('aviso-instalar-guia');
   if (window.deferredPrompt) { window.deferredPrompt.prompt(); window.deferredPrompt = null; return; }
