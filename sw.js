@@ -1,46 +1,64 @@
-const CACHE_NAME = 'miranda-al-dia-v202';
+const CACHE_NAME = 'miranda-al-dia-v204';
+const CACHE_ESTADO = 'miranda-estado-vistos';
 
-async function aplicarGloboIcono(total, titulosNuevos, permitirAviso) {
+async function aplicarGloboIcono(total, titulosNuevos) {
   try {
     const nTotal = Math.max(0, Number(total) || 0);
-    if (self.registration && typeof self.registration.setAppBadge === 'function') {
+    if (self.registration && 'setAppBadge' in self.registration) {
       if (nTotal > 0) await self.registration.setAppBadge(nTotal);
-      else if (typeof self.registration.clearAppBadge === 'function') await self.registration.clearAppBadge();
+      else if ('clearAppBadge' in self.registration) await self.registration.clearAppBadge();
     }
-    if (nTotal === 0 && self.registration && typeof self.registration.getNotifications === 'function') {
+    if (self.registration && typeof Notification !== 'undefined' && Notification.permission === 'granted') {
       const prev = await self.registration.getNotifications();
       prev.forEach(n => { if ((n.tag || '').startsWith('miranda-')) n.close(); });
-      return;
-    }
-    if (!permitirAviso) {
-      const prev = await self.registration.getNotifications({ tag: 'miranda-resumen' });
-      if (!prev.length) {
-        await self.registration.showNotification('Miranda al Día', {
-          body: nTotal === 1 ? 'Tienes 1 novedad sin leer' : 'Tienes ' + nTotal + ' novedades sin leer',
-          icon: './icono.svg', badge: './icono.svg', tag: 'miranda-resumen', silent: true, data: { url: './' }
-        });
+      if (nTotal > 0) {
+        const tope = Math.min(nTotal, 20), lista = Array.isArray(titulosNuevos) ? titulosNuevos : [];
+        for (let idx = 0; idx < tope; idx++) {
+          const txt = lista[idx] || ('Novedad ciudadana #' + (idx + 1) + ' en Miranda al Día');
+          await self.registration.showNotification('Miranda al Día', {
+            body: txt, icon: './icono.svg', badge: './icono.svg', tag: 'miranda-novedad-' + idx, renotify: false, silent: true, data: { url: './' }
+          });
+          await new Promise(r => setTimeout(r, 80));
+        }
       }
-      return;
     }
-    const lista = Array.isArray(titulosNuevos) ? titulosNuevos.filter(Boolean) : [];
-    if (!lista.length || !self.registration || typeof self.registration.showNotification !== 'function') return;
-    const titulo = lista.length === 1 ? 'Miranda al Día · 1 novedad' : 'Miranda al Día · ' + lista.length + ' novedades';
-    const cuerpo = lista.slice(0, 3).join(' • ');
-    await self.registration.showNotification(titulo, {
-      body: cuerpo, icon: './icono.svg', badge: './icono.svg', tag: 'miranda-novedades', renotify: true, data: { url: './' }
+  } catch (_) {}
+}
+
+async function comprobarNovedadesSegundoPlano() {
+  try {
+    const cEst = await caches.open(CACHE_ESTADO), rV = await cEst.match('/vistos.json');
+    if (!rV) return;
+    const vistos = await rV.json(), res = await fetch('./contenido.json?t=' + Date.now(), { cache: 'no-store' });
+    if (!res || !res.ok) return;
+    const json = await res.json(), datos = json.contenido || [], pendientes = [];
+    ['Alertas', 'Ayudas', 'Miranda'].forEach(cat => {
+      const items = datos.filter(i => cat === 'Miranda' ? (i.categoria === 'Miranda' || (i.categoria === 'Mi Ciudad' && !i.es_guia)) : i.categoria === cat);
+      const arrV = Array.isArray(vistos[cat]) ? vistos[cat] : [];
+      items.forEach(i => { if (i.titulo && !arrV.includes(i.titulo)) pendientes.push(i.titulo); });
     });
-  } catch (e) {}
+    await aplicarGloboIcono(pendientes.length, pendientes);
+  } catch (_) {}
 }
 
 self.addEventListener('install', () => { self.skipWaiting(); });
-
 self.addEventListener('activate', event => {
-  event.waitUntil(
-    caches.keys().then(keys => Promise.all(keys.map(k => caches.delete(k)))).then(() => self.clients.claim())
-  );
+  event.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE_ESTADO).map(k => caches.delete(k)))).then(() => self.clients.claim()));
 });
-
 self.addEventListener('message', event => {
-  const d = event.data || {};
-  if (d.type === 'SYNC_BADGE') event.waitUntil(aplicarGloboIcono(d.total, d.titulos, false));
+  const msg = event.data || {};
+  if (msg.type === 'SYNC_BADGE') {
+    event.waitUntil((async () => {
+      if (msg.vistos) { try { const cEst = await caches.open(CACHE_ESTADO); await cEst.put('/vistos.json', new Response(JSON.stringify(msg.vistos))); } catch (_) {} }
+      await aplicarGloboIcono(Number(msg.total) || 0, msg.titulos || []);
+    })());
+  }
+});
+self.addEventListener('periodicsync', event => { if (event.tag === 'check-novedades') event.waitUntil(comprobarNovedadesSegundoPlano()); });
+self.addEventListener('notificationclick', event => {
+  event.notification.close();
+  event.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then(clis => {
+    for (const c of clis) { if ('focus' in c) return c.focus(); }
+    if (self.clients.openWindow) return self.clients.openWindow('./');
+  }));
 });
