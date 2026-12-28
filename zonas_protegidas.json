@@ -1,0 +1,32 @@
+{
+  "sw_globo_xiaomi": {
+    "archivo": "sw.js",
+    "ini": "async function aplicarGloboIcono",
+    "fin": "self.addEventListener('install'",
+    "hash": "1540a1debeee7f799317d9aa2d13d28e9bea9a9038acb5d4a6e3e6e933d6a37d"
+  },
+  "politica_csp_seguridad": {
+    "archivo": "index.html",
+    "ini": "Content-Security-Policy",
+    "fin": "</head>",
+    "hash": "891b95489f9c3e4a368bd8c2c8d8bd4d6ffc4fc9ae004ebbe3a1c5ec174dbfaf"
+  },
+  "cabecera_5_emblemas": {
+    "archivo": "index.html",
+    "ini": "<header",
+    "fin": "</header>",
+    "hash": "26f878ca0f7a881c7aedd333ac08d86d3cce9a7da4f8372b1e26fb49c62f9619"
+  },
+  "mi_perfil_diseno": {
+    "archivo": "index.html",
+    "ini": "<div id=\"panel-perfil\"",
+    "fin": "<!-- ===== BUSCADOR GLOBAL",
+    "hash": "b4b4c5585400258faf9f0fa5841b33219f52160044d875372da6b92456aa0697"
+  },
+  "urgencias_016": {
+    "archivo": "index.html",
+    "ini": "016",
+    "fin": "112",
+    "hash": "d7004035138503ac22387721b7822b40d6ad02dc9f78e415559cc2bdb144a676"
+  }
+}
