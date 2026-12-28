@@ -1,5 +1,5 @@
 {
-  "ultima_revision": "28-12-26 09:32",
+  "ultima_revision": "28-12-26 09:47",
   "total_items": 222,
   "fuentes": {
     "AEMET": {
@@ -8,7 +8,7 @@
     },
     "DGT": {
       "ok": true,
-      "items": 12
+      "items": 11
     },
     "Ayudas": {
       "ok": true,
@@ -16,7 +16,7 @@
     },
     "Miranda": {
       "ok": true,
-      "items": 40
+      "items": 38
     },
     "Educacion": {
       "ok": true,
