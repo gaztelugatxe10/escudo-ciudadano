@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "29-12-26 22:32",
-  "total_items": 218,
+  "ultima_revision": "29-12-26 22:47",
+  "total_items": 219,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -8,7 +8,7 @@
     },
     "DGT": {
       "ok": true,
-      "items": 8
+      "items": 7
     },
     "Ayudas": {
       "ok": true,
@@ -23,18 +23,11 @@
       "items": 162
     },
     "Enlaces_Web": {
-      "ok": false,
-      "caidos": 1
+      "ok": true,
+      "caidos": 0
     }
   },
-  "enlaces_caidos": [
-    {
-      "titulo": "Quejas y Sugerencias (Atención al usuario — ITM)",
-      "categoria": "Mi Ciudad",
-      "enlace": "https://www.itimiranda.com/itm-quienes-somos/quejas/",
-      "error": "HTTP 500"
-    }
-  ],
+  "enlaces_caidos": [],
   "fallos_seguidos": 0,
   "fallos_fuentes": [],
   "ultima_alarma_ts": 0,
