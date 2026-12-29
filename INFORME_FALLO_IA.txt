@@ -1,4 +1,4 @@
-INFORME MIRANDA AL DIA | SW v161 | Miranda='Mi Ciudad' | Botones: 2x3 (6 Ayudas, 6 Miranda) | Revision: 29-12-26 01:46 | Items: 224
+INFORME MIRANDA AL DIA | SW v161 | Miranda='Mi Ciudad' | Botones: 2x3 (6 Ayudas, 6 Miranda) | Revision: 29-12-26 02:03 | Items: 223
 Repo: gaztelugatxe10/escudo-ciudadano | Despertador: cron-job.org -> workflow_dispatch (actualizar.yml)
 Fallos seguidos: 0 | Enlaces caidos:
 - Ayudas complementarias a estudiantes universitarios beneficiarios de b -> HTTP 404
