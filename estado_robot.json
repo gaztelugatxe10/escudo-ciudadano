@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "29-12-26 21:50",
-  "total_items": 218,
+  "ultima_revision": "29-12-26 22:02",
+  "total_items": 217,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -8,7 +8,7 @@
     },
     "DGT": {
       "ok": true,
-      "items": 6
+      "items": 7
     },
     "Ayudas": {
       "ok": true,
@@ -23,25 +23,12 @@
       "items": 162
     },
     "Enlaces_Web": {
-      "ok": false,
-      "caidos": 2
+      "ok": true,
+      "caidos": 0
     }
   },
-  "enlaces_caidos": [
-    {
-      "titulo": "Quejas y Sugerencias (Atención al usuario — ITM)",
-      "categoria": "Mi Ciudad",
-      "enlace": "https://www.itimiranda.com/itm-quienes-somos/quejas/",
-      "error": "HTTP 500"
-    },
-    {
-      "titulo": "Servicio de Restaurante (ITM Miranda)",
-      "categoria": "Mi Ciudad",
-      "enlace": "https://www.itimiranda.com/otros-servicios/servicio-de-restaurante/",
-      "error": "HTTP 500"
-    }
-  ],
-  "fallos_seguidos": 1,
+  "enlaces_caidos": [],
+  "fallos_seguidos": 0,
   "fallos_fuentes": [],
   "ultima_alarma_ts": 0,
   "urls_descartadas": {
