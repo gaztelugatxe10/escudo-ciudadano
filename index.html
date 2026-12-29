@@ -1755,6 +1755,16 @@ async function validarPassAdmin() {
   if (n >= 3) { localStorage.setItem('mad_bloqueo_ts', String(Date.now() + 900000)); localStorage.removeItem('mad_intentos_fallidos'); }
   alert('❌ Contraseña incorrecta (' + n + '/3).');
 }
+function compartirAvisoUrgenteVivo() {
+  const a = window._avisoUrgenteActual || {};
+  compartirTarjeta('🚨 ' + (a.tit || 'Aviso urgente Miranda') + (a.des ? ' — ' + a.des : ''), window.location.href);
+}
+function cerrarAvisoUrgenteVivo() {
+  const a = window._avisoUrgenteActual || {};
+  if (a.exp) sessionStorage.setItem('mad_av_visto', a.exp);
+  const b = document.getElementById('banner-urgente-vivo');
+  if (b) { b.style.display = 'none'; b.innerHTML = ''; }
+}
 async function comprobarAvisoUrgente() {
   try {
     const r = await fetch('./aviso_urgente.json?t=' + Date.now(), { cache: 'no-store' });
@@ -1764,11 +1774,12 @@ async function comprobarAvisoUrgente() {
     if (av && av.activo === true && Number(av.expira_ts || 0) > Date.now() / 1000 && av.titulo && sessionStorage.getItem('mad_av_visto') !== String(av.expira_ts)) {
       const tit = escHtml(String(av.titulo).slice(0, 120)), des = escHtml(String(av.descripcion || '').slice(0, 400));
       box.style.display = 'block';
+      window._avisoUrgenteActual = { tit: String(av.titulo).slice(0, 120), des: String(av.descripcion || '').slice(0, 400), exp: String(av.expira_ts) };
       box.innerHTML = '<div style="background:#dc2626;color:#fff;border-radius:12px;padding:12px 14px;box-shadow:0 4px 12px rgba(220,38,38,0.25);">'
         + '<div style="font-weight:800;font-size:0.95rem;margin-bottom:4px;">🚨 ' + tit + '</div>'
         + '<div style="font-size:0.86rem;line-height:1.4;margin-bottom:8px;">' + des + '</div>'
-        + '<div style="display:flex;gap:8px;flex-wrap:wrap;"><button type="button" onclick="compartirTarjeta(' + JSON.stringify(String(av.titulo).slice(0, 120)) + ', window.location.href)" style="background:#fff;color:#dc2626;border:none;padding:6px 10px;border-radius:7px;font-weight:700;font-size:0.8rem;cursor:pointer;">Compartir aviso</button>'
-        + '<button type="button" onclick="sessionStorage.setItem(\'mad_av_visto\', ' + JSON.stringify(String(av.expira_ts)) + ');document.getElementById(\'banner-urgente-vivo\').style.display=\'none\';" style="background:rgba(255,255,255,0.2);color:#fff;border:1px solid #fff;padding:6px 10px;border-radius:7px;font-weight:700;font-size:0.8rem;cursor:pointer;">Entendido</button></div></div>';
+        + '<div style="display:flex;gap:8px;flex-wrap:wrap;"><button type="button" onclick="compartirAvisoUrgenteVivo()" style="background:#fff;color:#dc2626;border:none;padding:6px 10px;border-radius:7px;font-weight:700;font-size:0.8rem;cursor:pointer;">Compartir aviso</button>'
+        + '<button type="button" onclick="cerrarAvisoUrgenteVivo()" style="background:rgba(255,255,255,0.2);color:#fff;border:1px solid #fff;padding:6px 10px;border-radius:7px;font-weight:700;font-size:0.8rem;cursor:pointer;">Entendido</button></div></div>';
     } else { box.style.display = 'none'; box.innerHTML = ''; }
   } catch (e) {}
 }
