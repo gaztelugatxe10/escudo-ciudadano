@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "29-12-26 01:18",
-  "total_items": 151,
+  "ultima_revision": "29-12-26 01:32",
+  "total_items": 192,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -12,15 +12,15 @@
     },
     "Ayudas": {
       "ok": true,
-      "items": 42
+      "items": 43
     },
     "Miranda": {
       "ok": true,
-      "items": 38
+      "items": 37
     },
     "Educacion": {
       "ok": true,
-      "items": 96
+      "items": 140
     },
     "Enlaces_Web": {
       "ok": false,
@@ -266,6 +266,8 @@
     "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285610474958/Propuesta": "2026-12-29",
     "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285687929135/Propuesta": "2026-12-29",
     "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285324637348/Propuesta": "2026-12-29",
-    "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285675176142/Propuesta": "2026-12-29"
+    "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285675176142/Propuesta": "2026-12-29",
+    "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285483491922/Propuesta": "2026-12-29",
+    "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285648993722/Propuesta": "2026-12-29"
   }
 }
