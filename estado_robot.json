@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "29-12-26 17:03",
-  "total_items": 220,
+  "ultima_revision": "29-12-26 17:17",
+  "total_items": 219,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -8,7 +8,7 @@
     },
     "DGT": {
       "ok": true,
-      "items": 11
+      "items": 10
     },
     "Ayudas": {
       "ok": true,
@@ -23,18 +23,11 @@
       "items": 162
     },
     "Enlaces_Web": {
-      "ok": false,
-      "caidos": 1
+      "ok": true,
+      "caidos": 0
     }
   },
-  "enlaces_caidos": [
-    {
-      "titulo": "🏥 Sacyl: Cita Previa Centro de Salud (Miranda Este / Oeste) y Vacunaci",
-      "categoria": "Ayudas",
-      "enlace": "https://saludcastillayleon.es",
-      "error": "Remote end closed connection without response"
-    }
-  ],
+  "enlaces_caidos": [],
   "fallos_seguidos": 0,
   "fallos_fuentes": [],
   "ultima_alarma_ts": 0,
