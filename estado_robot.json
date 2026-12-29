@@ -1,5 +1,5 @@
 {
-  "ultima_revision": "29-12-26 21:03",
+  "ultima_revision": "29-12-26 21:17",
   "total_items": 218,
   "fuentes": {
     "AEMET": {
@@ -8,7 +8,7 @@
     },
     "DGT": {
       "ok": true,
-      "items": 7
+      "items": 6
     },
     "Ayudas": {
       "ok": true,
@@ -16,25 +16,18 @@
     },
     "Miranda": {
       "ok": true,
-      "items": 37
+      "items": 38
     },
     "Educacion": {
       "ok": true,
       "items": 162
     },
     "Enlaces_Web": {
-      "ok": false,
-      "caidos": 1
+      "ok": true,
+      "caidos": 0
     }
   },
-  "enlaces_caidos": [
-    {
-      "titulo": "Prácticas en Empresa (FFE) y Régimen Intensivo (ITM)",
-      "categoria": "Mi Ciudad",
-      "enlace": "https://www.itimiranda.com/ofertas-ffe/",
-      "error": "HTTP 500"
-    }
-  ],
+  "enlaces_caidos": [],
   "fallos_seguidos": 0,
   "fallos_fuentes": [],
   "ultima_alarma_ts": 0,
