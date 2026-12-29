@@ -1693,7 +1693,6 @@ async function abrirAdmin() {
       <p style="font-size:0.9rem;color:#334155;">Introduce tu contraseña privada de administración:</p>
       <input id="adm-pass" type="password" placeholder="Contraseña" style="width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;margin-bottom:10px;">
       <button type="button" onclick="validarPassAdmin()" style="width:100%;background:#2563eb;color:#fff;border:none;padding:10px;border-radius:8px;font-weight:700;cursor:pointer;">Entrar</button>
-      <button type="button" onclick="if(confirm('¿Restablecer contraseña en este móvil?')){localStorage.removeItem('mad_admin_hash');abrirAdmin();}" style="margin-top:8px;background:transparent;border:none;color:#64748b;font-size:0.78rem;text-decoration:underline;cursor:pointer;">He olvidado mi contraseña en este móvil</button>
     ` : `
       <p style="font-size:0.9rem;color:#334155;"><b>Primera vez en este móvil:</b> crea tu contraseña privada (se guarda cifrada solo en tu teléfono):</p>
       <input id="adm-new1" type="password" placeholder="Nueva contraseña (mín. 4 caracteres)" style="width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;margin-bottom:8px;">
