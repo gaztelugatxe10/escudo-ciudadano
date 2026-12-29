@@ -725,6 +725,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
     <button type="button" class="sub-pill-m" onclick="filtrarSubMiranda('bandos', this)">Bandos<span class="sbadge" id="sbadge-Miranda-bandos"></span></button>
     <button type="button" class="sub-pill-m" onclick="filtrarSubMiranda('mirandes', this)">Mirandés<span class="sbadge" id="sbadge-Miranda-mirandes"></span></button>
   </div>
+  <div id="banner-urgente-vivo" style="display:none;max-width:600px;margin:10px auto 4px;padding:0 16px;position:relative;z-index:2;"></div>
   <main id="contenedor-tarjetas"></main>
   <div id="sello-global-pie" style="max-width:600px;margin:0 auto 48px;padding:0 16px;position:relative;z-index:1;"><div style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:9px 11px;font-size:0.78rem;color:#1e3a8a;margin:12px 0 6px;text-align:left;"><b>🛡️ Información ciudadana verificada:</b> Sin registro, sin cookies rastreadoras y 100 % conectada a organismos oficiales públicos.</div></div>
   <footer id="pie-actualizacion" style="text-align:center; font-size:clamp(0.72rem, 3.1vw, 0.84rem); font-weight:700; color:#334155; position:relative; z-index:1; margin-top:-44px; padding:6px 12px 86px; white-space:nowrap;">Última revisión: cargando...</footer>
@@ -1798,6 +1799,7 @@ async function publicarAvisoUrgente(retirar = false) {
   alert(p.ok ? '✅ Aviso urgente publicado en Miranda.' : '❌ Error al publicar (' + p.status + ').');
 }
 if (location.search.includes('admin=1')) setTimeout(abrirAdmin, 400);
+comprobarAvisoUrgente(); setInterval(comprobarAvisoUrgente, 90000);
 </script>
 
 <script>    (function(){
