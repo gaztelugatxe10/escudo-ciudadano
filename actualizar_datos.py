@@ -810,9 +810,13 @@ def auditar_enlaces_y_guardar_salud(datos, ahora_es):
         vistos_audit.add(url)
         ok, detalle = verificar_enlace_ligero(url)
         if ok:
-            item.pop('link_caido', None)
+            for x in datos:
+                if x.get('enlace') == url: x.pop('link_caido', None)
+        elif '404' in str(detalle) or '410' in str(detalle):
+            datos[:] = [x for x in datos if x.get('enlace') != url]
         else:
-            item['link_caido'] = True
+            for x in datos:
+                if x.get('enlace') == url: x['link_caido'] = True
             enlaces_caidos.append({
                 "titulo": item.get('titulo', '')[:70],
                 "categoria": item.get('categoria', ''),

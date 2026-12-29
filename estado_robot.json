@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "29-12-26 02:47",
-  "total_items": 222,
+  "ultima_revision": "29-12-26 02:51",
+  "total_items": 218,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -12,7 +12,7 @@
     },
     "Ayudas": {
       "ok": true,
-      "items": 43
+      "items": 42
     },
     "Miranda": {
       "ok": true,
@@ -20,21 +20,14 @@
     },
     "Educacion": {
       "ok": true,
-      "items": 165
+      "items": 162
     },
     "Enlaces_Web": {
-      "ok": false,
-      "caidos": 1
+      "ok": true,
+      "caidos": 0
     }
   },
-  "enlaces_caidos": [
-    {
-      "titulo": "Ayudas complementarias a estudiantes universitarios beneficiarios de b",
-      "categoria": "Ayudas",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285579048902/Propuesta",
-      "error": "HTTP 404"
-    }
-  ],
+  "enlaces_caidos": [],
   "fallos_seguidos": 0,
   "fallos_fuentes": [],
   "ultima_alarma_ts": 0,

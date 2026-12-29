@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "29-12-26 02:47",
+  "ultima_actualizacion": "29-12-26 02:51",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -890,22 +890,6 @@
     {
       "tipo": "ayuda",
       "categoria": "Miranda",
-      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE 1 PLAZA CONSERJE (RESERVADO A DISCAPACIDAD) DEL AYTO. DE MIRANDA DE EBRO",
-      "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
-      "fecha": "2026-12-29",
-      "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-cuatro-plazas-de-limpiador-a-del-ayuntamiento-de-miranda-de-ebro-2/",
-      "ambito": "Miranda de Ebro",
-      "permanente": true,
-      "auditado_web": true,
-      "subcategoria": "ayudas",
-      "subcategorias": [
-        "ayudas"
-      ]
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Miranda",
       "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN CUATRO PLAZAS DE ALBAÑIL: DOS POR OPOSICIÓN LIBRE Y DOS POR CONCURSO OPOSICIÓN POR PROMOCIÓN INTERNA DEL AYUNTAMIENTO DE MIRANDA DE EBRO",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
       "fecha": "2026-12-29",
@@ -1077,6 +1061,22 @@
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
       "accion": "Ver convocatoria ↗",
       "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-cuatro-plazas-de-limpiador-a-del-ayuntamiento-de-miranda-de-ebro/",
+      "ambito": "Miranda de Ebro",
+      "permanente": true,
+      "fecha": "2026-12-29",
+      "auditado_web": true
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Miranda",
+      "subcategoria": "ayudas",
+      "subcategorias": [
+        "ayudas"
+      ],
+      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE UNA PLAZA DE NOTIFICADOR/A",
+      "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
+      "accion": "Ver convocatoria ↗",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-notificador-a-del-ayuntamiento-de-miranda-de-ebro/",
       "ambito": "Miranda de Ebro",
       "permanente": true,
       "fecha": "2026-12-29",
@@ -2727,73 +2727,6 @@
       "centro_id": "eoi_miranda",
       "orden_edu": 20,
       "fecha": "2026-12-29"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Ayudas complementarias a estudiantes universitarios beneficiarios de becas Erasmus+ (Curso Académico 2025/2026)",
-      "descripcion": "Aviso oficial publicado en fuente verificada.",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285579048902/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-29",
-      "subcategorias": [
-        "todo_el_ano",
-        "becas"
-      ],
-      "subcategoria": "todo_el_ano",
-      "link_caido": true
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Ayudas complementarias a estudiantes universitarios beneficiarios de becas Erasmus+ (Curso Académico 2025/2026)",
-      "descripcion": "Aviso oficial publicado en fuente verificada.",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285579048902/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-29",
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "link_caido": true,
-      "centro_id": "ies_urbina",
-      "orden_edu": 47
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Ayudas complementarias a estudiantes universitarios beneficiarios de becas Erasmus+ (Curso Académico 2025/2026)",
-      "descripcion": "Aviso oficial publicado en fuente verificada.",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285579048902/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-29",
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "link_caido": true,
-      "centro_id": "ies_obarenes",
-      "orden_edu": 47
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Ayudas complementarias a estudiantes universitarios beneficiarios de becas Erasmus+ (Curso Académico 2025/2026)",
-      "descripcion": "Aviso oficial publicado en fuente verificada.",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285579048902/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-29",
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "link_caido": true,
-      "centro_id": "col_sscc",
-      "orden_edu": 47
     },
     {
       "tipo": "alerta",
