@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "29-12-26 02:32",
+  "ultima_actualizacion": "29-12-26 02:47",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1073,26 +1073,10 @@
       "subcategorias": [
         "ayudas"
       ],
-      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE UNA PLAZA DE PROGRAMADOR INFORMÁTICO",
+      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE CUATRO PLAZAS DE LIMPIADOR/A",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
       "accion": "Ver convocatoria ↗",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-programador-informatico-del-ayuntamiento-de-miranda-de-ebro/",
-      "ambito": "Miranda de Ebro",
-      "permanente": true,
-      "fecha": "2026-12-29",
-      "auditado_web": true
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Miranda",
-      "subcategoria": "ayudas",
-      "subcategorias": [
-        "ayudas"
-      ],
-      "titulo": "💼 Empleo Ayto. Miranda: CONVOCATORIA Y BASES OPOSICIÓN LIBRE UNA PLAZA DE PROFESOR DE MÚSICA ESPECIALIDAD OBOE",
-      "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
-      "accion": "Ver convocatoria ↗",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-una-plaza-de-profesor-de-musica-especialidad-oboe/",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-cuatro-plazas-de-limpiador-a-del-ayuntamiento-de-miranda-de-ebro/",
       "ambito": "Miranda de Ebro",
       "permanente": true,
       "fecha": "2026-12-29",
@@ -1143,6 +1127,17 @@
       "centro_id": "cepa_aquende",
       "orden_edu": 48,
       "fecha": "2026-12-29"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT BU-735: Vehículo detenido / averiado en Miranda de Ebro, Burgos km 3.173",
+      "descripcion": "Incidencia activa en BU-735: Vehículo detenido / averiado en Miranda de Ebro, Burgos km 3.173.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.663223,-2.9212093&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-29",
+      "tiempo_real": true
     },
     {
       "titulo": "Comedor Escolar y Programa Activa-Madrugadores (Sagrada Familia)",
@@ -1206,11 +1201,11 @@
     {
       "tipo": "noticia",
       "categoria": "Miranda",
-      "titulo": "Agenda Miranda: Taller fotografia digital enero marzo 2027",
+      "titulo": "Agenda Miranda: Talleres municipales 2026 2027",
       "descripcion": "Actividad o taller municipal publicado en la agenda oficial de eventos de Miranda de Ebro.",
       "fecha": "2026-12-29",
       "accion": "Consultar horarios e inscripción",
-      "enlace": "https://www.mirandadeebro.es/evento/taller-fotografia-digital-enero-marzo-2027/",
+      "enlace": "https://www.mirandadeebro.es/evento/talleres-municipales-2026-2027/",
       "ambito": "Miranda de Ebro",
       "auditado_web": true,
       "subcategoria": "cultura",
@@ -1883,6 +1878,21 @@
       "fecha": "2026-12-29"
     },
     {
+      "tipo": "noticia",
+      "categoria": "Miranda",
+      "subcategoria": "cultura",
+      "subcategorias": [
+        "cultura"
+      ],
+      "titulo": "🏛️ Memoria Histórica (Octubre a Diciembre de 2026): Visitas al Campo de Concentración",
+      "descripcion": "Actividad oficial de la Concejalía de Memoria Histórica de Miranda de Ebro.",
+      "accion": "Ver actividad ↗",
+      "enlace": "https://mirandamemoria.es/visitas-al-campo-de-concentracion/",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-29",
+      "auditado_web": true
+    },
+    {
       "titulo": "Madrugadores: Cuota 16 €/mes y Solicitud (CEIP Cervantes)",
       "descripcion": "Enviar impreso a 09003861@educa.jcyl.es y madrugadorescervantes@gmail.com.",
       "enlace": "https://ceip-cervantes.centros.educa.jcyl.es/sitio/upload/SOLICITUD_PLAZA_MADRUGADORES.pdf",
@@ -2396,6 +2406,160 @@
       "categoria": "Mi Ciudad",
       "subcategoria": "educacion",
       "centro_id": "ceip_lacharca",
+      "orden_edu": 40,
+      "fecha": "2026-12-29"
+    },
+    {
+      "titulo": "Horario del centro (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=4&wid_item=51",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 20,
+      "fecha": "2026-12-29"
+    },
+    {
+      "titulo": "Horario de secretaría (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=4&wid_item=53",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 20,
+      "fecha": "2026-12-29"
+    },
+    {
+      "titulo": "Calendario escolar (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=4&wid_item=54",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 20,
+      "fecha": "2026-12-29"
+    },
+    {
+      "titulo": "Horario de las Sesiones (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=4&wid_item=189",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 20,
+      "fecha": "2026-12-29"
+    },
+    {
+      "titulo": "Libros de Texto Curso 2026 / 2027 (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=8&wid_item=178",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 40,
+      "fecha": "2026-12-29"
+    },
+    {
+      "titulo": "Escolarización Extraordinaria (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=37&wid_item=196",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 50,
+      "fecha": "2026-12-29"
+    },
+    {
+      "titulo": "Admisión 2026/2027 (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=18&wid_item=176",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 50,
+      "fecha": "2026-12-29"
+    },
+    {
+      "titulo": "Calendario de admisión (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=18&wid_item=186",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 50,
+      "fecha": "2026-12-29"
+    },
+    {
+      "titulo": "Baremo (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=18&wid_item=187",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 20,
+      "fecha": "2026-12-29"
+    },
+    {
+      "titulo": "Tutorial Admisión (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=18&wid_item=191",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 50,
+      "fecha": "2026-12-29"
+    },
+    {
+      "titulo": "Comedor escolar (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=7&wid_item=67",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 30,
+      "fecha": "2026-12-29"
+    },
+    {
+      "titulo": "Madrugadores (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=7&wid_item=130",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 30,
+      "fecha": "2026-12-29"
+    },
+    {
+      "titulo": "Ayudas de Comedor (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=27&wid_item=132",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 40,
+      "fecha": "2026-12-29"
+    },
+    {
+      "titulo": "Ayudas de libros y material educación infantil (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=27&wid_item=181",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
       "orden_edu": 40,
       "fecha": "2026-12-29"
     },
