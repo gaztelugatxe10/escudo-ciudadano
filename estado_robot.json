@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "29-12-26 11:33",
-  "total_items": 222,
+  "ultima_revision": "29-12-26 11:47",
+  "total_items": 221,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -16,19 +16,32 @@
     },
     "Miranda": {
       "ok": true,
-      "items": 39
+      "items": 38
     },
     "Educacion": {
       "ok": true,
       "items": 162
     },
     "Enlaces_Web": {
-      "ok": true,
-      "caidos": 0
+      "ok": false,
+      "caidos": 2
     }
   },
-  "enlaces_caidos": [],
-  "fallos_seguidos": 0,
+  "enlaces_caidos": [
+    {
+      "titulo": "FP Dual (Formación compartida centro y empresa — ITM)",
+      "categoria": "Mi Ciudad",
+      "enlace": "https://www.itimiranda.com/que-es-formacion-profesional/fp-dual/",
+      "error": "HTTP 500"
+    },
+    {
+      "titulo": "Otros Servicios y Alquiler de Espacios para Reuniones/Charlas (ITM)",
+      "categoria": "Mi Ciudad",
+      "enlace": "https://www.itimiranda.com/otros-servicios/",
+      "error": "HTTP 500"
+    }
+  ],
+  "fallos_seguidos": 1,
   "fallos_fuentes": [],
   "ultima_alarma_ts": 0,
   "urls_descartadas": {
