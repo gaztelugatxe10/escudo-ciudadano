@@ -69,8 +69,9 @@ AYUDAS_FIJAS = [
         "titulo": "Bono Social Eléctrico - Descuento en factura de la luz para consumidores vulnerables",
         "descripcion": "Ayuda fija: Descuento del 25%-100% en factura eléctrica para consumidores vulnerables, severamente vulnerables y en riesgo de exclusión. Renovado automáticamente cada 2 años.",
         "accion": "Ver en fuente oficial ↗",
-        "enlace": "https://www.bonosocial.gob.es",
-        "ambito": "Nacional"
+        "enlace": "https://bonosocial.gob.es",
+        "ambito": "Nacional",
+        "permanente": True
     },
     {
         "tipo": "ayuda",
@@ -798,17 +799,20 @@ def verificar_enlace_ligero(url):
         return False, err[:90]
 
 def auditar_enlaces_y_guardar_salud(datos, ahora_es):
+    from concurrent.futures import ThreadPoolExecutor
     enlaces_caidos = []
-    # Comprobar guias, alertas activas y las 25 novedades mas recientes
-    candidatos = [i for i in datos if i.get('categoria') in ('Guías', 'Alertas', 'Miranda', 'Mi Ciudad')][:35]
-    candidatos += [i for i in datos if i.get('categoria') == 'Ayudas'][:15]
-    vistos_audit = set()
-    for item in candidatos:
+    urls_unicas = []
+    rep_por_url = {}
+    for item in datos:
         url = item.get('enlace', '')
-        if not url or url in vistos_audit:
-            continue
-        vistos_audit.add(url)
-        ok, detalle = verificar_enlace_ligero(url)
+        if url and url not in rep_por_url:
+            rep_por_url[url] = item
+            urls_unicas.append(url)
+    vistos_audit = set(urls_unicas)
+    with ThreadPoolExecutor(max_workers=12) as pool:
+        resultados_audit = list(pool.map(verificar_enlace_ligero, urls_unicas))
+    for url, (ok, detalle) in zip(urls_unicas, resultados_audit):
+        item = rep_por_url[url]
         if ok:
             for x in datos:
                 if x.get('enlace') == url: x.pop('link_caido', None)

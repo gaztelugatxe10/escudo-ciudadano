@@ -1,5 +1,5 @@
 {
-  "ultima_revision": "29-12-26 07:03",
+  "ultima_revision": "29-12-26 07:13",
   "total_items": 217,
   "fuentes": {
     "AEMET": {
@@ -8,7 +8,7 @@
     },
     "DGT": {
       "ok": true,
-      "items": 5
+      "items": 6
     },
     "Ayudas": {
       "ok": true,
@@ -16,19 +16,32 @@
     },
     "Miranda": {
       "ok": true,
-      "items": 38
+      "items": 37
     },
     "Educacion": {
       "ok": true,
       "items": 162
     },
     "Enlaces_Web": {
-      "ok": true,
-      "caidos": 0
+      "ok": false,
+      "caidos": 2
     }
   },
-  "enlaces_caidos": [],
-  "fallos_seguidos": 0,
+  "enlaces_caidos": [
+    {
+      "titulo": "🚗 DGT: Puntos del Carné, Multas, Cambio de Domicilio Vehículo y Cita B",
+      "categoria": "Miranda",
+      "enlace": "https://www.dgt.gob.es",
+      "error": "<urlopen error [Errno -5] No address associated with hostname>"
+    },
+    {
+      "titulo": "🛡️ Seguridad Social (Importass): Vida Laboral, Jubilación y Complement",
+      "categoria": "Ayudas",
+      "enlace": "https://www.seg-social.gob.es",
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    }
+  ],
+  "fallos_seguidos": 1,
   "fallos_fuentes": [],
   "ultima_alarma_ts": 0,
   "urls_descartadas": {
