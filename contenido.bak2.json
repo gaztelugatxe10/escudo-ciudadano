@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "29-12-26 06:32",
+  "ultima_actualizacion": "29-12-26 06:47",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -14,8 +14,7 @@
       "subcategorias": [
         "empleo"
       ],
-      "subcategoria": "empleo",
-      "link_caido": true
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -30,8 +29,7 @@
       "subcategorias": [
         "vivienda"
       ],
-      "subcategoria": "vivienda",
-      "link_caido": true
+      "subcategoria": "vivienda"
     },
     {
       "tipo": "ayuda",
@@ -46,8 +44,7 @@
       "subcategorias": [
         "empleo"
       ],
-      "subcategoria": "empleo",
-      "link_caido": true
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -62,8 +59,7 @@
       "subcategorias": [
         "familia"
       ],
-      "subcategoria": "familia",
-      "link_caido": true
+      "subcategoria": "familia"
     },
     {
       "tipo": "ayuda",
@@ -78,8 +74,7 @@
       "subcategorias": [
         "becas"
       ],
-      "subcategoria": "becas",
-      "link_caido": true
+      "subcategoria": "becas"
     },
     {
       "tipo": "ayuda",
@@ -94,8 +89,7 @@
       "subcategorias": [
         "empleo"
       ],
-      "subcategoria": "empleo",
-      "link_caido": true
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -110,8 +104,7 @@
       "subcategorias": [
         "empleo"
       ],
-      "subcategoria": "empleo",
-      "link_caido": true
+      "subcategoria": "empleo"
     },
     {
       "tipo": "ayuda",
@@ -128,8 +121,7 @@
       ],
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
-      "orden_edu": 47,
-      "link_caido": true
+      "orden_edu": 47
     },
     {
       "tipo": "ayuda",
@@ -146,8 +138,7 @@
       ],
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
-      "orden_edu": 47,
-      "link_caido": true
+      "orden_edu": 47
     },
     {
       "tipo": "ayuda",
@@ -164,23 +155,7 @@
       ],
       "subcategoria": "educacion",
       "centro_id": "col_sscc",
-      "orden_edu": 47,
-      "link_caido": true
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones destinadas a favorecer la digitalización básica en las microempresas de Castilla y León",
-      "descripcion": "⏳ Plazo hasta 15/02/2027 · Concesión de subvenciones, en régimen de concurrencia no competitiva atendiendo a su orden de presentación, destinadas a financiar los proyectos de digitalización básica en las microempresas de Castilla y León.",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285693554264/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-29",
-      "auditado_web": true,
-      "subcategorias": [
-        "empleo"
-      ],
-      "subcategoria": "empleo"
+      "orden_edu": 47
     },
     {
       "tipo": "ayuda",
@@ -446,7 +421,8 @@
       "ambito": "Castilla y León",
       "fecha": "2026-12-20",
       "subcategorias": [
-        "empleo"
+        "empleo",
+        "becas"
       ],
       "subcategoria": "empleo",
       "auditado_web": true
@@ -485,6 +461,193 @@
     },
     {
       "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ceip_anduva",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ceip_cervantes",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ceip_lacharca",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ceip_matillas",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ceip_angeles",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ceip_principe",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ceip_altamira",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "col_safam",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "col_sscc",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ies_urbina",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
+      "descripcion": "⏳ Plazo hasta 29/01/2027 · Actualidad oficial",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2026-12-20",
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "auditado_web": true,
+      "centro_id": "ies_obarenes",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
       "categoria": "Ayudas",
       "titulo": "Subvenciones para la financiación del programa específico de itinerarios personalizados de inserción sociolaboral para personas con discapacidad (Años 2025 y 2026)",
       "descripcion": "Convocar para los años 2025 y 2026, en régimen de concesión directa, subvenciones destinadas a la financiación de los gastos derivados del desarrollo del programa de itinerarios personalizados de inclusión sociolabora...",
@@ -497,8 +660,7 @@
         "todo_el_ano",
         "empleo"
       ],
-      "subcategoria": "todo_el_ano",
-      "link_caido": true
+      "subcategoria": "todo_el_ano"
     },
     {
       "tipo": "ayuda",
@@ -514,8 +676,7 @@
         "todo_el_ano",
         "familia"
       ],
-      "subcategoria": "todo_el_ano",
-      "link_caido": true
+      "subcategoria": "todo_el_ano"
     },
     {
       "tipo": "ayuda",
@@ -531,8 +692,7 @@
         "todo_el_ano",
         "salud"
       ],
-      "subcategoria": "todo_el_ano",
-      "link_caido": true
+      "subcategoria": "todo_el_ano"
     },
     {
       "tipo": "ayuda",
@@ -548,8 +708,7 @@
         "todo_el_ano",
         "empleo"
       ],
-      "subcategoria": "todo_el_ano",
-      "link_caido": true
+      "subcategoria": "todo_el_ano"
     },
     {
       "tipo": "ayuda",
@@ -898,10 +1057,10 @@
       "subcategorias": [
         "ayudas"
       ],
-      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE 1 PLAZA CONSERJE (RESERVADO A DISCAPACIDAD) DEL AYTO. DE MIRANDA DE EBRO",
+      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE UNA PLAZA DE PROGRAMADOR INFORMÁTICO",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
       "accion": "Ver convocatoria ↗",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-cuatro-plazas-de-limpiador-a-del-ayuntamiento-de-miranda-de-ebro-2/",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-programador-informatico-del-ayuntamiento-de-miranda-de-ebro/",
       "ambito": "Miranda de Ebro",
       "permanente": true,
       "fecha": "2026-12-29",
@@ -914,10 +1073,10 @@
       "subcategorias": [
         "ayudas"
       ],
-      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE CUATRO PLAZAS DE LIMPIADOR/A",
+      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE UNA PLAZA DE NOTIFICADOR/A",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
       "accion": "Ver convocatoria ↗",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-cuatro-plazas-de-limpiador-a-del-ayuntamiento-de-miranda-de-ebro/",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-notificador-a-del-ayuntamiento-de-miranda-de-ebro/",
       "ambito": "Miranda de Ebro",
       "permanente": true,
       "fecha": "2026-12-29",
@@ -996,6 +1155,17 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
+      "titulo": "🚨 DGT A-1: Vehículo detenido / averiado en Aranda de Duero, Burgos km 160.539",
+      "descripcion": "Incidencia activa en A-1: Vehículo detenido / averiado en Aranda de Duero, Burgos km 160.539.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=41.69037,-3.71314&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-29",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
       "titulo": "🚧 DGT N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3",
       "descripcion": "Incidencia activa en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3.",
       "accion": "Ver tramo en mapa ↗",
@@ -1031,11 +1201,11 @@
     {
       "tipo": "noticia",
       "categoria": "Miranda",
-      "titulo": "Agenda Miranda: Talleres municipales 2026 2027",
+      "titulo": "Agenda Miranda: Taller fotografia digital enero marzo 2027",
       "descripcion": "Actividad o taller municipal publicado en la agenda oficial de eventos de Miranda de Ebro.",
       "fecha": "2026-12-29",
       "accion": "Consultar horarios e inscripción",
-      "enlace": "https://www.mirandadeebro.es/evento/talleres-municipales-2026-2027/",
+      "enlace": "https://www.mirandadeebro.es/evento/taller-fotografia-digital-enero-marzo-2027/",
       "ambito": "Miranda de Ebro",
       "auditado_web": true,
       "subcategoria": "cultura",
@@ -1706,21 +1876,6 @@
       "centro_id": "ceip_altamira",
       "orden_edu": 30,
       "fecha": "2026-12-29"
-    },
-    {
-      "tipo": "noticia",
-      "categoria": "Miranda",
-      "subcategoria": "cultura",
-      "subcategorias": [
-        "cultura"
-      ],
-      "titulo": "🏛️ Memoria Histórica (Octubre a Diciembre de 2026): Visitas al Campo de Concentración",
-      "descripcion": "Actividad oficial de la Concejalía de Memoria Histórica de Miranda de Ebro.",
-      "accion": "Ver actividad ↗",
-      "enlace": "https://mirandamemoria.es/visitas-al-campo-de-concentracion/",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-29",
-      "auditado_web": true
     },
     {
       "titulo": "Madrugadores: Cuota 16 €/mes y Solicitud (CEIP Cervantes)",
@@ -2559,38 +2714,6 @@
       "fecha": "2026-12-29"
     },
     {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones para financiar proyectos empresariales de inversión (2026)",
-      "descripcion": "Aviso oficial publicado en fuente verificada.",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285619475146/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-29",
-      "subcategorias": [
-        "todo_el_ano",
-        "empleo"
-      ],
-      "subcategoria": "todo_el_ano",
-      "link_caido": true
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones para la financiación de costes salariales de trabajadores con discapacidad en centros especiales de empleo (2027)",
-      "descripcion": "Aviso oficial publicado en fuente verificada.",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285695518131/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-29",
-      "subcategorias": [
-        "todo_el_ano",
-        "empleo"
-      ],
-      "subcategoria": "todo_el_ano",
-      "link_caido": true
-    },
-    {
       "tipo": "alerta",
       "categoria": "Alertas",
       "titulo": "Un anuncio malicioso en Instagram puede comprometer un iPhone sin actualizar",
@@ -2657,197 +2780,10 @@
       "subcategorias": [
         "todo_el_ano",
         "empleo",
-        "becas"
+        "familia"
       ],
       "subcategoria": "todo_el_ano",
       "auditado_web": true
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Becas y Ayudas para trabajadores desempleados que participen en formación de oferta (oferta formativa prevista en la Orden EFP/942/2022) (2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593702730/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "auditado_web": true,
-      "centro_id": "ceip_anduva",
-      "orden_edu": 47
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Becas y Ayudas para trabajadores desempleados que participen en formación de oferta (oferta formativa prevista en la Orden EFP/942/2022) (2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593702730/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "auditado_web": true,
-      "centro_id": "ceip_cervantes",
-      "orden_edu": 47
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Becas y Ayudas para trabajadores desempleados que participen en formación de oferta (oferta formativa prevista en la Orden EFP/942/2022) (2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593702730/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "auditado_web": true,
-      "centro_id": "ceip_lacharca",
-      "orden_edu": 47
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Becas y Ayudas para trabajadores desempleados que participen en formación de oferta (oferta formativa prevista en la Orden EFP/942/2022) (2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593702730/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "auditado_web": true,
-      "centro_id": "ceip_matillas",
-      "orden_edu": 47
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Becas y Ayudas para trabajadores desempleados que participen en formación de oferta (oferta formativa prevista en la Orden EFP/942/2022) (2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593702730/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "auditado_web": true,
-      "centro_id": "ceip_angeles",
-      "orden_edu": 47
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Becas y Ayudas para trabajadores desempleados que participen en formación de oferta (oferta formativa prevista en la Orden EFP/942/2022) (2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593702730/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "auditado_web": true,
-      "centro_id": "ceip_principe",
-      "orden_edu": 47
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Becas y Ayudas para trabajadores desempleados que participen en formación de oferta (oferta formativa prevista en la Orden EFP/942/2022) (2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593702730/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "auditado_web": true,
-      "centro_id": "ceip_altamira",
-      "orden_edu": 47
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Becas y Ayudas para trabajadores desempleados que participen en formación de oferta (oferta formativa prevista en la Orden EFP/942/2022) (2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593702730/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "auditado_web": true,
-      "centro_id": "col_safam",
-      "orden_edu": 47
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Becas y Ayudas para trabajadores desempleados que participen en formación de oferta (oferta formativa prevista en la Orden EFP/942/2022) (2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593702730/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "auditado_web": true,
-      "centro_id": "col_sscc",
-      "orden_edu": 47
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Becas y Ayudas para trabajadores desempleados que participen en formación de oferta (oferta formativa prevista en la Orden EFP/942/2022) (2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593702730/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "auditado_web": true,
-      "centro_id": "ies_urbina",
-      "orden_edu": 47
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Becas y Ayudas para trabajadores desempleados que participen en formación de oferta (oferta formativa prevista en la Orden EFP/942/2022) (2026)",
-      "descripcion": "Actualidad oficial",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593702730/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-20",
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "auditado_web": true,
-      "centro_id": "ies_obarenes",
-      "orden_edu": 47
     },
     {
       "titulo": "🚗 DGT: Puntos del Carné, Multas, Cambio de Domicilio Vehículo y Cita Burgos",
