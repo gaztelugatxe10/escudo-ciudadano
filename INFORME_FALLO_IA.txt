@@ -1,4 +1,5 @@
-INFORME MIRANDA AL DIA | SW v161 | Miranda='Mi Ciudad' | Botones: 2x3 (6 Ayudas, 6 Miranda) | Revision: 29-12-26 13:03 | Items: 225
+INFORME MIRANDA AL DIA | SW v161 | Miranda='Mi Ciudad' | Botones: 2x3 (6 Ayudas, 6 Miranda) | Revision: 29-12-26 13:17 | Items: 225
 Repo: gaztelugatxe10/escudo-ciudadano | Despertador: cron-job.org -> workflow_dispatch (actualizar.yml)
-Fallos seguidos: 0 | Enlaces caidos:
-Ninguno (0 caídos)
+Fallos seguidos: 1 | Enlaces caidos:
+- FP Comercio, Marketing y Administración (Grado Medio y Superior) -> HTTP 500
+- Prácticas en Empresa (FFE) y Régimen Intensivo (ITM) -> HTTP 500

@@ -1,5 +1,5 @@
 {
-  "ultima_revision": "29-12-26 13:03",
+  "ultima_revision": "29-12-26 13:17",
   "total_items": 222,
   "fuentes": {
     "AEMET": {
@@ -8,7 +8,7 @@
     },
     "DGT": {
       "ok": true,
-      "items": 10
+      "items": 11
     },
     "Ayudas": {
       "ok": true,
@@ -23,12 +23,25 @@
       "items": 162
     },
     "Enlaces_Web": {
-      "ok": true,
-      "caidos": 0
+      "ok": false,
+      "caidos": 2
     }
   },
-  "enlaces_caidos": [],
-  "fallos_seguidos": 0,
+  "enlaces_caidos": [
+    {
+      "titulo": "FP Comercio, Marketing y Administración (Grado Medio y Superior)",
+      "categoria": "Mi Ciudad",
+      "enlace": "https://www.itimiranda.com/que-es-formacion-profesional/comercio-marketing-y-administracion/",
+      "error": "HTTP 500"
+    },
+    {
+      "titulo": "Prácticas en Empresa (FFE) y Régimen Intensivo (ITM)",
+      "categoria": "Mi Ciudad",
+      "enlace": "https://www.itimiranda.com/ofertas-ffe/",
+      "error": "HTTP 500"
+    }
+  ],
+  "fallos_seguidos": 1,
   "fallos_fuentes": [],
   "ultima_alarma_ts": 0,
   "urls_descartadas": {
