@@ -778,25 +778,32 @@ def obtener_datos():
 def verificar_enlace_ligero(url):
     if not url or not url.startswith('http'):
         return True, "OK"
+    import ssl, time
     headers = {
         'User-Agent': 'Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:125.0) Gecko/20100101 Firefox/125.0',
         'Accept': 'text/html,application/xhtml+xml,*/*;q=0.9'
     }
-    try:
-        req = urllib.request.Request(url, headers=headers, method='GET')
-        import ssl
-        with urllib.request.urlopen(req, context=ssl._create_unverified_context(), timeout=8) as r:
-            return (r.status < 400), f"HTTP {r.status}"
-    except urllib.error.HTTPError as he:
-        # 403/406 suele ser firewall anti-bot pero la web funciona en navegador
-        if he.code in (400, 401, 403, 406, 429):
-            return True, f"HTTP {he.code} (Protegido)"
-        return False, f"HTTP {he.code}"
-    except Exception as e:
-        err = str(e)
-        if 'timed out' in err.lower():
-            return True, "Lento (>10s)"
-        return False, err[:90]
+    ctx = ssl._create_unverified_context()
+    ultimo_err = "Error desconocido"
+    for intento in range(2):
+        try:
+            req = urllib.request.Request(url, headers=headers, method='GET')
+            with urllib.request.urlopen(req, context=ctx, timeout=8) as r:
+                return (r.status < 400), f"HTTP {r.status}"
+        except urllib.error.HTTPError as he:
+            if he.code in (400, 401, 403, 406, 429):
+                return True, f"HTTP {he.code} (Protegido)"
+            if he.code in (404, 410):
+                return False, f"HTTP {he.code}"
+            ultimo_err = f"HTTP {he.code}"
+        except Exception as e:
+            ultimo_err = str(e)
+        if intento == 0:
+            time.sleep(1.0)
+    el = ultimo_err.lower()
+    if 'timed out' in el or 'name or service not known' in el or 'no address associated' in el or 'connection reset' in el:
+        return True, "Red/DNS temporal"
+    return False, ultimo_err[:90]
 
 def auditar_enlaces_y_guardar_salud(datos, ahora_es):
     from concurrent.futures import ThreadPoolExecutor

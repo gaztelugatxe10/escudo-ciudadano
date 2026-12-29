@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "29-12-26 07:13",
+  "ultima_actualizacion": "29-12-26 10:01",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -767,9 +767,9 @@
       "ambito": "Miranda de Ebro",
       "fecha": "2026-12-09",
       "auditado_web": true,
-      "subcategoria": "cultura",
+      "subcategoria": "info_local",
       "subcategorias": [
-        "cultura"
+        "info_local"
       ]
     },
     {
@@ -889,6 +889,17 @@
       "fecha": "2026-12-29"
     },
     {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT A-1: 2 tramos afectados",
+      "descripcion": "Incidencias activas en A-1: Meteorología adversa en Gumiel de Izán, Burgos km 168.0 · Vehículo detenido / averiado en Villamayor de los Montes, Burgos km 209.507.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=41.75311,-3.6890678&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-29",
+      "tiempo_real": true
+    },
+    {
       "tipo": "ayuda",
       "categoria": "Miranda",
       "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN CUATRO PLAZAS DE ALBAÑIL: DOS POR OPOSICIÓN LIBRE Y DOS POR CONCURSO OPOSICIÓN POR PROMOCIÓN INTERNA DEL AYUNTAMIENTO DE MIRANDA DE EBRO",
@@ -995,8 +1006,7 @@
         "info_local"
       ],
       "permanente": true,
-      "fecha": "2026-12-29",
-      "link_caido": true
+      "fecha": "2026-12-29"
     },
     {
       "titulo": "🏭 Miranda Empresas, Vivero de Empresas y Suelo Industrial",
@@ -1038,8 +1048,7 @@
         "familia"
       ],
       "permanente": true,
-      "fecha": "2026-12-29",
-      "link_caido": true
+      "fecha": "2026-12-29"
     },
     {
       "titulo": "Conservatorio Profesional de Música Dionisio Díez (Información y Tasas)",
@@ -1060,10 +1069,10 @@
       "subcategorias": [
         "ayudas"
       ],
-      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE UNA PLAZA DE PROGRAMADOR INFORMÁTICO",
+      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE 1 PLAZA CONSERJE (RESERVADO A DISCAPACIDAD) DEL AYTO. DE MIRANDA DE EBRO",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
       "accion": "Ver convocatoria ↗",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-programador-informatico-del-ayuntamiento-de-miranda-de-ebro/",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-cuatro-plazas-de-limpiador-a-del-ayuntamiento-de-miranda-de-ebro-2/",
       "ambito": "Miranda de Ebro",
       "permanente": true,
       "fecha": "2026-12-29",
@@ -1076,10 +1085,10 @@
       "subcategorias": [
         "ayudas"
       ],
-      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE UNA PLAZA DE NOTIFICADOR/A",
+      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE CUATRO PLAZAS DE LIMPIADOR/A",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
       "accion": "Ver convocatoria ↗",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-notificador-a-del-ayuntamiento-de-miranda-de-ebro/",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-cuatro-plazas-de-limpiador-a-del-ayuntamiento-de-miranda-de-ebro/",
       "ambito": "Miranda de Ebro",
       "permanente": true,
       "fecha": "2026-12-29",
@@ -1193,11 +1202,11 @@
     {
       "tipo": "noticia",
       "categoria": "Miranda",
-      "titulo": "Agenda Miranda: Taller fotografia digital enero marzo 2027",
+      "titulo": "Agenda Miranda: Talleres municipales 2026 2027",
       "descripcion": "Actividad o taller municipal publicado en la agenda oficial de eventos de Miranda de Ebro.",
       "fecha": "2026-12-29",
       "accion": "Consultar horarios e inscripción",
-      "enlace": "https://www.mirandadeebro.es/evento/taller-fotografia-digital-enero-marzo-2027/",
+      "enlace": "https://www.mirandadeebro.es/evento/talleres-municipales-2026-2027/",
       "ambito": "Miranda de Ebro",
       "auditado_web": true,
       "subcategoria": "cultura",
@@ -1277,13 +1286,28 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT A-1: Vehículo detenido / averiado en Cogollos, Burgos km 221.48",
-      "descripcion": "Incidencia activa en A-1: Vehículo detenido / averiado en Cogollos, Burgos km 221.48.",
+      "titulo": "🚨 DGT BU-30: Vehículo detenido / averiado en Burgos, Burgos km 20.494",
+      "descripcion": "Incidencia activa en BU-30: Vehículo detenido / averiado en Burgos, Burgos km 20.494.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.19344,-3.69748&z=15",
+      "enlace": "https://www.google.com/maps?q=42.38593,-3.69489&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-29",
       "tiempo_real": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Miranda",
+      "titulo": "🚨 DGT N-1: Vehículo detenido / averiado en Burgos, Burgos km 245.338",
+      "descripcion": "Incidencia activa en N-1: Vehículo detenido / averiado en Burgos, Burgos km 245.338.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.3639,-3.624958&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-29",
+      "tiempo_real": true,
+      "subcategoria": "bandos",
+      "subcategorias": [
+        "bandos"
+      ]
     },
     {
       "titulo": "Comedor Escolar: Normas y Solicitud de Plaza (CEIP Cervantes)",
@@ -1879,6 +1903,21 @@
       "centro_id": "ceip_altamira",
       "orden_edu": 30,
       "fecha": "2026-12-29"
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Miranda",
+      "subcategoria": "cultura",
+      "subcategorias": [
+        "cultura"
+      ],
+      "titulo": "🏛️ Memoria Histórica (Octubre a Diciembre de 2026): Visitas al Campo de Concentración",
+      "descripcion": "Actividad oficial de la Concejalía de Memoria Histórica de Miranda de Ebro.",
+      "accion": "Ver actividad ↗",
+      "enlace": "https://mirandamemoria.es/visitas-al-campo-de-concentracion/",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-29",
+      "auditado_web": true
     },
     {
       "titulo": "Madrugadores: Cuota 16 €/mes y Solicitud (CEIP Cervantes)",
@@ -2735,10 +2774,10 @@
       "enlace": "https://www.mirandadeebro.es/el-ayuntamiento-aporta-5-500-euros-a-miranda-proteccion-animal-para-el-programada-de-adopciones-y-atencion-sanitaria/",
       "ambito": "Miranda de Ebro",
       "fecha": "2026-12-18",
-      "subcategoria": "info_local",
+      "subcategoria": "ayudas",
       "auditado_web": true,
       "subcategorias": [
-        "info_local"
+        "ayudas"
       ]
     },
     {
@@ -2830,12 +2869,12 @@
   ],
   "farmacia_guardia": {
     "fecha_texto": "Martes 29/12/2026",
-    "nombre": "Lda. B. Ruiz Barredo",
-    "direccion": "Almirante Bonifaz, 29",
+    "nombre": "Lda. M. Hernando Rubio",
+    "direccion": "Real Allende, 1",
     "horario": "De 9:30h a 9:30h del día siguiente"
   },
   "tiempo_miranda": {
     "code": 3,
-    "temp": 8
+    "temp": 7
   }
 }
