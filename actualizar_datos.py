@@ -809,8 +809,13 @@ def auditar_enlaces_y_guardar_salud(datos, ahora_es):
             rep_por_url[url] = item
             urls_unicas.append(url)
     vistos_audit = set(urls_unicas)
-    with ThreadPoolExecutor(max_workers=12) as pool:
-        resultados_audit = list(pool.map(verificar_enlace_ligero, urls_unicas))
+    def _check_safe(u):
+        try:
+            return verificar_enlace_ligero(u)
+        except Exception as e:
+            return (False, str(e)[:80])
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        resultados_audit = list(pool.map(_check_safe, urls_unicas))
     for url, (ok, detalle) in zip(urls_unicas, resultados_audit):
         item = rep_por_url[url]
         if ok:

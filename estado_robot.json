@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "29-12-26 07:13",
-  "total_items": 217,
+  "ultima_revision": "29-12-26 09:53",
+  "total_items": 219,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -8,7 +8,7 @@
     },
     "DGT": {
       "ok": true,
-      "items": 6
+      "items": 8
     },
     "Ayudas": {
       "ok": true,
@@ -16,7 +16,7 @@
     },
     "Miranda": {
       "ok": true,
-      "items": 37
+      "items": 38
     },
     "Educacion": {
       "ok": true,
@@ -41,7 +41,7 @@
       "error": "<urlopen error [Errno -2] Name or service not known>"
     }
   ],
-  "fallos_seguidos": 1,
+  "fallos_seguidos": 2,
   "fallos_fuentes": [],
   "ultima_alarma_ts": 0,
   "urls_descartadas": {

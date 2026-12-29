@@ -1,5 +1,5 @@
-INFORME MIRANDA AL DIA | SW v161 | Miranda='Mi Ciudad' | Botones: 2x3 (6 Ayudas, 6 Miranda) | Revision: 29-12-26 07:13 | Items: 220
+INFORME MIRANDA AL DIA | SW v161 | Miranda='Mi Ciudad' | Botones: 2x3 (6 Ayudas, 6 Miranda) | Revision: 29-12-26 09:53 | Items: 222
 Repo: gaztelugatxe10/escudo-ciudadano | Despertador: cron-job.org -> workflow_dispatch (actualizar.yml)
-Fallos seguidos: 1 | Enlaces caidos:
+Fallos seguidos: 2 | Enlaces caidos:
 - 🚗 DGT: Puntos del Carné, Multas, Cambio de Domicilio Vehículo y Cita B -> <urlopen error [Errno -5] No address associated with hostname>
 - 🛡️ Seguridad Social (Importass): Vida Laboral, Jubilación y Complement -> <urlopen error [Errno -2] Name or service not known>
