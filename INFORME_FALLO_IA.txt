@@ -1,5 +1,4 @@
-INFORME MIRANDA AL DIA | SW v161 | Miranda='Mi Ciudad' | Botones: 2x3 (6 Ayudas, 6 Miranda) | Revision: 29-12-26 20:47 | Items: 223
+INFORME MIRANDA AL DIA | SW v161 | Miranda='Mi Ciudad' | Botones: 2x3 (6 Ayudas, 6 Miranda) | Revision: 29-12-26 21:03 | Items: 221
 Repo: gaztelugatxe10/escudo-ciudadano | Despertador: cron-job.org -> workflow_dispatch (actualizar.yml)
-Fallos seguidos: 1 | Enlaces caidos:
-- Servicio de Catering (ITM Miranda) -> HTTP 500
-- Servicio de Restaurante (ITM Miranda) -> HTTP 500
+Fallos seguidos: 0 | Enlaces caidos:
+- Prácticas en Empresa (FFE) y Régimen Intensivo (ITM) -> HTTP 500
