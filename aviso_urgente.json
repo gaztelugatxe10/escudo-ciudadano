@@ -1,6 +1,4 @@
 {
-  "activo": true,
-  "titulo": "nueva prueba",
-  "descripcion": "todo funciona bien",
-  "expira_ts": 1798608989
+  "activo": false,
+  "expira_ts": 0
 }
