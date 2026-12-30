@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "30-12-26 15:16",
-  "total_items": 225,
+  "ultima_revision": "30-12-26 15:32",
+  "total_items": 224,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -8,11 +8,11 @@
     },
     "DGT": {
       "ok": true,
-      "items": 9
+      "items": 6
     },
     "Ayudas": {
       "ok": true,
-      "items": 44
+      "items": 43
     },
     "Miranda": {
       "ok": true,
@@ -23,11 +23,18 @@
       "items": 165
     },
     "Enlaces_Web": {
-      "ok": true,
-      "caidos": 0
+      "ok": false,
+      "caidos": 1
     }
   },
-  "enlaces_caidos": [],
+  "enlaces_caidos": [
+    {
+      "titulo": "Subvenciones destinadas a favorecer la digitalización básica en las mi",
+      "categoria": "Ayudas",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285693554264/Propuesta",
+      "error": "HTTP 503"
+    }
+  ],
   "fallos_seguidos": 0,
   "fallos_fuentes": [],
   "ultima_alarma_ts": 0,
