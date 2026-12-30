@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "30-12-26 06:02",
+  "ultima_actualizacion": "30-12-26 06:17",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -730,6 +730,21 @@
     },
     {
       "tipo": "ayuda",
+      "categoria": "Miranda",
+      "titulo": "Miranda recibirá a los Reyes Magos el martes en la estación de ferrocarril",
+      "descripcion": "Buscar Trámites Inicio Noticias Miranda recibirá a los Reyes Magos el martes en la estación de ferrocarril Miranda recibirá a los Reyes Magos el martes en la estación de ferrocarril 30/12/2026 Compartir Miranda recibi...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.mirandadeebro.es/miranda-recibira-a-los-reyes-magos-el-martes-en-la-estacion-de-ferrocarril/",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-30",
+      "auditado_web": true,
+      "subcategoria": "info_local",
+      "subcategorias": [
+        "info_local"
+      ]
+    },
+    {
+      "tipo": "ayuda",
       "categoria": "Ayudas",
       "titulo": "Subvenciones para la financiación del programa específico de itinerarios personalizados de inserción sociolaboral para personas con discapacidad (Años 2025 y 2026)",
       "descripcion": "Convocar para los años 2025 y 2026, en régimen de concesión directa, subvenciones destinadas a la financiación de los gastos derivados del desarrollo del programa de itinerarios personalizados de inclusión sociolabora...",
@@ -807,21 +822,6 @@
         "empleo"
       ],
       "subcategoria": "todo_el_ano"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Miranda",
-      "titulo": "Miranda de Ebro arranca 2027 con una completa programación cultural para todos los públicos",
-      "descripcion": "Buscar Trámites Inicio Noticias Miranda de Ebro arranca 2027 con una completa programación cultural para todos los públicos Miranda de Ebro arranca 2027 con una completa programación cultural para todos los públicos 2...",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.mirandadeebro.es/miranda-de-ebro-arranca-2027-con-una-completa-programacion-cultural-para-todos-los-publicos/",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-22",
-      "auditado_web": true,
-      "subcategoria": "cultura",
-      "subcategorias": [
-        "cultura"
-      ]
     },
     {
       "tipo": "ayuda",
@@ -1155,26 +1155,10 @@
       "subcategorias": [
         "ayudas"
       ],
-      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE UNA PLAZA DE PROGRAMADOR INFORMÁTICO",
+      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE CUATRO PLAZAS DE LIMPIADOR/A",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
       "accion": "Ver convocatoria ↗",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-programador-informatico-del-ayuntamiento-de-miranda-de-ebro/",
-      "ambito": "Miranda de Ebro",
-      "permanente": true,
-      "fecha": "2026-12-30",
-      "auditado_web": true
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Miranda",
-      "subcategoria": "ayudas",
-      "subcategorias": [
-        "ayudas"
-      ],
-      "titulo": "💼 Empleo Ayto. Miranda: CONVOCATORIA Y BASES OPOSICIÓN LIBRE UNA PLAZA DE PROFESOR DE MÚSICA ESPECIALIDAD OBOE",
-      "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
-      "accion": "Ver convocatoria ↗",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-una-plaza-de-profesor-de-musica-especialidad-oboe/",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-cuatro-plazas-de-limpiador-a-del-ayuntamiento-de-miranda-de-ebro/",
       "ambito": "Miranda de Ebro",
       "permanente": true,
       "fecha": "2026-12-30",
@@ -1288,11 +1272,11 @@
     {
       "tipo": "noticia",
       "categoria": "Miranda",
-      "titulo": "Agenda Miranda: Taller fotografia digital enero marzo 2027",
+      "titulo": "Agenda Miranda: Talleres municipales 2026 2027",
       "descripcion": "Actividad o taller municipal publicado en la agenda oficial de eventos de Miranda de Ebro.",
       "fecha": "2026-12-30",
       "accion": "Consultar horarios e inscripción",
-      "enlace": "https://www.mirandadeebro.es/evento/taller-fotografia-digital-enero-marzo-2027/",
+      "enlace": "https://www.mirandadeebro.es/evento/talleres-municipales-2026-2027/",
       "ambito": "Miranda de Ebro",
       "auditado_web": true,
       "subcategoria": "cultura",
@@ -1963,6 +1947,21 @@
       "centro_id": "ceip_altamira",
       "orden_edu": 30,
       "fecha": "2026-12-30"
+    },
+    {
+      "tipo": "noticia",
+      "categoria": "Miranda",
+      "subcategoria": "cultura",
+      "subcategorias": [
+        "cultura"
+      ],
+      "titulo": "🏛️ Memoria Histórica (Octubre a Diciembre de 2026): Visitas al Campo de Concentración",
+      "descripcion": "Actividad oficial de la Concejalía de Memoria Histórica de Miranda de Ebro.",
+      "accion": "Ver actividad ↗",
+      "enlace": "https://mirandamemoria.es/visitas-al-campo-de-concentracion/",
+      "ambito": "Miranda de Ebro",
+      "fecha": "2026-12-30",
+      "auditado_web": true
     },
     {
       "titulo": "Madrugadores: Cuota 16 €/mes y Solicitud (CEIP Cervantes)",
