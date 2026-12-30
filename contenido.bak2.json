@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "30-12-26 09:18",
+  "ultima_actualizacion": "30-12-26 09:32",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -491,6 +491,19 @@
       ]
     },
     {
+      "titulo": "ORDEN EDU/1458/2026, de 22 de diciembre, por la que se resuelve parcialmente la convocatoria del procedimiento para la habilitación de personal asesor y evaluador del procedimiento abierto con carácter permanente de evaluación y acreditación de competencias profesionales",
+      "descripcion": "⏳ Plazo hasta 30/12/2026 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
+      "enlace": "https://www.educa.jcyl.es/es/resumenbocyl/orden-edu-1458-2026-22-diciembre-resuelve-parcialmente-conv",
+      "fuente": "Educacyl · Junta CyL",
+      "categoria": "Ayudas",
+      "subcategoria": "todo_el_ano",
+      "fecha": "2026-12-30",
+      "auditado_web": true,
+      "subcategorias": [
+        "todo_el_ano"
+      ]
+    },
+    {
       "titulo": "Concurso Escolar de Educación Financiera 2026-2027",
       "descripcion": "⏳ Plazo hasta 30/06/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
       "enlace": "https://www.educa.jcyl.es/es/temas/calidad-evaluacion/competencia-financiera-emprendimiento/concurso-escolar-educacion-financiera-2026-2027",
@@ -712,6 +725,17 @@
       ],
       "centro_id": "ies_obarenes",
       "orden_edu": 47
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT N-120: 4 tramos afectados",
+      "descripcion": "Incidencias activas en N-120: Vehículo detenido / averiado en Burgos, Burgos km 108.266 · Vehículo detenido / averiado en Burgos, Burgos km 108.873 · Vehículo detenido / averiado en Viloria de Rioja, Burgos km 58.989 · Vehículo detenido / averiado en Belorado, Burgos km 66.47.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.34444,-3.64803&z=13",
+      "ambito": "Burgos",
+      "fecha": "2026-12-30",
+      "tiempo_real": true
     },
     {
       "tipo": "ayuda",
@@ -1081,10 +1105,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT N-120: 2 tramos afectados",
-      "descripcion": "Incidencias activas en N-120: Vehículo detenido / averiado en Burgos, Burgos km 108.266 · Vehículo detenido / averiado en Burgos, Burgos km 108.873.",
+      "titulo": "🚨 DGT A-1: 2 tramos afectados",
+      "descripcion": "Incidencias activas en A-1: Vehículo detenido / averiado en Aranda de Duero, Burgos km 163.878 · Meteorología adversa en Villariezo, Burgos km 232.0.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.34444,-3.64803&z=13",
+      "enlace": "https://www.google.com/maps?q=41.71639,-3.68901&z=13",
       "ambito": "Burgos",
       "fecha": "2026-12-30",
       "tiempo_real": true
@@ -1163,10 +1187,10 @@
       "subcategorias": [
         "ayudas"
       ],
-      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE UNA PLAZA DE PROGRAMADOR INFORMÁTICO",
+      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE 1 PLAZA CONSERJE (RESERVADO A DISCAPACIDAD) DEL AYTO. DE MIRANDA DE EBRO",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
       "accion": "Ver convocatoria ↗",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-programador-informatico-del-ayuntamiento-de-miranda-de-ebro/",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-cuatro-plazas-de-limpiador-a-del-ayuntamiento-de-miranda-de-ebro-2/",
       "ambito": "Miranda de Ebro",
       "permanente": true,
       "fecha": "2026-12-30",
@@ -1179,14 +1203,25 @@
       "subcategorias": [
         "ayudas"
       ],
-      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE UNA PLAZA DE NOTIFICADOR/A",
+      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE CUATRO PLAZAS DE LIMPIADOR/A",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
       "accion": "Ver convocatoria ↗",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-notificador-a-del-ayuntamiento-de-miranda-de-ebro/",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-cuatro-plazas-de-limpiador-a-del-ayuntamiento-de-miranda-de-ebro/",
       "ambito": "Miranda de Ebro",
       "permanente": true,
       "fecha": "2026-12-30",
       "auditado_web": true
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT N-627: Vehículo detenido / averiado en Merindad de Río Ubierna, Burgos km 10.308",
+      "descripcion": "Incidencia activa en N-627: Vehículo detenido / averiado en Merindad de Río Ubierna, Burgos km 10.308.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.432327,-3.6818774&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-30",
+      "tiempo_real": true
     },
     {
       "titulo": "Comedor Escolar con Cocina Propia (Colegio Sagrados Corazones)",
@@ -1235,6 +1270,17 @@
       "fecha": "2026-12-30"
     },
     {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT BU-535: Vehículo detenido / averiado en Miranda de Ebro, Burgos km 0.173",
+      "descripcion": "Incidencia activa en BU-535: Vehículo detenido / averiado en Miranda de Ebro, Burgos km 0.173.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.691868,-2.9483232&z=15",
+      "ambito": "Burgos",
+      "fecha": "2026-12-30",
+      "tiempo_real": true
+    },
+    {
       "titulo": "Comedor Escolar y Programa Activa-Madrugadores (Sagrada Familia)",
       "descripcion": "Madrugadores 07:45–09:30, Comedor (Gastronomía Cantábrica) 12:30–15:00 y Extraescolares AMPA.",
       "enlace": "https://safamiranda.blogspot.com/p/servicios.html",
@@ -1259,28 +1305,6 @@
       "fecha": "2026-12-30"
     },
     {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT A-1: Vehículo detenido / averiado en Aranda de Duero, Burgos km 163.878",
-      "descripcion": "Incidencia activa en A-1: Vehículo detenido / averiado en Aranda de Duero, Burgos km 163.878.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=41.71639,-3.68901&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-30",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3",
-      "descripcion": "Incidencia activa en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-30",
-      "tiempo_real": true
-    },
-    {
       "titulo": "Libros de Texto 2026/2027 y Guía Compra Educamos (Sagrada Familia)",
       "descripcion": "Compra por lotes en Educamos (pago antes del 3 sept). Dudas: libros@sfm.fundacioneducere.es.",
       "enlace": "https://safamiranda.blogspot.com/p/libros-de-texto.html",
@@ -1294,18 +1318,14 @@
     },
     {
       "tipo": "alerta",
-      "categoria": "Miranda",
+      "categoria": "Alertas",
       "titulo": "🚨 DGT N-1: Vehículo detenido / averiado en Aranda de Duero, Burgos km 163.2",
       "descripcion": "Incidencia activa en N-1: Vehículo detenido / averiado en Aranda de Duero, Burgos km 163.2.",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=41.71215,-3.68786&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-30",
-      "tiempo_real": true,
-      "subcategoria": "bandos",
-      "subcategorias": [
-        "bandos"
-      ]
+      "tiempo_real": true
     },
     {
       "titulo": "Portal Oficial EEI Nuestra Señora de Altamira (0–3 años)",
@@ -1322,11 +1342,11 @@
     {
       "tipo": "noticia",
       "categoria": "Miranda",
-      "titulo": "Agenda Miranda: Talleres municipales 2026 2027",
+      "titulo": "Agenda Miranda: Taller fotografia digital enero marzo 2027",
       "descripcion": "Actividad o taller municipal publicado en la agenda oficial de eventos de Miranda de Ebro.",
       "fecha": "2026-12-30",
       "accion": "Consultar horarios e inscripción",
-      "enlace": "https://www.mirandadeebro.es/evento/talleres-municipales-2026-2027/",
+      "enlace": "https://www.mirandadeebro.es/evento/taller-fotografia-digital-enero-marzo-2027/",
       "ambito": "Miranda de Ebro",
       "auditado_web": true,
       "subcategoria": "cultura",
@@ -1402,17 +1422,6 @@
       "centro_id": "ceip_angeles",
       "orden_edu": 35,
       "fecha": "2026-12-30"
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-800: Vehículo detenido / averiado en Burgos, Burgos km 16.74",
-      "descripcion": "Incidencia activa en BU-800: Vehículo detenido / averiado en Burgos, Burgos km 16.74.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.32079,-3.69631&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-30",
-      "tiempo_real": true
     },
     {
       "titulo": "Comedor Escolar: Normas y Solicitud de Plaza (CEIP Cervantes)",
@@ -1560,17 +1569,6 @@
       "centro_id": "ceip_angeles",
       "orden_edu": 34,
       "fecha": "2026-12-30"
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT A-231: Meteorología adversa en Tardajos, Burgos km 156.0",
-      "descripcion": "Incidencia activa en A-231: Meteorología adversa en Tardajos, Burgos km 156.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.356266,-3.7997468&z=15",
-      "ambito": "Burgos",
-      "fecha": "2026-12-30",
-      "tiempo_real": true
     },
     {
       "tipo": "noticia",
@@ -2008,21 +2006,6 @@
       "centro_id": "ceip_altamira",
       "orden_edu": 30,
       "fecha": "2026-12-30"
-    },
-    {
-      "tipo": "noticia",
-      "categoria": "Miranda",
-      "subcategoria": "cultura",
-      "subcategorias": [
-        "cultura"
-      ],
-      "titulo": "🏛️ Memoria Histórica (Octubre a Diciembre de 2026): Visitas al Campo de Concentración",
-      "descripcion": "Actividad oficial de la Concejalía de Memoria Histórica de Miranda de Ebro.",
-      "accion": "Ver actividad ↗",
-      "enlace": "https://mirandamemoria.es/visitas-al-campo-de-concentracion/",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-30",
-      "auditado_web": true
     },
     {
       "titulo": "Madrugadores: Cuota 16 €/mes y Solicitud (CEIP Cervantes)",
