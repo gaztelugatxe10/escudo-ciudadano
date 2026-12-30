@@ -1473,7 +1473,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
         if (sub === 'educacion') return false;
         return (i.subcategoria || detectarSubMiranda(i)) === sub;
       });
-      items.forEach(i => { if (!vistos[cat].includes(i.titulo)) vistos[cat].push(i.titulo); });
+      items.forEach(i => { if (!vistos[cat].includes(i.titulo)) { if (typeof esTarjetaNuevaVisual === 'function') esTarjetaNuevaVisual(i); vistos[cat].push(i.titulo); } });
       localStorage.setItem('escudo_vistos', JSON.stringify(vistos));
       actualizarBadges();
     }
@@ -1660,6 +1660,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
     <p style="font-size:0.86rem;margin-bottom:8px;"><b>3. Modo Web vs Modo Instalada:</b><br>• <b>Modo Web:</b> Se abre desde el navegador sin instalar nada.<br>• <b>Modo Instalada (recomendado):</b> Crea el icono en tu pantalla, abre a pantalla completa y permite consultar sin cobertura lo último cargado.</p>
     <div style="background:#f8fafc;border-left:4px solid #1d4ed8;border-radius:8px;padding:9px 11px;font-size:0.84rem;">
       <b>4. Cómo instalar paso a paso en cada dispositivo:</b><br>
+      • <b>Compatibilidad y navegadores recomendados:</b> Funciona en <b>Windows, Mac, Android y iPhone/iPad</b> desde cualquier navegador; para instalarla como app sin extensiones usa <b>Google Chrome</b>, <b>Microsoft Edge</b> o <b>Safari</b>.<br>
       • <b>Navegadores recomendados para instalar:</b> Funciona en <b>Windows, Mac, Android y iPhone/iPad</b>; para instalarla sin extensiones usa <b>Google Chrome</b>, <b>Microsoft Edge</b> o <b>Safari</b> para instalarla en un toque sin extensiones (en Firefox funciona como web normal).<br>
       • <b>Android (7.0 o superior):</b> Abre en <b>Google Chrome</b>, pulsa <b>Instalar App</b> arriba (o menú <b>&#8942; &rarr; Instalar aplicación / Añadir a pantalla de inicio</b>).<br>
       • <b>iPhone / iPad (iOS 12.2+):</b> Ábrela en <b>Safari</b> (si vienes de WhatsApp pulsa primero la brújula abajo a la derecha), toca <b>Compartir</b> (cuadrado con flecha arriba) y pulsa <b>Añadir a pantalla de inicio</b>.<br>
