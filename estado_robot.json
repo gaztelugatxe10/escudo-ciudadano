@@ -1,5 +1,5 @@
 {
-  "ultima_revision": "30-12-26 00:47",
+  "ultima_revision": "30-12-26 01:02",
   "total_items": 219,
   "fuentes": {
     "AEMET": {
@@ -16,7 +16,7 @@
     },
     "Miranda": {
       "ok": true,
-      "items": 38
+      "items": 37
     },
     "Educacion": {
       "ok": true,
@@ -32,16 +32,6 @@
   "fallos_fuentes": [],
   "ultima_alarma_ts": 0,
   "urls_descartadas": {
-    "https://www.educa.jcyl.es/es/resumenbocyl/extracto-orden-1-diciembre-2026-consejeria-educacion--e31f7": "2026-12-23",
-    "https://www.educa.jcyl.es/es/resumenbocyl/orden-edu-1359-2026-4-diciembre-resuelve-convocatoria-selec": "2026-12-23",
-    "https://www.educa.jcyl.es/es/resumenbocyl/extracto-orden-1-diciembre-2026-consejeria-educacion-convoc": "2026-12-23",
-    "https://www.educa.jcyl.es/es/resumenbocyl/resolucion-2-diciembre-2026-direccion-general-planificacion": "2026-12-23",
-    "https://www.educa.jcyl.es/es/resumenbocyl/decreto-29-2026-17-diciembre-regulan-acceso-admision-matric": "2026-12-23",
-    "https://www.educa.jcyl.es/es/resumenbocyl/resolucion-14-diciembre-2026-direccion-general-profesionale": "2026-12-23",
-    "https://www.educa.jcyl.es/es/resumenbocyl/orden-edu-1366-2026-4-diciembre-efectua-nombramiento-vicepr": "2026-12-23",
-    "https://www.educa.jcyl.es/es/resumenbocyl/correccion-errores-orden-edu-478-2026-25-mayo-aprueba-calen": "2026-12-23",
-    "https://www.educa.jcyl.es/es/resumenbocyl/orden-edu-1439-2026-17-diciembre-establece-servicio-atencio": "2026-12-23",
-    "https://www.educa.jcyl.es/es/resumenbocyl/orden-edu-1440-2026-17-diciembre-modifican-centros-publicos": "2026-12-23",
     "https://saludcastillayleon.es": "2026-12-26",
     "https://jcyl.es": "2026-12-27",
     "https://www.mirandadeebro.es/documentacion/becas-conservatorio-2026-2027/": "2026-12-27",
@@ -265,6 +255,16 @@
     "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285662790130/Propuesta": "2026-12-29",
     "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285680309258/Propuesta": "2026-12-29",
     "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285619475146/Propuesta": "2026-12-29",
-    "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285680501124/Propuesta": "2026-12-29"
+    "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285680501124/Propuesta": "2026-12-29",
+    "https://www.educa.jcyl.es/es/resumenbocyl/resolucion-14-diciembre-2026-direccion-general-profesionale": "2026-12-30",
+    "https://www.educa.jcyl.es/es/resumenbocyl/decreto-29-2026-17-diciembre-regulan-acceso-admision-matric": "2026-12-30",
+    "https://www.educa.jcyl.es/es/resumenbocyl/extracto-orden-1-diciembre-2026-consejeria-educacion-convoc": "2026-12-30",
+    "https://www.educa.jcyl.es/es/resumenbocyl/orden-edu-1359-2026-4-diciembre-resuelve-convocatoria-selec": "2026-12-30",
+    "https://www.educa.jcyl.es/es/resumenbocyl/correccion-errores-orden-edu-478-2026-25-mayo-aprueba-calen": "2026-12-30",
+    "https://www.educa.jcyl.es/es/resumenbocyl/extracto-orden-1-diciembre-2026-consejeria-educacion--e31f7": "2026-12-30",
+    "https://www.educa.jcyl.es/es/resumenbocyl/resolucion-2-diciembre-2026-direccion-general-planificacion": "2026-12-30",
+    "https://www.educa.jcyl.es/es/resumenbocyl/orden-edu-1366-2026-4-diciembre-efectua-nombramiento-vicepr": "2026-12-30",
+    "https://www.educa.jcyl.es/es/resumenbocyl/orden-edu-1439-2026-17-diciembre-establece-servicio-atencio": "2026-12-30",
+    "https://www.educa.jcyl.es/es/resumenbocyl/orden-edu-1440-2026-17-diciembre-modifican-centros-publicos": "2026-12-30"
   }
 }
