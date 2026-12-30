@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "30-12-26 16:47",
-  "total_items": 225,
+  "ultima_revision": "30-12-26 17:03",
+  "total_items": 226,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -16,25 +16,18 @@
     },
     "Miranda": {
       "ok": true,
-      "items": 41
+      "items": 42
     },
     "Educacion": {
       "ok": true,
       "items": 165
     },
     "Enlaces_Web": {
-      "ok": false,
-      "caidos": 1
+      "ok": true,
+      "caidos": 0
     }
   },
-  "enlaces_caidos": [
-    {
-      "titulo": "FP Comercio, Marketing y Administración (Grado Medio y Superior)",
-      "categoria": "Mi Ciudad",
-      "enlace": "https://www.itimiranda.com/que-es-formacion-profesional/comercio-marketing-y-administracion/",
-      "error": "HTTP 500"
-    }
-  ],
+  "enlaces_caidos": [],
   "fallos_seguidos": 0,
   "fallos_fuentes": [],
   "ultima_alarma_ts": 0,
