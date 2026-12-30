@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "30-12-26 07:03",
-  "total_items": 222,
+  "ultima_revision": "30-12-26 07:16",
+  "total_items": 223,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -8,19 +8,19 @@
     },
     "DGT": {
       "ok": true,
-      "items": 5
+      "items": 7
     },
     "Ayudas": {
       "ok": true,
-      "items": 42
+      "items": 41
     },
     "Miranda": {
       "ok": true,
-      "items": 38
+      "items": 39
     },
     "Educacion": {
       "ok": true,
-      "items": 165
+      "items": 167
     },
     "Enlaces_Web": {
       "ok": true,
@@ -265,6 +265,8 @@
     "https://www.educa.jcyl.es/es/resumenbocyl/resolucion-2-diciembre-2026-direccion-general-planificacion": "2026-12-30",
     "https://www.educa.jcyl.es/es/resumenbocyl/orden-edu-1366-2026-4-diciembre-efectua-nombramiento-vicepr": "2026-12-30",
     "https://www.educa.jcyl.es/es/resumenbocyl/orden-edu-1439-2026-17-diciembre-establece-servicio-atencio": "2026-12-30",
-    "https://www.educa.jcyl.es/es/resumenbocyl/orden-edu-1440-2026-17-diciembre-modifican-centros-publicos": "2026-12-30"
+    "https://www.educa.jcyl.es/es/resumenbocyl/orden-edu-1440-2026-17-diciembre-modifican-centros-publicos": "2026-12-30",
+    "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285400125239/Propuesta": "2026-12-30",
+    "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285536818648/Propuesta": "2026-12-30"
   }
 }
