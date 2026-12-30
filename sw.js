@@ -5,7 +5,7 @@ Huella criptográfica de autoría (SHA-256): 523d389952ee13fe6ebcb44ce055bddf490
 Prohibida su reproducción, distribución, modificación, alojamiento o uso por cualquier
 organismo público, administración o empresa privada sin autorización previa y por escrito.
 */
-const CACHE_NAME = 'miranda-al-dia-v207';
+const CACHE_NAME = 'miranda-al-dia-v208';
 const CACHE_ESTADO = 'miranda-estado-vistos';
 
 async function aplicarGloboIcono(total, titulosNuevos) {
