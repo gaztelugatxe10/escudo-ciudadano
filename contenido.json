@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "30-12-26 02:44",
+  "ultima_actualizacion": "30-12-26 02:47",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -2096,6 +2096,50 @@
       "fecha": "2026-12-30"
     },
     {
+      "titulo": "Madrugadores (CEIP Príncipe de España)",
+      "descripcion": "Información oficial de CEIP Príncipe de España · Curso 2026/2027.",
+      "enlace": "https://ceipprincipedeespana.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=7&wid_item=66",
+      "fuente": "CEIP Príncipe de España",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_principe",
+      "orden_edu": 30,
+      "fecha": "2026-12-30"
+    },
+    {
+      "titulo": "Comedor escolar (CEIP Príncipe de España)",
+      "descripcion": "Información oficial de CEIP Príncipe de España · Curso 2026/2027.",
+      "enlace": "https://ceipprincipedeespana.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=7&wid_item=67",
+      "fuente": "CEIP Príncipe de España",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_principe",
+      "orden_edu": 30,
+      "fecha": "2026-12-30"
+    },
+    {
+      "titulo": "Puertas Abiertas (CEIP Príncipe de España)",
+      "descripcion": "Información oficial de CEIP Príncipe de España · Curso 2026/2027.",
+      "enlace": "https://ceipprincipedeespana.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=38&wid_item=387",
+      "fuente": "CEIP Príncipe de España",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_principe",
+      "orden_edu": 50,
+      "fecha": "2026-12-30"
+    },
+    {
+      "titulo": "Libros de Texto 2025-2026 (CEIP Príncipe de España)",
+      "descripcion": "Información oficial de CEIP Príncipe de España · Curso 2026/2027.",
+      "enlace": "https://ceipprincipedeespana.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=36&wid_item=373",
+      "fuente": "CEIP Príncipe de España",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_principe",
+      "orden_edu": 40,
+      "fecha": "2026-12-30"
+    },
+    {
       "titulo": "Transporte escolar (IES Montes Obarenes)",
       "descripcion": "Información oficial de IES Montes Obarenes · Curso 2026/2027.",
       "enlace": "https://iesmontesobarenes.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=1&wid_item=179",
@@ -2367,6 +2411,160 @@
       "categoria": "Mi Ciudad",
       "subcategoria": "educacion",
       "centro_id": "ceip_lacharca",
+      "orden_edu": 40,
+      "fecha": "2026-12-30"
+    },
+    {
+      "titulo": "Horario del centro (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=4&wid_item=51",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 20,
+      "fecha": "2026-12-30"
+    },
+    {
+      "titulo": "Horario de secretaría (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=4&wid_item=53",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 20,
+      "fecha": "2026-12-30"
+    },
+    {
+      "titulo": "Calendario escolar (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=4&wid_item=54",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 20,
+      "fecha": "2026-12-30"
+    },
+    {
+      "titulo": "Horario de las Sesiones (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=4&wid_item=189",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 20,
+      "fecha": "2026-12-30"
+    },
+    {
+      "titulo": "Libros de Texto Curso 2026 / 2027 (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=8&wid_item=178",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 40,
+      "fecha": "2026-12-30"
+    },
+    {
+      "titulo": "Escolarización Extraordinaria (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=37&wid_item=196",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 50,
+      "fecha": "2026-12-30"
+    },
+    {
+      "titulo": "Admisión 2026/2027 (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=18&wid_item=176",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 50,
+      "fecha": "2026-12-30"
+    },
+    {
+      "titulo": "Calendario de admisión (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=18&wid_item=186",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 50,
+      "fecha": "2026-12-30"
+    },
+    {
+      "titulo": "Baremo (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=18&wid_item=187",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 20,
+      "fecha": "2026-12-30"
+    },
+    {
+      "titulo": "Tutorial Admisión (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=18&wid_item=191",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 50,
+      "fecha": "2026-12-30"
+    },
+    {
+      "titulo": "Comedor escolar (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=7&wid_item=67",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 30,
+      "fecha": "2026-12-30"
+    },
+    {
+      "titulo": "Madrugadores (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=7&wid_item=130",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 30,
+      "fecha": "2026-12-30"
+    },
+    {
+      "titulo": "Ayudas de Comedor (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=27&wid_item=132",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
+      "orden_edu": 40,
+      "fecha": "2026-12-30"
+    },
+    {
+      "titulo": "Ayudas de libros y material educación infantil (CEIP Anduva)",
+      "descripcion": "Información oficial de CEIP Anduva · Curso 2026/2027.",
+      "enlace": "https://ceipanduva.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=27&wid_item=181",
+      "fuente": "CEIP Anduva",
+      "categoria": "Mi Ciudad",
+      "subcategoria": "educacion",
+      "centro_id": "ceip_anduva",
       "orden_edu": 40,
       "fecha": "2026-12-30"
     },
