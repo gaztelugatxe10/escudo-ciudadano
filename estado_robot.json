@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "30-12-26 16:32",
-  "total_items": 227,
+  "ultima_revision": "30-12-26 16:47",
+  "total_items": 225,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -8,7 +8,7 @@
     },
     "DGT": {
       "ok": true,
-      "items": 9
+      "items": 8
     },
     "Ayudas": {
       "ok": true,
@@ -16,7 +16,7 @@
     },
     "Miranda": {
       "ok": true,
-      "items": 42
+      "items": 41
     },
     "Educacion": {
       "ok": true,
@@ -29,9 +29,9 @@
   },
   "enlaces_caidos": [
     {
-      "titulo": "Servicio de Orientación Académica y Profesional (Alumnado y Familias)",
+      "titulo": "FP Comercio, Marketing y Administración (Grado Medio y Superior)",
       "categoria": "Mi Ciudad",
-      "enlace": "https://www.itimiranda.com/servicio-de-orientacion/",
+      "enlace": "https://www.itimiranda.com/que-es-formacion-profesional/comercio-marketing-y-administracion/",
       "error": "HTTP 500"
     }
   ],
