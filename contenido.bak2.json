@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "30-12-26 05:47",
+  "ultima_actualizacion": "30-12-26 06:02",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -972,6 +972,22 @@
     {
       "tipo": "ayuda",
       "categoria": "Miranda",
+      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE 1 PLAZA CONSERJE (RESERVADO A DISCAPACIDAD) DEL AYTO. DE MIRANDA DE EBRO",
+      "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
+      "fecha": "2026-12-30",
+      "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-cuatro-plazas-de-limpiador-a-del-ayuntamiento-de-miranda-de-ebro-2/",
+      "ambito": "Miranda de Ebro",
+      "permanente": true,
+      "auditado_web": true,
+      "subcategoria": "ayudas",
+      "subcategorias": [
+        "ayudas"
+      ]
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Miranda",
       "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN CUATRO PLAZAS DE ALBAÑIL: DOS POR OPOSICIÓN LIBRE Y DOS POR CONCURSO OPOSICIÓN POR PROMOCIÓN INTERNA DEL AYUNTAMIENTO DE MIRANDA DE EBRO",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
       "fecha": "2026-12-30",
@@ -1052,7 +1068,7 @@
     {
       "tipo": "ayuda",
       "categoria": "Miranda",
-      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE: 2 PLAZAS DE FONTANERO/A, CONCURSO OPOSICIÓN POR PROMOCIÓN INTERNA: 1 PLAZA DE FONTANERO/A",
+      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE: 2 PLAZAS DE FONTANERO/A, CONCURSO OPOSICIÓN POR PROMOCIÓN INTERNA: 1 PLAZA DE FONTANERO/A &nbsp;",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
       "fecha": "2026-12-30",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
@@ -1139,10 +1155,10 @@
       "subcategorias": [
         "ayudas"
       ],
-      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE 1 PLAZA CONSERJE (RESERVADO A DISCAPACIDAD) DEL AYTO. DE MIRANDA DE EBRO",
+      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE UNA PLAZA DE PROGRAMADOR INFORMÁTICO",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
       "accion": "Ver convocatoria ↗",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-cuatro-plazas-de-limpiador-a-del-ayuntamiento-de-miranda-de-ebro-2/",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-programador-informatico-del-ayuntamiento-de-miranda-de-ebro/",
       "ambito": "Miranda de Ebro",
       "permanente": true,
       "fecha": "2026-12-30",
@@ -1155,10 +1171,10 @@
       "subcategorias": [
         "ayudas"
       ],
-      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE CUATRO PLAZAS DE LIMPIADOR/A",
+      "titulo": "💼 Empleo Ayto. Miranda: CONVOCATORIA Y BASES OPOSICIÓN LIBRE UNA PLAZA DE PROFESOR DE MÚSICA ESPECIALIDAD OBOE",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
       "accion": "Ver convocatoria ↗",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-cuatro-plazas-de-limpiador-a-del-ayuntamiento-de-miranda-de-ebro/",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-una-plaza-de-profesor-de-musica-especialidad-oboe/",
       "ambito": "Miranda de Ebro",
       "permanente": true,
       "fecha": "2026-12-30",
@@ -1272,11 +1288,11 @@
     {
       "tipo": "noticia",
       "categoria": "Miranda",
-      "titulo": "Agenda Miranda: Talleres municipales 2026 2027",
+      "titulo": "Agenda Miranda: Taller fotografia digital enero marzo 2027",
       "descripcion": "Actividad o taller municipal publicado en la agenda oficial de eventos de Miranda de Ebro.",
       "fecha": "2026-12-30",
       "accion": "Consultar horarios e inscripción",
-      "enlace": "https://www.mirandadeebro.es/evento/talleres-municipales-2026-2027/",
+      "enlace": "https://www.mirandadeebro.es/evento/taller-fotografia-digital-enero-marzo-2027/",
       "ambito": "Miranda de Ebro",
       "auditado_web": true,
       "subcategoria": "cultura",
@@ -1947,21 +1963,6 @@
       "centro_id": "ceip_altamira",
       "orden_edu": 30,
       "fecha": "2026-12-30"
-    },
-    {
-      "tipo": "noticia",
-      "categoria": "Miranda",
-      "subcategoria": "cultura",
-      "subcategorias": [
-        "cultura"
-      ],
-      "titulo": "🏛️ Memoria Histórica (Octubre a Diciembre de 2026): Visitas al Campo de Concentración",
-      "descripcion": "Actividad oficial de la Concejalía de Memoria Histórica de Miranda de Ebro.",
-      "accion": "Ver actividad ↗",
-      "enlace": "https://mirandamemoria.es/visitas-al-campo-de-concentracion/",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-30",
-      "auditado_web": true
     },
     {
       "titulo": "Madrugadores: Cuota 16 €/mes y Solicitud (CEIP Cervantes)",
@@ -2778,7 +2779,7 @@
       "fecha": "2026-12-30"
     },
     {
-      "titulo": "CALENDARIO ESCOLAR CON VIERNES LECTIVOS CURSO 2026/27. (EOI Miranda)",
+      "titulo": "CALENDARIO ESCOLAR CON VIERNES LECTIVOS CURSO 2026/27.&#160;&#160; (EOI Miranda)",
       "descripcion": "Información oficial de EOI Miranda · Curso 2026/2027.",
       "enlace": "https://eoimirandadeebro.centros.educa.jcyl.es/sitio/index.cgi?wid_item=282&wid_seccion=1",
       "fuente": "EOI Miranda",
@@ -2789,7 +2790,7 @@
       "fecha": "2026-12-30"
     },
     {
-      "titulo": "HORARIO DE SECRETARÍA (EOI Miranda)",
+      "titulo": "HORARIO DE SECRETAR&#205;A (EOI Miranda)",
       "descripcion": "Información oficial de EOI Miranda · Curso 2026/2027.",
       "enlace": "https://eoimirandadeebro.centros.educa.jcyl.es/sitio/index.cgi?wid_item=15&wid_seccion=3",
       "fuente": "EOI Miranda",
@@ -2876,10 +2877,10 @@
       "descripcion": "Consulta tu saldo de puntos, paga o recurre multas, cambia el domicilio fiscal al empadronarte en Miranda o tramita transferencias.",
       "enlace": "https://dgt.gob.es",
       "fuente": "Dirección General de Tráfico",
-      "categoria": "Ayudas",
-      "subcategoria": "todo_el_ano",
+      "categoria": "Guías",
+      "subcategoria": "trafico",
       "subcategorias": [
-        "todo_el_ano"
+        "trafico"
       ],
       "permanente": true,
       "fecha": "2026-12-27"
@@ -2889,10 +2890,10 @@
       "descripcion": "Simulador de deudores hipotecarios (Código Buenas Prácticas), cálculo de cuota/TAE, reclamación contra bancos y guía de herencias.",
       "enlace": "https://bde.es",
       "fuente": "Banco de España",
-      "categoria": "Ayudas",
-      "subcategoria": "todo_el_ano",
+      "categoria": "Guías",
+      "subcategoria": "dinero",
       "subcategorias": [
-        "todo_el_ano"
+        "dinero"
       ],
       "permanente": true,
       "fecha": "2026-12-27"
@@ -2902,10 +2903,10 @@
       "descripcion": "Descarga tu vida laboral al instante, simula tu jubilación o consulta el Ingreso Mínimo Vital y complemento a la infancia.",
       "enlace": "https://seg-social.gob.es",
       "fuente": "Seguridad Social",
-      "categoria": "Ayudas",
-      "subcategoria": "todo_el_ano",
+      "categoria": "Guías",
+      "subcategoria": "dinero",
       "subcategorias": [
-        "todo_el_ano"
+        "dinero"
       ],
       "permanente": true,
       "fecha": "2026-12-27"
