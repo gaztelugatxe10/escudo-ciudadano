@@ -831,6 +831,7 @@ def auditar_enlaces_y_guardar_salud(datos, ahora_es):
         elif '404' in str(detalle) or '410' in str(detalle):
             datos[:] = [x for x in datos if x.get('enlace') != url]
         else:
+            datos[:] = [x for x in datos if x.get('enlace') != url or x.get('permanente')]
             for x in datos:
                 if x.get('enlace') == url: x['link_caido'] = True
             enlaces_caidos.append({
