@@ -1068,7 +1068,7 @@
     {
       "tipo": "ayuda",
       "categoria": "Miranda",
-      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE: 2 PLAZAS DE FONTANERO/A, CONCURSO OPOSICIÓN POR PROMOCIÓN INTERNA: 1 PLAZA DE FONTANERO/A &nbsp;",
+      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE: 2 PLAZAS DE FONTANERO/A, CONCURSO OPOSICIÓN POR PROMOCIÓN INTERNA: 1 PLAZA DE FONTANERO/A",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
       "fecha": "2026-12-30",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
@@ -2779,7 +2779,7 @@
       "fecha": "2026-12-30"
     },
     {
-      "titulo": "CALENDARIO ESCOLAR CON VIERNES LECTIVOS CURSO 2026/27.&#160;&#160; (EOI Miranda)",
+      "titulo": "CALENDARIO ESCOLAR CON VIERNES LECTIVOS CURSO 2026/27. (EOI Miranda)",
       "descripcion": "Información oficial de EOI Miranda · Curso 2026/2027.",
       "enlace": "https://eoimirandadeebro.centros.educa.jcyl.es/sitio/index.cgi?wid_item=282&wid_seccion=1",
       "fuente": "EOI Miranda",
@@ -2790,7 +2790,7 @@
       "fecha": "2026-12-30"
     },
     {
-      "titulo": "HORARIO DE SECRETAR&#205;A (EOI Miranda)",
+      "titulo": "HORARIO DE SECRETARÍA (EOI Miranda)",
       "descripcion": "Información oficial de EOI Miranda · Curso 2026/2027.",
       "enlace": "https://eoimirandadeebro.centros.educa.jcyl.es/sitio/index.cgi?wid_item=15&wid_seccion=3",
       "fuente": "EOI Miranda",
@@ -2877,10 +2877,10 @@
       "descripcion": "Consulta tu saldo de puntos, paga o recurre multas, cambia el domicilio fiscal al empadronarte en Miranda o tramita transferencias.",
       "enlace": "https://dgt.gob.es",
       "fuente": "Dirección General de Tráfico",
-      "categoria": "Guías",
-      "subcategoria": "trafico",
+      "categoria": "Ayudas",
+      "subcategoria": "todo_el_ano",
       "subcategorias": [
-        "trafico"
+        "todo_el_ano"
       ],
       "permanente": true,
       "fecha": "2026-12-27"
@@ -2890,10 +2890,10 @@
       "descripcion": "Simulador de deudores hipotecarios (Código Buenas Prácticas), cálculo de cuota/TAE, reclamación contra bancos y guía de herencias.",
       "enlace": "https://bde.es",
       "fuente": "Banco de España",
-      "categoria": "Guías",
-      "subcategoria": "dinero",
+      "categoria": "Ayudas",
+      "subcategoria": "todo_el_ano",
       "subcategorias": [
-        "dinero"
+        "todo_el_ano"
       ],
       "permanente": true,
       "fecha": "2026-12-27"
@@ -2903,10 +2903,10 @@
       "descripcion": "Descarga tu vida laboral al instante, simula tu jubilación o consulta el Ingreso Mínimo Vital y complemento a la infancia.",
       "enlace": "https://seg-social.gob.es",
       "fuente": "Seguridad Social",
-      "categoria": "Guías",
-      "subcategoria": "dinero",
+      "categoria": "Ayudas",
+      "subcategoria": "todo_el_ano",
       "subcategorias": [
-        "dinero"
+        "todo_el_ano"
       ],
       "permanente": true,
       "fecha": "2026-12-27"

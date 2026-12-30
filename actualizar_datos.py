@@ -1238,7 +1238,10 @@ def clasificar_y_etiquetar_todo(items):
     cache_desc = _cargar_cache_descartados()
     hoy_s = datetime.now().strftime("%Y-%m-%d")
     rx_no = re.compile(r"^(assistance for|v edici[oó]n del certamen|13ª edici[oó]n del concurso|3\.ª edici[oó]n del concurso|xxiii edici[oó]n del concurso|bases concurso de fachadas|miranda ilumina de nuevo|entradas a la venta para el pontevedra|financial assistance|grants for|language study|study grants|supplementary grants|convocatorias de ayudas)|\ba \d+\s+(agricultor|ganader|apicultor|titular|beneficiari)|por orden agr/\d+/2026 a los|ejecuci[oó]n de sentencia|jefaturas de negociado|comisi[oó]n de servicios|^(ayudas a los municipios|ayudas a municipios|ayudas de la cooperaci[oó]n|ayudas directas de cooperaci[oó]n|fondo de cohesi[oó]n|fondo de impuestos propios|subvenciones a entidades locales|subvenciones destinadas a financiar proyectos de dinamizaci[oó]n|selecci[oó]n de proyectos de investigaci[oó]n biosanitaria|subvenciones directas / aportaci[oó]n|subvenciones directas de la direcci[oó]n|subvenciones nominativas|subvenciones a titulares de inmuebles)|centros tecnol[oó]gicos de castilla|agrupaciones empresariales innovadoras|coto de caza|extrav[ií]o de certificado|nombra funcionari|nombra profesor|nombra catedr[aá]tic|libre designaci[oó]n|emplaza a los interesados|recurso contencioso|concentraci[oó]n parcelaria|ayuntamiento de (?!miranda)", re.I)
-    items[:] = [x for x in items if x.get("categoria") != "Guías" and x.get("enlace") not in cache_desc and not rx_no.search(x.get("titulo", ""))]
+    for x in items:
+        if x.get("categoria") == "Guías": x["categoria"] = "Ayudas"; x["subcategoria"] = "todo_el_ano"
+        if x.get("titulo"): x["titulo"] = re.sub(r"\s+", " ", html.unescape(x["titulo"])).strip()
+    items[:] = [x for x in items if True and x.get("enlace") not in cache_desc and not rx_no.search(x.get("titulo", ""))]
     from concurrent.futures import ThreadPoolExecutor
     def _auditar_con_cache(it):
         r = auditar_web_item(it)
