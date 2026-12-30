@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "30-12-26 17:30",
-  "total_items": 226,
+  "ultima_revision": "30-12-26 17:33",
+  "total_items": 225,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -8,7 +8,7 @@
     },
     "DGT": {
       "ok": true,
-      "items": 7
+      "items": 6
     },
     "Ayudas": {
       "ok": true,
@@ -23,18 +23,11 @@
       "items": 165
     },
     "Enlaces_Web": {
-      "ok": false,
-      "caidos": 1
+      "ok": true,
+      "caidos": 0
     }
   },
-  "enlaces_caidos": [
-    {
-      "titulo": "Otros Servicios y Alquiler de Espacios para Reuniones/Charlas (ITM)",
-      "categoria": "Mi Ciudad",
-      "enlace": "https://www.itimiranda.com/otros-servicios/",
-      "error": "HTTP 500"
-    }
-  ],
+  "enlaces_caidos": [],
   "fallos_seguidos": 0,
   "fallos_fuentes": [],
   "ultima_alarma_ts": 0,
