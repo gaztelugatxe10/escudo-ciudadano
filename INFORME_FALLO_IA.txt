@@ -1,21 +1,4 @@
-INFORME MIRANDA AL DIA | SW v161 | Miranda='Mi Ciudad' | Botones: 2x3 (6 Ayudas, 6 Miranda) | Revision: 30-12-26 06:32 | Items: 225
+INFORME MIRANDA AL DIA | SW v161 | Miranda='Mi Ciudad' | Botones: 2x3 (6 Ayudas, 6 Miranda) | Revision: 30-12-26 06:47 | Items: 225
 Repo: gaztelugatxe10/escudo-ciudadano | Despertador: cron-job.org -> workflow_dispatch (actualizar.yml)
-Fallos seguidos: 1 | Enlaces caidos:
-- Subvenciones para la financiación de costes salariales de trabajadores -> HTTP 503
-- Ayudas complementarias a estudiantes universitarios beneficiarios de b -> HTTP 503
-- Subvenciones destinadas a favorecer la digitalización básica en las mi -> HTTP 503
-- Bono alquiler joven en la Comunidad de Castilla y León -> HTTP 503
-- Subvenciones destinadas a financiar proyectos de expansión internacion -> HTTP 503
-- Subvenciones para facilitar la obtención del permiso de conducción de  -> HTTP 503
-- Subvenciones para la financiación de actividades de participación educ -> HTTP 503
-- Subvenciones del programa de formación a la carta en empresas con cará -> HTTP 503
-- Subvenciones del Programa de formación de trabajadores ocupados en emp -> HTTP 503
-- Subvenciones para la financiación del programa específico de itinerari -> HTTP 503
-- Ayuda económica a las mujeres víctimas de violencia de género -> HTTP 503
-- Ayudas por desplazamiento, manutención y alojamiento derivados de asis -> HTTP 503
-- Incentivos regionales -> HTTP 503
-- Subvenciones destinadas a la financiación del programa específico de f -> HTTP 503
-- Ayudas para financiar la contratación predoctoral de personal investig -> HTTP 503
-- Subvenciones para complementar los costes salariales de trabajadores c -> HTTP 503
-- Subvenciones para financiar actividades de las federaciones y confeder -> HTTP 503
-- Becas y Ayudas para trabajadores desempleados que participen en formac -> HTTP 503
+Fallos seguidos: 0 | Enlaces caidos:
+Ninguno (0 caídos)
