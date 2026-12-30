@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "30-12-26 14:46",
-  "total_items": 225,
+  "ultima_revision": "30-12-26 15:02",
+  "total_items": 227,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -8,7 +8,7 @@
     },
     "DGT": {
       "ok": true,
-      "items": 8
+      "items": 9
     },
     "Ayudas": {
       "ok": true,
@@ -16,7 +16,7 @@
     },
     "Miranda": {
       "ok": true,
-      "items": 41
+      "items": 42
     },
     "Educacion": {
       "ok": true,
@@ -24,18 +24,24 @@
     },
     "Enlaces_Web": {
       "ok": false,
-      "caidos": 1
+      "caidos": 2
     }
   },
   "enlaces_caidos": [
     {
-      "titulo": "FP Instalación y Mantenimiento (Electromecánica y Mecatrónica)",
+      "titulo": "Prácticas en Empresa (FFE) y Régimen Intensivo (ITM)",
       "categoria": "Mi Ciudad",
-      "enlace": "https://www.itimiranda.com/que-es-formacion-profesional/instalacion-y-mantenimiento/",
+      "enlace": "https://www.itimiranda.com/ofertas-ffe/",
+      "error": "HTTP 500"
+    },
+    {
+      "titulo": "Trabaja con nosotros (Envío de CV al ITM Miranda)",
+      "categoria": "Mi Ciudad",
+      "enlace": "https://www.itimiranda.com/itm-quienes-somos/trabaja-con-nosotros/",
       "error": "HTTP 500"
     }
   ],
-  "fallos_seguidos": 0,
+  "fallos_seguidos": 1,
   "fallos_fuentes": [],
   "ultima_alarma_ts": 0,
   "urls_descartadas": {

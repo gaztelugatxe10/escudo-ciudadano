@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "30-12-26 14:32",
+  "ultima_actualizacion": "30-12-26 14:46",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -975,17 +975,6 @@
       "fecha": "2026-12-30"
     },
     {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT N-623: 2 tramos afectados",
-      "descripcion": "Incidencias activas en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3 · Vehículo detenido / averiado en Burgos, Burgos km 0.473.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=13",
-      "ambito": "Burgos",
-      "fecha": "2026-12-30",
-      "tiempo_real": true
-    },
-    {
       "tipo": "ayuda",
       "categoria": "Miranda",
       "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN CUATRO PLAZAS DE ALBAÑIL: DOS POR OPOSICIÓN LIBRE Y DOS POR CONCURSO OPOSICIÓN POR PROMOCIÓN INTERNA DEL AYUNTAMIENTO DE MIRANDA DE EBRO",
@@ -1166,10 +1155,10 @@
       "subcategorias": [
         "ayudas"
       ],
-      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE UNA PLAZA DE PROGRAMADOR INFORMÁTICO",
+      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE 1 PLAZA CONSERJE (RESERVADO A DISCAPACIDAD) DEL AYTO. DE MIRANDA DE EBRO",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
       "accion": "Ver convocatoria ↗",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-programador-informatico-del-ayuntamiento-de-miranda-de-ebro/",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-cuatro-plazas-de-limpiador-a-del-ayuntamiento-de-miranda-de-ebro-2/",
       "ambito": "Miranda de Ebro",
       "permanente": true,
       "fecha": "2026-12-30",
@@ -1182,10 +1171,10 @@
       "subcategorias": [
         "ayudas"
       ],
-      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE UNA PLAZA DE NOTIFICADOR/A",
+      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE CUATRO PLAZAS DE LIMPIADOR/A",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
       "accion": "Ver convocatoria ↗",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-notificador-a-del-ayuntamiento-de-miranda-de-ebro/",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-cuatro-plazas-de-limpiador-a-del-ayuntamiento-de-miranda-de-ebro/",
       "ambito": "Miranda de Ebro",
       "permanente": true,
       "fecha": "2026-12-30",
@@ -1275,10 +1264,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT N-629: Vehículo detenido / averiado en Medina de Pomar, Burgos km 24.87",
-      "descripcion": "Incidencia activa en N-629: Vehículo detenido / averiado en Medina de Pomar, Burgos km 24.87.",
+      "titulo": "🚧 DGT N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3",
+      "descripcion": "Incidencia activa en N-623: Obras / Mantenimiento en Merindad de Río Ubierna, Burgos km 17.3.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.942642,-3.4839733&z=15",
+      "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-30",
       "tiempo_real": true
@@ -1310,11 +1299,11 @@
     {
       "tipo": "noticia",
       "categoria": "Miranda",
-      "titulo": "Agenda Miranda: Talleres municipales 2026 2027",
+      "titulo": "Agenda Miranda: Taller fotografia digital enero marzo 2027",
       "descripcion": "Actividad o taller municipal publicado en la agenda oficial de eventos de Miranda de Ebro.",
       "fecha": "2026-12-30",
       "accion": "Consultar horarios e inscripción",
-      "enlace": "https://www.mirandadeebro.es/evento/talleres-municipales-2026-2027/",
+      "enlace": "https://www.mirandadeebro.es/evento/taller-fotografia-digital-enero-marzo-2027/",
       "ambito": "Miranda de Ebro",
       "auditado_web": true,
       "subcategoria": "cultura",
@@ -1394,10 +1383,10 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT N-1: Vehículo detenido / averiado en Burgos, Burgos km 244.949",
-      "descripcion": "Incidencia activa en N-1: Vehículo detenido / averiado en Burgos, Burgos km 244.949.",
+      "titulo": "🚨 DGT A-1: Vehículo detenido / averiado en Burgos, Burgos km 236.166",
+      "descripcion": "Incidencia activa en A-1: Vehículo detenido / averiado en Burgos, Burgos km 236.166.",
       "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.36285,-3.6294456&z=15",
+      "enlace": "https://www.google.com/maps?q=42.317738,-3.6949651&z=15",
       "ambito": "Burgos",
       "fecha": "2026-12-30",
       "tiempo_real": true
@@ -1858,7 +1847,8 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 35,
-      "fecha": "2026-12-30"
+      "fecha": "2026-12-30",
+      "link_caido": true
     },
     {
       "titulo": "FP Hostelería y Turismo (Cocina, Gastronomía y Dirección)",
@@ -2010,21 +2000,6 @@
       "centro_id": "ceip_altamira",
       "orden_edu": 30,
       "fecha": "2026-12-30"
-    },
-    {
-      "tipo": "noticia",
-      "categoria": "Miranda",
-      "subcategoria": "cultura",
-      "subcategorias": [
-        "cultura"
-      ],
-      "titulo": "🏛️ Memoria Histórica (Octubre a Diciembre de 2026): Visitas al Campo de Concentración",
-      "descripcion": "Actividad oficial de la Concejalía de Memoria Histórica de Miranda de Ebro.",
-      "accion": "Ver actividad ↗",
-      "enlace": "https://mirandamemoria.es/visitas-al-campo-de-concentracion/",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-30",
-      "auditado_web": true
     },
     {
       "titulo": "Madrugadores: Cuota 16 €/mes y Solicitud (CEIP Cervantes)",

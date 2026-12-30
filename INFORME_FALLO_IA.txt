@@ -1,4 +1,5 @@
-INFORME MIRANDA AL DIA | SW v161 | Miranda='Mi Ciudad' | Botones: 2x3 (6 Ayudas, 6 Miranda) | Revision: 30-12-26 14:46 | Items: 228
+INFORME MIRANDA AL DIA | SW v161 | Miranda='Mi Ciudad' | Botones: 2x3 (6 Ayudas, 6 Miranda) | Revision: 30-12-26 15:02 | Items: 230
 Repo: gaztelugatxe10/escudo-ciudadano | Despertador: cron-job.org -> workflow_dispatch (actualizar.yml)
-Fallos seguidos: 0 | Enlaces caidos:
-- FP Instalación y Mantenimiento (Electromecánica y Mecatrónica) -> HTTP 500
+Fallos seguidos: 1 | Enlaces caidos:
+- Prácticas en Empresa (FFE) y Régimen Intensivo (ITM) -> HTTP 500
+- Trabaja con nosotros (Envío de CV al ITM Miranda) -> HTTP 500
