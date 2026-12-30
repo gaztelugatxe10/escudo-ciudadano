@@ -599,7 +599,7 @@ function _notificarFalloAdmin(msg) {
     fetch(['https:/', 'formsubmit' + '.co', 'ajax', 'a78b2502ec257c7c8af1f62655814cf6'].join('/'), {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-      body: JSON.stringify({ _subject: '[ALERTA TECNICA APP v214] ' + String(msg).slice(0, 80), fallo: String(msg).slice(0, 600), pantalla: window.innerWidth + 'x' + window.innerHeight })
+      body: JSON.stringify({ _subject: '[ALERTA TECNICA APP v215] ' + String(msg).slice(0, 80), fallo: String(msg).slice(0, 600), pantalla: window.innerWidth + 'x' + window.innerHeight })
     }).catch(() => {});
   } catch (e) {}
 }
@@ -613,7 +613,7 @@ function _mostrarErrorPantalla(msg) {
     box.style.cssText = 'position:fixed;top:10px;left:10px;right:10px;z-index:99999;background:#fef2f2;border:2px solid #dc2626;color:#991b1b;border-radius:12px;padding:12px;font-size:0.82rem;box-shadow:0 8px 24px rgba(0,0,0,0.25);';
     (document.body || document.documentElement).appendChild(box);
   }
-  const txt = '🚨 FALLO EN APP (v214):\n' + window._erroresApp.join('\n---\n');
+  const txt = '🚨 FALLO EN APP (v215):\n' + window._erroresApp.join('\n---\n');
   box.innerHTML = '<div style="font-weight:800;margin-bottom:6px;">⚠️ Se ha detectado un fallo técnico en la app</div>' +
     '<pre style="white-space:pre-wrap;word-break:break-word;background:#fff;padding:6px;border-radius:6px;max-height:140px;overflow:auto;margin-bottom:8px;">' + txt.replace(/</g,'&lt;') + '</pre>' +
     '<button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(window._erroresApp.join(\'\\n\')).then(()=>alert(\'✅ Error copiado. Pégalo en el chat.\'))" style="background:#dc2626;color:#fff;border:none;border-radius:8px;padding:6px 10px;font-weight:700;margin-right:6px;">📋 Copiar error</button>' +
@@ -692,7 +692,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
     <div style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:7px 10px;font-size:0.76rem;color:#1e3a8a;line-height:1.35;margin-top:10px;">
       <b>Información ciudadana verificada:</b> Sin registro, sin cookies rastreadoras y 100 % conectada a fuentes oficiales.
     </div>
-    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:12px;padding:10px;background:#1d4ed8;color:#ffffff;border:none;border-radius:10px;font-size:0.84rem;font-weight:800;cursor:pointer;">Buscar última versión (v214)</button>
+    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:12px;padding:10px;background:#1d4ed8;color:#ffffff;border:none;border-radius:10px;font-size:0.84rem;font-weight:800;cursor:pointer;">Buscar última versión (v215)</button>
   </div>
 
   <!-- ===== BUSCADOR GLOBAL ===== -->
@@ -924,7 +924,7 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
         datos = json.contenido || [];
         farmaciaGuardia = json.farmacia_guardia || null;
         const pie = document.getElementById('pie-actualizacion');
-        window._ultimaFechaDatos = json.ultima_actualizacion || 'Recién actualizado'; if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#16a34a;margin-right:6px;vertical-align:middle;"></span>Versión v214 · Datos: ' + escHtml(window._ultimaFechaDatos);
+        window._ultimaFechaDatos = json.ultima_actualizacion || 'Recién actualizado'; if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#16a34a;margin-right:6px;vertical-align:middle;"></span>Versión v215 · Datos: ' + escHtml(window._ultimaFechaDatos);
       } catch (e) {
         console.error("Error al cargar datos:", e);
         if (window._erroresApp) window._erroresApp.push('CargaDatos: ' + (e.message || e));
@@ -1399,9 +1399,9 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
         const r = await fetch('./sw.js?t=' + Date.now(), { cache: 'no-store' });
         if (!r.ok) return;
         const txt = await r.text(), m = txt.match(/escudo-ciudadano-(v\d+)/);
-        if (m && m[1] && m[1] !== 'v214') {
+        if (m && m[1] && m[1] !== 'v215') {
           const pie = document.getElementById('pie-actualizacion');
-          if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#eab308;margin-right:6px;vertical-align:middle;"></span>Versión v214 · Actualización (' + escHtml(m[1]) + ') disponible<br><button type="button" onclick="forzarActualizacionApp()" style="margin-top:6px;background:#2563eb;color:#fff;border:none;padding:8px 16px;border-radius:999px;font-weight:800;font-size:0.82rem;cursor:pointer;box-shadow:0 2px 6px rgba(37,99,235,0.28);">Actualizar ahora</button>';
+          if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#eab308;margin-right:6px;vertical-align:middle;"></span>Versión v215 · Actualización (' + escHtml(m[1]) + ') disponible<br><button type="button" onclick="forzarActualizacionApp()" style="margin-top:6px;background:#2563eb;color:#fff;border:none;padding:8px 16px;border-radius:999px;font-weight:800;font-size:0.82rem;cursor:pointer;box-shadow:0 2px 6px rgba(37,99,235,0.28);">Actualizar ahora</button>';
         }
       } catch (e) {}
     }
@@ -1591,11 +1591,22 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
 
     
     // ===== TIEMPO REAL MIRANDA DE EBRO (REFRESCO CADA 30 MIN + ENLACE AEMET) =====
-    function iconoBlancoTiempo(code) {
+    function esNocheMiranda() {
+      const h = Number(new Intl.DateTimeFormat('es-ES', { timeZone: 'Europe/Madrid', hour: 'numeric', hour12: false }).format(new Date()));
+      return h < 8 || h >= 19;
+    }
+    function iconoBlancoTiempo(code, isDay) {
+      const noche = (isDay !== undefined && isDay !== null) ? Number(isDay) === 0 : esNocheMiranda();
       const s = 'width="24" height="24" viewBox="0 0 24 24" style="overflow:visible" fill="none" stroke-linecap="round" stroke-linejoin="round"';
       const nube = 'M16.5 18.5H7.8a4.3 4.3 0 1 1 .8-8.5A5.5 5.5 0 0 1 19.2 11.8 3.4 3.4 0 0 1 16.5 18.5Z';
-      if (code === 0 || code === 1) return `<svg ${s}><circle cx="12" cy="12" r="4.5" fill="#fde047" stroke="#fef08a" stroke-width="1.8"/><path d="M12 2.2v2.2M12 19.6v2.2M5.1 5.1l1.6 1.6M17.3 17.3l1.6 1.6M2.2 12h2.2M19.6 12h2.2M6.7 17.3l-1.6 1.6M18.9 5.1l-1.6 1.6" stroke="#fde047" stroke-width="2.1"/></svg>`;
-      if (code === 2) return `<svg ${s}><circle cx="8.5" cy="8.5" r="3.6" fill="#fde047" stroke="#fef08a" stroke-width="1.6"/><path d="M8.5 2.4v1.4M3.8 4.2l1 1M2.4 8.5h1.4" stroke="#fde047" stroke-width="1.8"/><path d="${nube}" fill="#ffffff" stroke="#e0f2fe" stroke-width="1.8"/></svg>`;
+      if (code === 0 || code === 1) {
+        if (noche) return `<svg ${s}><path d="M19.5 14.5A7.5 7.5 0 0 1 9.5 4.5a7.5 7.5 0 1 0 10 10Z" fill="#fef08a" stroke="#fde047" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1" fill="#fef08a"/><circle cx="19.8" cy="9.5" r="0.8" fill="#fef08a"/></svg>`;
+        return `<svg ${s}><circle cx="12" cy="12" r="4.5" fill="#fde047" stroke="#fef08a" stroke-width="1.8"/><path d="M12 2.2v2.2M12 19.6v2.2M5.1 5.1l1.6 1.6M17.3 17.3l1.6 1.6M2.2 12h2.2M19.6 12h2.2M6.7 17.3l-1.6 1.6M18.9 5.1l-1.6 1.6" stroke="#fde047" stroke-width="2.1"/></svg>`;
+      }
+      if (code === 2) {
+        if (noche) return `<svg ${s}><path d="M11.8 9.2A4.4 4.4 0 0 1 6.8 4.2a4.4 4.4 0 1 0 5 5Z" fill="#fef08a" stroke="#fde047" stroke-width="1.5"/><path d="${nube}" fill="#ffffff" stroke="#e0f2fe" stroke-width="1.8"/></svg>`;
+        return `<svg ${s}><circle cx="8.5" cy="8.5" r="3.6" fill="#fde047" stroke="#fef08a" stroke-width="1.6"/><path d="M8.5 2.4v1.4M3.8 4.2l1 1M2.4 8.5h1.4" stroke="#fde047" stroke-width="1.8"/><path d="${nube}" fill="#ffffff" stroke="#e0f2fe" stroke-width="1.8"/></svg>`;
+      }
       if (code === 3) return `<svg ${s}><path d="${nube}" fill="#ffffff" stroke="#e0f2fe" stroke-width="1.9"/></svg>`;
       if (code === 45 || code === 48) return `<svg ${s}><path d="M7.5 9.5a4.5 4.5 0 0 1 9 0" fill="#e2e8f0" stroke="#ffffff" stroke-width="1.8"/><path d="M3.5 12.5h17M2.5 16h19M4.5 19.5h15" stroke="#bae6fd" stroke-width="2.1"/></svg>`;
       if ((code >= 71 && code <= 77) || code === 85 || code === 86) return `<svg ${s}><path d="M17.5 16.5H8.8a4.8 4.8 0 1 1 .9-9.5A6.2 6.2 0 0 1 21.3 9.3 3.8 3.8 0 0 1 17.5 16.5Z" fill="#ffffff" stroke="#e0f2fe" stroke-width="1.8"/><circle cx="8.5" cy="20" r="1.2" fill="#ffffff"/><circle cx="12.5" cy="21" r="1.2" fill="#ffffff"/><circle cx="16.5" cy="20" r="1.2" fill="#ffffff"/></svg>`;
@@ -1617,12 +1628,12 @@ window.addEventListener('unhandledrejection', e => _mostrarErrorPantalla('Promes
         }
       } catch (e) {}
       try {
-        const uOm = 'https://' + 'api.' + 'open-meteo.' + 'com' + '/v1/forecast?latitude=42.6865&longitude=-2.9469&current=temperature_2m,weather_code';
+        const uOm = 'https://' + 'api.' + 'open-meteo.' + 'com' + '/v1/forecast?latitude=42.6865&longitude=-2.9469&current=temperature_2m,weather_code,is_day';
         const r = await fetch(uOm, { cache: 'no-store' });
         if (r.ok) {
           const j = await r.json();
           if (j && j.current && j.current.temperature_2m !== undefined) {
-            if (elIco) elIco.innerHTML = iconoBlancoTiempo(Number(j.current.weather_code || 2));
+            if (elIco) elIco.innerHTML = iconoBlancoTiempo(Number(j.current.weather_code !== undefined ? j.current.weather_code : 2), j.current.is_day);
             if (elTmp) elTmp.textContent = Math.round(Number(j.current.temperature_2m)) + '°';
           }
         }
@@ -1725,7 +1736,7 @@ async function abrirAdmin() {
   let st = {}, inf = '';
   try { st = await (await fetch('./estado_robot.json?t=' + Date.now())).json(); } catch(e) {}
   try { inf = await (await fetch('./INFORME_FALLO_IA.txt?t=' + Date.now())).text(); } catch(e) {}
-  window._ultimoInformeIA = '=== FICHA MAESTRA MIRANDA AL DIA (v214) ===\nDiccionario: pantalla Miranda = interna Mi Ciudad | Tramites = Guias\nBotones actuales (2x3): Ayudas [Continuas, Vivienda, Familia(+Mayores), Becas(+Educacion), Empleo, Energia] | Miranda [Local(+Obras), Educacion, Cultura, Ayudas, Bandos, Mirandes]\n\n' + (inf || JSON.stringify(st));
+  window._ultimoInformeIA = '=== FICHA MAESTRA MIRANDA AL DIA (v215) ===\nDiccionario: pantalla Miranda = interna Mi Ciudad | Tramites = Guias\nBotones actuales (2x3): Ayudas [Continuas, Vivienda, Familia(+Mayores), Becas(+Educacion), Empleo, Energia] | Miranda [Local(+Obras), Educacion, Cultura, Ayudas, Bandos, Mirandes]\n\n' + (inf || JSON.stringify(st));
   const tok = (localStorage.removeItem('mad_gh_token'), sessionStorage.getItem('mad_gh_token')) || '';
   c.innerHTML = `
     <div style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:10px;padding:10px;font-size:0.85rem;margin-bottom:10px;">
