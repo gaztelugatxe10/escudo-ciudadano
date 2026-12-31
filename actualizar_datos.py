@@ -1207,7 +1207,7 @@ def escribir_informe_salud_ia():
         "2. Archivos clave: index.html (UI congelada, Regla #22), sw.js (Service Worker),\n"
         "   actualizar_datos.py (scraper + filtros), contenido.json (datos), estado_robot.json.\n"
         "3. Categorías unificadas: 'Alertas', 'Ayudas' (todo_el_ano, vivienda, familia,\n"
-        "   mayores, empleo, energia), 'Miranda' (info_local, obras, cultura, ayudas, bandos, mirandes).\n"
+        "   mayores, empleo, energia), 'Miranda' (info_local, obras, cultura, ayudas, empleo, mirandes).\n"
         "4. Reglas de oro activas: 100% castellano, honestidad técnica radical (Regla #29),\n"
         "   tolerancia a fallos parciales (Regla #27), permiso previo antes de dar código,\n"
         "   candados .git/hooks obligatorios y nunca abrir un fichero en 'w' y 'r' en la misma línea.\n"
@@ -1276,7 +1276,8 @@ def clasificar_y_etiquetar_todo(items):
         if cat == 'Miranda' or (it.get('ambito') == 'Miranda de Ebro' and cat != 'Alertas'):
             it['categoria'] = 'Miranda'
             if r_mir.search(t_full): sub = 'mirandes'
-            elif r_mba.search(tit): sub = 'bandos'
+            elif re.search(r'empleo ayto|oposici[oó]n|plazas? vacantes?|bolsa de empleo|plan de empleo', tit): sub = 'empleo'
+            elif r_mba.search(tit): sub = 'info_local'
             elif r_may.search(tit) and not re.search(r"licita.*obra|obra.*licita|protagonista en los premios", tit): sub = 'ayudas'
             elif r_mob.search(tit) and 'vestir paredes' not in tit: sub = 'obras'
             elif r_mcu.search(t_full): sub = 'cultura'
@@ -1349,7 +1350,7 @@ def clasificar_y_etiquetar_todo(items):
         if cat_i == 'Alertas' and re.search(r"miranda de ebro|ap-1|n-1\b", tf):
             cp_ma = dict(it)
             cp_ma['categoria'] = 'Miranda'
-            cp_ma['subcategoria'], cp_ma['subcategorias'] = 'bandos', ['bandos']
+            cp_ma['subcategoria'], cp_ma['subcategorias'] = 'info_local', ['info_local']
             proyectados.append(cp_ma)
         if (cat_i == 'Ayudas' and 'becas' in (it.get('subcategorias') or [])) or (cat_i == 'Miranda' and re.search(r"beca|escolar|colegio|instituto|estudiante|educaci[oó]n", tf)):
             tf = (it.get('titulo', '') + ' ' + it.get('descripcion', '')).lower()
