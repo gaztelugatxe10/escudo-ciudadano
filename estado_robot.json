@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "31-12-26 04:03",
-  "total_items": 226,
+  "ultima_revision": "31-12-26 04:16",
+  "total_items": 225,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -16,25 +16,18 @@
     },
     "Miranda": {
       "ok": true,
-      "items": 41
+      "items": 40
     },
     "Educacion": {
       "ok": true,
       "items": 165
     },
     "Enlaces_Web": {
-      "ok": false,
-      "caidos": 1
+      "ok": true,
+      "caidos": 0
     }
   },
-  "enlaces_caidos": [
-    {
-      "titulo": "Cursos gratuitos para Desempleados y Trabajadores (ITM)",
-      "categoria": "Mi Ciudad",
-      "enlace": "https://www.itimiranda.com/formacion-para-desempleados/",
-      "error": "HTTP 500"
-    }
-  ],
+  "enlaces_caidos": [],
   "fallos_seguidos": 0,
   "fallos_fuentes": [],
   "ultima_alarma_ts": 0,
