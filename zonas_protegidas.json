@@ -3,13 +3,13 @@
     "archivo": "sw.js",
     "ini": "async function aplicarGloboIcono",
     "fin": "self.addEventListener('install'",
-    "hash": "1540a1debeee7f799317d9aa2d13d28e9bea9a9038acb5d4a6e3e6e933d6a37d"
+    "hash": "3539fa511d9b3bd2680da25054c1ecf88d1f25beba6811a914d27810dd47a83b"
   },
   "politica_csp_seguridad": {
     "archivo": "index.html",
     "ini": "Content-Security-Policy",
     "fin": "</head>",
-    "hash": "1f850f1cc17cb601c03af6401436acf86ffb3ec29d20490adacf5a1e577efff2"
+    "hash": "37b2e2f2d8004de72af141c51b019c4f6eb5e8b64088c14c8fd2ce427a93fe2f"
   },
   "cabecera_5_emblemas": {
     "archivo": "index.html",
@@ -21,7 +21,7 @@
     "archivo": "index.html",
     "ini": "<div id=\"panel-perfil\"",
     "fin": "<!-- ===== BUSCADOR GLOBAL",
-    "hash": "c9c57ce4cee61b11c3248f2c25e9f7773c7f084bf3a2eec4600e4ff736d50fba"
+    "hash": "ca50adb641fc2caf29197e24460680af214a3fcfad8c192a76ae7d9f2b8629a1"
   },
   "urgencias_016": {
     "archivo": "index.html",

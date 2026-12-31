@@ -5,7 +5,7 @@ Huella criptográfica de autoría (SHA-256): 523d389952ee13fe6ebcb44ce055bddf490
 Prohibida su reproducción, distribución, modificación, alojamiento o uso por cualquier
 organismo público, administración o empresa privada sin autorización previa y por escrito.
 */
-const CACHE_NAME = 'miranda-al-dia-v223';
+const CACHE_NAME = 'miranda-al-dia-v224';
 const CACHE_ESTADO = 'miranda-estado-vistos';
 
 async function aplicarGloboIcono(total, titulosNuevos) {
@@ -39,12 +39,32 @@ async function comprobarNovedadesSegundoPlano() {
     const vistos = await rV.json(), res = await fetch('./contenido.json?t=' + Date.now(), { cache: 'no-store' });
     if (!res || !res.ok) return;
     const json = await res.json(), datos = json.contenido || [], pendientes = [];
+    const hoy = new Date(Date.now() - (new Date()).getTimezoneOffset() * 60000).toISOString().slice(0, 10);
     ['Alertas', 'Ayudas', 'Miranda'].forEach(cat => {
-      const items = datos.filter(i => cat === 'Miranda' ? (i.categoria === 'Miranda' || (i.categoria === 'Mi Ciudad' && !i.es_guia)) : i.categoria === cat);
+      const items = datos.filter(i => {
+        const esCat = cat === 'Miranda' ? (i.categoria === 'Miranda' || (i.categoria === 'Mi Ciudad' && !i.es_guia)) : i.categoria === cat;
+        if (!esCat || i.es_guia || i.permanente === true) return false;
+        if (i.fecha && i.fecha < hoy) return false;
+        return true;
+      });
       const arrV = Array.isArray(vistos[cat]) ? vistos[cat] : [];
       items.forEach(i => { if (i.titulo && !arrV.includes(i.titulo)) pendientes.push(i.titulo); });
     });
-    await aplicarGloboIcono(pendientes.length, pendientes);
+    const nTotal = pendientes.length;
+    if (self.registration && 'setAppBadge' in self.registration) {
+      if (nTotal > 0) await self.registration.setAppBadge(nTotal);
+      else if ('clearAppBadge' in self.registration) await self.registration.clearAppBadge();
+    }
+    if (self.registration && typeof Notification !== 'undefined' && Notification.permission === 'granted') {
+      const prev = await self.registration.getNotifications();
+      prev.forEach(n => { if ((n.tag || '').startsWith('miranda-')) n.close(); });
+      if (nTotal > 0) {
+        await self.registration.showNotification('Miranda al Día', {
+          body: nTotal === 1 ? pendientes[0] : (nTotal + ' novedades hoy en Miranda al Día'),
+          icon: './icono.svg', badge: './icono.svg', tag: 'miranda-novedad-0', renotify: false, silent: true, data: { url: './' }
+        });
+      }
+    }
   } catch (_) {}
 }
 
