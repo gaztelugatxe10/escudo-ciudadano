@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "31-12-26 09:17",
-  "total_items": 223,
+  "ultima_revision": "31-12-26 09:32",
+  "total_items": 224,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -16,7 +16,7 @@
     },
     "Miranda": {
       "ok": true,
-      "items": 40
+      "items": 41
     },
     "Educacion": {
       "ok": true,
@@ -29,10 +29,10 @@
   },
   "enlaces_caidos": [
     {
-      "titulo": "FP Hostelería y Turismo (Cocina, Gastronomía y Dirección)",
-      "categoria": "Mi Ciudad",
-      "enlace": "https://www.itimiranda.com/que-es-formacion-profesional/hosteleria-y-turismo/",
-      "error": "HTTP 500"
+      "titulo": "🏭 Miranda Empresas, Vivero de Empresas y Suelo Industrial",
+      "categoria": "Miranda",
+      "enlace": "https://mirandaempresas.com",
+      "error": "HTTP 307"
     }
   ],
   "fallos_seguidos": 0,
