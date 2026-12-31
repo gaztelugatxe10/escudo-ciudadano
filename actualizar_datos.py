@@ -1341,7 +1341,8 @@ def clasificar_y_etiquetar_todo(items):
         if cat_i == 'Ayudas' and re.search(r"miranda de ebro|comarca del ebro", tf):
             cp_mi = dict(it)
             cp_mi['categoria'] = 'Miranda'
-            cp_mi['subcategoria'], cp_mi['subcategorias'] = 'ayudas', ['ayudas']
+            sub_m = 'empleo' if ('empleo' in (it.get('subcategorias') or []) or re.search(r'empleo ayto|oposici[oó]n|plazas? vacantes?|bolsa de empleo|plan de empleo', tf)) else 'ayudas'
+            cp_mi['subcategoria'], cp_mi['subcategorias'] = sub_m, [sub_m]
             proyectados.append(cp_mi)
         if cat_i == 'Miranda' and rx_urg.search(tf):
             cp_al = dict(it)
