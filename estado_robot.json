@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "31-12-26 19:17",
-  "total_items": 223,
+  "ultima_revision": "31-12-26 19:32",
+  "total_items": 224,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -16,32 +16,19 @@
     },
     "Miranda": {
       "ok": true,
-      "items": 40
+      "items": 41
     },
     "Educacion": {
       "ok": true,
       "items": 165
     },
     "Enlaces_Web": {
-      "ok": false,
-      "caidos": 2
+      "ok": true,
+      "caidos": 0
     }
   },
-  "enlaces_caidos": [
-    {
-      "titulo": "FP Fabricación Mecánica (Mecanizado, Diseño y Programación)",
-      "categoria": "Mi Ciudad",
-      "enlace": "https://www.itimiranda.com/que-es-formacion-profesional/fabricacion-mecanica/",
-      "error": "HTTP 500"
-    },
-    {
-      "titulo": "Trabaja con nosotros (Envío de CV al ITM Miranda)",
-      "categoria": "Mi Ciudad",
-      "enlace": "https://www.itimiranda.com/itm-quienes-somos/trabaja-con-nosotros/",
-      "error": "HTTP 500"
-    }
-  ],
-  "fallos_seguidos": 1,
+  "enlaces_caidos": [],
+  "fallos_seguidos": 0,
   "fallos_fuentes": [],
   "ultima_alarma_ts": 0,
   "urls_descartadas": {
