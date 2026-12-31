@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "31-12-26 14:16",
-  "total_items": 225,
+  "ultima_revision": "31-12-26 14:32",
+  "total_items": 224,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -16,7 +16,7 @@
     },
     "Miranda": {
       "ok": true,
-      "items": 41
+      "items": 40
     },
     "Educacion": {
       "ok": true,
