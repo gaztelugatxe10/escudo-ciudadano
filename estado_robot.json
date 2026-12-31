@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "31-12-26 00:47",
-  "total_items": 227,
+  "ultima_revision": "31-12-26 01:03",
+  "total_items": 226,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -12,11 +12,11 @@
     },
     "Ayudas": {
       "ok": true,
-      "items": 44
+      "items": 42
     },
     "Miranda": {
       "ok": true,
-      "items": 43
+      "items": 39
     },
     "Educacion": {
       "ok": true,
@@ -267,6 +267,7 @@
     "https://www.educa.jcyl.es/es/resumenbocyl/orden-edu-1439-2026-17-diciembre-establece-servicio-atencio": "2026-12-30",
     "https://www.educa.jcyl.es/es/resumenbocyl/orden-edu-1440-2026-17-diciembre-modifican-centros-publicos": "2026-12-30",
     "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285400125239/Propuesta": "2026-12-30",
-    "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285536818648/Propuesta": "2026-12-30"
+    "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285536818648/Propuesta": "2026-12-30",
+    "https://www.educa.jcyl.es/es/resumenbocyl/orden-edu-1458-2026-22-diciembre-resuelve-parcialmente-conv": "2026-12-31"
   }
 }
