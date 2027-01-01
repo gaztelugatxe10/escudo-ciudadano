@@ -1,21 +1,6 @@
 {
-  "ultima_actualizacion": "01-01-27 00:46",
+  "ultima_actualizacion": "01-01-27 01:02",
   "contenido": [
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones para la financiación de costes salariales de trabajadores con discapacidad en centros especiales de empleo (2027)",
-      "descripcion": "⏳ Plazo hasta 31/12/2026 · Convocatoria de subvenciones dirigidas a la financiación de los costes salariales de los trabajadores con discapacidad en los centros especiales de empleo para el año 2027. Serán subvencionables los costes salariales ...",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285695518131/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-31",
-      "auditado_web": true,
-      "subcategorias": [
-        "empleo"
-      ],
-      "subcategoria": "empleo"
-    },
     {
       "tipo": "ayuda",
       "categoria": "Ayudas",
@@ -488,7 +473,7 @@
         "familia"
       ],
       "subcategoria": "energia",
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "tipo": "ayuda",
@@ -730,21 +715,6 @@
     },
     {
       "tipo": "ayuda",
-      "categoria": "Miranda",
-      "titulo": "Desde el Ayuntamiento de Miranda te deseamos ¡Feliz 2027!",
-      "descripcion": "Buscar Trámites Inicio Noticias Desde el Ayuntamiento de Miranda te deseamos ¡Feliz 2027!🌟 Desde el Ayuntamiento de Miranda te deseamos ¡Feliz 2027!🌟 31/12/2026 Compartir Desde el Ayuntamiento de Miranda te deseamos ¡...",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.mirandadeebro.es/desde-el-ayuntamiento-de-miranda-te-deseamos-feliz-2027%f0%9f%8c%9f/",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-31",
-      "auditado_web": true,
-      "subcategoria": "info_local",
-      "subcategorias": [
-        "info_local"
-      ]
-    },
-    {
-      "tipo": "ayuda",
       "categoria": "Ayudas",
       "titulo": "Ayuda económica a las mujeres víctimas de violencia de género",
       "descripcion": "Ayuda económica de pago único dirigida a mujeres víctimas de violencia de género que residan en la Comunidad de Castilla y León, carezcan de recursos económicos suficientes y tengan especiales dificultades para obtene...",
@@ -843,16 +813,16 @@
     {
       "tipo": "ayuda",
       "categoria": "Miranda",
-      "titulo": "Miranda de Ebro, protagonista en los premios a la transformación empresarial del año 2026, al recibir dos premios a nivel estatal",
-      "descripcion": "Buscar Trámites Inicio Noticias Miranda de Ebro, protagonista en los premios a la transformación empresarial del año 2026, al recibir dos premios a nivel estatal Miranda de Ebro, protagonista en los premios a la trans...",
+      "titulo": "Miranda de Ebro arranca 2027 con una completa programación cultural para todos los públicos",
+      "descripcion": "Buscar Trámites Inicio Noticias Miranda de Ebro arranca 2027 con una completa programación cultural para todos los públicos Miranda de Ebro arranca 2027 con una completa programación cultural para todos los públicos 2...",
       "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.mirandadeebro.es/miranda-de-ebro-protagonista-en-los-premios-a-la-transformacion-empresarial-del-ano-2026-al-recibir-dos-premios-a-nivel-estatal/",
+      "enlace": "https://www.mirandadeebro.es/miranda-de-ebro-arranca-2027-con-una-completa-programacion-cultural-para-todos-los-publicos/",
       "ambito": "Miranda de Ebro",
       "fecha": "2026-12-22",
       "auditado_web": true,
-      "subcategoria": "info_local",
+      "subcategoria": "cultura",
       "subcategorias": [
-        "info_local"
+        "cultura"
       ]
     },
     {
@@ -891,7 +861,7 @@
         "info_local"
       ],
       "permanente": true,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "tipo": "ayuda",
@@ -973,7 +943,7 @@
         "todo_el_ano"
       ],
       "permanente": true,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "tipo": "alerta",
@@ -983,31 +953,15 @@
       "accion": "Ver mapa AEMET (Vientos) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=mna&p=6709#vientos",
       "ambito": "Burgos",
-      "fecha": "2026-12-31",
+      "fecha": "2027-01-01",
       "tiempo_real": true
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Miranda",
-      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE 1 PLAZA CONSERJE (RESERVADO A DISCAPACIDAD) DEL AYTO. DE MIRANDA DE EBRO",
-      "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
-      "fecha": "2026-12-31",
-      "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-cuatro-plazas-de-limpiador-a-del-ayuntamiento-de-miranda-de-ebro-2/",
-      "ambito": "Miranda de Ebro",
-      "permanente": true,
-      "auditado_web": true,
-      "subcategoria": "empleo",
-      "subcategorias": [
-        "empleo"
-      ]
     },
     {
       "tipo": "ayuda",
       "categoria": "Miranda",
       "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN CUATRO PLAZAS DE ALBAÑIL: DOS POR OPOSICIÓN LIBRE Y DOS POR CONCURSO OPOSICIÓN POR PROMOCIÓN INTERNA DEL AYUNTAMIENTO DE MIRANDA DE EBRO",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
-      "fecha": "2026-12-31",
+      "fecha": "2027-01-01",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-de-cuatro-plazas-de-albanil-dos-por-oposicion-libre-y-dos-por-concurso-oposicion-por-promocion-interna-del-ayuntamiento-de-miranda-de-ebro/",
       "ambito": "Miranda de Ebro",
@@ -1023,7 +977,7 @@
       "categoria": "Miranda",
       "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE UNA PLAZA DE ENTERRADOR/A",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
-      "fecha": "2026-12-31",
+      "fecha": "2027-01-01",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-enterrador-a-del-ayuntamiento-de-miranda-de-ebro/",
       "ambito": "Miranda de Ebro",
@@ -1039,7 +993,7 @@
       "categoria": "Miranda",
       "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE, 2 PLAZAS VACANTES DE PSICÓLOGO DEL AYUNTAMIENTO DE MIRANDA DE EBRO",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
-      "fecha": "2026-12-31",
+      "fecha": "2027-01-01",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/oposicion-libre-2-plazas-vacantes-de-psicologo-del-ayuntamiento-de-miranda-de-ebro/",
       "ambito": "Miranda de Ebro",
@@ -1055,7 +1009,7 @@
       "categoria": "Miranda",
       "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE, 1 PLAZA VACANTE DE PROFESOR/A DE MÚSICA ESPECIALIDAD VIOLONCHELO DEL AYUNTAMIENTO DE MIRANDA DE EBRO",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
-      "fecha": "2026-12-31",
+      "fecha": "2027-01-01",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-1-plaza-vacante-de-profesor-a-de-musica-especialidad-violonchelo-del-ayuntamiento-de-miranda-de-ebro/",
       "ambito": "Miranda de Ebro",
@@ -1071,7 +1025,7 @@
       "categoria": "Miranda",
       "titulo": "💼 Empleo Ayto. Miranda: 2 PLAZAS VACANTES DE ELECTRICISTA OFICIAL DE PRIMERA: 1 PLAZA MEDIANTE EL SISTEMA DE OPOSICIÓN LIBRE Y 1 PLAZA MEDIANTE EL SISTEMA DE CONCURSO-OPOSICIÓN POR PROMOCIÓN INTERNA",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
-      "fecha": "2026-12-31",
+      "fecha": "2027-01-01",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-2-plazas-vacantes-de-electricista-oficial-de-primera-1-plaza-mediante-el-sistema-de-oposicion-libre-y-1-plaza-mediante-el-sistema-de-concurso-oposicion-por-promoc/",
       "ambito": "Miranda de Ebro",
@@ -1087,7 +1041,7 @@
       "categoria": "Miranda",
       "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE: 2 PLAZAS DE FONTANERO/A, CONCURSO OPOSICIÓN POR PROMOCIÓN INTERNA: 1 PLAZA DE FONTANERO/A &nbsp;",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial publicada en la sección municipal de Miranda de Ebro (Empleo Público · Miranda).",
-      "fecha": "2026-12-31",
+      "fecha": "2027-01-01",
       "accion": "Ver bases y plazo en el Ayuntamiento de Miranda",
       "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-3-plazas-vacantes-de-fontanero-oficial-de-primera-2-plazas-mediante-el-sistema-de-oposicion-libre-y-1-plaza-mediante-el-sistema-de-concurso-oposicion-por-promocion-interna-del-a/",
       "ambito": "Miranda de Ebro",
@@ -1106,7 +1060,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
       "ambito": "Burgos",
-      "fecha": "2026-12-31",
+      "fecha": "2027-01-01",
       "tiempo_real": true
     },
     {
@@ -1120,7 +1074,7 @@
         "info_local"
       ],
       "permanente": true,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "🏭 Miranda Empresas, Vivero de Empresas y Suelo Industrial",
@@ -1133,7 +1087,7 @@
         "ayudas"
       ],
       "permanente": true,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "🏥 Sacyl: Cita Previa Centro de Salud (Miranda Este / Oeste) y Vacunación",
@@ -1147,7 +1101,7 @@
         "todo_el_ano"
       ],
       "permanente": true,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "🛡️ Seguridad Social (Importass): Vida Laboral, Jubilación y Complemento Infancia IMV",
@@ -1162,7 +1116,7 @@
         "familia"
       ],
       "permanente": true,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Conservatorio Profesional de Música Dionisio Díez (Información y Tasas)",
@@ -1174,7 +1128,7 @@
       "centro_id": "cons_miranda",
       "permanente": true,
       "orden_edu": 42,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "tipo": "ayuda",
@@ -1183,13 +1137,29 @@
       "subcategorias": [
         "empleo"
       ],
-      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE UNA PLAZA DE NOTIFICADOR/A",
+      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE UNA PLAZA DE PROGRAMADOR INFORMÁTICO",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
       "accion": "Ver convocatoria ↗",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-notificador-a-del-ayuntamiento-de-miranda-de-ebro/",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-programador-informatico-del-ayuntamiento-de-miranda-de-ebro/",
       "ambito": "Miranda de Ebro",
       "permanente": true,
-      "fecha": "2026-12-31",
+      "fecha": "2027-01-01",
+      "auditado_web": true
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Miranda",
+      "subcategoria": "empleo",
+      "subcategorias": [
+        "empleo"
+      ],
+      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE CUATRO PLAZAS DE LIMPIADOR/A",
+      "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
+      "accion": "Ver convocatoria ↗",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-cuatro-plazas-de-limpiador-a-del-ayuntamiento-de-miranda-de-ebro/",
+      "ambito": "Miranda de Ebro",
+      "permanente": true,
+      "fecha": "2027-01-01",
       "auditado_web": true
     },
     {
@@ -1202,7 +1172,7 @@
       "centro_id": "col_sscc",
       "permanente": true,
       "orden_edu": 38,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Admisiones y Solicitud de Entrevista Familias (Sagrados Corazones)",
@@ -1214,7 +1184,7 @@
       "centro_id": "col_sscc",
       "permanente": true,
       "orden_edu": 44,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Bolsa de Empleo FP Alumnos y Empresas (bolsaempleo@rioebrofp.es)",
@@ -1225,7 +1195,7 @@
       "subcategoria": "educacion",
       "centro_id": "cifp_rioebro",
       "orden_edu": 39,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Oferta Formativa 2026/2027 Adultos (CEPA Real Aquende)",
@@ -1236,7 +1206,7 @@
       "subcategoria": "educacion",
       "centro_id": "cepa_aquende",
       "orden_edu": 48,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Comedor Escolar y Programa Activa-Madrugadores (Sagrada Familia)",
@@ -1248,7 +1218,7 @@
       "centro_id": "col_safam",
       "permanente": true,
       "orden_edu": 38,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Calendario Escolar 2026/2027 y Horarios (Sagrada Familia)",
@@ -1260,7 +1230,7 @@
       "centro_id": "col_safam",
       "permanente": true,
       "orden_edu": 33,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "tipo": "alerta",
@@ -1270,7 +1240,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-31",
+      "fecha": "2027-01-01",
       "tiempo_real": true
     },
     {
@@ -1283,7 +1253,7 @@
       "centro_id": "col_safam",
       "permanente": true,
       "orden_edu": 46,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Portal Oficial EEI Nuestra Señora de Altamira (0–3 años)",
@@ -1295,16 +1265,16 @@
       "centro_id": "eei_altamira",
       "permanente": true,
       "orden_edu": 45,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "tipo": "noticia",
       "categoria": "Miranda",
-      "titulo": "Agenda Miranda: Talleres municipales 2026 2027",
+      "titulo": "Agenda Miranda: Taller fotografia digital enero marzo 2027",
       "descripcion": "Actividad o taller municipal publicado en la agenda oficial de eventos de Miranda de Ebro.",
-      "fecha": "2026-12-31",
+      "fecha": "2027-01-01",
       "accion": "Consultar horarios e inscripción",
-      "enlace": "https://www.mirandadeebro.es/evento/talleres-municipales-2026-2027/",
+      "enlace": "https://www.mirandadeebro.es/evento/taller-fotografia-digital-enero-marzo-2027/",
       "ambito": "Miranda de Ebro",
       "auditado_web": true,
       "subcategoria": "cultura",
@@ -1322,7 +1292,7 @@
       "centro_id": "col_sscc",
       "permanente": true,
       "orden_edu": 37,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Programa Madrugadores 07:45–09:15 y 08:45–09:15 (Sagrados Corazones)",
@@ -1334,7 +1304,7 @@
       "centro_id": "col_sscc",
       "permanente": true,
       "orden_edu": 36,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Libros de Texto 2026/2027 (CEIP Cervantes)",
@@ -1345,7 +1315,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_cervantes",
       "orden_edu": 46,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Oferta Educativa, Carta de Servicios y Libros de Texto (SS.CC.)",
@@ -1357,7 +1327,7 @@
       "centro_id": "col_sscc",
       "permanente": true,
       "orden_edu": 45,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Libros de Texto 2026/2027 (CEIP Los Ángeles)",
@@ -1368,7 +1338,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_angeles",
       "orden_edu": 46,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Madrugadores: Horario 08:30 y Cuotas 16 €/mes o 3 €/día (CEIP Los Ángeles)",
@@ -1379,7 +1349,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_angeles",
       "orden_edu": 35,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Comedor Escolar: Normas y Solicitud de Plaza (CEIP Cervantes)",
@@ -1390,7 +1360,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_cervantes",
       "orden_edu": 35,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Impreso Matrícula Talleres (Inglés, Informática, Fontanería) 2026/2027",
@@ -1401,7 +1371,7 @@
       "subcategoria": "educacion",
       "centro_id": "cepa_aquende",
       "orden_edu": 45,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Impreso Alta/Renovación Educamos y Comedor (Sagrada Familia)",
@@ -1413,7 +1383,7 @@
       "centro_id": "col_safam",
       "permanente": true,
       "orden_edu": 42,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Actividades Extraescolares 2026/2027 · 16:00 a 17:00 (CEIP Altamira)",
@@ -1424,7 +1394,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_altamira",
       "orden_edu": 34,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Impreso Matrícula Secundaria Adultos ESPA 2026/2027 (CEPA Real Aquende)",
@@ -1435,7 +1405,7 @@
       "subcategoria": "educacion",
       "centro_id": "cepa_aquende",
       "orden_edu": 46,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Admisión y Matrícula FP 2026/2027 · Vacantes (CIFP Río Ebro)",
@@ -1446,7 +1416,7 @@
       "subcategoria": "educacion",
       "centro_id": "cifp_rioebro",
       "orden_edu": 48,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Transporte Escolar Gratuito Rural (CEIP Los Ángeles)",
@@ -1457,7 +1427,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_angeles",
       "orden_edu": 36,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Aula Mentor: Cursos Online Oficiales y Matrícula (CEPA Real Aquende)",
@@ -1468,7 +1438,7 @@
       "subcategoria": "educacion",
       "centro_id": "cepa_aquende",
       "orden_edu": 40,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Bono Social Eléctrico y Térmico (Descuento Factura Luz y Calefacción)",
@@ -1482,7 +1452,7 @@
         "energia"
       ],
       "permanente": true,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "FP Grado Básico: Peluquería, Electricidad e Informática (CIFP Río Ebro)",
@@ -1493,7 +1463,7 @@
       "subcategoria": "educacion",
       "centro_id": "cifp_rioebro",
       "orden_edu": 45,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Impresos Secretaría FP: Títulos, Convalidaciones y Exención FCT",
@@ -1504,7 +1474,7 @@
       "subcategoria": "educacion",
       "centro_id": "cifp_rioebro",
       "orden_edu": 40,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Material Escolar 2026/2027 (CEIP Los Ángeles)",
@@ -1515,7 +1485,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_angeles",
       "orden_edu": 45,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Impresos Comedor y Madrugadores 2026/2027 (CEIP Los Ángeles)",
@@ -1526,7 +1496,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_angeles",
       "orden_edu": 34,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "tipo": "noticia",
@@ -1720,7 +1690,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 45,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Bolsa de Empleo Alumnos ITM (Ofertas activas en Miranda)",
@@ -1732,7 +1702,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 44,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Agencia de Colocación ITM (Intermediación laboral gratuita)",
@@ -1744,7 +1714,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 43,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Cursos gratuitos para Desempleados y Trabajadores (ITM)",
@@ -1756,7 +1726,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 42,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Formación para Trabajadores en activo (ITM)",
@@ -1768,7 +1738,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 41,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Catálogo de Cursos Online y Presenciales (Excel, Word, Carretilla, Grúa...)",
@@ -1780,7 +1750,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 40,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Curso Básico de Protección Radiológica (CSN — Online y Presencial)",
@@ -1792,7 +1762,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 39,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "FP Dual (Formación compartida centro y empresa — ITM)",
@@ -1804,7 +1774,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 38,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "FP Comercio, Marketing y Administración (Grado Medio y Superior)",
@@ -1816,7 +1786,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 37,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "FP Fabricación Mecánica (Mecanizado, Diseño y Programación)",
@@ -1828,7 +1798,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 36,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "FP Instalación y Mantenimiento (Electromecánica y Mecatrónica)",
@@ -1840,7 +1810,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 35,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "FP Hostelería y Turismo (Cocina, Gastronomía y Dirección)",
@@ -1852,7 +1822,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 34,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Servicio de Orientación Académica y Profesional (Alumnado y Familias)",
@@ -1864,7 +1834,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 33,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Prácticas en Empresa (FFE) y Régimen Intensivo (ITM)",
@@ -1876,7 +1846,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 32,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Trabaja con nosotros (Envío de CV al ITM Miranda)",
@@ -1888,7 +1858,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 31,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Quejas y Sugerencias (Atención al usuario — ITM)",
@@ -1900,7 +1870,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 30,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Servicio de Catering (ITM Miranda)",
@@ -1912,7 +1882,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 29,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Servicio de Restaurante (ITM Miranda)",
@@ -1924,7 +1894,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 28,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Otros Servicios y Alquiler de Espacios para Reuniones/Charlas (ITM)",
@@ -1936,18 +1906,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 27,
-      "fecha": "2026-12-31"
-    },
-    {
-      "titulo": "Información y Plazos de Matrícula Miranda 2026/2027 (CEPA Real Aquende)",
-      "descripcion": "Plazos ordinario/extraordinario y requisitos de admisión en Miranda de Ebro.",
-      "enlace": "https://ceparealaquende.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=26&wid_item=72",
-      "fuente": "CEPA Real Aquende",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "cepa_aquende",
-      "orden_edu": 47,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Calendario Escolar 2026/2027 (CEIP Los Ángeles)",
@@ -1958,7 +1917,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_angeles",
       "orden_edu": 30,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Libros de Texto 2026/2027 Infantil y Primaria (CEIP Altamira)",
@@ -1969,7 +1928,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_altamira",
       "orden_edu": 46,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Material Escolar 2026/2027 por cursos (CEIP Altamira)",
@@ -1980,7 +1939,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_altamira",
       "orden_edu": 45,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Calendario Escolar 2026/2027 (CEIP Altamira)",
@@ -1991,22 +1950,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_altamira",
       "orden_edu": 30,
-      "fecha": "2026-12-31"
-    },
-    {
-      "tipo": "noticia",
-      "categoria": "Miranda",
-      "subcategoria": "cultura",
-      "subcategorias": [
-        "cultura"
-      ],
-      "titulo": "🏛️ Memoria Histórica (Octubre a Diciembre de 2026): Visitas al Campo de Concentración",
-      "descripcion": "Actividad oficial de la Concejalía de Memoria Histórica de Miranda de Ebro.",
-      "accion": "Ver actividad ↗",
-      "enlace": "https://mirandamemoria.es/visitas-al-campo-de-concentracion/",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-31",
-      "auditado_web": true
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Madrugadores: Cuota 16 €/mes y Solicitud (CEIP Cervantes)",
@@ -2017,7 +1961,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_cervantes",
       "orden_edu": 34,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Libros de Texto Secundaria ESPA 2026/2027 (CEPA Real Aquende)",
@@ -2028,7 +1972,7 @@
       "subcategoria": "educacion",
       "centro_id": "cepa_aquende",
       "orden_edu": 32,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Madrugadores: Entrada flexible 07:45 a 09:00 (CEIP Altamira)",
@@ -2039,7 +1983,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_altamira",
       "orden_edu": 35,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "tipo": "alerta",
@@ -2049,7 +1993,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.3612,-3.6397617&z=15",
       "ambito": "Burgos",
-      "fecha": "2026-12-31",
+      "fecha": "2027-01-01",
       "tiempo_real": true
     },
     {
@@ -2061,7 +2005,7 @@
       "subcategoria": "educacion",
       "centro_id": "cepa_aquende",
       "orden_edu": 31,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "FP Grado Superior: Laboratorio Clínico, Anatomía, Robótica y Estética",
@@ -2072,7 +2016,7 @@
       "subcategoria": "educacion",
       "centro_id": "cifp_rioebro",
       "orden_edu": 43,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "FP Grado Medio: Sanidad, Vehículos, Ferroviario, Electricidad e Informática",
@@ -2083,7 +2027,7 @@
       "subcategoria": "educacion",
       "centro_id": "cifp_rioebro",
       "orden_edu": 44,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Horario (IES Fray Pedro de Urbina)",
@@ -2094,7 +2038,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 20,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Admisión curso 2026/2027 (IES Fray Pedro de Urbina)",
@@ -2105,7 +2049,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 50,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Libros curso 2026/2027 (IES Fray Pedro de Urbina)",
@@ -2116,7 +2060,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 40,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Atención a familias 2026/2027 (IES Fray Pedro de Urbina)",
@@ -2127,7 +2071,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 20,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Justificante de faltas (IES Fray Pedro de Urbina)",
@@ -2138,7 +2082,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 20,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Títulos (IES Fray Pedro de Urbina)",
@@ -2149,7 +2093,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 20,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "RELEO PLUS (IES Fray Pedro de Urbina)",
@@ -2160,7 +2104,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 40,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Formación Profesional (IES Fray Pedro de Urbina)",
@@ -2171,7 +2115,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 20,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Bachillerato a distancia (IES Fray Pedro de Urbina)",
@@ -2182,7 +2126,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 20,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Día del Libro (IES Fray Pedro de Urbina)",
@@ -2193,7 +2137,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 40,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Stilus familias (IES Fray Pedro de Urbina)",
@@ -2204,7 +2148,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 20,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "listado de libros del curso 2026/2027. (IES Fray Pedro de Urbina)",
@@ -2215,7 +2159,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 40,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Madrugadores (CEIP Príncipe de España)",
@@ -2226,7 +2170,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_principe",
       "orden_edu": 30,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Comedor escolar (CEIP Príncipe de España)",
@@ -2237,7 +2181,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_principe",
       "orden_edu": 30,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Puertas Abiertas (CEIP Príncipe de España)",
@@ -2248,7 +2192,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_principe",
       "orden_edu": 50,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Libros de Texto 2025-2026 (CEIP Príncipe de España)",
@@ -2259,7 +2203,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_principe",
       "orden_edu": 40,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Transporte escolar (IES Montes Obarenes)",
@@ -2270,7 +2214,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
       "orden_edu": 30,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Horario del centro (IES Montes Obarenes)",
@@ -2281,7 +2225,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
       "orden_edu": 20,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Horario de interacción digital (IES Montes Obarenes)",
@@ -2292,7 +2236,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
       "orden_edu": 20,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Tutorías (IES Montes Obarenes)",
@@ -2303,7 +2247,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
       "orden_edu": 20,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Admisión y matrícula curso 26-27 (IES Montes Obarenes)",
@@ -2314,7 +2258,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
       "orden_edu": 50,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Libros de Texto (IES Montes Obarenes)",
@@ -2325,7 +2269,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
       "orden_edu": 40,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "RELEO+ (IES Montes Obarenes)",
@@ -2336,7 +2280,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
       "orden_edu": 40,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Becas y ayudas (IES Montes Obarenes)",
@@ -2347,7 +2291,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
       "orden_edu": 40,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Materias e itinerarios (IES Montes Obarenes)",
@@ -2358,7 +2302,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
       "orden_edu": 20,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Calendario (IES Montes Obarenes)",
@@ -2369,7 +2313,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
       "orden_edu": 20,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "STILUS Familias (IES Montes Obarenes)",
@@ -2380,7 +2324,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
       "orden_edu": 20,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Libros de texto (CEIP Las Matillas)",
@@ -2391,7 +2335,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_matillas",
       "orden_edu": 40,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Horario del centro (CEIP Las Matillas)",
@@ -2402,7 +2346,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_matillas",
       "orden_edu": 20,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Atención a padres (CEIP Las Matillas)",
@@ -2413,7 +2357,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_matillas",
       "orden_edu": 20,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Calendario Escolar. (CEIP Las Matillas)",
@@ -2424,7 +2368,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_matillas",
       "orden_edu": 20,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "MADRUGADORES (CEIP Las Matillas)",
@@ -2435,7 +2379,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_matillas",
       "orden_edu": 30,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "COMEDOR ESCOLAR (CEIP Las Matillas)",
@@ -2446,7 +2390,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_matillas",
       "orden_edu": 30,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Justificante de faltas de asistencia (CEIP Las Matillas)",
@@ -2457,7 +2401,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_matillas",
       "orden_edu": 20,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "PROGRAMA MADRUGADORES (CEIP La Charca)",
@@ -2468,7 +2412,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_lacharca",
       "orden_edu": 30,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "PLAN DE ACCION TUTORIAL (CEIP La Charca)",
@@ -2479,7 +2423,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_lacharca",
       "orden_edu": 20,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "PLAN FUNCIONAMIENTO COMEDOR (CEIP La Charca)",
@@ -2490,7 +2434,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_lacharca",
       "orden_edu": 30,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "CALENDARIO ESCOLAR (CEIP La Charca)",
@@ -2501,7 +2445,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_lacharca",
       "orden_edu": 20,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "LIBROS DE TEXTO 2026 / 2027 (CEIP La Charca)",
@@ -2512,7 +2456,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_lacharca",
       "orden_edu": 40,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "PLAN FUNCIONAMIENTO COMEDOR ESCOLAR (CEIP La Charca)",
@@ -2523,7 +2467,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_lacharca",
       "orden_edu": 30,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Becas Ayuntamiento (CEIP La Charca)",
@@ -2534,7 +2478,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_lacharca",
       "orden_edu": 40,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Horario del centro (CEIP Anduva)",
@@ -2545,7 +2489,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 20,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Horario de secretaría (CEIP Anduva)",
@@ -2556,7 +2500,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 20,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Calendario escolar (CEIP Anduva)",
@@ -2567,7 +2511,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 20,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Horario de las Sesiones (CEIP Anduva)",
@@ -2578,7 +2522,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 20,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Libros de Texto Curso 2026 / 2027 (CEIP Anduva)",
@@ -2589,7 +2533,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 40,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Escolarización Extraordinaria (CEIP Anduva)",
@@ -2600,7 +2544,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 50,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Admisión 2026/2027 (CEIP Anduva)",
@@ -2611,7 +2555,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 50,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Calendario de admisión (CEIP Anduva)",
@@ -2622,7 +2566,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 50,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Baremo (CEIP Anduva)",
@@ -2633,7 +2577,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 20,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Tutorial Admisión (CEIP Anduva)",
@@ -2644,7 +2588,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 50,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Comedor escolar (CEIP Anduva)",
@@ -2655,7 +2599,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 30,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Madrugadores (CEIP Anduva)",
@@ -2666,7 +2610,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 30,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Ayudas de Comedor (CEIP Anduva)",
@@ -2677,7 +2621,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 40,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Ayudas de libros y material educación infantil (CEIP Anduva)",
@@ -2688,7 +2632,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 40,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Horarios y grupos (EOI Miranda)",
@@ -2699,29 +2643,7 @@
       "subcategoria": "educacion",
       "centro_id": "eoi_miranda",
       "orden_edu": 20,
-      "fecha": "2026-12-31"
-    },
-    {
-      "titulo": "Horario de atención al alumnado 2026/27 (EOI Miranda)",
-      "descripcion": "Información oficial de EOI Miranda · Curso 2026/2027.",
-      "enlace": "https://eoimirandadeebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=1&wid_item=268",
-      "fuente": "EOI Miranda",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "eoi_miranda",
-      "orden_edu": 20,
-      "fecha": "2026-12-31"
-    },
-    {
-      "titulo": "Calendario escolar 2026/27 (EOI Miranda)",
-      "descripcion": "Información oficial de EOI Miranda · Curso 2026/2027.",
-      "enlace": "https://eoimirandadeebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=1&wid_item=282",
-      "fuente": "EOI Miranda",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "eoi_miranda",
-      "orden_edu": 20,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Horario (EOI Miranda)",
@@ -2732,29 +2654,7 @@
       "subcategoria": "educacion",
       "centro_id": "eoi_miranda",
       "orden_edu": 20,
-      "fecha": "2026-12-31"
-    },
-    {
-      "titulo": "ADMISIÓN de alumnado oficial - Curso 2026/27 (EOI Miranda)",
-      "descripcion": "Información oficial de EOI Miranda · Curso 2026/2027.",
-      "enlace": "https://eoimirandadeebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=3&wid_item=325",
-      "fuente": "EOI Miranda",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "eoi_miranda",
-      "orden_edu": 50,
-      "fecha": "2026-12-31"
-    },
-    {
-      "titulo": "Matrícula Oficial - Curso 2026/27 (EOI Miranda)",
-      "descripcion": "Información oficial de EOI Miranda · Curso 2026/2027.",
-      "enlace": "https://eoimirandadeebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=3&wid_item=330",
-      "fuente": "EOI Miranda",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "eoi_miranda",
-      "orden_edu": 50,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Becas (EOI Miranda)",
@@ -2765,7 +2665,7 @@
       "subcategoria": "educacion",
       "centro_id": "eoi_miranda",
       "orden_edu": 40,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "LIBROS DE TEXTO (EOI Miranda)",
@@ -2776,7 +2676,7 @@
       "subcategoria": "educacion",
       "centro_id": "eoi_miranda",
       "orden_edu": 40,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Horario de servicio administrativo (EOI Miranda)",
@@ -2787,62 +2687,7 @@
       "subcategoria": "educacion",
       "centro_id": "eoi_miranda",
       "orden_edu": 20,
-      "fecha": "2026-12-31"
-    },
-    {
-      "titulo": "Matrícula TE Curso 2026/27 (EOI Miranda)",
-      "descripcion": "Información oficial de EOI Miranda · Curso 2026/2027.",
-      "enlace": "https://eoimirandadeebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=5&wid_item=21",
-      "fuente": "EOI Miranda",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "eoi_miranda",
-      "orden_edu": 50,
-      "fecha": "2026-12-31"
-    },
-    {
-      "titulo": "Calendario de tutorías That´s English! - 2026/27 (EOI Miranda)",
-      "descripcion": "Información oficial de EOI Miranda · Curso 2026/2027.",
-      "enlace": "https://eoimirandadeebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=5&wid_item=403",
-      "fuente": "EOI Miranda",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "eoi_miranda",
-      "orden_edu": 20,
-      "fecha": "2026-12-31"
-    },
-    {
-      "titulo": "Ausencias del profesorado - Curso 2026/27 (EOI Miranda)",
-      "descripcion": "Información oficial de EOI Miranda · Curso 2026/2027.",
-      "enlace": "https://eoimirandadeebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=22&wid_item=310",
-      "fuente": "EOI Miranda",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "eoi_miranda",
-      "orden_edu": 20,
-      "fecha": "2026-12-31"
-    },
-    {
-      "titulo": "Tutorias Curso 2026/27 (EOI Miranda)",
-      "descripcion": "Información oficial de EOI Miranda · Curso 2026/2027.",
-      "enlace": "https://eoimirandadeebro.centros.educa.jcyl.es/sitio/index.cgi?wid_seccion=39&wid_item=522",
-      "fuente": "EOI Miranda",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "eoi_miranda",
-      "orden_edu": 20,
-      "fecha": "2026-12-31"
-    },
-    {
-      "titulo": "CALENDARIO ESCOLAR CON VIERNES LECTIVOS CURSO 2026/27. (EOI Miranda)",
-      "descripcion": "Información oficial de EOI Miranda · Curso 2026/2027.",
-      "enlace": "https://eoimirandadeebro.centros.educa.jcyl.es/sitio/index.cgi?wid_item=282&wid_seccion=1",
-      "fuente": "EOI Miranda",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "centro_id": "eoi_miranda",
-      "orden_edu": 20,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "HORARIO DE SECRETARÍA (EOI Miranda)",
@@ -2853,7 +2698,7 @@
       "subcategoria": "educacion",
       "centro_id": "eoi_miranda",
       "orden_edu": 20,
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "tipo": "alerta",
@@ -2889,21 +2734,6 @@
       "enlace": "https://www.mirandadeebro.es/una-navidad-de-cineofrece-tres-peliculas-a-1-euros-en-el-cine-novedades/",
       "ambito": "Miranda de Ebro",
       "fecha": "2026-12-11",
-      "subcategoria": "cultura",
-      "subcategorias": [
-        "cultura"
-      ],
-      "auditado_web": true
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Miranda",
-      "titulo": "Sesiones de cuentacuentos para crecer en igualdad, respeto y buen trato en los barrios",
-      "descripcion": "Publicado el Wed, 02 Dec 2026",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.mirandadeebro.es/sesiones-de-cuentacuentos-para-crecer-en-igualdad-respeto-y-buen-trato-en-los-barrios/",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2026-12-02",
       "subcategoria": "cultura",
       "subcategorias": [
         "cultura"
@@ -2951,7 +2781,7 @@
     }
   ],
   "farmacia_guardia": {
-    "fecha_texto": "Jueves 31/12/2026",
+    "fecha_texto": "Viernes 01/01/2027",
     "nombre": "Ldo. J. M. Ojeda San Miguel",
     "direccion": "Ciudad de Vierzon‚ 36",
     "horario": "De 9:30h a 9:30h del día siguiente"
