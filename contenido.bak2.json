@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "01-01-27 13:32",
+  "ultima_actualizacion": "01-01-27 13:46",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1705,7 +1705,8 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 34,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-01",
+      "link_caido": true
     },
     {
       "titulo": "Servicio de Orientación Académica y Profesional (Alumnado y Familias)",
@@ -2660,6 +2661,6 @@
   },
   "tiempo_miranda": {
     "code": 3,
-    "temp": 8
+    "temp": 9
   }
 }

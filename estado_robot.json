@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "01-01-27 13:46",
-  "total_items": 211,
+  "ultima_revision": "01-01-27 14:02",
+  "total_items": 212,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -8,7 +8,7 @@
     },
     "DGT": {
       "ok": true,
-      "items": 4
+      "items": 5
     },
     "Ayudas": {
       "ok": true,
@@ -23,18 +23,11 @@
       "items": 155
     },
     "Enlaces_Web": {
-      "ok": false,
-      "caidos": 1
+      "ok": true,
+      "caidos": 0
     }
   },
-  "enlaces_caidos": [
-    {
-      "titulo": "FP Hostelería y Turismo (Cocina, Gastronomía y Dirección)",
-      "categoria": "Mi Ciudad",
-      "enlace": "https://www.itimiranda.com/que-es-formacion-profesional/hosteleria-y-turismo/",
-      "error": "HTTP 500"
-    }
-  ],
+  "enlaces_caidos": [],
   "fallos_seguidos": 0,
   "fallos_fuentes": [],
   "ultima_alarma_ts": 0,

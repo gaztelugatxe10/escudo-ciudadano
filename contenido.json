@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "01-01-27 13:46",
+  "ultima_actualizacion": "01-01-27 14:02",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1046,6 +1046,17 @@
       "fecha": "2027-01-01"
     },
     {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT BU-561: Vehículo detenido / averiado en Merindad de Valdeporres, Burgos km 14.991",
+      "descripcion": "Incidencia activa en BU-561: Vehículo detenido / averiado en Merindad de Valdeporres, Burgos km 14.991.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.96987,-3.7099824&z=15",
+      "ambito": "Burgos",
+      "fecha": "2027-01-01",
+      "tiempo_real": true
+    },
+    {
       "titulo": "Comedor Escolar con Cocina Propia (Colegio Sagrados Corazones)",
       "descripcion": "Todos los niveles de septiembre a junio, cuidadoras en Infantil y opción continuada o días sueltos.",
       "enlace": "https://www.ssccmiranda.com/comedor/",
@@ -1705,8 +1716,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 34,
-      "fecha": "2027-01-01",
-      "link_caido": true
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "Servicio de Orientación Académica y Profesional (Alumnado y Familias)",
@@ -2660,7 +2670,7 @@
     "horario": "De 9:30h a 9:30h del día siguiente"
   },
   "tiempo_miranda": {
-    "code": 3,
-    "temp": 9
+    "code": 2,
+    "temp": null
   }
 }
