@@ -84,9 +84,6 @@ AYUDAS_FIJAS = [
     }
 ]
 
-def es_anio_aceptado(titulo):
-    tl = titulo.lower()
-    return any(a in tl for a in AÑOS_ACEPTADOS) or any(k in tl for k in ("permanente", "todo el año", "bono", "dependencia", "renta garantizada", "alquiler"))
 
 def parse_fecha(pub_date_str):
     """Parsea pubDate RSS a datetime. Retorna datetime.min si falla."""

@@ -21,19 +21,19 @@
     "archivo": "index.html",
     "ini": "<div id=\"panel-perfil\"",
     "fin": "<!-- ===== BUSCADOR GLOBAL",
-    "hash": "ea4fc10528ed9913696dfe15c911a49085912297b80290213ec94acb0906397e"
+    "hash": "548e8c415277c187b1964465a7c8d246af8edc7cfa5f2473b98520463745bcc5"
   },
   "urgencias_016": {
     "archivo": "servicios_fijos.js",
     "ini": "function renderTarjetaUrgencias()",
     "fin": "Chat confidencial",
-    "hash": "d0025a9266af195d4d52e05fb49691af8853afb21ae69e2162c395d2ecd2a381"
+    "hash": "a51232a9fe0f675e9f0762361b0851153e829c60f6ad112b79aa189a9d6d6c73"
   },
   "modulo_seguridad_app": {
     "archivo": "seguridad_app.js",
     "ini": "window.urlSegura =",
     "fin": "window.addEventListener('unhandledrejection'",
-    "hash": "72767f67e179e54cf2cd91aa452fb49650bcd9c553991f8abd13f9fc548955a6"
+    "hash": "d0d527b29a3745bc26020d398e91180d293968e2a42ac85cf5f99d06b5016a1e"
   },
   "modulo_motor_avisos": {
     "archivo": "motor_avisos.js",

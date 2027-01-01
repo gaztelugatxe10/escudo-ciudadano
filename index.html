@@ -648,7 +648,7 @@ organismo público, administración o empresa privada sin autorización previa y
     <div style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:7px 10px;font-size:0.76rem;color:#1e3a8a;line-height:1.35;margin-top:10px;">
       <b>Información ciudadana verificada:</b> Sin registro, sin cookies rastreadoras y 100 % conectada a fuentes oficiales.
     </div>
-    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:12px;padding:10px;background:#1d4ed8;color:#ffffff;border:none;border-radius:10px;font-size:0.84rem;font-weight:800;cursor:pointer;">Buscar última versión (v232)</button>
+    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:12px;padding:10px;background:#1d4ed8;color:#ffffff;border:none;border-radius:10px;font-size:0.84rem;font-weight:800;cursor:pointer;">Buscar última versión (v233)</button>
   </div>
 
   <!-- ===== BUSCADOR GLOBAL ===== -->
@@ -770,44 +770,9 @@ organismo público, administración o empresa privada sin autorización previa y
         mostrarAvisoPerfil('Sin conexión ahora mismo. La app sigue funcionando con su copia segura.');
       }
     }
-    function guardarPerfil() {
-      const loc = 'miranda';
-      const toggles = document.querySelectorAll('#toggles-categorias .toggle-switch input');
-      const cats = {};
-      toggles.forEach(t => cats[t.dataset.cat] = t.checked);
-      
-      perfil = { localidad: loc, categorias: cats };
-      localStorage.setItem('escudo_perfil', JSON.stringify(perfil));
-      
-      actualizarUbicacionFranja();
-      cerrarPerfil();
-      filtrar(filtroActual);
-    }
-
     function actualizarUbicacionFranja() {
       const loc = LOCALIDADES[perfil.localidad] || LOCALIDADES.miranda;
       const elU = document.getElementById('ubicacion-texto'); if (elU) elU.textContent = loc.texto;
-    }
-
-    function renderizarToggles() {
-      const contenedor = document.getElementById('toggles-categorias');
-      const categorias = [
-        { key: 'Alertas', nombre: 'Alertas', desc: 'Seguridad', color: '🚨' },
-        { key: 'Ayudas', nombre: 'Ayudas', desc: 'Subvenciones', color: '💰' },
-        { key: 'Miranda', nombre: 'Miranda', desc: 'Local', color: '🏙️' }
-      ];
-      contenedor.innerHTML = categorias.map(cat => `
-        <div class="toggle-item">
-          <div class="toggle-info">
-            <span class="nombre">${cat.color} ${cat.nombre}</span>
-            <span class="desc">${cat.desc}</span>
-          </div>
-          <label class="toggle-switch">
-            <input type="checkbox" data-cat="${cat.key}" ${perfil.categorias[cat.key] ? 'checked' : ''}>
-            <span class="toggle-slider"></span>
-          </label>
-        </div>
-      `).join('');
     }
 
     // ===== MODAL PERFIL =====
@@ -828,37 +793,6 @@ organismo público, administración o empresa privada sin autorización previa y
       }
     }
 
-    let vistaTemp = localStorage.getItem('escudo_vista') || 'normal';
-    const POS_VISTA = { normal: '0%', media: '50%', grande: '100%' };
-    const NOM_VISTA = { normal: 'Normal ›', media: 'Media ›', grande: 'Grande ›' };
-    function pintarVistaUI(v) {
-      vistaTemp = POS_VISTA[v] ? v : 'normal';
-      const b = document.getElementById('vista-bola'), e = document.getElementById('etiqueta-vista-actual');
-      if (b) b.style.left = POS_VISTA[vistaTemp];
-      if (e) e.textContent = NOM_VISTA[localStorage.getItem('escudo_vista') || 'normal'];
-      document.querySelectorAll('.vista-zona').forEach(z => z.classList.toggle('activa', z.dataset.v === vistaTemp));
-    }
-    function abrirModalVista() { pintarVistaUI(localStorage.getItem('escudo_vista') || 'normal'); document.getElementById('modal-vista').classList.add('activo'); }
-    function cerrarModalVista() { const m = document.getElementById('modal-vista'); if (m) m.classList.remove('activo'); }
-    function selVista(v) { pintarVistaUI(v); }
-    function aplicarVistaYVolver() {
-      localStorage.setItem('escudo_vista', vistaTemp);
-      document.documentElement.setAttribute('data-vista', vistaTemp);
-      pintarVistaUI(vistaTemp); cerrarModalVista(); cerrarPerfil();
-    }
-    (function(){
-      const g = localStorage.getItem('escudo_vista') || 'normal';
-      document.documentElement.setAttribute('data-vista', g);
-      window.addEventListener('DOMContentLoaded', () => {
-        pintarVistaUI(g);
-        const s = document.getElementById('vista-slider');
-        if (s) s.addEventListener('pointermove', e => {
-          if (e.buttons !== 1 && e.pointerType === 'mouse') return;
-          const r = s.getBoundingClientRect(), x = (e.clientX - r.left) / r.width;
-          selVista(x < 0.33 ? 'normal' : (x < 0.67 ? 'media' : 'grande'));
-        });
-      });
-    })();
     function cambiarVistaDirecto(v) { localStorage.setItem('escudo_vista', v); document.documentElement.setAttribute('data-vista', v); document.querySelectorAll('.vista-pill').forEach(p => p.classList.toggle('activa', p.dataset.v === v)); }
     window.addEventListener('DOMContentLoaded', () => cambiarVistaDirecto(localStorage.getItem('escudo_vista') || 'normal'));
     function cerrarPerfil() {
@@ -882,7 +816,7 @@ organismo público, administración o empresa privada sin autorización previa y
         farmaciaGuardia = json.farmacia_guardia || null;
         window._ultimaFechaDatos = json.ultima_actualizacion || 'Recién actualizado';
         try { localStorage.setItem('mad_cache_datos_v1', JSON.stringify({ contenido: datos, farmacia_guardia: farmaciaGuardia, ultima_actualizacion: window._ultimaFechaDatos })); } catch (e) {}
-        if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#16a34a;margin-right:6px;vertical-align:middle;"></span>Versión v232 · Datos: ' + escHtml(window._ultimaFechaDatos);
+        if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#16a34a;margin-right:6px;vertical-align:middle;"></span>Versión v233 · Datos: ' + escHtml(window._ultimaFechaDatos);
       } catch (e) {
         try {
           const bk = JSON.parse(localStorage.getItem('mad_cache_datos_v1') || 'null');
@@ -890,7 +824,7 @@ organismo público, administración o empresa privada sin autorización previa y
             datos = bk.contenido;
             farmaciaGuardia = bk.farmacia_guardia || null;
             window._ultimaFechaDatos = bk.ultima_actualizacion || 'Copia guardada';
-            if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#eab308;margin-right:6px;vertical-align:middle;"></span>Versión v232 · Copia sin conexión (' + escHtml(window._ultimaFechaDatos) + ')';
+            if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#eab308;margin-right:6px;vertical-align:middle;"></span>Versión v233 · Copia sin conexión (' + escHtml(window._ultimaFechaDatos) + ')';
             return;
           }
         } catch (e) {}
@@ -923,16 +857,6 @@ organismo público, administración o empresa privada sin autorización previa y
       const hStr = (fecha.getHours() || fecha.getMinutes()) ? ' · ' + String(fecha.getHours()).padStart(2,'0') + ':' + String(fecha.getMinutes()).padStart(2,'0') : ''; return '📅 ' + fecha.getDate() + ' ' + meses[fecha.getMonth()] + (hStr || ' ' + fecha.getFullYear());
     }
 
-    function grupoTemporal(fecha) {
-      if (!fecha) return 'Información destacada';
-      const hoy = new Date();
-      hoy.setHours(0, 0, 0, 0);
-      const diffDias = Math.round((hoy - fecha) / 86400000);
-      if (diffDias <= 0) return 'Hoy';
-      if (diffDias === 1) return 'Ayer';
-      if (diffDias <= 7) return 'Esta semana';
-      return 'Anteriores';
-    }
 
     function enfocarBuscadorGlobal() {
       const input = document.getElementById('buscador');
@@ -1206,9 +1130,9 @@ organismo público, administración o empresa privada sin autorización previa y
         const r = await fetch('./sw.js?t=' + Date.now(), { cache: 'no-store' });
         if (!r.ok) return;
         const txt = await r.text(), m = txt.match(/miranda-al-dia-(v\d+)/);
-        if (m && m[1] && m[1] !== 'v232') {
+        if (m && m[1] && m[1] !== 'v233') {
           const pie = document.getElementById('pie-actualizacion');
-          if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#eab308;margin-right:6px;vertical-align:middle;"></span>Versión v232 · Actualización (' + escHtml(m[1]) + ') disponible<br><button type="button" onclick="forzarActualizacionApp()" style="margin-top:6px;background:#2563eb;color:#fff;border:none;padding:8px 16px;border-radius:999px;font-weight:800;font-size:0.82rem;cursor:pointer;box-shadow:0 2px 6px rgba(37,99,235,0.28);">Actualizar ahora</button>';
+          if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#eab308;margin-right:6px;vertical-align:middle;"></span>Versión v233 · Actualización (' + escHtml(m[1]) + ') disponible<br><button type="button" onclick="forzarActualizacionApp()" style="margin-top:6px;background:#2563eb;color:#fff;border:none;padding:8px 16px;border-radius:999px;font-weight:800;font-size:0.82rem;cursor:pointer;box-shadow:0 2px 6px rgba(37,99,235,0.28);">Actualizar ahora</button>';
         }
       } catch (e) {}
     }
