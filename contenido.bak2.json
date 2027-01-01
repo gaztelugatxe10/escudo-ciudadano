@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "01-01-27 01:17",
+  "ultima_actualizacion": "01-01-27 01:32",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1137,10 +1137,10 @@
       "subcategorias": [
         "empleo"
       ],
-      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE 1 PLAZA CONSERJE (RESERVADO A DISCAPACIDAD) DEL AYTO. DE MIRANDA DE EBRO",
+      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE UNA PLAZA DE PROGRAMADOR INFORMÁTICO",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
       "accion": "Ver convocatoria ↗",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-cuatro-plazas-de-limpiador-a-del-ayuntamiento-de-miranda-de-ebro-2/",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-programador-informatico-del-ayuntamiento-de-miranda-de-ebro/",
       "ambito": "Miranda de Ebro",
       "permanente": true,
       "fecha": "2027-01-01",
@@ -1153,10 +1153,10 @@
       "subcategorias": [
         "empleo"
       ],
-      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE UNA PLAZA DE NOTIFICADOR/A",
+      "titulo": "💼 Empleo Ayto. Miranda: OPOSICIÓN LIBRE CUATRO PLAZAS DE LIMPIADOR/A",
       "descripcion": "📌 Bases publicadas · Pendiente apertura plazo BOE · Convocatoria oficial del Ayuntamiento de Miranda de Ebro.",
       "accion": "Ver convocatoria ↗",
-      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-una-plaza-de-notificador-a-del-ayuntamiento-de-miranda-de-ebro/",
+      "enlace": "https://www.mirandadeebro.es/documentacion/convocatoria-y-bases-oposicion-libre-de-cuatro-plazas-de-limpiador-a-del-ayuntamiento-de-miranda-de-ebro/",
       "ambito": "Miranda de Ebro",
       "permanente": true,
       "fecha": "2027-01-01",
@@ -1951,21 +1951,6 @@
       "centro_id": "ceip_altamira",
       "orden_edu": 30,
       "fecha": "2027-01-01"
-    },
-    {
-      "tipo": "noticia",
-      "categoria": "Miranda",
-      "subcategoria": "cultura",
-      "subcategorias": [
-        "cultura"
-      ],
-      "titulo": "🏛️ Memoria Histórica (Octubre a Diciembre de 2026): Visitas al Campo de Concentración",
-      "descripcion": "Actividad oficial de la Concejalía de Memoria Histórica de Miranda de Ebro.",
-      "accion": "Ver actividad ↗",
-      "enlace": "https://mirandamemoria.es/visitas-al-campo-de-concentracion/",
-      "ambito": "Miranda de Ebro",
-      "fecha": "2027-01-01",
-      "auditado_web": true
     },
     {
       "titulo": "Madrugadores: Cuota 16 €/mes y Solicitud (CEIP Cervantes)",
