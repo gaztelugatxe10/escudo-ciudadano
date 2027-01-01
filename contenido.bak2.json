@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "01-01-27 11:32",
+  "ultima_actualizacion": "01-01-27 11:46",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -712,6 +712,17 @@
       ],
       "centro_id": "ies_obarenes",
       "orden_edu": 47
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🌨️ AEMET: Nivel amarillo por Nevadas en Cordillera Cantábrica de Burgos, Ibérica de Burgos",
+      "descripcion": "Acumulación de nieve en 24 horas: 5 cm. Cota de la nieve 1000 a 1200 metros, acumulados por encima de 1200 metros. Al final del periodo de validez subirá la cota, siendo las precipitaciones en forma de lluvia. Empieza el domingo 3 a las 12:00 y acaba a las 21:59. Zonas: Cordillera Cantábrica de Burgos, Ibérica de Burgos.",
+      "accion": "Ver mapa AEMET (Nevadas) ↗",
+      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=pmna&p=6709#nevadas",
+      "ambito": "Burgos",
+      "fecha": "2027-01-01",
+      "tiempo_real": true
     },
     {
       "tipo": "ayuda",
