@@ -3,13 +3,13 @@
     "archivo": "sw.js",
     "ini": "async function aplicarGloboIcono",
     "fin": "self.addEventListener('install'",
-    "hash": "3539fa511d9b3bd2680da25054c1ecf88d1f25beba6811a914d27810dd47a83b"
+    "hash": "da9478acebd0de3086b431d7762c96d29bcb79ff12568c5b9081f17a09595241"
   },
   "politica_csp_seguridad": {
     "archivo": "index.html",
     "ini": "Content-Security-Policy",
     "fin": "</head>",
-    "hash": "37b2e2f2d8004de72af141c51b019c4f6eb5e8b64088c14c8fd2ce427a93fe2f"
+    "hash": "17fe3dc3192227705ae528fc9a7c7e536ae24f2d659d0063c3454434afb831ff"
   },
   "cabecera_5_emblemas": {
     "archivo": "index.html",
@@ -21,12 +21,24 @@
     "archivo": "index.html",
     "ini": "<div id=\"panel-perfil\"",
     "fin": "<!-- ===== BUSCADOR GLOBAL",
-    "hash": "ca50adb641fc2caf29197e24460680af214a3fcfad8c192a76ae7d9f2b8629a1"
+    "hash": "6c2e01f36350880bba10471028c74095c1c0d726bce1a5102cebc06d59f0d3d8"
   },
   "urgencias_016": {
-    "archivo": "index.html",
-    "ini": "function renderTarjetaViolencia()",
-    "fin": "function esItemDeCatBadge(",
-    "hash": "725db2540f8892eadff9467378f7c752fa5aaaa2c769be9f7e0c7b3f4f3fbdfa"
+    "archivo": "servicios_fijos.js",
+    "ini": "function renderTarjetaUrgencias()",
+    "fin": "Apoyo Confidencial 016",
+    "hash": "3ec7413945fedb01ff942ce74873c6e2cd303c23ba0d05926f2af7c9774ba59a"
+  },
+  "modulo_seguridad_app": {
+    "archivo": "seguridad_app.js",
+    "ini": "window.urlSegura =",
+    "fin": "window.addEventListener('unhandledrejection'",
+    "hash": "37f5633d682c7f81e1b08d6bb5e39d5ff8b1250243bfe12839eaaeba8499804a"
+  },
+  "modulo_motor_avisos": {
+    "archivo": "motor_avisos.js",
+    "ini": "function esItemVigenteParaAviso",
+    "fin": "function _getNotifOff()",
+    "hash": "d754e43fcb38871ef7ce59efe6ff447001d51d48b24be1615cc3fadad16ce9a2"
   }
 }

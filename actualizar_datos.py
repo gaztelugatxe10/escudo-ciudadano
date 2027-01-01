@@ -484,7 +484,7 @@ def obtener_locales_extra_miranda(enlaces_vistos, titulos_vistos):
             tit_m = re.sub(r'\s+', ' ', _html.unescape(re.sub(r'<[^>]+>', ' ', mh2.group(1)))).strip()
             per_m = re.sub(r'\s+', ' ', _html.unescape(re.sub(r'<[^>]+>', ' ', mh3.group(1)))).strip()
             lnk_m = ma.group(1) if ma else u_mem
-            if len(tit_m) < 8 or not any(y in per_m for y in ("2026", "2027")) or lnk_m in enlaces_vistos:
+            if len(tit_m) < 8 or not any(y in per_m for y in (str(AÑO_ACTUAL), str(AÑO_ACTUAL + 1))) or lnk_m in enlaces_vistos:
                 continue
             enlaces_vistos.add(lnk_m)
             extras.append({"tipo": "noticia", "categoria": "Miranda", "subcategoria": "cultura", "subcategorias": ["cultura"], "titulo": f"🏛️ Memoria Histórica ({per_m}): {tit_m}", "descripcion": "Actividad oficial de la Concejalía de Memoria Histórica de Miranda de Ebro.", "accion": "Ver actividad ↗", "enlace": lnk_m, "ambito": "Miranda de Ebro", "fecha": hoy_str})
@@ -523,7 +523,7 @@ def obtener_locales_extra_miranda(enlaces_vistos, titulos_vistos):
                         pass
                 elif es_emp and ('no abierto plazo' in cl or 'pendiente' in cl) and ('2026' in tl or '2026' in cl or '2027' in tl):
                     etiq = "📌 Bases publicadas · Pendiente apertura plazo BOE · "
-                elif '2026' not in tl and '2027' not in tl:
+                elif str(AÑO_ACTUAL) not in tl and str(AÑO_ACTUAL + 1) not in tl:
                     continue
                 enlaces_vistos.add(href)
                 extras.append({"tipo": "ayuda", "categoria": "Miranda", "subcategoria": "ayudas", "subcategorias": ["ayudas"], "titulo": pref + tit, "descripcion": etiq + "Convocatoria oficial del Ayuntamiento de Miranda de Ebro.", "accion": "Ver convocatoria ↗", "enlace": href, "ambito": "Miranda de Ebro", "permanente": True, "fecha": hoy_str})
