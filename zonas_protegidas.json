@@ -3,13 +3,13 @@
     "archivo": "sw.js",
     "ini": "async function aplicarGloboIcono",
     "fin": "self.addEventListener('install'",
-    "hash": "da9478acebd0de3086b431d7762c96d29bcb79ff12568c5b9081f17a09595241"
+    "hash": "e4e45182618d4b62c326a961f32531a7edc99460bda703d649e59cc9ce1bebef"
   },
   "politica_csp_seguridad": {
     "archivo": "index.html",
     "ini": "Content-Security-Policy",
     "fin": "</head>",
-    "hash": "17fe3dc3192227705ae528fc9a7c7e536ae24f2d659d0063c3454434afb831ff"
+    "hash": "cc846092e29a43dbddd78e45de0be4718dc41ab3d8e274ac92ed5ff4f87f3c11"
   },
   "cabecera_5_emblemas": {
     "archivo": "index.html",
@@ -21,24 +21,24 @@
     "archivo": "index.html",
     "ini": "<div id=\"panel-perfil\"",
     "fin": "<!-- ===== BUSCADOR GLOBAL",
-    "hash": "6c2e01f36350880bba10471028c74095c1c0d726bce1a5102cebc06d59f0d3d8"
+    "hash": "27ea39b736887731d57f896453677f2e45d7e0ba3e3b39a249e865e156906e61"
   },
   "urgencias_016": {
     "archivo": "servicios_fijos.js",
     "ini": "function renderTarjetaUrgencias()",
-    "fin": "Apoyo Confidencial 016",
-    "hash": "3ec7413945fedb01ff942ce74873c6e2cd303c23ba0d05926f2af7c9774ba59a"
+    "fin": "Chat confidencial",
+    "hash": "d0025a9266af195d4d52e05fb49691af8853afb21ae69e2162c395d2ecd2a381"
   },
   "modulo_seguridad_app": {
     "archivo": "seguridad_app.js",
     "ini": "window.urlSegura =",
     "fin": "window.addEventListener('unhandledrejection'",
-    "hash": "37f5633d682c7f81e1b08d6bb5e39d5ff8b1250243bfe12839eaaeba8499804a"
+    "hash": "a8c3e1c2d60cb22c9cead3e6e89156fac0620348479fc8adcfe8c556fd0e866c"
   },
   "modulo_motor_avisos": {
     "archivo": "motor_avisos.js",
     "ini": "function esItemVigenteParaAviso",
     "fin": "function _getNotifOff()",
-    "hash": "d754e43fcb38871ef7ce59efe6ff447001d51d48b24be1615cc3fadad16ce9a2"
+    "hash": "9f5768002d4d8633c2587320e60088eb1eb778041097347f78e8a731553c4dd7"
   }
 }

@@ -1,4 +1,4 @@
-/* © 2027 Gaztelugatxe10 · Panel Privado Admin (v225) */
+/* © 2027 Gaztelugatxe10 · Panel Privado Admin (v226) */
 let _tPuente = 0, _tTimer = null, _adminOk = false;
 function toquePuenteAdmin() {
   _tPuente++; clearTimeout(_tTimer);
@@ -27,7 +27,7 @@ async function abrirAdmin() {
   let st = {}, inf = '';
   try { st = await (await fetch('./estado_robot.json?t=' + Date.now())).json(); } catch(e) {}
   try { inf = await (await fetch('./INFORME_FALLO_IA.txt?t=' + Date.now())).text(); } catch(e) {}
-  window._ultimoInformeIA = '=== FICHA MAESTRA MIRANDA AL DIA (v225) ===\nDiccionario: pantalla Miranda = interna Mi Ciudad | Tramites = Guias\nBotones actuales (2x3): Ayudas [Continuas, Vivienda, Familia(+Mayores), Becas(+Educacion), Empleo, Energia] | Miranda [Local(+Obras), Educacion, Cultura, Ayudas, Empleo, Mirandes]\n\n' + (inf || JSON.stringify(st));
+  window._ultimoInformeIA = '=== FICHA MAESTRA MIRANDA AL DIA (v226) ===\nDiccionario: pantalla Miranda = interna Mi Ciudad | Tramites = Guias\nBotones actuales (2x3): Ayudas [Continuas, Vivienda, Familia(+Mayores), Becas(+Educacion), Empleo, Energia] | Miranda [Local(+Obras), Educacion, Cultura, Ayudas, Empleo, Mirandes]\n\n' + (inf || JSON.stringify(st));
   const tok = (localStorage.removeItem('mad_gh_token'), sessionStorage.getItem('mad_gh_token')) || '';
   c.innerHTML = `
     <div style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:10px;padding:10px;font-size:0.85rem;margin-bottom:10px;">

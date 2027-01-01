@@ -1,4 +1,4 @@
-/* © 2027 Gaztelugatxe10 · Servicios Fijos y Buzón (v225) */
+/* © 2027 Gaztelugatxe10 · Servicios Fijos y Buzón (v226) */
     let tipoBuzon = 'Propuesta / Nueva etiqueta';
     let cfgBuzon = { sinonimos: {}, ideas_registradas: [] };
     fetch('buzon_ideas.json').then(r => r.ok ? r.json() : cfgBuzon).then(d => { cfgBuzon = d; }).catch(() => {});

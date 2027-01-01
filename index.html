@@ -576,7 +576,7 @@ organismo público, administración o empresa privada sin autorización previa y
     .ubicacion-franja { background: transparent !important; border: none !important; padding: 4px 0 0 0 !important; margin-top: 24px !important; justify-content: space-between !important; }
   .sub-badge{display:none;position:absolute;top:-5px;right:-4px;z-index:5;background:#dc2626;color:#fff;font-size:0.62rem;font-weight:800;padding:1px 5px;border-radius:999px;line-height:1.2;box-shadow:0 1px 2px rgba(0,0,0,0.22);}.sub-badge.visible{display:inline-block;}
 </style>
-<script src="seguridad_app.js?v=225"></script>
+<script src="seguridad_app.js?v=226"></script>
 </head>
 <body>
   <!-- ===== CABECERA ===== -->
@@ -647,7 +647,7 @@ organismo público, administración o empresa privada sin autorización previa y
     <div style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:7px 10px;font-size:0.76rem;color:#1e3a8a;line-height:1.35;margin-top:10px;">
       <b>Información ciudadana verificada:</b> Sin registro, sin cookies rastreadoras y 100 % conectada a fuentes oficiales.
     </div>
-    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:12px;padding:10px;background:#1d4ed8;color:#ffffff;border:none;border-radius:10px;font-size:0.84rem;font-weight:800;cursor:pointer;">Buscar última versión (v225)</button>
+    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:12px;padding:10px;background:#1d4ed8;color:#ffffff;border:none;border-radius:10px;font-size:0.84rem;font-weight:800;cursor:pointer;">Buscar última versión (v226)</button>
   </div>
 
   <!-- ===== BUSCADOR GLOBAL ===== -->
@@ -878,7 +878,7 @@ organismo público, administración o empresa privada sin autorización previa y
         datos = json.contenido || [];
         farmaciaGuardia = json.farmacia_guardia || null;
         const pie = document.getElementById('pie-actualizacion');
-        window._ultimaFechaDatos = json.ultima_actualizacion || 'Recién actualizado'; if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#16a34a;margin-right:6px;vertical-align:middle;"></span>Versión v225 · Datos: ' + escHtml(window._ultimaFechaDatos);
+        window._ultimaFechaDatos = json.ultima_actualizacion || 'Recién actualizado'; if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#16a34a;margin-right:6px;vertical-align:middle;"></span>Versión v226 · Datos: ' + escHtml(window._ultimaFechaDatos);
       } catch (e) {
         console.error("Error al cargar datos:", e);
         if (window._erroresApp) window._erroresApp.push('CargaDatos: ' + (e.message || e));
@@ -1136,7 +1136,7 @@ organismo público, administración o empresa privada sin autorización previa y
       return `
         <div class="tarjeta ${catClass}">
           <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:6px;">
-            <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;"><span class="etiqueta" style="margin-bottom:0;">${item.categoria}</span>${etiquetaOrigenTarjeta(item)}${esTarjetaNuevaVisual(item) ? `<span style="background:#16a34a;color:#ffffff;font-size:0.68rem;font-weight:900;padding:2px 7px;border-radius:999px;letter-spacing:0.04em;">NUEVA</span>` : ''}</div>
+            <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;"><span class="etiqueta" style="margin-bottom:0;">${item.categoria}</span>${etiquetaOrigenTarjeta(item)}${esTarjetaNuevaVisual(item) ? `<span style="background:#16a34a;color:#ffffff;font-size:0.68rem;font-weight:900;padding:2px 7px;border-radius:999px;letter-spacing:0.04em;">NUEVA</span>` : (item.permanente === true ? `<span style="background:#2563eb;color:#ffffff;font-size:0.68rem;font-weight:900;padding:2px 7px;border-radius:999px;letter-spacing:0.04em;">CONTINUA</span>` : '')}</div>
             <span style="font-size:0.75rem; color:#64748b; font-weight:600;">${fechaTexto}</span>
           </div>
           <h2>${escHtml(item.categoria === "Alertas" ? String(item.titulo || "").replace(/^[\p{Extended_Pictographic}\uFE0F\s]+/u, "") : item.titulo)}</h2>
@@ -1195,9 +1195,9 @@ organismo público, administración o empresa privada sin autorización previa y
         const r = await fetch('./sw.js?t=' + Date.now(), { cache: 'no-store' });
         if (!r.ok) return;
         const txt = await r.text(), m = txt.match(/miranda-al-dia-(v\d+)/);
-        if (m && m[1] && m[1] !== 'v225') {
+        if (m && m[1] && m[1] !== 'v226') {
           const pie = document.getElementById('pie-actualizacion');
-          if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#eab308;margin-right:6px;vertical-align:middle;"></span>Versión v225 · Actualización (' + escHtml(m[1]) + ') disponible<br><button type="button" onclick="forzarActualizacionApp()" style="margin-top:6px;background:#2563eb;color:#fff;border:none;padding:8px 16px;border-radius:999px;font-weight:800;font-size:0.82rem;cursor:pointer;box-shadow:0 2px 6px rgba(37,99,235,0.28);">Actualizar ahora</button>';
+          if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#eab308;margin-right:6px;vertical-align:middle;"></span>Versión v226 · Actualización (' + escHtml(m[1]) + ') disponible<br><button type="button" onclick="forzarActualizacionApp()" style="margin-top:6px;background:#2563eb;color:#fff;border:none;padding:8px 16px;border-radius:999px;font-weight:800;font-size:0.82rem;cursor:pointer;box-shadow:0 2px 6px rgba(37,99,235,0.28);">Actualizar ahora</button>';
         }
       } catch (e) {}
     }
@@ -1371,10 +1371,10 @@ organismo público, administración o empresa privada sin autorización previa y
     document.addEventListener('visibilitychange', () => { if (!document.hidden) actualizarTiempoMiranda(); });
 
   </script>
-<script src="motor_avisos.js?v=225"></script>
-<script src="servicios_fijos.js?v=225"></script>
-<script src="admin_panel.js?v=225"></script>
-<script src="centros_educacion.js?v=225"></script>
+<script src="motor_avisos.js?v=226"></script>
+<script src="servicios_fijos.js?v=226"></script>
+<script src="admin_panel.js?v=226"></script>
+<script src="centros_educacion.js?v=226"></script>
 <script>init();</script>
 
 <div id="modal-guia-app" style="display:none;position:fixed;inset:0;background:rgba(15,23,42,0.58);z-index:9998;align-items:center;justify-content:center;padding:14px;">

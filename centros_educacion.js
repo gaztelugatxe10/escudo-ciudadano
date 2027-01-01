@@ -118,11 +118,8 @@ window.renderSeccionEducacionMiranda = function(listaItems) {
   try { vistosMir = (JSON.parse(localStorage.getItem('escudo_vistos') || '{}').Miranda) || []; } catch (e) {}
   let html = '<div style="padding:2px 0 10px;">';
   let etapaActual = '';
-  const hoyEdu = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Madrid' });
-  const _cntEdu = {};
-  (typeof datos !== 'undefined' ? datos : []).forEach(x => { if (x.categoria === 'Mi Ciudad' && x.titulo) _cntEdu[x.titulo] = (_cntEdu[x.titulo] || 0) + 1; });
   centros.forEach((c, idx) => {
-    const nNuevasC = (typeof datos !== 'undefined' ? datos : []).filter(n => n.categoria === 'Mi Ciudad' && n.centro_id === c.id && !n.es_guia && n.permanente !== true && (!n.fecha || n.fecha >= hoyEdu) && (_cntEdu[n.titulo] || 0) === 1 && !vistosMir.includes(n.titulo)).length;
+    const nNuevasC = (typeof datos !== 'undefined' ? datos : []).filter(n => n.categoria === 'Mi Ciudad' && n.centro_id === c.id && (typeof esItemVigenteParaAviso === 'function' ? esItemVigenteParaAviso(n) : (!n.es_guia && !n.permanente)) && !vistosMir.includes(n.titulo)).length;
     if (c.etapa !== etapaActual) {
       etapaActual = c.etapa;
       const margenSup = idx === 0 ? '6px' : '22px';
