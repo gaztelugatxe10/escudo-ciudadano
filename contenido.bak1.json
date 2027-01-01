@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "01-01-27 15:17",
+  "ultima_actualizacion": "01-01-27 15:32",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -738,7 +738,8 @@
         "todo_el_ano",
         "familia"
       ],
-      "subcategoria": "todo_el_ano"
+      "subcategoria": "todo_el_ano",
+      "permanente": true
     },
     {
       "tipo": "ayuda",
@@ -754,24 +755,8 @@
         "todo_el_ano",
         "salud"
       ],
-      "subcategoria": "todo_el_ano"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Becas y Ayudas para trabajadores desempleados que participen en formación de oferta (oferta formativa prevista en la Orden EFP/942/2022) (2026)",
-      "descripcion": "Convocar, en régimen de concesión directa, becas y ayudas de transporte, manutención, alojamiento y conciliación a que tengan derecho los trabajadores desempleados que participen en las acciones formativas asociadas a...",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285593702730/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-30",
-      "auditado_web": true,
-      "subcategorias": [
-        "todo_el_ano",
-        "empleo",
-        "familia"
-      ],
-      "subcategoria": "todo_el_ano"
+      "subcategoria": "todo_el_ano",
+      "permanente": true
     },
     {
       "tipo": "ayuda",
@@ -787,39 +772,8 @@
         "todo_el_ano",
         "empleo"
       ],
-      "subcategoria": "todo_el_ano"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones destinadas a la financiación del programa específico de formación y acciones de apoyo al empleo de personas con discapacidad",
-      "descripcion": "Convocatoria de subvenciones, en régimen de concesión directa, y cofinanciadas por el Fondo Social Europeo (Programa Operativo 2014/2020), para la financiación de los gastos generados a las entidades sin ánimo de lucr...",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285062935344/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-30",
-      "auditado_web": true,
-      "subcategorias": [
-        "todo_el_ano",
-        "empleo"
-      ],
-      "subcategoria": "todo_el_ano"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Subvenciones para la financiación del programa específico de itinerarios personalizados de inserción sociolaboral para personas con discapacidad (Años 2025 y 2026)",
-      "descripcion": "Convocar para los años 2025 y 2026, en régimen de concesión directa, subvenciones destinadas a la financiación de los gastos derivados del desarrollo del programa de itinerarios personalizados de inclusión sociolabora...",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285530038525/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2026-12-30",
-      "auditado_web": true,
-      "subcategorias": [
-        "todo_el_ano",
-        "empleo"
-      ],
-      "subcategoria": "todo_el_ano"
+      "subcategoria": "todo_el_ano",
+      "permanente": true
     },
     {
       "tipo": "ayuda",
@@ -889,7 +843,8 @@
         "familia",
         "becas"
       ],
-      "subcategoria": "todo_el_ano"
+      "subcategoria": "todo_el_ano",
+      "permanente": true
     },
     {
       "tipo": "ayuda",
@@ -905,6 +860,7 @@
         "educacion"
       ],
       "subcategoria": "educacion",
+      "permanente": true,
       "centro_id": "ies_urbina",
       "orden_edu": 47
     },
@@ -922,6 +878,7 @@
         "educacion"
       ],
       "subcategoria": "educacion",
+      "permanente": true,
       "centro_id": "ies_obarenes",
       "orden_edu": 47
     },
@@ -939,6 +896,7 @@
         "educacion"
       ],
       "subcategoria": "educacion",
+      "permanente": true,
       "centro_id": "col_sscc",
       "orden_edu": 47
     },
@@ -1044,17 +1002,6 @@
       "permanente": true,
       "orden_edu": 42,
       "fecha": "2027-01-01"
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT N-620a: Vehículo detenido / averiado en Villalbilla de Burgos, Burgos km 6.673",
-      "descripcion": "Incidencia activa en N-620a: Vehículo detenido / averiado en Villalbilla de Burgos, Burgos km 6.673.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.341434,-3.7753606&z=15",
-      "ambito": "Burgos",
-      "fecha": "2027-01-01",
-      "tiempo_real": true
     },
     {
       "titulo": "Comedor Escolar con Cocina Propia (Colegio Sagrados Corazones)",
@@ -2682,6 +2629,6 @@
   },
   "tiempo_miranda": {
     "code": 3,
-    "temp": 9
+    "temp": 10
   }
 }
