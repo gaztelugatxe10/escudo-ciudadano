@@ -1,5 +1,5 @@
-/* © 2027 Gaztelugatxe10 · Service Worker Miranda al Día (v230) */
-const CACHE_NAME = 'miranda-al-dia-v230';
+/* © 2027 Gaztelugatxe10 · Service Worker Miranda al Día (v231) */
+const CACHE_NAME = 'miranda-al-dia-v231';
 const CACHE_ESTADO = 'miranda-estado-vistos';
 const ACTIVOS_OFFLINE = ['./','./index.html','./manifest.json','./icono.svg','./seguridad_app.js?v=226','./motor_avisos.js?v=226','./servicios_fijos.js?v=226','./admin_panel.js?v=226','./centros_educacion.js?v=226'];
 async function aplicarGloboIcono(total, titulosNuevos) {
@@ -13,11 +13,11 @@ async function aplicarGloboIcono(total, titulosNuevos) {
       const prev = await self.registration.getNotifications();
       prev.forEach(n => { if ((n.tag || '').startsWith('miranda-')) n.close(); });
       if (nTotal > 0) {
-        const tope = Math.min(nTotal, 8), lista = Array.isArray(titulosNuevos) ? titulosNuevos : [];
+        const tope = Math.min(nTotal, 8), ahora = Date.now(), lista = Array.isArray(titulosNuevos) ? titulosNuevos : [];
         for (let idx = 0; idx < tope; idx++) {
           const txt = lista[idx] || ('Novedad #' + (idx + 1) + ' en Miranda al Día');
           await self.registration.showNotification('Miranda al Día', {
-            body: txt, icon: './icono.svg', badge: './icono.svg', tag: 'miranda-novedad-' + idx, renotify: false, silent: true, data: { url: './' }
+            body: txt, icon: './icono.svg', badge: './icono.svg', tag: 'miranda-novedad-' + idx, renotify: false, silent: true, timestamp: ahora, data: { url: './' }
           });
           if (idx + 1 < tope) await new Promise(r => setTimeout(r, 120));
         }
