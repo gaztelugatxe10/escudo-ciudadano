@@ -1,7 +1,7 @@
-/* © 2027 Gaztelugatxe10 · Service Worker Miranda al Día (v231) */
-const CACHE_NAME = 'miranda-al-dia-v231';
+/* © 2027 Gaztelugatxe10 · Service Worker Miranda al Día (v232) */
+const CACHE_NAME = 'miranda-al-dia-v232';
 const CACHE_ESTADO = 'miranda-estado-vistos';
-const ACTIVOS_OFFLINE = ['./','./index.html','./manifest.json','./icono.svg','./seguridad_app.js?v=226','./motor_avisos.js?v=226','./servicios_fijos.js?v=226','./admin_panel.js?v=226','./centros_educacion.js?v=226'];
+const ACTIVOS_OFFLINE = ['./','./index.html','./manifest.json','./icono.svg','./seguridad_app.js?v=232','./motor_avisos.js?v=232','./servicios_fijos.js?v=232','./admin_panel.js?v=232','./centros_educacion.js?v=232'];
 async function aplicarGloboIcono(total, titulosNuevos) {
   try {
     const nTotal = Math.max(0, Number(total) || 0);
@@ -23,7 +23,7 @@ async function aplicarGloboIcono(total, titulosNuevos) {
         }
       }
     }
-  } catch (_) {}
+  } catch (e) {}
 }
 async function comprobarNovedadesSegundoPlano() {
   try {
@@ -46,7 +46,7 @@ async function comprobarNovedadesSegundoPlano() {
       items.forEach(i => { if (i.titulo && !arrV.includes(i.titulo)) pendientes.push(i.titulo); });
     });
     await aplicarGloboIcono(pendientes.length, pendientes);
-  } catch (_) {}
+  } catch (e) {}
 }
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE_NAME).then(c => c.addAll(ACTIVOS_OFFLINE).catch(() => {})).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE_NAME && k !== CACHE_ESTADO).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
@@ -58,7 +58,7 @@ self.addEventListener('fetch', e => {
 });
 self.addEventListener('message', e => {
   const m = e.data || {};
-  if (m.type === 'SYNC_BADGE') { e.waitUntil((async () => { if (m.vistos) { try { const c = await caches.open(CACHE_ESTADO); await c.put('/vistos.json', new Response(JSON.stringify(m.vistos))); } catch (_) {} } await aplicarGloboIcono(Number(m.total) || 0, m.titulos || []); })()); }
+  if (m.type === 'SYNC_BADGE') { e.waitUntil((async () => { if (m.vistos) { try { const c = await caches.open(CACHE_ESTADO); await c.put('/vistos.json', new Response(JSON.stringify(m.vistos))); } catch (e) {} } await aplicarGloboIcono(Number(m.total) || 0, m.titulos || []); })()); }
 });
 self.addEventListener('periodicsync', e => { if (e.tag === 'check-novedades') e.waitUntil(comprobarNovedadesSegundoPlano()); });
 self.addEventListener('notificationclick', e => { e.notification.close(); e.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then(cs => { for (const c of cs) { if ('focus' in c) return c.focus(); } if (self.clients.openWindow) return self.clients.openWindow('./'); })); });
