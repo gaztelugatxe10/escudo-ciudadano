@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "01-01-27 18:03",
-  "total_items": 211,
+  "ultima_revision": "01-01-27 18:17",
+  "total_items": 204,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -12,7 +12,7 @@
     },
     "Ayudas": {
       "ok": true,
-      "items": 28
+      "items": 24
     },
     "Miranda": {
       "ok": true,
@@ -20,28 +20,15 @@
     },
     "Educacion": {
       "ok": true,
-      "items": 155
+      "items": 152
     },
     "Enlaces_Web": {
-      "ok": false,
-      "caidos": 2
+      "ok": true,
+      "caidos": 0
     }
   },
-  "enlaces_caidos": [
-    {
-      "titulo": "Servicio de Orientación Académica y Profesional (Alumnado y Familias)",
-      "categoria": "Mi Ciudad",
-      "enlace": "https://www.itimiranda.com/servicio-de-orientacion/",
-      "error": "HTTP 500"
-    },
-    {
-      "titulo": "Quejas y Sugerencias (Atención al usuario — ITM)",
-      "categoria": "Mi Ciudad",
-      "enlace": "https://www.itimiranda.com/itm-quienes-somos/quejas/",
-      "error": "HTTP 500"
-    }
-  ],
-  "fallos_seguidos": 1,
+  "enlaces_caidos": [],
+  "fallos_seguidos": 0,
   "fallos_fuentes": [],
   "ultima_alarma_ts": 0,
   "urls_descartadas": {
