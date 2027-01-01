@@ -580,8 +580,8 @@ def obtener_farmacia_miranda():
             m_farm = re.search(r'\*([^*]+)\*', txt)
             if m_farm:
                 completo = m_farm.group(1).strip()
-                nombre = completo.split('(')[0].strip()
-                direccion = completo.split('(')[1].rstrip(')').strip() if '(' in completo else ''
+                nombre = completo.split('(')[0].replace('\u201a', ',').strip()
+                direccion = completo.split('(')[1].rstrip(')').replace('\u201a', ',').strip() if '(' in completo else ''
                 return {
                     "fecha_texto": m_fecha.group(1).strip() if m_fecha else datetime.now(ZoneInfo("Europe/Madrid")).strftime('%d/%m/%Y'),
                     "nombre": nombre,

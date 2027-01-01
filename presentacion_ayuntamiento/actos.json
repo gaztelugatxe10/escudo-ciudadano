@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "pausa_antes": null,
+    "tag": "MIRANDA DE EBRO · SERVICIO CIUDADANO",
+    "titulo": "Miranda al Día",
+    "subtitulo": "Toda la información oficial de Miranda en el bolsillo de cada vecino",
+    "bullets": [
+      "Urgencias, alertas de tráfico y meteorología en tiempo real",
+      "Ayudas, subvenciones, becas, colegios y bandos municipales",
+      "Cartelera, cultura, agenda local y actualidad de la ciudad"
+    ],
+    "captura": null,
+    "voz": "Miranda de Ebro tiene vida propia. Cada día, cientos de vecinos buscan teléfonos de urgencia, avisos meteorológicos o de tráfico, ayudas y subvenciones, becas de sus colegios, bandos municipales, cartelera o agenda cultural. Toda esa información oficial estaba repartida en decenas de portales distintos. Así nace Miranda al Día: una herramienta ciudadana, gratuita y automática, pensada por y para todos los vecinos de Miranda.",
+    "genero_voz": "es-ES-AlvaroNeural"
+  },
+  {
+    "id": 2,
+    "pausa_antes": "El reto cotidiano · Unificar la información oficial",
+    "tag": "EL PROBLEMA COTIDIANO",
+    "titulo": "Información clara sin recorrer mil webs",
+    "subtitulo": "Evitar que ayudas y avisos se pierdan por falta de tiempo o barrera digital",
+    "bullets": [
+      "Reúne en un solo sitio lo que antes exigía mirar múltiples portales",
+      "Tecnología PWA frente a APK: sin descargas pesadas, sin ocupar memoria y autoactualizable",
+      "Windows, Mac, Android y iPhone/iPad · Instalable sin extensiones (Chrome, Edge, Safari)"
+    ],
+    "captura": "capturas_app/01_urgencias.png",
+    "voz": "Para una familia trabajadora o una persona mayor, consultar cada mañana la web municipal, el Boletín Oficial de Castilla y León, la DGT o la AEMET es complicado y lleva tiempo. Miranda al Día funciona como una aplicación web progresiva, conocida como PWA. Frente a una aplicación tradicional o archivo APK, no requiere descargas pesadas ni permisos invasivos, no ocupa memoria en el teléfono, se actualiza sola al instante y funciona en Windows, Mac, Android y iPhone o iPad desde cualquier navegador, pudiendo instalarse en un toque sin extensiones usando Google Chrome, Microsoft Edge o Safari.",
+    "genero_voz": "es-ES-ElviraNeural"
+  },
+  {
+    "id": 3,
+    "pausa_antes": "Pestaña 1 · Urgencias y atención inmediata",
+    "tag": "PESTAÑA 1 · URGENCIAS",
+    "titulo": "Teléfonos y recursos críticos en un toque",
+    "subtitulo": "Acceso directo sin perder segundos buscando números",
+    "bullets": [
+      "Emergencias generales, Urgencias Sanitarias y Hospital Santiago Apóstol",
+      "Policía Local, Bomberos, Guardia Civil y atención confidencial",
+      "Farmacias de guardia y servicio municipal de taxis y transporte"
+    ],
+    "captura": "capturas_app/01_urgencias.png",
+    "voz": "En la pestaña Urgencias reunimos los teléfonos y servicios esenciales para actuar sin perder un segundo: Emergencias generales, Urgencias Sanitarias, Hospital Santiago Apóstol, Policía Local, Bomberos, Guardia Civil, farmacias de guardia, líneas de apoyo confidencial y el servicio municipal de taxis y transporte. Basta pulsar sobre el botón para llamar directamente desde el teléfono.",
+    "genero_voz": "es-ES-AlvaroNeural"
+  },
+  {
+    "id": 4,
+    "pausa_antes": "Pestaña 2 · Alertas y El Tiempo en la provincia",
+    "tag": "PESTAÑA 2 · ALERTAS Y EL TIEMPO",
+    "titulo": "Prevención meteorológica y tráfico al minuto",
+    "subtitulo": "Datos oficiales actualizados automáticamente cada 15 minutos",
+    "bullets": [
+      "Avisos meteorológicos oficiales AEMET para la provincia de Burgos",
+      "Incidencias de tráfico DGT en carreteras de la provincia de Burgos",
+      "Icono del Tiempo en cabecera: temperatura actual y previsión al pulsar"
+    ],
+    "captura": "capturas_app/02_alertas.png",
+    "voz": "En la pestaña Alertas, el sistema muestra en tiempo real los avisos meteorológicos oficiales de la AEMET y las incidencias de tráfico y carreteras de la DGT para toda la provincia de Burgos. Además, en la cabecera superior de la aplicación, el icono del tiempo indica la temperatura actual en Miranda... y al pulsar sobre él, abre la información meteorológica detallada.",
+    "genero_voz": "es-ES-ElviraNeural"
+  },
+  {
+    "id": 5,
+    "pausa_antes": "Pestaña 3 · Ayudas y Subvenciones verificadas",
+    "tag": "PESTAÑA 3 · AYUDAS Y SUBVENCIONES",
+    "titulo": "Convocatorias claras y ayudas continuas",
+    "subtitulo": "Clasificadas por necesidad cotidiana y conectadas a la fuente oficial",
+    "bullets": [
+      "Energía, Familia, Empleo, Vivienda, Becas y Salud",
+      "Ayudas continuas todo el año: Bono Social Eléctrico, Dependencia e IMV",
+      "Retirada automática de enlaces oficiales que hayan caducado"
+    ],
+    "captura": "capturas_app/03_ayudas.png",
+    "voz": "En la pestaña Ayudas clasificamos las subvenciones oficiales en áreas cotidianas como Energía, Familia, Empleo, Vivienda, Becas o Salud, junto a un apartado específico para ayudas continuas todo el año como el Bono Social Eléctrico o la Dependencia. Cada tarjeta enlaza al organismo oficial y el sistema retira automáticamente cualquier convocatoria caducada.",
+    "genero_voz": "es-ES-AlvaroNeural"
+  },
+  {
+    "id": 6,
+    "pausa_antes": "Pestaña 4 · Miranda, colegios y vida local",
+    "tag": "PESTAÑA 4 · MIRANDA",
+    "titulo": "Bandos, colegios, cultura y deporte local",
+    "subtitulo": "Toda la actualidad oficial de nuestra ciudad ordenada por temas",
+    "bullets": [
+      "Bandos municipales, impresos oficiales del SAC y empleo local",
+      "Filtro por colegio o instituto de Miranda: solo lo que interesa a tu familia",
+      "Cartelera, agenda cultural y actualidad del Club Deportivo Mirandés"
+    ],
+    "captura": "capturas_app/04_miranda.png",
+    "voz": "En la pestaña Miranda reunimos el pulso diario de la ciudad... bandos municipales, impresos del Servicio de Atención Ciudadana, cultura, cartelera y el Club Deportivo Mirandés. Además, las familias pueden filtrar por su colegio, instituto, escuela de idiomas o conservatorio de Miranda, mostrando solo lo que realmente interesa a su familia sin mensajes de otros centros, y también verá marcado con una etiqueta verde de nueva cada convocatoria recién publicada para localizarla al instante.",
+    "genero_voz": "es-ES-ElviraNeural"
+  },
+  {
+    "id": 7,
+    "pausa_antes": "Buscador de 30 días y envío por WhatsApp",
+    "tag": "HERRAMIENTAS DEL DÍA A DÍA",
+    "titulo": "Buscador inteligente y difusión por WhatsApp",
+    "subtitulo": "Recupera cualquier aviso pasado o compártelo con quien lo necesite",
+    "bullets": [
+      "Histórico de 30 días: todas las notificaciones se guardan un mes",
+      "Buscador superior para localizar al instante cualquier ayuda o aviso leído",
+      "Botón directo en cada tarjeta para compartirla por WhatsApp"
+    ],
+    "captura": "capturas_app/05_buscador.png",
+    "voz": "Todas las notificaciones se conservan guardadas durante treinta días. Si un vecino recuerda haber leído una ayuda o un bando días atrás y ya no lo ve arriba, solo tiene que escribir una palabra en el buscador superior para encontrarlo al instante. Y si ve una convocatoria útil para un familiar o amigo, puede compartir esa notificación directamente por WhatsApp con un solo toque.",
+    "genero_voz": "es-ES-AlvaroNeural"
+  },
+  {
+    "id": 8,
+    "pausa_antes": "Botón Perfil · Personalización y seguridad",
+    "tag": "BOTÓN PERFIL · AJUSTES",
+    "titulo": "Una app adaptada a cada vecino",
+    "subtitulo": "Personaliza la lectura y elige qué notificaciones quieres recibir",
+    "bullets": [
+      "Ajuste visual para facilitar la lectura cómoda en cualquier pantalla",
+      "Selección personalizada de las categorías y centros que te interesan",
+      "Por seguridad, Urgencias y Alertas nunca se pueden desactivar"
+    ],
+    "captura": "capturas_app/06_perfil.png",
+    "voz": "Pulsando el botón Perfil en la parte superior, cada vecino adapta la aplicación a sus preferencias: puede personalizar la visualización a sus preferencias y leer con total comodidad... También puede personalizar las notificaciones que desea recibir. Eso sí, por seguridad ciudadana, las categorías de Urgencias y Alertas permanecen siempre activas y no se pueden desactivar, garantizando que nadie se quede sin un aviso importante.",
+    "genero_voz": "es-ES-ElviraNeural"
+  },
+  {
+    "id": 9,
+    "pausa_antes": "Buzón Ciudadano · Escucha activa a los vecinos",
+    "tag": "BOTÓN BUZÓN · PARTICIPACIÓN",
+    "titulo": "Un canal directo para mejorar entre todos",
+    "subtitulo": "Privacidad total y puerta abierta a nuevas propuestas vecinales",
+    "bullets": [
+      "Sin cookies rastreadoras ni registro obligatorio en toda la app",
+      "El correo electrónico solo se pide aquí si deseas recibir respuesta",
+      "Abierto a sugerencias de nuevas notificaciones que quieras añadir"
+    ],
+    "captura": "capturas_app/07_buzon.png",
+    "voz": "La privacidad es absoluta: no usamos cookies rastreadoras ni pedimos datos personales para navegar. Únicamente en el Buzón Ciudadano se solicita el correo de forma voluntaria para recibir respuesta. Además, este buzón está abierto para enviarnos sugerencias sobre nuevas notificaciones o temas que incorporar a la aplicación.",
+    "genero_voz": "es-ES-AlvaroNeural"
+  },
+  {
+    "id": 10,
+    "pausa_antes": "Compromiso con Miranda de Ebro",
+    "tag": "MIRANDA DE EBRO · SERVICIO PÚBLICO",
+    "titulo": "Miranda al Día",
+    "subtitulo": "Una herramienta pensada para todos los vecinos de Miranda",
+    "bullets": [
+      "Actualización automática cada 15 minutos y auditoría de enlaces",
+      "Coste cero de licencias y mantenimiento para el Ayuntamiento",
+      "Lista para servir a todos los vecinos de Miranda de Ebro"
+    ],
+    "captura": null,
+    "voz": "Tecnología sencilla, transparente y cercana al servicio de nuestra ciudad. Miranda al Día: una herramienta pensada para todos los vecinos de Miranda.",
+    "genero_voz": "es-ES-ElviraNeural"
+  }
+]

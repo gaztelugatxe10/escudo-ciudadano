@@ -1,0 +1,44 @@
+====================================================================
+GUION AUDIOVISUAL · MIRANDA AL DÍA (PRESENTACIÓN AYUNTAMIENTO)
+====================================================================
+Duración estimada: ~9-10 minutos (10 Actos con pausas visuales)
+
+ACTO 1 · APERTURA INSTITUCIONAL
+- Foto recomendada: Puente de Carlos III y río Ebro (panorámica horizontal).
+- Voz: "Miranda de Ebro tiene vida propia. Cada día, cientos de vecinos buscan ayudas, becas, bandos municipales, alertas meteorológicas o avisos de sus colegios. Así nace Miranda al Día: una herramienta ciudadana, gratuita y automática, pensada por y para todos los vecinos de Miranda."
+
+ACTO 2 · EL PROBLEMA COTIDIANO Y LA BRECHA DIGITAL
+- Foto recomendada: Casco histórico / calles comerciales de Miranda.
+- Voz: "Para una familia trabajadora o una persona mayor, consultar cada mañana la web municipal, el Boletín Oficial de Castilla y León, la DGT o la AEMET es complicado y lleva tiempo. Muchas ayudas se pierden simplemente porque nadie sabía que existían o porque el plazo venció sin avisar."
+
+ACTO 3 · ACCESO INMEDIATO Y PRIVACIDAD REAL
+- Foto recomendada: Captura 01_portada.png + plaza / entorno ciudadano.
+- Voz: "Miranda al Día elimina todas las barreras. No hay que descargar nada de tiendas de aplicaciones, no requiere registro previo, no tiene publicidad y no usa cookies rastreadoras; únicamente pide correo electrónico si el vecino desea recibir respuesta en el Buzón Ciudadano. Basta abrir su dirección oficial o escanear un código QR para tenerla disponible al instante."
+
+ACTO 4 · RECORRIDO POR MI CIUDAD (6 ACCESOS LOCALES)
+- Foto recomendada: Captura 02_mi_ciudad.png + Teatro Apolo / Ayuntamiento.
+- Voz: "En la sección Mi Ciudad reunimos lo que ocurre hoy en Miranda. Con seis accesos directos muy claros, cualquier vecino consulta los últimos bandos del Ayuntamiento, descarga los impresos oficiales del Servicio de Atención Ciudadana, revisa la agenda cultural y deportiva, o sigue la actualidad del Club Deportivo Mirandés, siempre enlazando directamente a la fuente oficial."
+
+ACTO 5 · CENTROS EDUCATIVOS DE MIRANDA
+- Foto recomendada: Captura 03_educacion.png + entorno escolar/parque.
+- Voz: "Pensando en las familias y estudiantes, la aplicación incorpora un filtro inteligente por centro educativo de Miranda. Al elegir su colegio, instituto, escuela de idiomas o conservatorio, cada familia ve únicamente las becas, calendarios escolares y resoluciones oficiales que afectan a ese centro, evitando ruido innecesario."
+
+ACTO 6 · AYUDAS Y SUBVENCIONES + CONTINUAS
+- Foto recomendada: Capturas 04_ayudas.png y 05_continuas.png + paseo del Ebro.
+- Voz: "En el apartado de Ayudas y Subvenciones clasificamos las convocatorias oficiales en seis áreas cotidianas: Energía, Familia, Empleo, Vivienda, Becas y Salud. Además, una pestaña específica agrupa las ayudas continuas disponibles todo el año, como el Bono Social Eléctrico o la Dependencia. Cada ficha indica claramente su plazo y enlaza al organismo oficial, retirando automáticamente cualquier convocatoria cuyo enlace haya caducado."
+
+ACTO 7 · ALERTAS Y EL TIEMPO EN TIEMPO REAL
+- Foto recomendada: Captura 06_alertas.png + vista abierta del cielo sobre Miranda.
+- Voz: "La seguridad diaria también tiene su espacio. En Alertas, el sistema muestra en tiempo real los avisos meteorológicos oficiales de la AEMET para nuestra zona, las incidencias de tráfico y carreteras de la DGT en el entorno de Miranda y el acceso directo a la previsión del tiempo local."
+
+ACTO 8 · GUÍAS PRÁCTICAS, TELÉFONOS DIRECTOS Y BUZÓN CIUDADANO
+- Foto recomendada: Captura 07_guias.png + centro urbano de Miranda.
+- Voz: "En Guías Prácticas y teléfonos de utilidad inmediata, cualquier vecino localiza al instante la farmacia de guardia más cercana, consulta el estado de las carreteras o llama con un solo toque al 112, a la Policía Local o al Servicio de Atención Ciudadana del Ayuntamiento, además de contar con un Buzón Ciudadano para trasladar sugerencias."
+
+ACTO 9 · CANAL DE AVISOS URGENTES EN VIVO Y BLINDAJE TÉCNICO
+- Foto recomendada: Captura 08_aviso_urgente.png + Puente de Carlos III.
+- Voz: "Como herramienta de servicio público, Miranda al Día incorpora un canal de Avisos Urgentes en vivo. Ante un corte de agua, una calle cortada o una alerta extraordinaria, un aviso oficial puede aparecer al instante en la pantalla de todos los vecinos. Todo ello con coste cero de mantenimiento, auditoría automática cada quince minutos y máxima seguridad."
+
+ACTO 10 · CIERRE INSTITUCIONAL
+- Foto recomendada: Panorámica final de Miranda de Ebro + icono Miranda al Día.
+- Voz: "Tecnología sencilla, transparente y cercana al servicio de nuestra ciudad. Miranda al Día: una herramienta pensada para todos los vecinos de Miranda."
