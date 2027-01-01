@@ -1,18 +1,18 @@
 {
-  "ultima_revision": "01-01-27 18:47",
-  "total_items": 206,
+  "ultima_revision": "01-01-27 19:02",
+  "total_items": 213,
   "fuentes": {
     "AEMET": {
       "ok": true,
-      "items": 2
+      "items": 3
     },
     "DGT": {
       "ok": true,
-      "items": 6
+      "items": 5
     },
     "Ayudas": {
       "ok": true,
-      "items": 24
+      "items": 28
     },
     "Miranda": {
       "ok": true,
@@ -20,34 +20,15 @@
     },
     "Educacion": {
       "ok": true,
-      "items": 152
+      "items": 155
     },
     "Enlaces_Web": {
-      "ok": false,
-      "caidos": 3
+      "ok": true,
+      "caidos": 0
     }
   },
-  "enlaces_caidos": [
-    {
-      "titulo": "Bolsa de Empleo Alumnos ITM (Ofertas activas en Miranda)",
-      "categoria": "Mi Ciudad",
-      "enlace": "https://www.itimiranda.com/itm-quienes-somos/bolsa-empleo-alumnos/",
-      "error": "HTTP 500"
-    },
-    {
-      "titulo": "Curso Básico de Protección Radiológica (CSN — Online y Presencial)",
-      "categoria": "Mi Ciudad",
-      "enlace": "https://www.itimiranda.com/formacion-continua/curso-basico-de-proteccion-radiologica/",
-      "error": "HTTP 500"
-    },
-    {
-      "titulo": "FP Dual (Formación compartida centro y empresa — ITM)",
-      "categoria": "Mi Ciudad",
-      "enlace": "https://www.itimiranda.com/que-es-formacion-profesional/fp-dual/",
-      "error": "HTTP 500"
-    }
-  ],
-  "fallos_seguidos": 1,
+  "enlaces_caidos": [],
+  "fallos_seguidos": 0,
   "fallos_fuentes": [],
   "ultima_alarma_ts": 0,
   "urls_descartadas": {
