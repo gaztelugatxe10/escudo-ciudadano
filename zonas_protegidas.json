@@ -21,7 +21,7 @@
     "archivo": "index.html",
     "ini": "<div id=\"panel-perfil\"",
     "fin": "<!-- ===== BUSCADOR GLOBAL",
-    "hash": "9baa96369a7941aacd04d6d0a1b16b5ad2f05d63760cadf8c69596b69e193a31"
+    "hash": "f4cbbddf6611b9fe402c5602daa2cfbd171ed702244231a8e7db9cbca1781b7b"
   },
   "urgencias_016": {
     "archivo": "servicios_fijos.js",
@@ -33,7 +33,7 @@
     "archivo": "seguridad_app.js",
     "ini": "window.urlSegura =",
     "fin": "window.addEventListener('unhandledrejection'",
-    "hash": "36cb43a9a20d72efaaa12e04868981969c1e0e169d163f3b9c9930b82662652c"
+    "hash": "23f57b275beaf3ca9026dc1c44125a03c691a21faea58058205c65f9b64a92ea"
   },
   "modulo_motor_avisos": {
     "archivo": "motor_avisos.js",

@@ -1,5 +1,5 @@
-/* © 2027 Gaztelugatxe10 · Service Worker Miranda al Día (v228) */
-const CACHE_NAME = 'miranda-al-dia-v228';
+/* © 2027 Gaztelugatxe10 · Service Worker Miranda al Día (v229) */
+const CACHE_NAME = 'miranda-al-dia-v229';
 const CACHE_ESTADO = 'miranda-estado-vistos';
 const ACTIVOS_OFFLINE = ['./','./index.html','./manifest.json','./icono.svg','./seguridad_app.js?v=226','./motor_avisos.js?v=226','./servicios_fijos.js?v=226','./admin_panel.js?v=226','./centros_educacion.js?v=226'];
 async function aplicarGloboIcono(total, titulosNuevos) {
