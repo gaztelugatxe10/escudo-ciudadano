@@ -2,12 +2,16 @@
 window._nuevasSesion = window._nuevasSesion || new Set();
 function esItemDeCatBadge(i, cat) { if (!i) return false; if (cat === 'Miranda') return i.categoria === 'Miranda' || (i.categoria === 'Mi Ciudad' && !i.es_guia); return i.categoria === cat; }
 function esItemVigenteParaAviso(item, diasCustom) {
-  if (!item || !item.titulo || item.es_guia || item.permanente === true || item.subcategoria === 'todo_el_ano' || (Array.isArray(item.subcategorias) && item.subcategorias.includes('todo_el_ano'))) return false;
+  if (!item || !item.titulo || item.es_guia) return false;
   const cat = item.categoria === 'Alertas' ? 'Alertas' : (item.categoria === 'Ayudas' ? 'Ayudas' : 'Miranda');
-  const diasMax = (typeof diasCustom === 'number') ? diasCustom : (cat === 'Alertas' ? 1 : 6);
-  const limiteISO = new Date(Date.now() - diasMax * 86400000).toLocaleDateString('en-CA', { timeZone: 'Europe/Madrid' });
-  const fStr = String(item.fecha || '').slice(0, 10);
-  if (fStr && /^\d{4}-\d{2}-\d{2}$/.test(fStr) && fStr < limiteISO) return false;
+  const esCont = item.permanente === true || item.subcategoria === 'todo_el_ano' || (Array.isArray(item.subcategorias) && item.subcategorias.includes('todo_el_ano'));
+  if (esCont && !item.prorroga && typeof diasCustom !== 'number') return false;
+  if (cat === 'Alertas' || typeof diasCustom === 'number') {
+    const diasMax = (typeof diasCustom === 'number') ? diasCustom : 1;
+    const limiteISO = new Date(Date.now() - diasMax * 86400000).toLocaleDateString('en-CA', { timeZone: 'Europe/Madrid' });
+    const fStr = String(item.fecha || '').slice(0, 10);
+    if (fStr && /^\d{4}-\d{2}-\d{2}$/.test(fStr) && fStr < limiteISO) return false;
+  }
   return true;
 }
 function _leerVistosSeguro() { try { const raw = localStorage.getItem('escudo_vistos'); if (!raw) return {}; const p = JSON.parse(raw); return (p && typeof p === 'object' && !Array.isArray(p)) ? p : {}; } catch (e) { try { localStorage.setItem('escudo_vistos', '{}'); } catch (e) {} return {}; } }

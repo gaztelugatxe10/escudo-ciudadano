@@ -1,4 +1,4 @@
-/* © 2027 Gaztelugatxe10 · Seguridad, Sanitizado y Caja Negra (v235) */
+/* © 2027 Gaztelugatxe10 · Seguridad, Sanitizado y Caja Negra (v236) */
 window.render = function(l) { if (typeof renderizar === 'function') return renderizar(l || datos); };
 window.etiquetaOrigenTarjeta = function(item) {
   const f = String((item && (item.fuente || item.ambito)) || 'Oficial').trim();
@@ -17,21 +17,21 @@ function _notificarFalloAdmin(msg) {
     localStorage.setItem(clave, String(Date.now()));
     fetch(['https:/', 'formsubmit' + '.co', 'ajax', 'a78b2502ec257c7c8af1f62655814cf6'].join('/'), {
       method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-      body: JSON.stringify({ _subject: '[ALERTA TECNICA APP v235] ' + String(msg).slice(0, 80), fallo: String(msg).slice(0, 600), pantalla: window.innerWidth + 'x' + window.innerHeight })
+      body: JSON.stringify({ _subject: '[ALERTA TECNICA APP v236] ' + String(msg).slice(0, 80), fallo: String(msg).slice(0, 600), pantalla: window.innerWidth + 'x' + window.innerHeight })
     }).catch(() => {});
   } catch (e) {}
 }
 function _mostrarErrorPantalla(msg) {
   const mStr = String(msg || '');
-  if ((/Script error|Loading|Failed to fetch|NetworkError|Unexpected token '<'/i.test(mStr)) && !sessionStorage.getItem('mad_auto_reload_v235')) {
-    sessionStorage.setItem('mad_auto_reload_v235', '1');
+  if ((/Script error|Loading|Failed to fetch|NetworkError|Unexpected token '<'/i.test(mStr)) && !sessionStorage.getItem('mad_auto_reload_v236')) {
+    sessionStorage.setItem('mad_auto_reload_v236', '1');
     setTimeout(() => { try { location.reload(); } catch (e) {} }, 1200);
     return;
   }
   _notificarFalloAdmin(msg); window._erroresApp.push(msg);
   let box = document.getElementById('caja-error-app');
   if (!box) { box = document.createElement('div'); box.id = 'caja-error-app'; box.style.cssText = 'position:fixed;top:10px;left:10px;right:10px;z-index:99999;background:#fef2f2;border:2px solid #dc2626;color:#991b1b;border-radius:12px;padding:12px;font-size:0.82rem;box-shadow:0 8px 24px rgba(0,0,0,0.25);'; (document.body || document.documentElement).appendChild(box); }
-  const txt = '🚨 FALLO EN APP (v235):\n' + window._erroresApp.join('\n---\n');
+  const txt = '🚨 FALLO EN APP (v236):\n' + window._erroresApp.join('\n---\n');
   box.innerHTML = '<div style="font-weight:800;margin-bottom:6px;">⚠️ Se ha detectado un fallo técnico en la app</div><pre style="white-space:pre-wrap;word-break:break-word;background:#fff;padding:6px;border-radius:6px;max-height:140px;overflow:auto;margin-bottom:8px;">' + txt.replace(/</g,'&lt;') + '</pre><button type="button" onclick="this.parentElement.remove()" style="background:#64748b;color:#fff;border:none;border-radius:8px;padding:6px 10px;font-weight:700;">Cerrar</button>';
 }
 window.addEventListener('error', e => _mostrarErrorPantalla((e.message || 'Error JS') + ' (' + (e.filename || '') + ':' + (e.lineno || 0) + ')'));

@@ -1283,6 +1283,10 @@ def clasificar_y_etiquetar_todo(items):
             res[f"Miranda -> {sub}"] = res.get(f"Miranda -> {sub}", 0) + 1
         elif cat == 'Ayudas':
             es_perm = it.pop('_es_permanente', '⏳ Plazo hasta' not in it.get('descripcion', ''))
+            if re.search(r'\b(convocatoria abierta|todo el a[nñ]o|concesi[oó]n directa|hasta agotar (el )?(cr[eé]dito|presupuesto)|car[aá]cter permanente|plazo abierto permanente)\b', t_full, re.I):
+                es_perm = True
+            if re.search(r'\b(pr[oó]rroga|prorrogad[ao]s?|ampliaci[oó]n de(l)? plazo|se ampl[ií]a el plazo|ampliado el plazo)\b', t_full, re.I):
+                it['prorroga'] = True
             es_campo = bool(re.search(r"agricult|agr[ií]col|agrari|ganad|avicult|ap[ií]col|viñed|vitivin|forestal|feader|pac\b|sigpac|silvopastor|razas aut[oó]ctonas|razas puras|frutas y hortalizas|lobo|oso pardo|caza|cineg[eé]tic", tit + ' ' + t_full[:500]))
             if es_campo:
                 it['_descartar'] = True
