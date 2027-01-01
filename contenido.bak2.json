@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "01-01-27 10:32",
+  "ultima_actualizacion": "01-01-27 10:47",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -949,9 +949,9 @@
       "tipo": "alerta",
       "categoria": "Alertas",
       "titulo": "💨 AEMET: Nivel amarillo por Vientos en Miranda y Norte de Burgos, Ibérica de Burgos",
-      "descripcion": "Rachas máximas: 70 km/h. Viento del suroeste. Empieza mañana sábado a las 00:00 de la madrugada y acaba a las 11:59. Zonas: Miranda y Norte de Burgos, Ibérica de Burgos.",
+      "descripcion": "Rachas máximas: 70 km/h. Viento del suroeste. Empieza hoy viernes a las 10:00 y acaba a las mañana sábado a las 11:59. Zonas: Miranda y Norte de Burgos, Ibérica de Burgos.",
       "accion": "Ver mapa AEMET (Vientos) ↗",
-      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=mna&p=6709#vientos",
+      "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#vientos",
       "ambito": "Burgos",
       "fecha": "2027-01-01",
       "tiempo_real": true
