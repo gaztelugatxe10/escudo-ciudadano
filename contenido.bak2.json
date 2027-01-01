@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "01-01-27 13:03",
+  "ultima_actualizacion": "01-01-27 13:17",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -2659,7 +2659,7 @@
     "horario": "De 9:30h a 9:30h del día siguiente"
   },
   "tiempo_miranda": {
-    "code": 2,
-    "temp": null
+    "code": 3,
+    "temp": 8
   }
 }
