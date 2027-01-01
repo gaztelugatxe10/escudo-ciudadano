@@ -647,7 +647,7 @@ organismo público, administración o empresa privada sin autorización previa y
     <div style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:7px 10px;font-size:0.76rem;color:#1e3a8a;line-height:1.35;margin-top:10px;">
       <b>Información ciudadana verificada:</b> Sin registro, sin cookies rastreadoras y 100 % conectada a fuentes oficiales.
     </div>
-    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:12px;padding:10px;background:#1d4ed8;color:#ffffff;border:none;border-radius:10px;font-size:0.84rem;font-weight:800;cursor:pointer;">Buscar última versión (v229)</button>
+    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:12px;padding:10px;background:#1d4ed8;color:#ffffff;border:none;border-radius:10px;font-size:0.84rem;font-weight:800;cursor:pointer;">Buscar última versión (v230)</button>
   </div>
 
   <!-- ===== BUSCADOR GLOBAL ===== -->
@@ -881,7 +881,7 @@ organismo público, administración o empresa privada sin autorización previa y
         farmaciaGuardia = json.farmacia_guardia || null;
         window._ultimaFechaDatos = json.ultima_actualizacion || 'Recién actualizado';
         try { localStorage.setItem('mad_cache_datos_v1', JSON.stringify({ contenido: datos, farmacia_guardia: farmaciaGuardia, ultima_actualizacion: window._ultimaFechaDatos })); } catch (_) {}
-        if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#16a34a;margin-right:6px;vertical-align:middle;"></span>Versión v229 · Datos: ' + escHtml(window._ultimaFechaDatos);
+        if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#16a34a;margin-right:6px;vertical-align:middle;"></span>Versión v230 · Datos: ' + escHtml(window._ultimaFechaDatos);
       } catch (e) {
         try {
           const bk = JSON.parse(localStorage.getItem('mad_cache_datos_v1') || 'null');
@@ -889,7 +889,7 @@ organismo público, administración o empresa privada sin autorización previa y
             datos = bk.contenido;
             farmaciaGuardia = bk.farmacia_guardia || null;
             window._ultimaFechaDatos = bk.ultima_actualizacion || 'Copia guardada';
-            if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#eab308;margin-right:6px;vertical-align:middle;"></span>Versión v229 · Copia sin conexión (' + escHtml(window._ultimaFechaDatos) + ')';
+            if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#eab308;margin-right:6px;vertical-align:middle;"></span>Versión v230 · Copia sin conexión (' + escHtml(window._ultimaFechaDatos) + ')';
             return;
           }
         } catch (_) {}
@@ -1205,9 +1205,9 @@ organismo público, administración o empresa privada sin autorización previa y
         const r = await fetch('./sw.js?t=' + Date.now(), { cache: 'no-store' });
         if (!r.ok) return;
         const txt = await r.text(), m = txt.match(/miranda-al-dia-(v\d+)/);
-        if (m && m[1] && m[1] !== 'v229') {
+        if (m && m[1] && m[1] !== 'v230') {
           const pie = document.getElementById('pie-actualizacion');
-          if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#eab308;margin-right:6px;vertical-align:middle;"></span>Versión v229 · Actualización (' + escHtml(m[1]) + ') disponible<br><button type="button" onclick="forzarActualizacionApp()" style="margin-top:6px;background:#2563eb;color:#fff;border:none;padding:8px 16px;border-radius:999px;font-weight:800;font-size:0.82rem;cursor:pointer;box-shadow:0 2px 6px rgba(37,99,235,0.28);">Actualizar ahora</button>';
+          if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#eab308;margin-right:6px;vertical-align:middle;"></span>Versión v230 · Actualización (' + escHtml(m[1]) + ') disponible<br><button type="button" onclick="forzarActualizacionApp()" style="margin-top:6px;background:#2563eb;color:#fff;border:none;padding:8px 16px;border-radius:999px;font-weight:800;font-size:0.82rem;cursor:pointer;box-shadow:0 2px 6px rgba(37,99,235,0.28);">Actualizar ahora</button>';
         }
       } catch (e) {}
     }

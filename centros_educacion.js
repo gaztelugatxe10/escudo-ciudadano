@@ -40,7 +40,7 @@ window.obtenerItemsCentroMiranda = function(c, listaItems) {
   const es03 = /0.3/.test(c.etapa || ''), esCol = /Colegios/.test(c.etapa || ''), esIns = /Institutos/.test(c.etapa || '');
   const esAd = c.id === 'cepa_aquende', esFp = c.id === 'cifp_rioebro' || c.id === 'itm_miranda';
   const propios = (listaItems || []).filter(it => it && it.centro_id === c.id)
-    .sort((a, b) => ((b.orden_edu || 0) - (a.orden_edu || 0)) || ((extraerFechaItem(b)?.getTime() || 0) - (extraerFechaItem(a)?.getTime() || 0)));
+    .sort((a, b) => ((b.orden_edu || 0) - (a.orden_edu || 0)) || ((extraerFechaItem(b) ? extraerFechaItem(b).getTime() : 0) - (extraerFechaItem(a) ? extraerFechaItem(a).getTime() : 0)));
   const rel = (listaItems || []).filter(it => {
     if (!it || it.centro_id || it.permanente || it.categoria !== 'Ayudas') return false;
     const t = ((it.titulo || '') + ' ' + (it.descripcion || '')).toLowerCase();
