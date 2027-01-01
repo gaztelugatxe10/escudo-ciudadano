@@ -2,7 +2,7 @@
 window._nuevasSesion = window._nuevasSesion || new Set();
 function esItemDeCatBadge(i, cat) { if (!i) return false; if (cat === 'Miranda') return i.categoria === 'Miranda' || (i.categoria === 'Mi Ciudad' && !i.es_guia); return i.categoria === cat; }
 function esItemVigenteParaAviso(item, diasCustom) {
-  if (!item || !item.titulo || item.es_guia || item.permanente === true) return false;
+  if (!item || !item.titulo || item.es_guia || item.permanente === true || item.subcategoria === 'todo_el_ano' || (Array.isArray(item.subcategorias) && item.subcategorias.includes('todo_el_ano'))) return false;
   const cat = item.categoria === 'Alertas' ? 'Alertas' : (item.categoria === 'Ayudas' ? 'Ayudas' : 'Miranda');
   const diasMax = (typeof diasCustom === 'number') ? diasCustom : (cat === 'Alertas' ? 1 : 6);
   const limiteISO = new Date(Date.now() - diasMax * 86400000).toLocaleDateString('en-CA', { timeZone: 'Europe/Madrid' });

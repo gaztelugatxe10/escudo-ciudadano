@@ -3,7 +3,7 @@
     "archivo": "sw.js",
     "ini": "async function aplicarGloboIcono",
     "fin": "self.addEventListener('install'",
-    "hash": "a490724e6e0c9c3e190afe1ed5c45ff708c743065f2f15a8076f659744e241e9"
+    "hash": "74490ac1e4daecf0ff8a6e124a4009ebd5c186dd14b2f623c75dcae216c59592"
   },
   "politica_csp_seguridad": {
     "archivo": "index.html",
@@ -21,7 +21,7 @@
     "archivo": "index.html",
     "ini": "<div id=\"panel-perfil\"",
     "fin": "<!-- ===== BUSCADOR GLOBAL",
-    "hash": "548e8c415277c187b1964465a7c8d246af8edc7cfa5f2473b98520463745bcc5"
+    "hash": "58a74a4844346e0c81991e5cb16b4c1fede4cb9340c0398e9054c6c037ad9031"
   },
   "urgencias_016": {
     "archivo": "servicios_fijos.js",
@@ -33,12 +33,12 @@
     "archivo": "seguridad_app.js",
     "ini": "window.urlSegura =",
     "fin": "window.addEventListener('unhandledrejection'",
-    "hash": "d0d527b29a3745bc26020d398e91180d293968e2a42ac85cf5f99d06b5016a1e"
+    "hash": "f9eb2818398cc1491e201b5c3ee39e8e7d5d33f62a2e41b43bb91e1e18a991fb"
   },
   "modulo_motor_avisos": {
     "archivo": "motor_avisos.js",
     "ini": "function esItemVigenteParaAviso",
     "fin": "function _getNotifOff()",
-    "hash": "fac1400be9cbc561ddb7041a5d546a5512e1ace4d8bff2de322e9b89574986ac"
+    "hash": "a98741636dc5828994ec213c5e686067ceaa0bed67876f489f599f19c068bd62"
   }
 }

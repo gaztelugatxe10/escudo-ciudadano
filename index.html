@@ -648,7 +648,7 @@ organismo público, administración o empresa privada sin autorización previa y
     <div style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:7px 10px;font-size:0.76rem;color:#1e3a8a;line-height:1.35;margin-top:10px;">
       <b>Información ciudadana verificada:</b> Sin registro, sin cookies rastreadoras y 100 % conectada a fuentes oficiales.
     </div>
-    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:12px;padding:10px;background:#1d4ed8;color:#ffffff;border:none;border-radius:10px;font-size:0.84rem;font-weight:800;cursor:pointer;">Buscar última versión (v233)</button>
+    <button type="button" onclick="forzarActualizacionApp()" style="width:100%;margin-top:12px;padding:10px;background:#1d4ed8;color:#ffffff;border:none;border-radius:10px;font-size:0.84rem;font-weight:800;cursor:pointer;">Buscar última versión (v234)</button>
   </div>
 
   <!-- ===== BUSCADOR GLOBAL ===== -->
@@ -816,7 +816,7 @@ organismo público, administración o empresa privada sin autorización previa y
         farmaciaGuardia = json.farmacia_guardia || null;
         window._ultimaFechaDatos = json.ultima_actualizacion || 'Recién actualizado';
         try { localStorage.setItem('mad_cache_datos_v1', JSON.stringify({ contenido: datos, farmacia_guardia: farmaciaGuardia, ultima_actualizacion: window._ultimaFechaDatos })); } catch (e) {}
-        if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#16a34a;margin-right:6px;vertical-align:middle;"></span>Versión v233 · Datos: ' + escHtml(window._ultimaFechaDatos);
+        if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#16a34a;margin-right:6px;vertical-align:middle;"></span>Versión v234 · Datos: ' + escHtml(window._ultimaFechaDatos);
       } catch (e) {
         try {
           const bk = JSON.parse(localStorage.getItem('mad_cache_datos_v1') || 'null');
@@ -824,7 +824,7 @@ organismo público, administración o empresa privada sin autorización previa y
             datos = bk.contenido;
             farmaciaGuardia = bk.farmacia_guardia || null;
             window._ultimaFechaDatos = bk.ultima_actualizacion || 'Copia guardada';
-            if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#eab308;margin-right:6px;vertical-align:middle;"></span>Versión v233 · Copia sin conexión (' + escHtml(window._ultimaFechaDatos) + ')';
+            if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#eab308;margin-right:6px;vertical-align:middle;"></span>Versión v234 · Copia sin conexión (' + escHtml(window._ultimaFechaDatos) + ')';
             return;
           }
         } catch (e) {}
@@ -990,7 +990,7 @@ organismo público, administración o empresa privada sin autorización previa y
         html += '<div class="vacio">No hay elementos en esta categoría</div>';
       }
 
-      const _esCont = x => Boolean(x.permanente) || /📌\s*bases publicadas/i.test((x.titulo||'')+(x.descripcion||''));
+      const _esCont = x => Boolean(x.permanente) || x.subcategoria === 'todo_el_ano' || (Array.isArray(x.subcategorias) && x.subcategorias.includes('todo_el_ano')) || /📌\s*bases publicadas/i.test((x.titulo||'')+(x.descripcion||''));
       const _dias = x => { var f = extraerFechaItem(x); return Math.max(0, Math.floor((Date.now() - (f ? f.getTime() : Date.now())) / 86400000)); };
       const _byF = (a, b) => { var na = esTarjetaNuevaVisual(a) ? 1 : 0, nb = esTarjetaNuevaVisual(b) ? 1 : 0; if (nb !== na) return nb - na; var fb = extraerFechaItem(b), fa = extraerFechaItem(a); return (fb ? fb.getTime() : 0) - (fa ? fa.getTime() : 0); };
       let ordenados = [...items].sort(_byF);
@@ -1071,7 +1071,7 @@ organismo público, administración o empresa privada sin autorización previa y
       return `
         <div class="tarjeta ${catClass}">
           <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:6px;">
-            <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;"><span class="etiqueta" style="margin-bottom:0;">${item.categoria}</span>${etiquetaOrigenTarjeta(item)}${esTarjetaNuevaVisual(item) ? `<span style="background:#16a34a;color:#ffffff;font-size:0.68rem;font-weight:900;padding:2px 7px;border-radius:999px;letter-spacing:0.04em;">NUEVA</span>` : (item.permanente === true ? `<span style="background:#2563eb;color:#ffffff;font-size:0.68rem;font-weight:900;padding:2px 7px;border-radius:999px;letter-spacing:0.04em;">CONTINUA</span>` : '')}</div>
+            <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;"><span class="etiqueta" style="margin-bottom:0;">${item.categoria}</span>${etiquetaOrigenTarjeta(item)}${esTarjetaNuevaVisual(item) ? `<span style="background:#16a34a;color:#ffffff;font-size:0.68rem;font-weight:900;padding:2px 7px;border-radius:999px;letter-spacing:0.04em;">NUEVA</span>` : (_esCont(item) ? `<span style="background:#2563eb;color:#ffffff;font-size:0.68rem;font-weight:900;padding:2px 7px;border-radius:999px;letter-spacing:0.04em;">CONTINUA</span>` : '')}</div>
             <span style="font-size:0.75rem; color:#64748b; font-weight:600;">${fechaTexto}</span>
           </div>
           <h2>${escHtml(item.categoria === "Alertas" ? String(item.titulo || "").replace(/^[\p{Extended_Pictographic}\uFE0F\s]+/u, "") : item.titulo)}</h2>
@@ -1130,9 +1130,9 @@ organismo público, administración o empresa privada sin autorización previa y
         const r = await fetch('./sw.js?t=' + Date.now(), { cache: 'no-store' });
         if (!r.ok) return;
         const txt = await r.text(), m = txt.match(/miranda-al-dia-(v\d+)/);
-        if (m && m[1] && m[1] !== 'v233') {
+        if (m && m[1] && m[1] !== 'v234') {
           const pie = document.getElementById('pie-actualizacion');
-          if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#eab308;margin-right:6px;vertical-align:middle;"></span>Versión v233 · Actualización (' + escHtml(m[1]) + ') disponible<br><button type="button" onclick="forzarActualizacionApp()" style="margin-top:6px;background:#2563eb;color:#fff;border:none;padding:8px 16px;border-radius:999px;font-weight:800;font-size:0.82rem;cursor:pointer;box-shadow:0 2px 6px rgba(37,99,235,0.28);">Actualizar ahora</button>';
+          if (pie) pie.innerHTML = '<span style="display:inline-block;width:9px;height:9px;border-radius:999px;background:#eab308;margin-right:6px;vertical-align:middle;"></span>Versión v234 · Actualización (' + escHtml(m[1]) + ') disponible<br><button type="button" onclick="forzarActualizacionApp()" style="margin-top:6px;background:#2563eb;color:#fff;border:none;padding:8px 16px;border-radius:999px;font-weight:800;font-size:0.82rem;cursor:pointer;box-shadow:0 2px 6px rgba(37,99,235,0.28);">Actualizar ahora</button>';
         }
       } catch (e) {}
     }

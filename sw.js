@@ -1,5 +1,5 @@
-/* © 2027 Gaztelugatxe10 · Service Worker Miranda al Día (v233) */
-const CACHE_NAME = 'miranda-al-dia-v233';
+/* © 2027 Gaztelugatxe10 · Service Worker Miranda al Día (v234) */
+const CACHE_NAME = 'miranda-al-dia-v234';
 const CACHE_ESTADO = 'miranda-estado-vistos';
 const ACTIVOS_OFFLINE = ['./','./index.html','./manifest.json','./icono.svg','./seguridad_app.js?v=232','./motor_avisos.js?v=232','./servicios_fijos.js?v=232','./admin_panel.js?v=232','./centros_educacion.js?v=232'];
 async function aplicarGloboIcono(total, titulosNuevos) {
@@ -37,7 +37,7 @@ async function comprobarNovedadesSegundoPlano() {
       const limiteISO = new Date(Date.now() - diasMax * 86400000).toLocaleDateString('en-CA', { timeZone: 'Europe/Madrid' });
       const items = datos.filter(i => {
         const esCat = cat === 'Miranda' ? (i.categoria === 'Miranda' || (i.categoria === 'Mi Ciudad' && !i.es_guia)) : i.categoria === cat;
-        if (!esCat || i.es_guia || i.permanente === true) return false;
+        if (!esCat || i.es_guia || i.permanente === true || i.subcategoria === 'todo_el_ano' || (Array.isArray(i.subcategorias) && i.subcategorias.includes('todo_el_ano'))) return false;
         const fStr = String(i.fecha || '').slice(0, 10);
         if (fStr && /^\d{4}-\d{2}-\d{2}$/.test(fStr) && fStr < limiteISO) return false;
         return true;

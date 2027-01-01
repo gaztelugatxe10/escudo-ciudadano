@@ -1291,6 +1291,7 @@ def clasificar_y_etiquetar_todo(items):
             temas = [k for k, _ in sorted(puntos.items(), key=lambda x: x[1], reverse=True)[:2]]
             if es_perm:
                 subs = ['todo_el_ano'] + [t for t in temas if t != 'todo_el_ano']
+                it['permanente'] = True
             else:
                 subs = temas or (['empleo'] if es_campo else ['todo_el_ano'])
             it['subcategorias'], it['subcategoria'] = subs, subs[0]
