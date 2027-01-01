@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "01-01-27 15:03",
+  "ultima_actualizacion": "01-01-27 15:17",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -1044,6 +1044,17 @@
       "permanente": true,
       "orden_edu": 42,
       "fecha": "2027-01-01"
+    },
+    {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT N-620a: Vehículo detenido / averiado en Villalbilla de Burgos, Burgos km 6.673",
+      "descripcion": "Incidencia activa en N-620a: Vehículo detenido / averiado en Villalbilla de Burgos, Burgos km 6.673.",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.341434,-3.7753606&z=15",
+      "ambito": "Burgos",
+      "fecha": "2027-01-01",
+      "tiempo_real": true
     },
     {
       "titulo": "Comedor Escolar con Cocina Propia (Colegio Sagrados Corazones)",
