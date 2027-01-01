@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "01-01-27 00:46",
-  "total_items": 225,
+  "ultima_revision": "01-01-27 01:02",
+  "total_items": 211,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -12,15 +12,15 @@
     },
     "Ayudas": {
       "ok": true,
-      "items": 29
+      "items": 28
     },
     "Miranda": {
       "ok": true,
-      "items": 41
+      "items": 36
     },
     "Educacion": {
       "ok": true,
-      "items": 165
+      "items": 155
     },
     "Enlaces_Web": {
       "ok": true,
@@ -270,6 +270,7 @@
     "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285536818648/Propuesta": "2026-12-30",
     "https://www.educa.jcyl.es/es/resumenbocyl/orden-edu-1458-2026-22-diciembre-resuelve-parcialmente-conv": "2026-12-31",
     "https://www.mirandadeebro.es/el-ayuntamiento-de-miranda-aporta-mas-de-60-000-euros-a-asociaciones-deportivas-y-la-pedraja/": "2026-12-31",
-    "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638707227/Propuesta": "2026-12-31"
+    "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638707227/Propuesta": "2026-12-31",
+    "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285695518131/Propuesta": "2027-01-01"
   }
 }
