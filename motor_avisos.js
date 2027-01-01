@@ -1,4 +1,4 @@
-/* © 2027 Gaztelugatxe10 · Motor Único de Novedades, Fechas y Globitos (v227) */
+/* © 2027 Gaztelugatxe10 · Motor Único de Novedades, Fechas y Globitos (v228) */
 window._nuevasSesion = window._nuevasSesion || new Set();
 function esItemDeCatBadge(i, cat) { if (!i) return false; if (cat === 'Miranda') return i.categoria === 'Miranda' || (i.categoria === 'Mi Ciudad' && !i.es_guia); return i.categoria === cat; }
 function esItemVigenteParaAviso(item, diasCustom) {
