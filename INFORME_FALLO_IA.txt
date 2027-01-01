@@ -1,4 +1,5 @@
-INFORME MIRANDA AL DIA | SW v161 | Miranda='Mi Ciudad' | Botones: 2x3 (6 Ayudas, 6 Miranda) | Revision: 01-01-27 17:47 | Items: 207
+INFORME MIRANDA AL DIA | SW v161 | Miranda='Mi Ciudad' | Botones: 2x3 (6 Ayudas, 6 Miranda) | Revision: 01-01-27 18:03 | Items: 214
 Repo: gaztelugatxe10/escudo-ciudadano | Despertador: cron-job.org -> workflow_dispatch (actualizar.yml)
-Fallos seguidos: 0 | Enlaces caidos:
-Ninguno (0 caídos)
+Fallos seguidos: 1 | Enlaces caidos:
+- Servicio de Orientación Académica y Profesional (Alumnado y Familias) -> HTTP 500
+- Quejas y Sugerencias (Atención al usuario — ITM) -> HTTP 500
