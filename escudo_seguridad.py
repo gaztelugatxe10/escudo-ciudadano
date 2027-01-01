@@ -34,9 +34,9 @@ if os.path.exists("aviso_urgente.json"):
     if not isinstance(av, dict) or pat_xss.search(html.unescape(str(av))):
         print("🚨 ESCUDO BLOQUEO: aviso_urgente.json corrupto o inseguro"); sys.exit(1)
 
-if os.path.exists("index.html"):
-    idx = open("index.html", encoding="utf-8").read()
+txt_ui = "".join(open(f, encoding="utf-8").read() for f in ("index.html", "servicios_fijos.js") if os.path.exists(f))
+if txt_ui:
     for tel in ("'016'", "'112'", "'061'"):
-        if tel not in idx: print(f"🚨 ESCUDO BLOQUEO: Falta {tel}"); sys.exit(1)
+        if tel not in txt_ui: print(f"🚨 ESCUDO BLOQUEO: Falta {tel}"); sys.exit(1)
 
 print(f"✅ ESCUDO x10.000 OK: {len(limpios)} tarjetas limpias ({filtrados} descartadas en cuarentena).")

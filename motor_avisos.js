@@ -10,7 +10,7 @@ function esItemVigenteParaAviso(item, diasCustom) {
   if (fStr && /^\d{4}-\d{2}-\d{2}$/.test(fStr) && fStr < limiteISO) return false;
   return true;
 }
-function _leerVistosSeguro() { try { const raw = localStorage.getItem('escudo_vistos'); if (!raw) return {}; const p = JSON.parse(raw); return (p && typeof p === 'object' && !Array.isArray(p)) ? p : {}; } catch (e) { try { localStorage.setItem('escudo_vistos', '{}'); } catch (_) {} return {}; } }
+function _leerVistosSeguro() { try { const raw = localStorage.getItem('escudo_vistos'); if (!raw) return {}; const p = JSON.parse(raw); return (p && typeof p === 'object' && !Array.isArray(p)) ? p : {}; } catch (e) { try { localStorage.setItem('escudo_vistos', '{}'); } catch (e) {} return {}; } }
 function _guardarVistosSeguro(v) { try { localStorage.setItem('escudo_vistos', JSON.stringify(v || {})); } catch (e) {} }
 function esTarjetaNuevaVisual(item) {
   if (!esItemVigenteParaAviso(item)) return false;
