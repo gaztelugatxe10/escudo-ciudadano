@@ -14,10 +14,6 @@
         if (d) { d.style.borderColor = '#2563eb'; d.innerHTML = '<span style="display:block;width:10px;height:10px;border-radius:50%;background:#2563eb;"></span>'; }
       }
     }
-    function esOfensivoBuzon(txt) {
-      const n = String(txt || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/@/g,'a').replace(/4/g,'a').replace(/3/g,'e').replace(/1/g,'i').replace(/0/g,'o').replace(/[^a-z\s]/g,' ').replace(/\s+/g,' ');
-      return /\b(subnormal|imbecil|idiota|tonto|tonta|atasca burras|atascaburras|tu mujer|tu madre|tu hermana|payaso|payasa|sinverguenza|ladrones|corruptos|basura|escoria|estafa|spam|insulto)\b/.test(n);
-    }
     function temaBuzonGmail(txt, tipo) {
       if (tipo === 'Aviso') return 'Error o enlace';
       const n = String(txt || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
