@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "01-01-27 08:46",
+  "ultima_actualizacion": "01-01-27 09:02",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -2643,8 +2643,8 @@
   ],
   "farmacia_guardia": {
     "fecha_texto": "Viernes 01/01/2027",
-    "nombre": "Ldo. J. M. Ojeda San Miguel",
-    "direccion": "Ciudad de Vierzon‚ 36",
+    "nombre": "Lda. B. Ruiz Barredo",
+    "direccion": "Almirante Bonifaz‚ 29",
     "horario": "De 9:30h a 9:30h del día siguiente"
   },
   "tiempo_miranda": {
