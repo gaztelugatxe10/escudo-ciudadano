@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "02-01-27 01:47",
-  "total_items": 213,
+  "ultima_revision": "02-01-27 02:02",
+  "total_items": 206,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -12,7 +12,7 @@
     },
     "Ayudas": {
       "ok": true,
-      "items": 28
+      "items": 24
     },
     "Miranda": {
       "ok": true,
@@ -20,21 +20,14 @@
     },
     "Educacion": {
       "ok": true,
-      "items": 155
+      "items": 152
     },
     "Enlaces_Web": {
-      "ok": false,
-      "caidos": 1
+      "ok": true,
+      "caidos": 0
     }
   },
-  "enlaces_caidos": [
-    {
-      "titulo": "Otros Servicios y Alquiler de Espacios para Reuniones/Charlas (ITM)",
-      "categoria": "Mi Ciudad",
-      "enlace": "https://www.itimiranda.com/otros-servicios/",
-      "error": "HTTP 500"
-    }
-  ],
+  "enlaces_caidos": [],
   "fallos_seguidos": 0,
   "fallos_fuentes": [],
   "ultima_alarma_ts": 0,
