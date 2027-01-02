@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "02-01-27 00:47",
+  "ultima_actualizacion": "02-01-27 01:03",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -473,7 +473,7 @@
         "familia"
       ],
       "subcategoria": "energia",
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "tipo": "ayuda",
@@ -721,8 +721,59 @@
       "accion": "Ver mapa AEMET (Nevadas) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=mna&p=6709#nevadas",
       "ambito": "Burgos",
-      "fecha": "2027-01-01",
+      "fecha": "2027-01-02",
       "tiempo_real": true
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayuda económica a las mujeres víctimas de violencia de género",
+      "descripcion": "Ayuda económica de pago único dirigida a mujeres víctimas de violencia de género que residan en la Comunidad de Castilla y León, carezcan de recursos económicos suficientes y tengan especiales dificultades para obtene...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1217924366309/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2027-01-02",
+      "auditado_web": true,
+      "permanente": true,
+      "subcategorias": [
+        "todo_el_ano",
+        "familia"
+      ],
+      "subcategoria": "todo_el_ano"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas por desplazamiento, manutención y alojamiento derivados de asistencia sanitaria",
+      "descripcion": "Regulación de las ayudas para el desplazamiento con fines asistenciales, así como el alojamiento y la manutención a los pacientes y, en su caso, a sus acompañantes, cuando se trasladen para recibir asistencia sanitari...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1270037568449/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2027-01-02",
+      "auditado_web": true,
+      "permanente": true,
+      "subcategorias": [
+        "todo_el_ano",
+        "salud"
+      ],
+      "subcategoria": "todo_el_ano"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Incentivos regionales",
+      "descripcion": "Fomentar la actividad empresarial y orientar su localización hacia zonas previamente determinadas, al objeto de reducir las diferencias de situación económica en el territorio nacional, repartir más equilibradamente l...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1237191611421/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2027-01-02",
+      "auditado_web": true,
+      "permanente": true,
+      "subcategorias": [
+        "todo_el_ano",
+        "empleo"
+      ],
+      "subcategoria": "todo_el_ano"
     },
     {
       "tipo": "ayuda",
@@ -775,7 +826,79 @@
         "info_local"
       ],
       "permanente": true,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayuda económica y acceso gratuito a estudios universitarios para huérfanos y huérfanas de víctimas de violencia de género",
+      "descripcion": "Regular los requisitos, condiciones y el procedimiento aplicable para la concesión de una ayuda económica a los hijos e hijas menores de edad de las mujeres víctimas mortales por violencia de género.",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284814848738/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2027-01-02",
+      "auditado_web": true,
+      "permanente": true,
+      "subcategorias": [
+        "todo_el_ano",
+        "familia",
+        "becas"
+      ],
+      "subcategoria": "todo_el_ano"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayuda económica y acceso gratuito a estudios universitarios para huérfanos y huérfanas de víctimas de violencia de género",
+      "descripcion": "Regular los requisitos, condiciones y el procedimiento aplicable para la concesión de una ayuda económica a los hijos e hijas menores de edad de las mujeres víctimas mortales por violencia de género.",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284814848738/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2027-01-02",
+      "auditado_web": true,
+      "permanente": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "centro_id": "ies_urbina",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayuda económica y acceso gratuito a estudios universitarios para huérfanos y huérfanas de víctimas de violencia de género",
+      "descripcion": "Regular los requisitos, condiciones y el procedimiento aplicable para la concesión de una ayuda económica a los hijos e hijas menores de edad de las mujeres víctimas mortales por violencia de género.",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284814848738/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2027-01-02",
+      "auditado_web": true,
+      "permanente": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "centro_id": "ies_obarenes",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Ayuda económica y acceso gratuito a estudios universitarios para huérfanos y huérfanas de víctimas de violencia de género",
+      "descripcion": "Regular los requisitos, condiciones y el procedimiento aplicable para la concesión de una ayuda económica a los hijos e hijas menores de edad de las mujeres víctimas mortales por violencia de género.",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284814848738/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2027-01-02",
+      "auditado_web": true,
+      "permanente": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "centro_id": "col_sscc",
+      "orden_edu": 47
     },
     {
       "titulo": "💼 Oficina Electrónica de Empleo ECYL (Ofertas y Cursos Gratuitos)",
@@ -789,7 +912,7 @@
         "todo_el_ano"
       ],
       "permanente": true,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "tipo": "alerta",
@@ -799,7 +922,7 @@
       "accion": "Ver mapa AEMET (Vientos) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#vientos",
       "ambito": "Burgos",
-      "fecha": "2027-01-01",
+      "fecha": "2027-01-02",
       "tiempo_real": true
     },
     {
@@ -810,7 +933,7 @@
       "accion": "Ver mapa AEMET (Lluvias) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#lluvias",
       "ambito": "Burgos",
-      "fecha": "2027-01-01",
+      "fecha": "2027-01-02",
       "tiempo_real": true
     },
     {
@@ -821,7 +944,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
       "ambito": "Burgos",
-      "fecha": "2027-01-01",
+      "fecha": "2027-01-02",
       "tiempo_real": true
     },
     {
@@ -835,7 +958,7 @@
         "info_local"
       ],
       "permanente": true,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "🏭 Miranda Empresas, Vivero de Empresas y Suelo Industrial",
@@ -848,7 +971,7 @@
         "ayudas"
       ],
       "permanente": true,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "🏥 Sacyl: Cita Previa Centro de Salud (Miranda Este / Oeste) y Vacunación",
@@ -862,7 +985,7 @@
         "todo_el_ano"
       ],
       "permanente": true,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "🛡️ Seguridad Social (Importass): Vida Laboral, Jubilación y Complemento Infancia IMV",
@@ -877,7 +1000,7 @@
         "familia"
       ],
       "permanente": true,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Conservatorio Profesional de Música Dionisio Díez (Información y Tasas)",
@@ -889,7 +1012,7 @@
       "centro_id": "cons_miranda",
       "permanente": true,
       "orden_edu": 42,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Comedor Escolar con Cocina Propia (Colegio Sagrados Corazones)",
@@ -901,7 +1024,7 @@
       "centro_id": "col_sscc",
       "permanente": true,
       "orden_edu": 38,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Admisiones y Solicitud de Entrevista Familias (Sagrados Corazones)",
@@ -913,7 +1036,7 @@
       "centro_id": "col_sscc",
       "permanente": true,
       "orden_edu": 44,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Bolsa de Empleo FP Alumnos y Empresas (bolsaempleo@rioebrofp.es)",
@@ -924,7 +1047,7 @@
       "subcategoria": "educacion",
       "centro_id": "cifp_rioebro",
       "orden_edu": 39,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Oferta Formativa 2026/2027 Adultos (CEPA Real Aquende)",
@@ -935,7 +1058,7 @@
       "subcategoria": "educacion",
       "centro_id": "cepa_aquende",
       "orden_edu": 48,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Comedor Escolar y Programa Activa-Madrugadores (Sagrada Familia)",
@@ -947,7 +1070,7 @@
       "centro_id": "col_safam",
       "permanente": true,
       "orden_edu": 38,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Calendario Escolar 2026/2027 y Horarios (Sagrada Familia)",
@@ -959,7 +1082,7 @@
       "centro_id": "col_safam",
       "permanente": true,
       "orden_edu": 33,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "tipo": "alerta",
@@ -969,7 +1092,7 @@
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.492516,-3.6957042&z=15",
       "ambito": "Burgos",
-      "fecha": "2027-01-01",
+      "fecha": "2027-01-02",
       "tiempo_real": true
     },
     {
@@ -982,7 +1105,7 @@
       "centro_id": "col_safam",
       "permanente": true,
       "orden_edu": 46,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Portal Oficial EEI Nuestra Señora de Altamira (0–3 años)",
@@ -994,7 +1117,7 @@
       "centro_id": "eei_altamira",
       "permanente": true,
       "orden_edu": 45,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "tipo": "noticia",
@@ -1012,17 +1135,6 @@
       ]
     },
     {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT SC-BU-18: Vehículo detenido / averiado en Cogollos, Burgos km 2.665",
-      "descripcion": "Incidencia activa en SC-BU-18: Vehículo detenido / averiado en Cogollos, Burgos km 2.665.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.20401,-3.700815&z=15",
-      "ambito": "Burgos",
-      "fecha": "2027-01-01",
-      "tiempo_real": true
-    },
-    {
       "titulo": "Transporte Escolar Urbano Infantil y Primaria (Sagrados Corazones)",
       "descripcion": "Modalidad ordinaria de 4 viajes diarios (entradas y salidas) o modalidad de 2 servicios.",
       "enlace": "https://www.ssccmiranda.com/transporte-escolar/",
@@ -1032,7 +1144,7 @@
       "centro_id": "col_sscc",
       "permanente": true,
       "orden_edu": 37,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Programa Madrugadores 07:45–09:15 y 08:45–09:15 (Sagrados Corazones)",
@@ -1044,7 +1156,7 @@
       "centro_id": "col_sscc",
       "permanente": true,
       "orden_edu": 36,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Libros de Texto 2026/2027 (CEIP Cervantes)",
@@ -1055,7 +1167,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_cervantes",
       "orden_edu": 46,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Oferta Educativa, Carta de Servicios y Libros de Texto (SS.CC.)",
@@ -1067,7 +1179,7 @@
       "centro_id": "col_sscc",
       "permanente": true,
       "orden_edu": 45,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Libros de Texto 2026/2027 (CEIP Los Ángeles)",
@@ -1078,7 +1190,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_angeles",
       "orden_edu": 46,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Madrugadores: Horario 08:30 y Cuotas 16 €/mes o 3 €/día (CEIP Los Ángeles)",
@@ -1089,7 +1201,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_angeles",
       "orden_edu": 35,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Comedor Escolar: Normas y Solicitud de Plaza (CEIP Cervantes)",
@@ -1100,7 +1212,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_cervantes",
       "orden_edu": 35,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Impreso Matrícula Talleres (Inglés, Informática, Fontanería) 2026/2027",
@@ -1111,7 +1223,7 @@
       "subcategoria": "educacion",
       "centro_id": "cepa_aquende",
       "orden_edu": 45,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Impreso Alta/Renovación Educamos y Comedor (Sagrada Familia)",
@@ -1123,7 +1235,7 @@
       "centro_id": "col_safam",
       "permanente": true,
       "orden_edu": 42,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Actividades Extraescolares 2026/2027 · 16:00 a 17:00 (CEIP Altamira)",
@@ -1134,7 +1246,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_altamira",
       "orden_edu": 34,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Impreso Matrícula Secundaria Adultos ESPA 2026/2027 (CEPA Real Aquende)",
@@ -1145,7 +1257,7 @@
       "subcategoria": "educacion",
       "centro_id": "cepa_aquende",
       "orden_edu": 46,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Admisión y Matrícula FP 2026/2027 · Vacantes (CIFP Río Ebro)",
@@ -1156,7 +1268,7 @@
       "subcategoria": "educacion",
       "centro_id": "cifp_rioebro",
       "orden_edu": 48,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Transporte Escolar Gratuito Rural (CEIP Los Ángeles)",
@@ -1167,7 +1279,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_angeles",
       "orden_edu": 36,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Aula Mentor: Cursos Online Oficiales y Matrícula (CEPA Real Aquende)",
@@ -1178,7 +1290,7 @@
       "subcategoria": "educacion",
       "centro_id": "cepa_aquende",
       "orden_edu": 40,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Bono Social Eléctrico y Térmico (Descuento Factura Luz y Calefacción)",
@@ -1192,7 +1304,7 @@
         "energia"
       ],
       "permanente": true,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "FP Grado Básico: Peluquería, Electricidad e Informática (CIFP Río Ebro)",
@@ -1203,7 +1315,7 @@
       "subcategoria": "educacion",
       "centro_id": "cifp_rioebro",
       "orden_edu": 45,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Impresos Secretaría FP: Títulos, Convalidaciones y Exención FCT",
@@ -1214,7 +1326,7 @@
       "subcategoria": "educacion",
       "centro_id": "cifp_rioebro",
       "orden_edu": 40,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Material Escolar 2026/2027 (CEIP Los Ángeles)",
@@ -1225,7 +1337,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_angeles",
       "orden_edu": 45,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Impresos Comedor y Madrugadores 2026/2027 (CEIP Los Ángeles)",
@@ -1236,7 +1348,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_angeles",
       "orden_edu": 34,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "tipo": "noticia",
@@ -1430,7 +1542,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 45,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Bolsa de Empleo Alumnos ITM (Ofertas activas en Miranda)",
@@ -1442,7 +1554,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 44,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Agencia de Colocación ITM (Intermediación laboral gratuita)",
@@ -1454,7 +1566,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 43,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Cursos gratuitos para Desempleados y Trabajadores (ITM)",
@@ -1466,7 +1578,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 42,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Formación para Trabajadores en activo (ITM)",
@@ -1478,7 +1590,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 41,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Catálogo de Cursos Online y Presenciales (Excel, Word, Carretilla, Grúa...)",
@@ -1490,7 +1602,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 40,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Curso Básico de Protección Radiológica (CSN — Online y Presencial)",
@@ -1502,7 +1614,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 39,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "FP Dual (Formación compartida centro y empresa — ITM)",
@@ -1514,7 +1626,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 38,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "FP Comercio, Marketing y Administración (Grado Medio y Superior)",
@@ -1526,7 +1638,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 37,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "FP Fabricación Mecánica (Mecanizado, Diseño y Programación)",
@@ -1538,7 +1650,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 36,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "FP Instalación y Mantenimiento (Electromecánica y Mecatrónica)",
@@ -1550,7 +1662,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 35,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "FP Hostelería y Turismo (Cocina, Gastronomía y Dirección)",
@@ -1562,7 +1674,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 34,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Servicio de Orientación Académica y Profesional (Alumnado y Familias)",
@@ -1574,7 +1686,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 33,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Prácticas en Empresa (FFE) y Régimen Intensivo (ITM)",
@@ -1586,7 +1698,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 32,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Trabaja con nosotros (Envío de CV al ITM Miranda)",
@@ -1598,7 +1710,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 31,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Quejas y Sugerencias (Atención al usuario — ITM)",
@@ -1610,7 +1722,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 30,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Servicio de Catering (ITM Miranda)",
@@ -1622,7 +1734,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 29,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Servicio de Restaurante (ITM Miranda)",
@@ -1634,7 +1746,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 28,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Otros Servicios y Alquiler de Espacios para Reuniones/Charlas (ITM)",
@@ -1646,7 +1758,7 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 27,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Calendario Escolar 2026/2027 (CEIP Los Ángeles)",
@@ -1657,7 +1769,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_angeles",
       "orden_edu": 30,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Libros de Texto 2026/2027 Infantil y Primaria (CEIP Altamira)",
@@ -1668,7 +1780,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_altamira",
       "orden_edu": 46,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Material Escolar 2026/2027 por cursos (CEIP Altamira)",
@@ -1679,7 +1791,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_altamira",
       "orden_edu": 45,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Calendario Escolar 2026/2027 (CEIP Altamira)",
@@ -1690,7 +1802,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_altamira",
       "orden_edu": 30,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Madrugadores: Cuota 16 €/mes y Solicitud (CEIP Cervantes)",
@@ -1701,7 +1813,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_cervantes",
       "orden_edu": 34,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Libros de Texto Secundaria ESPA 2026/2027 (CEPA Real Aquende)",
@@ -1712,7 +1824,7 @@
       "subcategoria": "educacion",
       "centro_id": "cepa_aquende",
       "orden_edu": 32,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Madrugadores: Entrada flexible 07:45 a 09:00 (CEIP Altamira)",
@@ -1723,7 +1835,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_altamira",
       "orden_edu": 35,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Libros Talleres de Inglés 2026/2027 (CEPA Real Aquende)",
@@ -1734,7 +1846,7 @@
       "subcategoria": "educacion",
       "centro_id": "cepa_aquende",
       "orden_edu": 31,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "FP Grado Superior: Laboratorio Clínico, Anatomía, Robótica y Estética",
@@ -1745,7 +1857,7 @@
       "subcategoria": "educacion",
       "centro_id": "cifp_rioebro",
       "orden_edu": 43,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "FP Grado Medio: Sanidad, Vehículos, Ferroviario, Electricidad e Informática",
@@ -1756,7 +1868,7 @@
       "subcategoria": "educacion",
       "centro_id": "cifp_rioebro",
       "orden_edu": 44,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Horario (IES Fray Pedro de Urbina)",
@@ -1767,7 +1879,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 20,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Admisión curso 2026/2027 (IES Fray Pedro de Urbina)",
@@ -1778,7 +1890,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 50,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Libros curso 2026/2027 (IES Fray Pedro de Urbina)",
@@ -1789,7 +1901,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 40,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Atención a familias 2026/2027 (IES Fray Pedro de Urbina)",
@@ -1800,7 +1912,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 20,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Justificante de faltas (IES Fray Pedro de Urbina)",
@@ -1811,7 +1923,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 20,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Títulos (IES Fray Pedro de Urbina)",
@@ -1822,7 +1934,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 20,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "RELEO PLUS (IES Fray Pedro de Urbina)",
@@ -1833,7 +1945,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 40,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Formación Profesional (IES Fray Pedro de Urbina)",
@@ -1844,7 +1956,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 20,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Bachillerato a distancia (IES Fray Pedro de Urbina)",
@@ -1855,7 +1967,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 20,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Día del Libro (IES Fray Pedro de Urbina)",
@@ -1866,7 +1978,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 40,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Stilus familias (IES Fray Pedro de Urbina)",
@@ -1877,7 +1989,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 20,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "listado de libros del curso 2026/2027. (IES Fray Pedro de Urbina)",
@@ -1888,7 +2000,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_urbina",
       "orden_edu": 40,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Madrugadores (CEIP Príncipe de España)",
@@ -1899,7 +2011,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_principe",
       "orden_edu": 30,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Comedor escolar (CEIP Príncipe de España)",
@@ -1910,7 +2022,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_principe",
       "orden_edu": 30,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Puertas Abiertas (CEIP Príncipe de España)",
@@ -1921,7 +2033,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_principe",
       "orden_edu": 50,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Libros de Texto 2025-2026 (CEIP Príncipe de España)",
@@ -1932,7 +2044,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_principe",
       "orden_edu": 40,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Transporte escolar (IES Montes Obarenes)",
@@ -1943,7 +2055,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
       "orden_edu": 30,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Horario del centro (IES Montes Obarenes)",
@@ -1954,7 +2066,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
       "orden_edu": 20,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Horario de interacción digital (IES Montes Obarenes)",
@@ -1965,7 +2077,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
       "orden_edu": 20,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Tutorías (IES Montes Obarenes)",
@@ -1976,7 +2088,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
       "orden_edu": 20,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Admisión y matrícula curso 26-27 (IES Montes Obarenes)",
@@ -1987,7 +2099,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
       "orden_edu": 50,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Libros de Texto (IES Montes Obarenes)",
@@ -1998,7 +2110,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
       "orden_edu": 40,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "RELEO+ (IES Montes Obarenes)",
@@ -2009,7 +2121,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
       "orden_edu": 40,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Becas y ayudas (IES Montes Obarenes)",
@@ -2020,7 +2132,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
       "orden_edu": 40,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Materias e itinerarios (IES Montes Obarenes)",
@@ -2031,7 +2143,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
       "orden_edu": 20,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Calendario (IES Montes Obarenes)",
@@ -2042,7 +2154,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
       "orden_edu": 20,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "STILUS Familias (IES Montes Obarenes)",
@@ -2053,7 +2165,7 @@
       "subcategoria": "educacion",
       "centro_id": "ies_obarenes",
       "orden_edu": 20,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Libros de texto (CEIP Las Matillas)",
@@ -2064,7 +2176,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_matillas",
       "orden_edu": 40,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Horario del centro (CEIP Las Matillas)",
@@ -2075,7 +2187,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_matillas",
       "orden_edu": 20,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Atención a padres (CEIP Las Matillas)",
@@ -2086,7 +2198,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_matillas",
       "orden_edu": 20,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Calendario Escolar. (CEIP Las Matillas)",
@@ -2097,7 +2209,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_matillas",
       "orden_edu": 20,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "MADRUGADORES (CEIP Las Matillas)",
@@ -2108,7 +2220,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_matillas",
       "orden_edu": 30,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "COMEDOR ESCOLAR (CEIP Las Matillas)",
@@ -2119,7 +2231,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_matillas",
       "orden_edu": 30,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Justificante de faltas de asistencia (CEIP Las Matillas)",
@@ -2130,7 +2242,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_matillas",
       "orden_edu": 20,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "PROGRAMA MADRUGADORES (CEIP La Charca)",
@@ -2141,7 +2253,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_lacharca",
       "orden_edu": 30,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "PLAN DE ACCION TUTORIAL (CEIP La Charca)",
@@ -2152,7 +2264,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_lacharca",
       "orden_edu": 20,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "PLAN FUNCIONAMIENTO COMEDOR (CEIP La Charca)",
@@ -2163,7 +2275,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_lacharca",
       "orden_edu": 30,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "CALENDARIO ESCOLAR (CEIP La Charca)",
@@ -2174,7 +2286,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_lacharca",
       "orden_edu": 20,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "LIBROS DE TEXTO 2026 / 2027 (CEIP La Charca)",
@@ -2185,7 +2297,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_lacharca",
       "orden_edu": 40,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "PLAN FUNCIONAMIENTO COMEDOR ESCOLAR (CEIP La Charca)",
@@ -2196,7 +2308,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_lacharca",
       "orden_edu": 30,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Becas Ayuntamiento (CEIP La Charca)",
@@ -2207,7 +2319,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_lacharca",
       "orden_edu": 40,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Horario del centro (CEIP Anduva)",
@@ -2218,7 +2330,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 20,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Horario de secretaría (CEIP Anduva)",
@@ -2229,7 +2341,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 20,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Calendario escolar (CEIP Anduva)",
@@ -2240,7 +2352,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 20,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Horario de las Sesiones (CEIP Anduva)",
@@ -2251,7 +2363,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 20,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Libros de Texto Curso 2026 / 2027 (CEIP Anduva)",
@@ -2262,7 +2374,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 40,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Escolarización Extraordinaria (CEIP Anduva)",
@@ -2273,7 +2385,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 50,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Admisión 2026/2027 (CEIP Anduva)",
@@ -2284,7 +2396,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 50,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Calendario de admisión (CEIP Anduva)",
@@ -2295,7 +2407,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 50,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Baremo (CEIP Anduva)",
@@ -2306,7 +2418,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 20,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Tutorial Admisión (CEIP Anduva)",
@@ -2317,7 +2429,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 50,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Comedor escolar (CEIP Anduva)",
@@ -2328,7 +2440,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 30,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Madrugadores (CEIP Anduva)",
@@ -2339,7 +2451,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 30,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Ayudas de Comedor (CEIP Anduva)",
@@ -2350,7 +2462,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 40,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Ayudas de libros y material educación infantil (CEIP Anduva)",
@@ -2361,7 +2473,7 @@
       "subcategoria": "educacion",
       "centro_id": "ceip_anduva",
       "orden_edu": 40,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Horarios y grupos (EOI Miranda)",
@@ -2372,7 +2484,7 @@
       "subcategoria": "educacion",
       "centro_id": "eoi_miranda",
       "orden_edu": 20,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Horario (EOI Miranda)",
@@ -2383,7 +2495,7 @@
       "subcategoria": "educacion",
       "centro_id": "eoi_miranda",
       "orden_edu": 20,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Becas (EOI Miranda)",
@@ -2394,7 +2506,7 @@
       "subcategoria": "educacion",
       "centro_id": "eoi_miranda",
       "orden_edu": 40,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "LIBROS DE TEXTO (EOI Miranda)",
@@ -2405,7 +2517,7 @@
       "subcategoria": "educacion",
       "centro_id": "eoi_miranda",
       "orden_edu": 40,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Horario de servicio administrativo (EOI Miranda)",
@@ -2416,7 +2528,7 @@
       "subcategoria": "educacion",
       "centro_id": "eoi_miranda",
       "orden_edu": 20,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "HORARIO DE SECRETARÍA (EOI Miranda)",
@@ -2427,7 +2539,7 @@
       "subcategoria": "educacion",
       "centro_id": "eoi_miranda",
       "orden_edu": 20,
-      "fecha": "2027-01-01"
+      "fecha": "2027-01-02"
     },
     {
       "tipo": "alerta",
@@ -2510,7 +2622,7 @@
     }
   ],
   "farmacia_guardia": {
-    "fecha_texto": "Viernes 01/01/2027",
+    "fecha_texto": "Sábado 02/01/2027",
     "nombre": "Lda. B. Ruiz Barredo",
     "direccion": "Almirante Bonifaz, 29",
     "horario": "De 9:30h a 9:30h del día siguiente"
