@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "02-01-27 03:17",
-  "total_items": 212,
+  "ultima_revision": "02-01-27 03:31",
+  "total_items": 202,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -12,7 +12,7 @@
     },
     "Ayudas": {
       "ok": true,
-      "items": 28
+      "items": 21
     },
     "Miranda": {
       "ok": true,
@@ -20,21 +20,14 @@
     },
     "Educacion": {
       "ok": true,
-      "items": 155
+      "items": 152
     },
     "Enlaces_Web": {
-      "ok": false,
-      "caidos": 1
+      "ok": true,
+      "caidos": 0
     }
   },
-  "enlaces_caidos": [
-    {
-      "titulo": "Trabaja con nosotros (Envío de CV al ITM Miranda)",
-      "categoria": "Mi Ciudad",
-      "enlace": "https://www.itimiranda.com/itm-quienes-somos/trabaja-con-nosotros/",
-      "error": "HTTP 500"
-    }
-  ],
+  "enlaces_caidos": [],
   "fallos_seguidos": 0,
   "fallos_fuentes": [],
   "ultima_alarma_ts": 0,
