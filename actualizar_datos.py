@@ -188,7 +188,7 @@ def obtener_alertas_aemet():
             raw = r.read(2 * 1024 * 1024)
             if r.info().get('Content-Encoding') == 'gzip':
                 raw = gzip.decompress(raw)
-            root = ET.fromstring(raw.decode('utf-8', errors='ignore'))
+            root = ET.fromstring(raw.decode('utf-8', errors='replace'))
             hoy_str = datetime.now(ZoneInfo("Europe/Madrid")).strftime('%Y-%m-%d')
             for it in root.findall('.//item'):
                 titulo = _html.unescape(it.findtext('title', '').strip())
@@ -216,7 +216,7 @@ def obtener_alertas_aemet():
                     try:
                         req_c = urllib.request.Request(g['link_cap'], headers=headers)
                         with urllib.request.urlopen(req_c, timeout=8) as rc:
-                            cap_txt = rc.read(2 * 1024 * 1024).decode('utf-8', errors='ignore')
+                            cap_txt = rc.read(2 * 1024 * 1024).decode('utf-8', errors='replace')
                             m_desc = re.search(r'<description>([^<]+)</description>', cap_txt)
                             if m_desc:
                                 g['dato_extra'] = _html.unescape(m_desc.group(1)).strip().replace(' mm', ' litros por metro cuadrado')
@@ -410,7 +410,7 @@ def extraer_resumen_web(url, headers):
     try:
         req = urllib.request.Request(url, headers=headers)
         with urllib.request.urlopen(req, timeout=7) as r:
-            raw = r.read(2 * 1024 * 1024).decode('utf-8', errors='ignore')
+            raw = r.read(2 * 1024 * 1024).decode('utf-8', errors='replace')
         parrafos = re.findall(r'<p[^>]*>(.*?)</p>', raw, flags=re.S | re.I)
         for p in parrafos:
             txt = re.sub(r'\s+', ' ', _html.unescape(re.sub('<[^<]+?>', ' ', p))).strip()
@@ -433,7 +433,7 @@ def obtener_locales_extra_miranda(enlaces_vistos, titulos_vistos):
     try:
         u_cdm = "https://cdmirandes" + ".com"
         req = urllib.request.Request(u_cdm, headers=headers)
-        raw = urllib.request.urlopen(req, context=ctx, timeout=10).read(2 * 1024 * 1024).decode('utf-8', errors='ignore')
+        raw = urllib.request.urlopen(req, context=ctx, timeout=10).read(2 * 1024 * 1024).decode('utf-8', errors='replace')
         for href, body in re.findall(r'<a[^>]+href=["\'](/noticias/[^"\']+)["\'][^>]*>(.*?)</a>', raw, flags=re.S | re.I):
             txt = re.sub(r'\s+', ' ', _html.unescape(re.sub('<[^<]+?>', ' ', body))).strip()
             txt = re.sub(r'^(CLUB|ACTUALIDAD|PRIMER EQUIPO|CDM PROMESAS)\s*', '', txt)
@@ -461,7 +461,7 @@ def obtener_locales_extra_miranda(enlaces_vistos, titulos_vistos):
     # 2. Actividades vigentes de Memoria Histórica (mirandamemoria.es/actividades)
     try:
         u_mem = "https://mirandamemoria" + ".es/actividades/"
-        rm = urllib.request.urlopen(urllib.request.Request(u_mem, headers=headers), context=ctx, timeout=10).read(1024*1024).decode("utf-8", errors="ignore")
+        rm = urllib.request.urlopen(urllib.request.Request(u_mem, headers=headers), context=ctx, timeout=10).read(1024*1024).decode("utf-8", errors="replace")
         for b_act in re.findall(r'data-elementor-type="loop-item".*?</div>\s*</div>\s*</div>', rm, flags=re.S|re.I):
             mh2 = re.search(r'<h2[^>]*>(.*?)</h2>', b_act, flags=re.S|re.I)
             mh3 = re.search(r'<h3[^>]*>(.*?)</h3>', b_act, flags=re.S|re.I)
@@ -488,13 +488,13 @@ def obtener_locales_extra_miranda(enlaces_vistos, titulos_vistos):
         ("/tipo-documentacion/subvenciones/", "🏛️ Subvención Miranda: ", False),
     ):
         try:
-            rh = urllib.request.urlopen(urllib.request.Request(u_ayto + pg, headers=headers), context=ctx, timeout=10).read(1024*1024).decode('utf-8', errors='ignore')
+            rh = urllib.request.urlopen(urllib.request.Request(u_ayto + pg, headers=headers), context=ctx, timeout=10).read(1024*1024).decode('utf-8', errors='replace')
             for href, body in re.findall(r'<a[^>]+href=["\'](https://www\.mirandadeebro\.es/documentacion/[^"\']+)["\'][^>]*>(.*?)</a>', rh, flags=re.S|re.I):
                 tit = re.sub(r'\s+', ' ', _html.unescape(re.sub(r'<[^>]+>', ' ', body))).strip()
                 tl = tit.lower()
                 if len(tit) < 15 or href in enlaces_vistos or any(k in tl for k in ('leer más', 'ver más', 'descargar', 'ejecución de sentencia', 'promoción interna', 'promocion interna', 'jefatura', 'cabo', 'listado definitivo', 'nombramiento')):
                     continue
-                rf = urllib.request.urlopen(urllib.request.Request(href, headers=headers), context=ctx, timeout=9).read(1024*1024).decode('utf-8', errors='ignore')
+                rf = urllib.request.urlopen(urllib.request.Request(href, headers=headers), context=ctx, timeout=9).read(1024*1024).decode('utf-8', errors='replace')
                 cl = re.sub(r'\s+', ' ', _html.unescape(re.sub(r'<[^>]+>', ' ', re.sub(r'<(header|nav|footer|script|style).*?</\1>', ' ', rf, flags=re.S|re.I)))).lower()
                 if any(k in cl for k in ('ejecución de sentencia', 'promoción interna', 'promocion interna', 'listado definitivo', 'nombramiento')):
                     continue
@@ -520,11 +520,11 @@ def obtener_locales_extra_miranda(enlaces_vistos, titulos_vistos):
 
     # 4. Actividades y Talleres vigentes (/evento-sitemap.xml)
     try:
-        rs = urllib.request.urlopen(urllib.request.Request(u_ayto + "/evento-sitemap.xml", headers=headers), context=ctx, timeout=10).read(1024*1024).decode('utf-8', errors='ignore')
+        rs = urllib.request.urlopen(urllib.request.Request(u_ayto + "/evento-sitemap.xml", headers=headers), context=ctx, timeout=10).read(1024*1024).decode('utf-8', errors='replace')
         for u_ev in re.findall(r'<loc>(https://www\.mirandadeebro\.es/evento/[^<]+)</loc>', rs)[-18:]:
             if u_ev in enlaces_vistos:
                 continue
-            rf = urllib.request.urlopen(urllib.request.Request(u_ev, headers=headers), context=ctx, timeout=9).read(1024*1024).decode('utf-8', errors='ignore')
+            rf = urllib.request.urlopen(urllib.request.Request(u_ev, headers=headers), context=ctx, timeout=9).read(1024*1024).decode('utf-8', errors='replace')
             cuerpo = re.sub(r'\s+', ' ', _html.unescape(re.sub(r'<[^>]+>', ' ', rf)))
             m_ev = re.search(r'(\d{2}/\d{2}/202\d)\s*-\s*(\d{2}/\d{2}/202\d)', cuerpo)
             if not m_ev or datetime.strptime(m_ev.group(2), '%d/%m/%Y').date() < hoy_dt:
@@ -543,7 +543,7 @@ def extraer_fecha_web(url):
     try:
         ctx = ssl._create_unverified_context()
         req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
-        raw = urllib.request.urlopen(req, context=ctx, timeout=7).read(2 * 1024 * 1024).decode('utf-8', errors='ignore')
+        raw = urllib.request.urlopen(req, context=ctx, timeout=7).read(2 * 1024 * 1024).decode('utf-8', errors='replace')
         m_iso = re.search(r'datetime=["\'](202\d-\d{2}-\d{2})', raw)
         if m_iso:
             return m_iso.group(1)
@@ -562,7 +562,7 @@ def obtener_farmacia_miranda():
     try:
         ctx = ssl._create_unverified_context()
         u = "https://www.farmaciaraullosa" + ".com/farmacias-de-guardia-miranda-de-ebro/"
-        raw = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), context=ctx, timeout=10).read(2 * 1024 * 1024).decode('utf-8', errors='ignore')
+        raw = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), context=ctx, timeout=10).read(2 * 1024 * 1024).decode('utf-8', errors='replace')
         m = re.search(r'api\.whatsapp\.com/send\?text=([^"\'<>]+)', raw)
         if m:
             txt = urllib.parse.unquote(m.group(1))
@@ -655,7 +655,7 @@ def obtener_datos():
             req = urllib.request.Request(feed['url'], headers=headers)
             with urllib.request.urlopen(req, timeout=15) as response:
                 xml_data = response.read(2 * 1024 * 1024)
-                xml_str = xml_data.decode('utf-8', errors='ignore')
+                xml_str = xml_data.decode('utf-8', errors='replace')
                 xml_str = xml_str.lstrip('\ufeff\x00\x01\x02\x03\x04\x05\x06\x07\x08\x0b\x0c\x0e\x0f\x10\x11\x12\x13\x14\x15\x16\x17\x18\x19\x1a\x1b\x1c\x1d\x1e\x1f')
                 xml_str = re.sub(r'[^\x09\x0A\x0D\x20-\x7E\x80-\xFF]', '', xml_str)
                 xml_str = ''.join(ch for ch in xml_str if ord(ch) >= 32 or ch in '\n\r\t')
@@ -1008,7 +1008,7 @@ def obtener_documentacion_oculta_miranda(existentes):
     for ruta, etiqueta, accion, limite in secciones:
         try:
             req = urllib.request.Request(base + ruta, headers={'User-Agent': 'Mozilla/5.0'})
-            h = urllib.request.urlopen(req, timeout=10).read(2 * 1024 * 1024).decode('utf-8', errors='ignore')
+            h = urllib.request.urlopen(req, timeout=10).read(2 * 1024 * 1024).decode('utf-8', errors='replace')
             bloques = re.findall(r'<h[23][^>]*>(.*?)</h[23]>', h, re.I | re.S)
             cont = 0
             for b in bloques:
@@ -1050,7 +1050,7 @@ def obtener_documentacion_oculta_miranda(existentes):
 
     try:
         req_ev = urllib.request.Request(base + "/evento-sitemap.xml", headers={'User-Agent': 'Mozilla/5.0'})
-        xml_ev = urllib.request.urlopen(req_ev, timeout=10).read(2 * 1024 * 1024).decode('utf-8', errors='ignore')
+        xml_ev = urllib.request.urlopen(req_ev, timeout=10).read(2 * 1024 * 1024).decode('utf-8', errors='replace')
         locs = re.findall(r'<loc>(.*?)</loc>', xml_ev)
         ev_cont = 0
         for u in locs:
@@ -1062,7 +1062,7 @@ def obtener_documentacion_oculta_miranda(existentes):
             if len(slug) < 8 or slug.isdigit():
                 continue
             try:
-                he = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), timeout=6).read(200000).decode('utf-8', errors='ignore')
+                he = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), timeout=6).read(200000).decode('utf-8', errors='replace')
                 mh = re.search(r'<h1[^>]*>(.*?)</h1>', he, re.I | re.S)
                 if mh:
                     t_real = _html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', mh.group(1)))).strip()
@@ -1400,7 +1400,7 @@ def obtener_educacion_miranda(items_previos):
     for cid, cnom, url in centros:
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-            html = urllib.request.urlopen(req, timeout=8).read(2 * 1024 * 1024).decode("iso-8859-1", errors="ignore")
+            html = urllib.request.urlopen(req, timeout=8).read(2 * 1024 * 1024).decode("iso-8859-1", errors="replace")
             vistos = set()
             for href, txt in re.findall(r'<a[^>]+href="([^"]*wid_item=[^"]+)"[^>]*>(.*?)</a>', html, flags=re.S):
                 t = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", txt)).strip()
@@ -1445,7 +1445,7 @@ def obtener_educacion_miranda(items_previos):
             continue
         if "index.cgi?" in url_w:
             try:
-                hw = urllib.request.urlopen(urllib.request.Request(url_w, headers={"User-Agent": "Mozilla/5.0"}), timeout=6).read(400000).decode("utf-8", errors="ignore").lower()
+                hw = urllib.request.urlopen(urllib.request.Request(url_w, headers={"User-Agent": "Mozilla/5.0"}), timeout=6).read(400000).decode("utf-8", errors="replace").lower()
                 if any(k in hw for k in ("plazo cerrado", "plazo finalizado", "no abierto plazo")):
                     continue
             except Exception:
@@ -1541,7 +1541,7 @@ def obtener_educacion_miranda(items_previos):
     for tit_i, ruta_i, pr_i in fijos_itm:
         nuevos.append({"titulo": tit_i, "descripcion": "Recurso oficial permanente del ITM — Instituto Técnico Industrial de Miranda.", "enlace": b_itm + ruta_i, "fuente": "ITM Miranda", "categoria": "Mi Ciudad", "subcategoria": "educacion", "centro_id": "itm_miranda", "permanente": True, "orden_edu": pr_i, "fecha": hoy.strftime("%Y-%m-%d")})
     try:
-        rss_itm = urllib.request.urlopen(urllib.request.Request(b_itm + "/feed/", headers={"User-Agent": "Mozilla/5.0"}), timeout=8).read(2 * 1024 * 1024).decode("utf-8", errors="ignore")
+        rss_itm = urllib.request.urlopen(urllib.request.Request(b_itm + "/feed/", headers={"User-Agent": "Mozilla/5.0"}), timeout=8).read(2 * 1024 * 1024).decode("utf-8", errors="replace")
         for it in re.findall(r"<item>(.*?)</item>", rss_itm, flags=re.S)[:8]:
             tm = re.search(r"<title>(.*?)</title>", it, flags=re.S)
             lm = re.search(r"<link>(.*?)</link>", it, flags=re.S)
@@ -1559,7 +1559,7 @@ def obtener_educacion_miranda(items_previos):
     for cid_rss in ("5", "2820", "8724"):
         try:
             u_rss = f"{b_ed}/educacyl/cm/rss?locale=es_ES&textOnly=false&rssContent={cid_rss}"
-            xml_ed = urllib.request.urlopen(urllib.request.Request(u_rss, headers={"User-Agent": "Mozilla/5.0"}), timeout=8).read(2 * 1024 * 1024).decode("utf-8", errors="ignore")
+            xml_ed = urllib.request.urlopen(urllib.request.Request(u_rss, headers={"User-Agent": "Mozilla/5.0"}), timeout=8).read(2 * 1024 * 1024).decode("utf-8", errors="replace")
             for it in re.findall(r"<item>(.*?)</item>", xml_ed, flags=re.S):
                 tm = re.search(r"<title>(.*?)</title>", it, flags=re.S)
                 lm = re.search(r"<link>(.*?)</link>", it, flags=re.S)

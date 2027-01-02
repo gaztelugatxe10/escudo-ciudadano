@@ -8,7 +8,7 @@ fuentes = st.get("fuentes", {})
 silencios = [k for k in ("Ayudas", "Miranda", "Educacion") if isinstance(fuentes.get(k), dict) and int(fuentes[k].get("items", 0)) == 0]
 hay_cand = os.path.exists("contenido_candidato.json")
 cand_ok = (os.path.getsize("contenido_candidato.json") > 10000) if hay_cand else (os.path.exists("contenido.json") and os.path.getsize("contenido.json") > 10000)
-total_ok = int(st.get("total_items", 0)) >= 20
+total_ok = int(st.get("total_items", 0)) >= 40
 ok = (not fallos) and (not silencios) and total_ok and cand_ok and (seg < 2) and ("🚨" not in inf)
 
 if hay_cand:

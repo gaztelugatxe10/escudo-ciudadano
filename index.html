@@ -1178,13 +1178,13 @@ organismo público, administración o empresa privada sin autorización previa y
       input.addEventListener('keydown', (e) => {
         if (e.key === 'Enter') {
           e.preventDefault();
-          realizarBusqueda(input.value.trim());
+          clearTimeout(window._tBusq); window._tBusq = setTimeout(function(){ realizarBusqueda(input.value.trim()); }, 180);
         }
       });
       
       // Botón buscar
       btnBuscar.addEventListener('click', () => {
-        realizarBusqueda(input.value.trim());
+        clearTimeout(window._tBusq); window._tBusq = setTimeout(function(){ realizarBusqueda(input.value.trim()); }, 180);
       });
       
       // Botón limpiar
