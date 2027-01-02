@@ -66,16 +66,6 @@ AYUDAS_FIJAS = [
     {
         "tipo": "ayuda",
         "categoria": "Ayudas",
-        "titulo": "Bono Social Eléctrico - Descuento en factura de la luz para consumidores vulnerables",
-        "descripcion": "Ayuda fija: Descuento del 25%-100% en factura eléctrica para consumidores vulnerables, severamente vulnerables y en riesgo de exclusión. Renovado automáticamente cada 2 años.",
-        "accion": "Ver en fuente oficial ↗",
-        "enlace": "https://bonosocial.gob.es",
-        "ambito": "Nacional",
-        "permanente": True
-    },
-    {
-        "tipo": "ayuda",
-        "categoria": "Ayudas",
         "titulo": f"Convocatorias de Ayudas y Subvenciones Castilla y León {AÑO_ACTUAL}-{AÑO_ACTUAL + 1}",
         "descripcion": f"Portal oficial de convocatorias vigentes de la Junta de Castilla y León para los ejercicios {AÑO_ACTUAL} y {AÑO_ACTUAL + 1}. Incluye ayudas agrarias, medioambientales, empleo, industria, cultura y servicios sociales.",
         "accion": "Ver en fuente oficial ↗",
@@ -1320,6 +1310,8 @@ def clasificar_y_etiquetar_todo(items):
         {"titulo": "💼 Oficina Electrónica de Empleo ECYL (Ofertas y Cursos Gratuitos)", "descripcion": "Consulta ofertas de empleo y formación en Miranda/Burgos (para inscribirte en ofertas del paro necesitas estar dado de alta como demandante ECYL y entrar con Cl@ve, certificado o usuario).", "enlace": "https://jcyl.es", "fuente": "ECYL — Junta de Castilla y León", "categoria": "Ayudas", "subcategoria": "empleo", "subcategorias": ["empleo", "todo_el_ano"], "permanente": True, "fecha": hoy_iso},
         {"titulo": "🚗 DGT: Puntos del Carné, Multas, Cambio de Domicilio Vehículo y Cita Burgos", "descripcion": "Consulta tu saldo de puntos, paga o recurre multas, cambia el domicilio fiscal al empadronarte en Miranda o tramita transferencias.", "enlace": "https://www.dgt.gob.es", "fuente": "Dirección General de Tráfico", "categoria": "Miranda", "subcategoria": "info_local", "subcategorias": ["info_local"], "permanente": True, "fecha": hoy_iso},
         {"titulo": "🛡️ Seguridad Social (Importass): Vida Laboral, Jubilación y Complemento Infancia IMV", "descripcion": "Descarga tu vida laboral al instante, simula tu jubilación o consulta el Ingreso Mínimo Vital y complemento a la infancia.", "enlace": "https://www.seg-social.gob.es", "fuente": "Seguridad Social", "categoria": "Ayudas", "subcategoria": "todo_el_ano", "subcategorias": ["todo_el_ano", "mayores", "familia"], "permanente": True, "fecha": hoy_iso},
+        {"titulo": "🏠 Portal de Vivienda Castilla y León: Ayudas al Alquiler y Rehabilitación", "descripcion": "Consulta convocatorias vigentes y trámites continuos de ayuda al alquiler, acceso a vivienda y rehabilitación en Castilla y León.", "enlace": "https://www.jcyl.es", "fuente": "Vivienda — Junta de Castilla y León", "categoria": "Ayudas", "subcategoria": "vivienda", "subcategorias": ["vivienda", "todo_el_ano"], "permanente": True, "fecha": hoy_iso},
+        {"titulo": "⚡ Eficiencia Energética, Autoconsumo y Calderas (Junta de Castilla y León)", "descripcion": "Ayudas y deducciones vigentes para aislamiento térmico, energías renovables, autoconsumo y ahorro energético en hogares de CyL.", "enlace": "https://www.jcyl.es", "fuente": "Energía — Junta de Castilla y León", "categoria": "Ayudas", "subcategoria": "energia", "subcategorias": ["energia", "todo_el_ano"], "permanente": True, "fecha": hoy_iso},
         {"titulo": "⚖️ Consumo Castilla y León: Reclamaciones, Arbitraje Gratuito y Bono Social", "descripcion": "Presenta consultas o solicitudes de arbitraje gratuito de consumo y revisa alertas de productos en Castilla y León.", "enlace": "https://jcyl.es", "fuente": "Consumo — Junta de Castilla y León", "categoria": "Ayudas", "subcategoria": "todo_el_ano", "subcategorias": ["todo_el_ano"], "permanente": True, "fecha": hoy_iso}
     ]
     for rf in recursos_auditados:
@@ -1365,10 +1357,14 @@ def clasificar_y_etiquetar_todo(items):
                 dests = ["cons_miranda"]
             elif "adulto" in tf:
                 dests = ["cepa_aquende"]
-            elif "universidad" in tf or "universitari" in tf or "bachillerato" in tf:
+            elif re.search(r"escuela infantil|0-3 a[nñ]os|guarder[ií]a", tf):
+                dests = ["eei_altamira", "ei_colorines", "ei_otto"]
+            elif re.search(r"secundaria|\beso\b|bachillerato|instituto", tf):
                 dests = ["ies_urbina", "ies_obarenes", "col_sscc"]
+            elif re.search(r"infantil|primaria|colegio|escolar|libros de texto|comedor escolar", tf):
+                dests = ["ceip_anduva", "ceip_cervantes", "ceip_lacharca", "ceip_matillas", "ceip_angeles", "ceip_principe", "ceip_altamira", "col_safam", "col_sscc"]
             else:
-                dests = ["ceip_anduva", "ceip_cervantes", "ceip_lacharca", "ceip_matillas", "ceip_angeles", "ceip_principe", "ceip_altamira", "col_safam", "col_sscc", "ies_urbina", "ies_obarenes"]
+                dests = []
             for cid_d in dests:
                 cp = dict(it)
                 cp['categoria'] = 'Mi Ciudad'

@@ -1209,10 +1209,14 @@ organismo público, administración o empresa privada sin autorización previa y
       const categoriasActivas = Object.keys(perfil.categorias).filter(k => perfil.categorias[k]);
       const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
       const qNorm = norm(busquedaActual);
-      const filtrados = datos.filter(item => 
-        categoriasActivas.includes(item.categoria) &&
-        (norm(item.titulo).includes(qNorm) || norm(item.descripcion).includes(qNorm))
-      );
+      const _vistosBusq = new Set();
+      const filtrados = datos.filter(item => {
+        if (!categoriasActivas.includes(item.categoria)) return false;
+        if (!(norm(item.titulo).includes(qNorm) || norm(item.descripcion).includes(qNorm))) return false;
+        const kT = norm(item.titulo).trim();
+        if (_vistosBusq.has(kT)) return false;
+        _vistosBusq.add(kT); return true;
+      });
       
       const contenedor = document.getElementById('contenedor-tarjetas');
       if (filtrados.length === 0) {
