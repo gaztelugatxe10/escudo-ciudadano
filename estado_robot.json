@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "02-01-27 08:07",
-  "total_items": 199,
+  "ultima_revision": "02-01-27 08:16",
+  "total_items": 195,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -12,7 +12,7 @@
     },
     "Ayudas": {
       "ok": true,
-      "items": 30
+      "items": 26
     },
     "Miranda": {
       "ok": true,
@@ -23,18 +23,11 @@
       "items": 141
     },
     "Enlaces_Web": {
-      "ok": false,
-      "caidos": 1
+      "ok": true,
+      "caidos": 0
     }
   },
-  "enlaces_caidos": [
-    {
-      "titulo": "Servicio de Catering (ITM Miranda)",
-      "categoria": "Mi Ciudad",
-      "enlace": "https://www.itimiranda.com/otros-servicios/servicio-de-catering/",
-      "error": "HTTP 500"
-    }
-  ],
+  "enlaces_caidos": [],
   "fallos_seguidos": 0,
   "fallos_fuentes": [],
   "ultima_alarma_ts": 0,
