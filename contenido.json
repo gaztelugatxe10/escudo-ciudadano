@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "02-01-27 12:47",
+  "ultima_actualizacion": "02-01-27 13:03",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -525,6 +525,68 @@
       "tiempo_real": true
     },
     {
+      "tipo": "alerta",
+      "categoria": "Alertas",
+      "titulo": "🚨 DGT AP-1: 5 tramos afectados",
+      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0 · Vehículo detenido / averiado en Quintanavides, Burgos km 26.752 · Accidente de tráfico en Quintanavides, Burgos km 27.1 (+1 más).",
+      "accion": "Ver tramo en mapa ↗",
+      "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
+      "ambito": "Burgos",
+      "fecha": "2027-01-02",
+      "tiempo_real": true
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayuda económica a las mujeres víctimas de violencia de género",
+      "descripcion": "Ayuda económica de pago único dirigida a mujeres víctimas de violencia de género que residan en la Comunidad de Castilla y León, carezcan de recursos económicos suficientes y tengan especiales dificultades para obtene...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1217924366309/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2027-01-02",
+      "auditado_web": true,
+      "permanente": true,
+      "subcategorias": [
+        "todo_el_ano",
+        "familia"
+      ],
+      "subcategoria": "todo_el_ano"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas por desplazamiento, manutención y alojamiento derivados de asistencia sanitaria",
+      "descripcion": "Regulación de las ayudas para el desplazamiento con fines asistenciales, así como el alojamiento y la manutención a los pacientes y, en su caso, a sus acompañantes, cuando se trasladen para recibir asistencia sanitari...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1270037568449/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2027-01-02",
+      "auditado_web": true,
+      "permanente": true,
+      "subcategorias": [
+        "todo_el_ano",
+        "salud"
+      ],
+      "subcategoria": "todo_el_ano"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Incentivos regionales",
+      "descripcion": "Fomentar la actividad empresarial y orientar su localización hacia zonas previamente determinadas, al objeto de reducir las diferencias de situación económica en el territorio nacional, repartir más equilibradamente l...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1237191611421/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2027-01-02",
+      "auditado_web": true,
+      "permanente": true,
+      "subcategorias": [
+        "todo_el_ano",
+        "empleo"
+      ],
+      "subcategoria": "todo_el_ano"
+    },
+    {
       "tipo": "ayuda",
       "categoria": "Miranda",
       "titulo": "Miranda de Ebro arranca 2027 con una completa programación cultural para todos los públicos",
@@ -578,6 +640,24 @@
       "fecha": "2027-01-02"
     },
     {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayuda económica y acceso gratuito a estudios universitarios para huérfanos y huérfanas de víctimas de violencia de género",
+      "descripcion": "Regular los requisitos, condiciones y el procedimiento aplicable para la concesión de una ayuda económica a los hijos e hijas menores de edad de las mujeres víctimas mortales por violencia de género.",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284814848738/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2027-01-02",
+      "auditado_web": true,
+      "permanente": true,
+      "subcategorias": [
+        "todo_el_ano",
+        "familia",
+        "becas"
+      ],
+      "subcategoria": "todo_el_ano"
+    },
+    {
       "titulo": "💼 Oficina Electrónica de Empleo ECYL (Ofertas y Cursos Gratuitos)",
       "descripcion": "Consulta ofertas de empleo y formación en Miranda/Burgos (para inscribirte en ofertas del paro necesitas estar dado de alta como demandante ECYL y entrar con Cl@ve, certificado o usuario).",
       "enlace": "https://jcyl.es",
@@ -598,17 +678,6 @@
       "descripcion": "Precipitación acumulada en 12 horas: 40 litros por metro cuadrado. Empieza hoy sábado a las 00:00 de la madrugada y acaba a las 14:59. Zonas: Ibérica de Burgos.",
       "accion": "Ver mapa AEMET (Lluvias) ↗",
       "enlace": "https://www.aemet.es/es/eltiempo/prediccion/avisos?w=hoy&p=6709#lluvias",
-      "ambito": "Burgos",
-      "fecha": "2027-01-02",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚧 DGT AP-1: 2 tramos afectados",
-      "descripcion": "Incidencias activas en AP-1: Obras / Mantenimiento en Briviesca, Burgos km 36.0 · Obras / Mantenimiento en Quintanapalla, Burgos km 12.0.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.5277,-3.3325818&z=13",
       "ambito": "Burgos",
       "fecha": "2027-01-02",
       "tiempo_real": true
@@ -804,17 +873,6 @@
     {
       "tipo": "alerta",
       "categoria": "Alertas",
-      "titulo": "🚨 DGT BU-V-5112: Vehículo detenido / averiado en Briviesca, Burgos km 5.366",
-      "descripcion": "Incidencia activa en BU-V-5112: Vehículo detenido / averiado en Briviesca, Burgos km 5.366.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.528984,-3.332235&z=15",
-      "ambito": "Burgos",
-      "fecha": "2027-01-02",
-      "tiempo_real": true
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
       "titulo": "🚨 DGT BU-921: Vehículo detenido / averiado en Arauzo de Miel, Burgos km 5.5",
       "descripcion": "Incidencia activa en BU-921: Vehículo detenido / averiado en Arauzo de Miel, Burgos km 5.5.",
       "accion": "Ver tramo en mapa ↗",
@@ -921,18 +979,14 @@
     },
     {
       "tipo": "alerta",
-      "categoria": "Miranda",
+      "categoria": "Alertas",
       "titulo": "🚨 DGT N-1: Vehículo detenido / averiado en Burgos, Burgos km 245.331",
       "descripcion": "Incidencia activa en N-1: Vehículo detenido / averiado en Burgos, Burgos km 245.331.",
       "accion": "Ver tramo en mapa ↗",
       "enlace": "https://www.google.com/maps?q=42.364098,-3.6250763&z=15",
       "ambito": "Burgos",
       "fecha": "2027-01-02",
-      "tiempo_real": true,
-      "subcategoria": "info_local",
-      "subcategorias": [
-        "info_local"
-      ]
+      "tiempo_real": true
     },
     {
       "titulo": "Comedor Escolar: Normas y Solicitud de Plaza (CEIP Cervantes)",
