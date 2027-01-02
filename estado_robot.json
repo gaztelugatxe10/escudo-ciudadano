@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "02-01-27 09:02",
-  "total_items": 200,
+  "ultima_revision": "02-01-27 09:17",
+  "total_items": 196,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -12,7 +12,7 @@
     },
     "Ayudas": {
       "ok": true,
-      "items": 30
+      "items": 26
     },
     "Miranda": {
       "ok": true,
@@ -23,18 +23,11 @@
       "items": 141
     },
     "Enlaces_Web": {
-      "ok": false,
-      "caidos": 1
+      "ok": true,
+      "caidos": 0
     }
   },
-  "enlaces_caidos": [
-    {
-      "titulo": "Formación para Trabajadores en activo (ITM)",
-      "categoria": "Mi Ciudad",
-      "enlace": "https://www.itimiranda.com/formacion-para-trabajadores/",
-      "error": "HTTP 500"
-    }
-  ],
+  "enlaces_caidos": [],
   "fallos_seguidos": 0,
   "fallos_fuentes": [],
   "ultima_alarma_ts": 0,
