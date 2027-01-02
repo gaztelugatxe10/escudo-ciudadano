@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "02-01-27 00:47",
-  "total_items": 206,
+  "ultima_revision": "02-01-27 01:03",
+  "total_items": 212,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -8,11 +8,11 @@
     },
     "DGT": {
       "ok": true,
-      "items": 5
+      "items": 4
     },
     "Ayudas": {
       "ok": true,
-      "items": 24
+      "items": 28
     },
     "Miranda": {
       "ok": true,
@@ -20,7 +20,7 @@
     },
     "Educacion": {
       "ok": true,
-      "items": 152
+      "items": 155
     },
     "Enlaces_Web": {
       "ok": true,
@@ -32,7 +32,6 @@
   "fallos_fuentes": [],
   "ultima_alarma_ts": 0,
   "urls_descartadas": {
-    "https://saludcastillayleon.es": "2026-12-26",
     "https://jcyl.es": "2026-12-27",
     "https://www.mirandadeebro.es/documentacion/becas-conservatorio-2026-2027/": "2026-12-27",
     "https://www.mirandadeebro.es/documentacion/subvenciones-a-clubes-y-asociaciones-de-cualquier-tipo-2026/": "2026-12-27",
