@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "02-01-27 09:32",
+  "ultima_actualizacion": "02-01-27 09:47",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -526,57 +526,6 @@
     },
     {
       "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Ayuda económica a las mujeres víctimas de violencia de género",
-      "descripcion": "Ayuda económica de pago único dirigida a mujeres víctimas de violencia de género que residan en la Comunidad de Castilla y León, carezcan de recursos económicos suficientes y tengan especiales dificultades para obtene...",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1217924366309/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2027-01-02",
-      "auditado_web": true,
-      "permanente": true,
-      "subcategorias": [
-        "todo_el_ano",
-        "familia"
-      ],
-      "subcategoria": "todo_el_ano"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Ayudas por desplazamiento, manutención y alojamiento derivados de asistencia sanitaria",
-      "descripcion": "Regulación de las ayudas para el desplazamiento con fines asistenciales, así como el alojamiento y la manutención a los pacientes y, en su caso, a sus acompañantes, cuando se trasladen para recibir asistencia sanitari...",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1270037568449/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2027-01-02",
-      "auditado_web": true,
-      "permanente": true,
-      "subcategorias": [
-        "todo_el_ano",
-        "salud"
-      ],
-      "subcategoria": "todo_el_ano"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Incentivos regionales",
-      "descripcion": "Fomentar la actividad empresarial y orientar su localización hacia zonas previamente determinadas, al objeto de reducir las diferencias de situación económica en el territorio nacional, repartir más equilibradamente l...",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1237191611421/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2027-01-02",
-      "auditado_web": true,
-      "permanente": true,
-      "subcategorias": [
-        "todo_el_ano",
-        "empleo"
-      ],
-      "subcategoria": "todo_el_ano"
-    },
-    {
-      "tipo": "ayuda",
       "categoria": "Miranda",
       "titulo": "Miranda de Ebro arranca 2027 con una completa programación cultural para todos los públicos",
       "descripcion": "Buscar Trámites Inicio Noticias Miranda de Ebro arranca 2027 con una completa programación cultural para todos los públicos Miranda de Ebro arranca 2027 con una completa programación cultural para todos los públicos 2...",
@@ -638,24 +587,6 @@
       "ambito": "Burgos",
       "fecha": "2027-01-02",
       "tiempo_real": true
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Ayuda económica y acceso gratuito a estudios universitarios para huérfanos y huérfanas de víctimas de violencia de género",
-      "descripcion": "Regular los requisitos, condiciones y el procedimiento aplicable para la concesión de una ayuda económica a los hijos e hijas menores de edad de las mujeres víctimas mortales por violencia de género.",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284814848738/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2027-01-02",
-      "auditado_web": true,
-      "permanente": true,
-      "subcategorias": [
-        "todo_el_ano",
-        "familia",
-        "becas"
-      ],
-      "subcategoria": "todo_el_ano"
     },
     {
       "titulo": "💼 Oficina Electrónica de Empleo ECYL (Ofertas y Cursos Gratuitos)",
@@ -787,17 +718,6 @@
       "permanente": true,
       "orden_edu": 42,
       "fecha": "2027-01-02"
-    },
-    {
-      "tipo": "alerta",
-      "categoria": "Alertas",
-      "titulo": "🚨 DGT N-620a: Vehículo detenido / averiado en Villaquirán de los Infantes, Burgos km 32.57",
-      "descripcion": "Incidencia activa en N-620a: Vehículo detenido / averiado en Villaquirán de los Infantes, Burgos km 32.57.",
-      "accion": "Ver tramo en mapa ↗",
-      "enlace": "https://www.google.com/maps?q=42.216705,-4.0026035&z=15",
-      "ambito": "Burgos",
-      "fecha": "2027-01-02",
-      "tiempo_real": true
     },
     {
       "titulo": "Comedor Escolar con Cocina Propia (Colegio Sagrados Corazones)",
@@ -1506,7 +1426,8 @@
       "centro_id": "itm_miranda",
       "permanente": true,
       "orden_edu": 31,
-      "fecha": "2027-01-02"
+      "fecha": "2027-01-02",
+      "link_caido": true
     },
     {
       "titulo": "Quejas y Sugerencias (Atención al usuario — ITM)",
