@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "02-01-27 05:32",
+  "ultima_actualizacion": "02-01-27 05:47",
   "contenido": [
     {
       "tipo": "ayuda",
@@ -137,7 +137,7 @@
         "educacion"
       ],
       "subcategoria": "educacion",
-      "centro_id": "ies_urbina",
+      "centro_id": "ceip_anduva",
       "orden_edu": 47
     },
     {
@@ -154,7 +154,7 @@
         "educacion"
       ],
       "subcategoria": "educacion",
-      "centro_id": "ies_obarenes",
+      "centro_id": "ceip_cervantes",
       "orden_edu": 47
     },
     {
@@ -171,16 +171,16 @@
         "educacion"
       ],
       "subcategoria": "educacion",
-      "centro_id": "col_sscc",
+      "centro_id": "ceip_lacharca",
       "orden_edu": 47
     },
     {
       "tipo": "ayuda",
       "categoria": "Mi Ciudad",
-      "titulo": "Ayudas complementarias a estudiantes universitarios beneficiarios de becas Erasmus+ (Curso Académico 2026/2027)",
-      "descripcion": "⏳ Plazo hasta 28/01/2027 · Convocar ayudas complementarias, en régimen de concesión directa al amparo de lo previsto en el artículo 22.2.b) de la Ley 38/2003 de 17 de noviembre, General de Subvenciones, destinadas a los estudiantes universitari...",
+      "titulo": "Subvenciones para financiar actividades de las federaciones y confederaciones de asociaciones de madres y padres de alumnos de enseñanza no universitaria (Curso Escolar 2026-2027)",
+      "descripcion": "⏳ Plazo hasta 05/02/2027 · Convocar subvenciones, en régimen de concurrencia competitiva, destinadas a financiar las actividades de las federaciones y confederaciones de asociaciones de madres y padres de alumnos de enseñanza no universitaria d...",
       "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285710502143/Propuesta",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705434434/Propuesta",
       "ambito": "Castilla y León",
       "fecha": "2027-01-02",
       "auditado_web": true,
@@ -188,16 +188,16 @@
         "educacion"
       ],
       "subcategoria": "educacion",
-      "centro_id": "ies_urbina",
+      "centro_id": "ceip_matillas",
       "orden_edu": 47
     },
     {
       "tipo": "ayuda",
       "categoria": "Mi Ciudad",
-      "titulo": "Ayudas complementarias a estudiantes universitarios beneficiarios de becas Erasmus+ (Curso Académico 2026/2027)",
-      "descripcion": "⏳ Plazo hasta 28/01/2027 · Convocar ayudas complementarias, en régimen de concesión directa al amparo de lo previsto en el artículo 22.2.b) de la Ley 38/2003 de 17 de noviembre, General de Subvenciones, destinadas a los estudiantes universitari...",
+      "titulo": "Subvenciones para financiar actividades de las federaciones y confederaciones de asociaciones de madres y padres de alumnos de enseñanza no universitaria (Curso Escolar 2026-2027)",
+      "descripcion": "⏳ Plazo hasta 05/02/2027 · Convocar subvenciones, en régimen de concurrencia competitiva, destinadas a financiar las actividades de las federaciones y confederaciones de asociaciones de madres y padres de alumnos de enseñanza no universitaria d...",
       "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285710502143/Propuesta",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705434434/Propuesta",
       "ambito": "Castilla y León",
       "fecha": "2027-01-02",
       "auditado_web": true,
@@ -205,16 +205,67 @@
         "educacion"
       ],
       "subcategoria": "educacion",
-      "centro_id": "ies_obarenes",
+      "centro_id": "ceip_angeles",
       "orden_edu": 47
     },
     {
       "tipo": "ayuda",
       "categoria": "Mi Ciudad",
-      "titulo": "Ayudas complementarias a estudiantes universitarios beneficiarios de becas Erasmus+ (Curso Académico 2026/2027)",
-      "descripcion": "⏳ Plazo hasta 28/01/2027 · Convocar ayudas complementarias, en régimen de concesión directa al amparo de lo previsto en el artículo 22.2.b) de la Ley 38/2003 de 17 de noviembre, General de Subvenciones, destinadas a los estudiantes universitari...",
+      "titulo": "Subvenciones para financiar actividades de las federaciones y confederaciones de asociaciones de madres y padres de alumnos de enseñanza no universitaria (Curso Escolar 2026-2027)",
+      "descripcion": "⏳ Plazo hasta 05/02/2027 · Convocar subvenciones, en régimen de concurrencia competitiva, destinadas a financiar las actividades de las federaciones y confederaciones de asociaciones de madres y padres de alumnos de enseñanza no universitaria d...",
       "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285710502143/Propuesta",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705434434/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2027-01-02",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "centro_id": "ceip_principe",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Subvenciones para financiar actividades de las federaciones y confederaciones de asociaciones de madres y padres de alumnos de enseñanza no universitaria (Curso Escolar 2026-2027)",
+      "descripcion": "⏳ Plazo hasta 05/02/2027 · Convocar subvenciones, en régimen de concurrencia competitiva, destinadas a financiar las actividades de las federaciones y confederaciones de asociaciones de madres y padres de alumnos de enseñanza no universitaria d...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705434434/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2027-01-02",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "centro_id": "ceip_altamira",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Subvenciones para financiar actividades de las federaciones y confederaciones de asociaciones de madres y padres de alumnos de enseñanza no universitaria (Curso Escolar 2026-2027)",
+      "descripcion": "⏳ Plazo hasta 05/02/2027 · Convocar subvenciones, en régimen de concurrencia competitiva, destinadas a financiar las actividades de las federaciones y confederaciones de asociaciones de madres y padres de alumnos de enseñanza no universitaria d...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705434434/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2027-01-02",
+      "auditado_web": true,
+      "subcategorias": [
+        "educacion"
+      ],
+      "subcategoria": "educacion",
+      "centro_id": "col_safam",
+      "orden_edu": 47
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Mi Ciudad",
+      "titulo": "Subvenciones para financiar actividades de las federaciones y confederaciones de asociaciones de madres y padres de alumnos de enseñanza no universitaria (Curso Escolar 2026-2027)",
+      "descripcion": "⏳ Plazo hasta 05/02/2027 · Convocar subvenciones, en régimen de concurrencia competitiva, destinadas a financiar las actividades de las federaciones y confederaciones de asociaciones de madres y padres de alumnos de enseñanza no universitaria d...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705434434/Propuesta",
       "ambito": "Castilla y León",
       "fecha": "2027-01-02",
       "auditado_web": true,
@@ -258,193 +309,6 @@
     },
     {
       "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
-      "descripcion": "⏳ Plazo hasta 29/01/2027 · Convocar, en régimen de concurrencia competitiva, 90 ayudas destinadas a financiar la contratación predoctoral de personal investigador, que podrán ser cofinanciadas por el Fondo Social Europeo Plus (FSE +).",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2027-01-02",
-      "auditado_web": true,
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "centro_id": "ceip_anduva",
-      "orden_edu": 47
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
-      "descripcion": "⏳ Plazo hasta 29/01/2027 · Convocar, en régimen de concurrencia competitiva, 90 ayudas destinadas a financiar la contratación predoctoral de personal investigador, que podrán ser cofinanciadas por el Fondo Social Europeo Plus (FSE +).",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2027-01-02",
-      "auditado_web": true,
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "centro_id": "ceip_cervantes",
-      "orden_edu": 47
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
-      "descripcion": "⏳ Plazo hasta 29/01/2027 · Convocar, en régimen de concurrencia competitiva, 90 ayudas destinadas a financiar la contratación predoctoral de personal investigador, que podrán ser cofinanciadas por el Fondo Social Europeo Plus (FSE +).",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2027-01-02",
-      "auditado_web": true,
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "centro_id": "ceip_lacharca",
-      "orden_edu": 47
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
-      "descripcion": "⏳ Plazo hasta 29/01/2027 · Convocar, en régimen de concurrencia competitiva, 90 ayudas destinadas a financiar la contratación predoctoral de personal investigador, que podrán ser cofinanciadas por el Fondo Social Europeo Plus (FSE +).",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2027-01-02",
-      "auditado_web": true,
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "centro_id": "ceip_matillas",
-      "orden_edu": 47
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
-      "descripcion": "⏳ Plazo hasta 29/01/2027 · Convocar, en régimen de concurrencia competitiva, 90 ayudas destinadas a financiar la contratación predoctoral de personal investigador, que podrán ser cofinanciadas por el Fondo Social Europeo Plus (FSE +).",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2027-01-02",
-      "auditado_web": true,
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "centro_id": "ceip_angeles",
-      "orden_edu": 47
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
-      "descripcion": "⏳ Plazo hasta 29/01/2027 · Convocar, en régimen de concurrencia competitiva, 90 ayudas destinadas a financiar la contratación predoctoral de personal investigador, que podrán ser cofinanciadas por el Fondo Social Europeo Plus (FSE +).",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2027-01-02",
-      "auditado_web": true,
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "centro_id": "ceip_principe",
-      "orden_edu": 47
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
-      "descripcion": "⏳ Plazo hasta 29/01/2027 · Convocar, en régimen de concurrencia competitiva, 90 ayudas destinadas a financiar la contratación predoctoral de personal investigador, que podrán ser cofinanciadas por el Fondo Social Europeo Plus (FSE +).",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2027-01-02",
-      "auditado_web": true,
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "centro_id": "ceip_altamira",
-      "orden_edu": 47
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
-      "descripcion": "⏳ Plazo hasta 29/01/2027 · Convocar, en régimen de concurrencia competitiva, 90 ayudas destinadas a financiar la contratación predoctoral de personal investigador, que podrán ser cofinanciadas por el Fondo Social Europeo Plus (FSE +).",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2027-01-02",
-      "auditado_web": true,
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "centro_id": "col_safam",
-      "orden_edu": 47
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
-      "descripcion": "⏳ Plazo hasta 29/01/2027 · Convocar, en régimen de concurrencia competitiva, 90 ayudas destinadas a financiar la contratación predoctoral de personal investigador, que podrán ser cofinanciadas por el Fondo Social Europeo Plus (FSE +).",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2027-01-02",
-      "auditado_web": true,
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "centro_id": "col_sscc",
-      "orden_edu": 47
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
-      "descripcion": "⏳ Plazo hasta 29/01/2027 · Convocar, en régimen de concurrencia competitiva, 90 ayudas destinadas a financiar la contratación predoctoral de personal investigador, que podrán ser cofinanciadas por el Fondo Social Europeo Plus (FSE +).",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2027-01-02",
-      "auditado_web": true,
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "centro_id": "ies_urbina",
-      "orden_edu": 47
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Mi Ciudad",
-      "titulo": "Ayudas para financiar la contratación predoctoral de personal investigador (PREDOC), cofinanciadas por el Fondo Social Europeo Plus (FSE+) (2026)",
-      "descripcion": "⏳ Plazo hasta 29/01/2027 · Convocar, en régimen de concurrencia competitiva, 90 ayudas destinadas a financiar la contratación predoctoral de personal investigador, que podrán ser cofinanciadas por el Fondo Social Europeo Plus (FSE +).",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
-      "ambito": "Castilla y León",
-      "fecha": "2027-01-02",
-      "auditado_web": true,
-      "subcategorias": [
-        "educacion"
-      ],
-      "subcategoria": "educacion",
-      "centro_id": "ies_obarenes",
-      "orden_edu": 47
-    },
-    {
-      "tipo": "ayuda",
       "categoria": "Ayudas",
       "titulo": "Subvenciones para complementar los costes salariales de trabajadores con discapacidad con especiales dificultades de empleabilidad, en Centros Especiales de Empleo (Octubre, Noviembre y Diciembre de 2026)",
       "descripcion": "⏳ Plazo hasta 31/01/2027 · Subvenciones dirigidas a los centros especiales de empleo para la financiación parcial de los costes salariales de los trabajadores con discapacidad con especiales dificultades de empleabilidad.",
@@ -457,23 +321,6 @@
         "empleo"
       ],
       "subcategoria": "empleo"
-    },
-    {
-      "tipo": "ayuda",
-      "categoria": "Ayudas",
-      "titulo": "Bono Social Eléctrico - Descuento en factura de la luz para consumidores vulnerables",
-      "descripcion": "⏳ Plazo hasta 23/02/2027 · Ayuda fija: Descuento del 25%-100% en factura eléctrica para consumidores vulnerables, severamente vulnerables y en riesgo de exclusión. Renovado automáticamente cada 2 años.",
-      "accion": "Ver en fuente oficial ↗",
-      "enlace": "https://bonosocial.gob.es",
-      "ambito": "Nacional",
-      "permanente": true,
-      "auditado_web": true,
-      "subcategorias": [
-        "energia",
-        "familia"
-      ],
-      "subcategoria": "energia",
-      "fecha": "2027-01-02"
     },
     {
       "tipo": "ayuda",
@@ -684,36 +531,6 @@
       "orden_edu": 47
     },
     {
-      "titulo": "Concurso Escolar de Educación Financiera 2026-2027",
-      "descripcion": "⏳ Plazo hasta 30/06/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
-      "enlace": "https://www.educa.jcyl.es/es/temas/calidad-evaluacion/competencia-financiera-emprendimiento/concurso-escolar-educacion-financiera-2026-2027",
-      "fuente": "Educacyl · Junta CyL",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "fecha": "2026-12-15",
-      "auditado_web": true,
-      "subcategorias": [
-        "educacion"
-      ],
-      "centro_id": "ies_urbina",
-      "orden_edu": 47
-    },
-    {
-      "titulo": "Concurso Escolar de Educación Financiera 2026-2027",
-      "descripcion": "⏳ Plazo hasta 30/06/2027 · Convocatoria o resolución educativa oficial de la Junta de Castilla y León.",
-      "enlace": "https://www.educa.jcyl.es/es/temas/calidad-evaluacion/competencia-financiera-emprendimiento/concurso-escolar-educacion-financiera-2026-2027",
-      "fuente": "Educacyl · Junta CyL",
-      "categoria": "Mi Ciudad",
-      "subcategoria": "educacion",
-      "fecha": "2026-12-15",
-      "auditado_web": true,
-      "subcategorias": [
-        "educacion"
-      ],
-      "centro_id": "ies_obarenes",
-      "orden_edu": 47
-    },
-    {
       "tipo": "alerta",
       "categoria": "Alertas",
       "titulo": "🌨️ AEMET: Nivel amarillo por Nevadas en Cordillera Cantábrica de Burgos, Ibérica de Burgos",
@@ -723,6 +540,57 @@
       "ambito": "Burgos",
       "fecha": "2027-01-02",
       "tiempo_real": true
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayuda económica a las mujeres víctimas de violencia de género",
+      "descripcion": "Ayuda económica de pago único dirigida a mujeres víctimas de violencia de género que residan en la Comunidad de Castilla y León, carezcan de recursos económicos suficientes y tengan especiales dificultades para obtene...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1217924366309/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2027-01-02",
+      "auditado_web": true,
+      "permanente": true,
+      "subcategorias": [
+        "todo_el_ano",
+        "familia"
+      ],
+      "subcategoria": "todo_el_ano"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayudas por desplazamiento, manutención y alojamiento derivados de asistencia sanitaria",
+      "descripcion": "Regulación de las ayudas para el desplazamiento con fines asistenciales, así como el alojamiento y la manutención a los pacientes y, en su caso, a sus acompañantes, cuando se trasladen para recibir asistencia sanitari...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1270037568449/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2027-01-02",
+      "auditado_web": true,
+      "permanente": true,
+      "subcategorias": [
+        "todo_el_ano",
+        "salud"
+      ],
+      "subcategoria": "todo_el_ano"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Incentivos regionales",
+      "descripcion": "Fomentar la actividad empresarial y orientar su localización hacia zonas previamente determinadas, al objeto de reducir las diferencias de situación económica en el territorio nacional, repartir más equilibradamente l...",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1237191611421/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2027-01-02",
+      "auditado_web": true,
+      "permanente": true,
+      "subcategorias": [
+        "todo_el_ano",
+        "empleo"
+      ],
+      "subcategoria": "todo_el_ano"
     },
     {
       "tipo": "ayuda",
@@ -776,6 +644,24 @@
       ],
       "permanente": true,
       "fecha": "2027-01-02"
+    },
+    {
+      "tipo": "ayuda",
+      "categoria": "Ayudas",
+      "titulo": "Ayuda económica y acceso gratuito a estudios universitarios para huérfanos y huérfanas de víctimas de violencia de género",
+      "descripcion": "Regular los requisitos, condiciones y el procedimiento aplicable para la concesión de una ayuda económica a los hijos e hijas menores de edad de las mujeres víctimas mortales por violencia de género.",
+      "accion": "Ver en fuente oficial ↗",
+      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1284814848738/Propuesta",
+      "ambito": "Castilla y León",
+      "fecha": "2027-01-02",
+      "auditado_web": true,
+      "permanente": true,
+      "subcategorias": [
+        "todo_el_ano",
+        "familia",
+        "becas"
+      ],
+      "subcategoria": "todo_el_ano"
     },
     {
       "titulo": "💼 Oficina Electrónica de Empleo ECYL (Ofertas y Cursos Gratuitos)",
@@ -846,6 +732,20 @@
       "subcategoria": "ayudas",
       "subcategorias": [
         "ayudas"
+      ],
+      "permanente": true,
+      "fecha": "2027-01-02"
+    },
+    {
+      "titulo": "🏠 Portal de Vivienda Castilla y León: Ayudas al Alquiler y Rehabilitación",
+      "descripcion": "Consulta convocatorias vigentes y trámites continuos de ayuda al alquiler, acceso a vivienda y rehabilitación en Castilla y León.",
+      "enlace": "https://www.jcyl.es",
+      "fuente": "Vivienda — Junta de Castilla y León",
+      "categoria": "Ayudas",
+      "subcategoria": "vivienda",
+      "subcategorias": [
+        "vivienda",
+        "todo_el_ano"
       ],
       "permanente": true,
       "fecha": "2027-01-02"
