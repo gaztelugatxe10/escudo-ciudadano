@@ -1,6 +1,6 @@
 {
-  "ultima_revision": "02-01-27 06:31",
-  "total_items": 178,
+  "ultima_revision": "02-01-27 06:47",
+  "total_items": 197,
   "fuentes": {
     "AEMET": {
       "ok": true,
@@ -12,7 +12,7 @@
     },
     "Ayudas": {
       "ok": true,
-      "items": 17
+      "items": 28
     },
     "Miranda": {
       "ok": true,
@@ -20,100 +20,15 @@
     },
     "Educacion": {
       "ok": true,
-      "items": 132
+      "items": 141
     },
     "Enlaces_Web": {
-      "ok": false,
-      "caidos": 14
+      "ok": true,
+      "caidos": 0
     }
   },
-  "enlaces_caidos": [
-    {
-      "titulo": "Bono alquiler joven en la Comunidad de Castilla y León",
-      "categoria": "Ayudas",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285193085226/Propuesta",
-      "error": "HTTP 503"
-    },
-    {
-      "titulo": "Subvenciones del Programa de formación de trabajadores ocupados en emp",
-      "categoria": "Ayudas",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638706518/Propuesta",
-      "error": "HTTP 503"
-    },
-    {
-      "titulo": "Subvenciones destinadas a financiar proyectos de expansión internacion",
-      "categoria": "Ayudas",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285663561098/Propuesta",
-      "error": "HTTP 503"
-    },
-    {
-      "titulo": "Subvenciones para facilitar la obtención del permiso de conducción de ",
-      "categoria": "Ayudas",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285684640457/Propuesta",
-      "error": "HTTP 503"
-    },
-    {
-      "titulo": "Subvenciones para financiar actividades de las federaciones y confeder",
-      "categoria": "Ayudas",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705434434/Propuesta",
-      "error": "HTTP 503"
-    },
-    {
-      "titulo": "Subvenciones para la financiación de actividades de participación educ",
-      "categoria": "Mi Ciudad",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285705338589/Propuesta",
-      "error": "HTTP 503"
-    },
-    {
-      "titulo": "Ayudas complementarias a estudiantes universitarios beneficiarios de b",
-      "categoria": "Ayudas",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285710502143/Propuesta",
-      "error": "HTTP 503"
-    },
-    {
-      "titulo": "Subvenciones del programa de formación a la carta en empresas con cará",
-      "categoria": "Ayudas",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285632140652/Propuesta",
-      "error": "HTTP 503"
-    },
-    {
-      "titulo": "Subvenciones destinadas a favorecer la digitalización básica en las mi",
-      "categoria": "Ayudas",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285693554264/Propuesta",
-      "error": "HTTP 503"
-    },
-    {
-      "titulo": "Ayudas para financiar la contratación predoctoral de personal investig",
-      "categoria": "Ayudas",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285706220105/Propuesta",
-      "error": "HTTP 503"
-    },
-    {
-      "titulo": "Subvenciones para complementar los costes salariales de trabajadores c",
-      "categoria": "Ayudas",
-      "enlace": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285702479010/Propuesta",
-      "error": "HTTP 503"
-    },
-    {
-      "titulo": "👵 Reconocimiento de Dependencia, Ayuda a Domicilio y Descanso del Cuid",
-      "categoria": "Ayudas",
-      "enlace": "https://jcyl.es",
-      "error": "HTTP 503"
-    },
-    {
-      "titulo": "🏠 Portal de Vivienda Castilla y León: Ayudas al Alquiler y Rehabilitac",
-      "categoria": "Ayudas",
-      "enlace": "https://vivienda.jcyl.es",
-      "error": "HTTP 503"
-    },
-    {
-      "titulo": "⚡ Eficiencia Energética, Autoconsumo y Calderas (Junta de Castilla y L",
-      "categoria": "Ayudas",
-      "enlace": "https://energia.jcyl.es",
-      "error": "HTTP 503"
-    }
-  ],
-  "fallos_seguidos": 1,
+  "enlaces_caidos": [],
+  "fallos_seguidos": 0,
   "fallos_fuentes": [],
   "ultima_alarma_ts": 0,
   "urls_descartadas": {
